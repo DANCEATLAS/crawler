@@ -1,0 +1,179 @@
+{
+ "contract": "da_tunes_v0",
+ "updated": "2026-12-29",
+ "what_this_is": "Tunes written as notes that a mentor may play by itself in a lesson of this dance, at any speed. A tune is here because the book of 1903 prints it under a kind of tune that this dance's own research names, and the dance is of Ireland. Every bar of every tune listed holds what its metre says: the notes were read and added up. The notes themselves are not in this file: beside each kind is the file of its tunes, and in that file, beside each tune, where its notes stand. Nobody has heard one played from here.",
+ "file": "tunes/{slug}.json",
+ "rights": {
+  "the_tunes": "printed in Chicago in 1903 in O'Neill's Music of Ireland; the page of the project that wrote them out says the book has been out of copyright for many years",
+  "the_writing_out": "by the contributors to the O'Neill's Project, 1997 to 2000, who keep its copyright and give it under the GNU General Public License, version 2 or any later one",
+  "asked_of_whoever_uses_it": "due credit to the transcribers; the whole collection is not mirrored without asking the one who keeps it",
+  "what_this_library_does": "reads the notes where a copy stands in the open, copies none of them, and publishes numbers about each tune, who wrote it out, and where its notes are",
+  "what_a_player_does": "takes the notes of one tune from where they stand, plays them, and names the transcriber and the project",
+  "read_on_the_pages": [
+   "https://trillian.mit.edu/~jc/music/book/ONeills/_1850/Copyright.html",
+   "https://trillian.mit.edu/~jc/music/book/ONeills/_1850/"
+  ],
+  "read_by_a_session_on": "2026-12-29",
+  "this_is": "a reading of what public pages say, not legal advice"
+ },
+ "read_on": "2026-12-29",
+ "the_tunes": {
+  "double jig": {
+   "tunes": 392,
+   "file": "tunes/of_ireland/double-jig.json"
+  },
+  "slip jig": {
+   "tunes": 58,
+   "file": "tunes/of_ireland/slip-jig.json"
+  },
+  "reel": {
+   "tunes": 345,
+   "file": "tunes/of_ireland/reel.json"
+  },
+  "hornpipe": {
+   "tunes": 216,
+   "file": "tunes/of_ireland/hornpipe.json"
+  }
+ },
+ "counts": {
+  "tunes_in_the_book's_dance_sections": 1080,
+  "written_out": 1075,
+  "written_out_twice": 158,
+  "every_bar_adds_up": 1011,
+  "a_bar_does_not_add_up": 63,
+  "the_transcriber_names_another_kind": 1,
+  "not_read": 0
+ },
+ "dances": {
+  "clare-lancers-set": {
+   "name": "Clare Lancers Set",
+   "kinds": [
+    "reel"
+   ],
+   "tunes": 345,
+   "the_metre_agrees_for_every_kind": false,
+   "tunes_its_own_research_names": 0
+  },
+  "hornpipe": {
+   "name": "Hornpipe",
+   "kinds": [
+    "hornpipe"
+   ],
+   "tunes": 216,
+   "the_metre_agrees_for_every_kind": true,
+   "tunes_its_own_research_names": 0
+  },
+  "hornpipe-britain": {
+   "name": "Hornpipe",
+   "kinds": [
+    "hornpipe"
+   ],
+   "tunes": 216,
+   "the_metre_agrees_for_every_kind": true,
+   "tunes_its_own_research_names": 0
+  },
+  "irish-dance": {
+   "name": "Irish dance",
+   "kinds": [
+    "hornpipe",
+    "reel",
+    "slip jig"
+   ],
+   "tunes": 619,
+   "the_metre_agrees_for_every_kind": true,
+   "tunes_its_own_research_names": 0
+  },
+  "irish-set-dance": {
+   "name": "Irish set dance",
+   "kinds": [
+    "double jig",
+    "hornpipe",
+    "reel"
+   ],
+   "tunes": 953,
+   "the_metre_agrees_for_every_kind": false,
+   "tunes_its_own_research_names": 0
+  },
+  "irish-step-dance": {
+   "name": "Irish Stepdance",
+   "kinds": [
+    "hornpipe",
+    "reel",
+    "slip jig"
+   ],
+   "tunes": 619,
+   "the_metre_agrees_for_every_kind": true,
+   "tunes_its_own_research_names": 0
+  },
+  "jig": {
+   "name": "Jig",
+   "kinds": [
+    "double jig"
+   ],
+   "tunes": 392,
+   "the_metre_agrees_for_every_kind": true,
+   "tunes_its_own_research_names": 0
+  },
+  "jig-ireland": {
+   "name": "Jig",
+   "kinds": [
+    "double jig",
+    "slip jig"
+   ],
+   "tunes": 450,
+   "the_metre_agrees_for_every_kind": true,
+   "tunes_its_own_research_names": 0
+  },
+  "sean-nos-dance": {
+   "name": "Sean-nós dance",
+   "kinds": [
+    "reel"
+   ],
+   "tunes": 345,
+   "the_metre_agrees_for_every_kind": false,
+   "tunes_its_own_research_names": 0
+  },
+  "set-dance": {
+   "name": "Set Dance",
+   "kinds": [
+    "double jig",
+    "hornpipe",
+    "reel"
+   ],
+   "tunes": 953,
+   "the_metre_agrees_for_every_kind": false,
+   "tunes_its_own_research_names": 0
+  },
+  "south-galway-set": {
+   "name": "South Galway Set",
+   "kinds": [
+    "double jig",
+    "reel"
+   ],
+   "tunes": 737,
+   "the_metre_agrees_for_every_kind": true,
+   "tunes_its_own_research_names": 0
+  },
+  "step-dance-ireland": {
+   "name": "Irish stepdance",
+   "kinds": [
+    "double jig",
+    "hornpipe",
+    "reel",
+    "slip jig"
+   ],
+   "tunes": 1011,
+   "the_metre_agrees_for_every_kind": true,
+   "tunes_its_own_research_names": 0
+  },
+  "treble-reel": {
+   "name": "Treble reel",
+   "kinds": [
+    "reel"
+   ],
+   "tunes": 345,
+   "the_metre_agrees_for_every_kind": true,
+   "tunes_its_own_research_names": 0
+  }
+ }
+}

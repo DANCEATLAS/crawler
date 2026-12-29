@@ -1,0 +1,4618 @@
+{
+ "contract": "da_tune_table_v0",
+ "kind": "hornpipe",
+ "of": "Ireland",
+ "updated": "2026-12-29",
+ "what_this_is": "The tunes of one kind from O'Neill's Music of Ireland (Chicago, 1903), with what the notes of each say about themselves: the metre, the beats in a bar, the bars of each part, the upbeat. Only tunes in which every bar adds up to its metre are listed. The notes are not here: `the_notes_are_at` and the tune's `file` give the address, and in that file the tune is the one whose line X: carries its number.",
+ "the_notes_are_at": "https://raw.githubusercontent.com/cuthbertLab/music21/596c8ec7546a39449fe6d51da3a888436c631430/music21/corpus/oneills1850/",
+ "the_book": "O'Neill's Music of Ireland, Chicago, 1903",
+ "rights": {
+  "the_tunes": "printed in Chicago in 1903 in O'Neill's Music of Ireland; the page of the project that wrote them out says the book has been out of copyright for many years",
+  "the_writing_out": "by the contributors to the O'Neill's Project, 1997 to 2000, who keep its copyright and give it under the GNU General Public License, version 2 or any later one",
+  "asked_of_whoever_uses_it": "due credit to the transcribers; the whole collection is not mirrored without asking the one who keeps it",
+  "what_this_library_does": "reads the notes where a copy stands in the open, copies none of them, and publishes numbers about each tune, who wrote it out, and where its notes are",
+  "what_a_player_does": "takes the notes of one tune from where they stand, plays them, and names the transcriber and the project",
+  "read_on_the_pages": [
+   "https://trillian.mit.edu/~jc/music/book/ONeills/_1850/Copyright.html",
+   "https://trillian.mit.edu/~jc/music/book/ONeills/_1850/"
+  ],
+  "read_by_a_session_on": "2026-12-29",
+  "this_is": "a reading of what public pages say, not legal advice"
+ },
+ "tunes": [
+  {
+   "number": 1556,
+   "title": "Chief O'Neill's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 120,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1557,
+   "title": "The Greencastle Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 120,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1558,
+   "title": "The Cloone Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 124,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1559,
+   "title": "The Kildare Fancy",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 132,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1560,
+   "title": "Dunphy's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 135,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1561,
+   "title": "Planxty Davis",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    16,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 210,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1563,
+   "title": "The Quarrelsome Piper",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.5,
+   "notes": 148,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1564,
+   "title": "The Devil's Dream",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 180,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1565,
+   "title": "The Liverpool Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 175,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1566,
+   "title": "The Tinware Lass",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 113,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1567,
+   "title": "I'm Waiting For You",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 114,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1568,
+   "title": "The Crossroads Dance",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 98,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1569,
+   "title": "The Halfway House",
+   "metre": "C",
+   "beats_in_a_bar": 4,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 121,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1570,
+   "title": "The Real Thing",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 125,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1571,
+   "title": "The Top of the Morning",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 115,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1572,
+   "title": "Hicks' Hornpipe",
+   "metre": "C",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 120,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1573,
+   "title": "Bantry Bay",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 109,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1574,
+   "title": "The Boys From Scart",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 126,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1575,
+   "title": "Fisher's Hornpipe (1st Setting)",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 124,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1576,
+   "title": "Fisher's Hornpipe (2nd Setting)",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 121,
+   "written_out_by": null,
+   "file": "1556-1576.abc"
+  },
+  {
+   "number": 1577,
+   "title": "The Sailor's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 112,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1578,
+   "title": "The Sailor's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 117,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1579,
+   "title": "The Wicklow Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 113,
+   "written_out_by": "Michael D. Long",
+   "file": "1577-1624.abc"
+  },
+  {
+   "number": 1580,
+   "title": "Miss Brown's Fancy",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 117,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1581,
+   "title": "The Son Of Prosperity",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Michael D. Long",
+   "file": "1577-1624.abc"
+  },
+  {
+   "number": 1582,
+   "title": "The Men From Mallow",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 171,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1583,
+   "title": "The Mountain Top",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "Bb",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1584,
+   "title": "Lady Day",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.5,
+   "notes": 122,
+   "written_out_by": "Michael D. Long",
+   "file": "1577-1624.abc"
+  },
+  {
+   "number": 1585,
+   "title": "Big Dan O'Mahony",
+   "metre": "C",
+   "beats_in_a_bar": 4,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 166,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1586,
+   "title": "The Trumpet Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1587,
+   "title": "The Trumpet Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 111,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1588,
+   "title": "The Mullingar Races",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1589,
+   "title": "The Mullingar Races",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 125,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1590,
+   "title": "Jerry Daly's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 121,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1591,
+   "title": "Jerry Daly's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 109,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1592,
+   "title": "Banks of the Ilen",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 115,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1593,
+   "title": "Kit O'Mahony's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 110,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1594,
+   "title": "The Boys of Ballysimon",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.5,
+   "notes": 240,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1595,
+   "title": "The Maid of Listowell",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1596,
+   "title": "The Slipper Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 126,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1597,
+   "title": "O'Dwyer's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.5,
+   "notes": 245,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1598,
+   "title": "The Groves Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "bars_once_through": 40,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 313,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1599,
+   "title": "The Ulster Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 184,
+   "written_out_by": "Michael D. Long",
+   "file": "1577-1624.abc"
+  },
+  {
+   "number": 1600,
+   "title": "The First of June",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 121,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1601,
+   "title": "The Last of the Twins",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 125,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1602,
+   "title": "Kitty's Wedding",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Michael D. Long",
+   "file": "1577-1624.abc"
+  },
+  {
+   "number": 1603,
+   "title": "The Harvest Home",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 130,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1604,
+   "title": "Coey's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 122,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1605,
+   "title": "The Echo",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 126,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1606,
+   "title": "The Post Office",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 116,
+   "written_out_by": "Michael D. Long",
+   "file": "1577-1624.abc"
+  },
+  {
+   "number": 1607,
+   "title": "Murray's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1608,
+   "title": "The Midnight Dance",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 116,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1609,
+   "title": "The New Moon",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 122,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1610,
+   "title": "McDermott's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 128,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1611,
+   "title": "Glengariff Bay",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 111,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1612,
+   "title": "Spellan's Inspiration",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "Fmix",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 168,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1613,
+   "title": "The Sweep's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 194,
+   "written_out_by": "Michael D. Long",
+   "file": "1577-1624.abc"
+  },
+  {
+   "number": 1614,
+   "title": "Spellan's Delight",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 128,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1615,
+   "title": "Spellan's Fancy",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 132,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1616,
+   "title": "Spellan's Fiddle",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 130,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1617,
+   "title": "O'Gallagher's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1618,
+   "title": "O'Fenlon's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "Gm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 111,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1619,
+   "title": "Galway Bay",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "Gm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1620,
+   "title": "The Goodnatured Man",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 110,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1621,
+   "title": "Coming From The Wedding",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 120,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1622,
+   "title": "Cronin's Rambles",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 122,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1623,
+   "title": "Tobin's Resource",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 130,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1624,
+   "title": "Murphy's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 126,
+   "written_out_by": "Michael Hogan",
+   "file": "1556-1624.abc"
+  },
+  {
+   "number": 1625,
+   "title": "The Banks of the Nile",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1626,
+   "title": "The Fair Maidens",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1627,
+   "title": "The Little Stack of Barley",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1628,
+   "title": "Off To California",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 127,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1629,
+   "title": "Off To California",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 110,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1630,
+   "title": "The Merry Soldier",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 114,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1631,
+   "title": "The Rose of Drishane",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 127,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1632,
+   "title": "Thirty Years Ago",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 120,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1633,
+   "title": "Youghal Harbour",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 123,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1634,
+   "title": "Rogers O'Neill",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.5,
+   "notes": 251,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1635,
+   "title": "The Smokey Chimney",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 126,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1636,
+   "title": "The Night We Made The Match",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 120,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1637,
+   "title": "The Pleasures of Hope",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 132,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1638,
+   "title": "Byrne's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 132,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1639,
+   "title": "Whiskey You're the Devil",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 117,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1640,
+   "title": "The Scholar",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 139,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1641,
+   "title": "The Twilight Star",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 109,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1642,
+   "title": "The Soldier's Joy",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 112,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1643,
+   "title": "The Farm Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 143,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1644,
+   "title": "The Fiddler's Frolic",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 128,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1647,
+   "title": "The Belfast Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 113,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1648,
+   "title": "The Glasgow Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 111,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1649,
+   "title": "Old Man Quinn",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 191,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1650,
+   "title": "The Green Flag",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 117,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1651,
+   "title": "The Full of the Bag",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 187,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1652,
+   "title": "The Golden Vale",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 128,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1653,
+   "title": "The Honeysuckle",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 124,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1654,
+   "title": "The Star Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 114,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1656,
+   "title": "O'Connor's Fancy",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 113,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1657,
+   "title": "The Piper's Despair",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 129,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1658,
+   "title": "The Light In the Window",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 120,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1659,
+   "title": "The Handy Man",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "Bb",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 107,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1660,
+   "title": "Sault's Own Hornpipe",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 122,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1661,
+   "title": "Tomorrow Morning",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 114,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1662,
+   "title": "Gilmore's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1663,
+   "title": "Clark's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 117,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1664,
+   "title": "The Boys from the East",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 123,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1665,
+   "title": "The Silk Handkerchief",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 124,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1666,
+   "title": "The Peacemaker",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 112,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1667,
+   "title": "The Pansy Blossom",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 149,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1668,
+   "title": "Molly In The Garden",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 40,
+   "upbeat_in_beats": 0.5,
+   "notes": 168,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1669,
+   "title": "Father Dollard's Hornpipe",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 128,
+   "written_out_by": "Nick Terhorst",
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1670,
+   "title": "The Reconciliation",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 115,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1671,
+   "title": "The Field Marshal",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 122,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1672,
+   "title": "An Echo From Leinster",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 128,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1673,
+   "title": "The Glen Hornpipe",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 132,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1674,
+   "title": "The Sea Captain",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 117,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1675,
+   "title": "The Humors of Ballyconnell",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 118,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1676,
+   "title": "Early in the Morning",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 124,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1677,
+   "title": "Julia's Wedding",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 125,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1679,
+   "title": "Whistling Mike",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 127,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1680,
+   "title": "Hugh McArdle's Fancy",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 40,
+   "upbeat_in_beats": 1.0,
+   "notes": 178,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1681,
+   "title": "The Spring Garden",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 124,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1682,
+   "title": "Bath Road Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 109,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1683,
+   "title": "Alexander's Hornpipe",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 122,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1686,
+   "title": "The Pride of the Parish",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 123,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1687,
+   "title": "O'Donnell's Hornpipe",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 131,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1689,
+   "title": "The Humors of Enniskean",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 125,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1690,
+   "title": "My Darling Fair Maid",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1691,
+   "title": "Ballincollig in the Morning",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    7
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 15,
+   "bars_with_the_repeats": 30,
+   "upbeat_in_beats": 0.5,
+   "notes": 104,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1692,
+   "title": "The Flowers of Spring",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 132,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1693,
+   "title": "The Woods of Kilkenny",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 124,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1694,
+   "title": "A Stranger From Limerick",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1695,
+   "title": "Frost and Snow",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 118,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1697,
+   "title": "Tim the Turncoat",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 114,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1698,
+   "title": "The Old Vest and Cravat",
+   "metre": "4/4",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 117,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1699,
+   "title": "The Lakeside Road",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1700,
+   "title": "The Boys of Bluehill",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 114,
+   "written_out_by": null,
+   "file": "1625-1700.abc"
+  },
+  {
+   "number": 1701,
+   "title": "The Men From Ulster",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 136,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1702,
+   "title": "Hull's Victory",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 104,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1703,
+   "title": "The Shaskeen Clog",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 122,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1704,
+   "title": "The Threshers",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 121,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1705,
+   "title": "Chief O'Neill's Visit",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 125,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1706,
+   "title": "Sorry Too Late",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 139,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1707,
+   "title": "Pretty Maggie Morrissey",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 141,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1708,
+   "title": "The First Of May",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 114,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1709,
+   "title": "Autumn Woods",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 121,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1710,
+   "title": "Bonaparte's Defeat",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1711,
+   "title": "The Fiddlers' Contest",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 121,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1712,
+   "title": "Nelson's Victory",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 114,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1713,
+   "title": "Corney Drew's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1714,
+   "title": "The Belles Of Clonallan",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 109,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1715,
+   "title": "O'Connor's Favorite",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1716,
+   "title": "The Jolly Little Boy",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 128,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1717,
+   "title": "The Hunter's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 110,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1718,
+   "title": "The Fairies' Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 113,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1719,
+   "title": "Captain O'Clery's Fancy",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 131,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1720,
+   "title": "Limerick Junction",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.5,
+   "notes": 133,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1721,
+   "title": "The Bridge of Athlone",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "Bb",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 133,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1722,
+   "title": "Bill Ellis' Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 132,
+   "written_out_by": "A. Lee Worman",
+   "file": "1710-1750.abc"
+  },
+  {
+   "number": 1723,
+   "title": "The Handsome Plowboy",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 112,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1724,
+   "title": "The Pet Of The House",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 117,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1725,
+   "title": "The Dublin Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 161,
+   "written_out_by": "A. Lee Worman",
+   "file": "1710-1750.abc"
+  },
+  {
+   "number": 1726,
+   "title": "Billy Taylor's Fancy",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 145,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1727,
+   "title": "Humphrey's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 117,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1728,
+   "title": "The Queen Of May",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 121,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1729,
+   "title": "Mitchell's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 101,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1730,
+   "title": "The Man From Newry",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 113,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1731,
+   "title": "Spellan The Fiddler",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 133,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1732,
+   "title": "The Widow Cantwell's Fancy",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 124,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1733,
+   "title": "The Cuckoo's Nest",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 105,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1734,
+   "title": "The Cuckoo's Nest",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 175,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1735,
+   "title": "Dancing On The Green",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "Bb",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 120,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1736,
+   "title": "Balfe's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 143,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1737,
+   "title": "Jack's The Lad",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 109,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1738,
+   "title": "Higgins' Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 135,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1739,
+   "title": "Cooney's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 120,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1740,
+   "title": "The Southern Shore",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 120,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1741,
+   "title": "Gillespie's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 120,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1742,
+   "title": "Back Of The Haggard",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 127,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1743,
+   "title": "Wandering Willy",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 108,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1744,
+   "title": "Ned Naughton's Hornpipe",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 121,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1745,
+   "title": "The Mountains of Kerry",
+   "metre": "C",
+   "beats_in_a_bar": 4,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 104,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1746,
+   "title": "The Flowers Of Edinburgh",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 110,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1747,
+   "title": "One Of The Boys",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "Bb",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 113,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1748,
+   "title": "The Redhaired Boy",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 115,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1749,
+   "title": "The Fancy Fair",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 139,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1750,
+   "title": "Higgins' Best",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0,
+   "notes": 115,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1751,
+   "title": "The Wily Old Bachelor",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 125,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1752,
+   "title": "The Old Story Teller",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 124,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1753,
+   "title": "The Londonderry Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 48,
+   "bars_with_the_repeats": 96,
+   "upbeat_in_beats": 0.5,
+   "notes": 369,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1754,
+   "title": "Hawk's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 139,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1755,
+   "title": "Always Welcome",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 177,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1756,
+   "title": "Jim Boulton's Fancy",
+   "metre": "2/4",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1757,
+   "title": "John Carey's Daughter",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 122,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1758,
+   "title": "Where Did You Find Her?",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 122,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1759,
+   "title": "The Glories Of Spring",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "Gm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 116,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1760,
+   "title": "Roger Was A Plowboy",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 125,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1761,
+   "title": "The Merry Gardener",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "F",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 116,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1762,
+   "title": "The Kilfinane Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 186,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1763,
+   "title": "The Faithful Friend",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.5,
+   "notes": 193,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1764,
+   "title": "A Prize For The Ladies",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1765,
+   "title": "Whitney's Fancy",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 110,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1766,
+   "title": "O'Neill's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 128,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1767,
+   "title": "Sault's Favorite",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "F",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 121,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1768,
+   "title": "The Seamen's Club",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1769,
+   "title": "Everybody's Fancy",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 105,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1770,
+   "title": "The Humors Of Castle Bernard",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 131,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1771,
+   "title": "Bonnie Anne",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 117,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1772,
+   "title": "Durang's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 119,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1773,
+   "title": "The Tullamore Piper",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.5,
+   "notes": 109,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1774,
+   "title": "The Green Island",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1775,
+   "title": "The Merrymakers' Club",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 129,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1776,
+   "title": "The Baldheaded Bachelor",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 118,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1777,
+   "title": "Dick Sands' Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 131,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1778,
+   "title": "McElligott's Fancy",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.5,
+   "notes": 120,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1779,
+   "title": "The Bantry Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.5,
+   "notes": 260,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  },
+  {
+   "number": 1780,
+   "title": "Caroline O'Neill's Hornpipe",
+   "metre": "C|",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.5,
+   "notes": 265,
+   "written_out_by": "Bob Safranek",
+   "file": "1701-1780.abc"
+  }
+ ]
+}

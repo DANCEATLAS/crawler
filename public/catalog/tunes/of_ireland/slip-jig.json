@@ -1,0 +1,1288 @@
+{
+ "contract": "da_tune_table_v0",
+ "kind": "slip jig",
+ "of": "Ireland",
+ "updated": "2026-12-29",
+ "what_this_is": "The tunes of one kind from O'Neill's Music of Ireland (Chicago, 1903), with what the notes of each say about themselves: the metre, the beats in a bar, the bars of each part, the upbeat. Only tunes in which every bar adds up to its metre are listed. The notes are not here: `the_notes_are_at` and the tune's `file` give the address, and in that file the tune is the one whose line X: carries its number.",
+ "the_notes_are_at": "https://raw.githubusercontent.com/cuthbertLab/music21/596c8ec7546a39449fe6d51da3a888436c631430/music21/corpus/oneills1850/",
+ "the_book": "O'Neill's Music of Ireland, Chicago, 1903",
+ "rights": {
+  "the_tunes": "printed in Chicago in 1903 in O'Neill's Music of Ireland; the page of the project that wrote them out says the book has been out of copyright for many years",
+  "the_writing_out": "by the contributors to the O'Neill's Project, 1997 to 2000, who keep its copyright and give it under the GNU General Public License, version 2 or any later one",
+  "asked_of_whoever_uses_it": "due credit to the transcribers; the whole collection is not mirrored without asking the one who keeps it",
+  "what_this_library_does": "reads the notes where a copy stands in the open, copies none of them, and publishes numbers about each tune, who wrote it out, and where its notes are",
+  "what_a_player_does": "takes the notes of one tune from where they stand, plays them, and names the transcriber and the project",
+  "read_on_the_pages": [
+   "https://trillian.mit.edu/~jc/music/book/ONeills/_1850/Copyright.html",
+   "https://trillian.mit.edu/~jc/music/book/ONeills/_1850/"
+  ],
+  "read_by_a_session_on": "2026-12-29",
+  "this_is": "a reading of what public pages say, not legal advice"
+ },
+ "tunes": [
+  {
+   "number": 1116,
+   "title": "Rocky Road to Dublin",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "A",
+   "parts_in_bars": [
+    4,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false,
+    false
+   ],
+   "bars_once_through": 20,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0,
+   "notes": 148,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1117,
+   "title": "Hardy Man the Fiddler",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 95,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1118,
+   "title": "The Swaggering Jig",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 102,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1119,
+   "title": "Light and Airy!",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "A",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 78,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1120,
+   "title": "Tea in the Morning",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 88,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1121,
+   "title": "Will You Come Down to Limerick?",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false,
+    false
+   ],
+   "bars_once_through": 20,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0.33,
+   "notes": 180,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1122,
+   "title": "Will You Come Down to Limerick?",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0,
+   "notes": 135,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1123,
+   "title": "A Blast of Wind",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 90,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1124,
+   "title": "Humors of Ballymanus",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0,
+   "notes": 99,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1125,
+   "title": "Roudledum",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 66,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1126,
+   "title": "Roudledum",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 87,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1127,
+   "title": "The Merry Tailor",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0.33,
+   "notes": 70,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1128,
+   "title": "Baltiorum",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 63,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1129,
+   "title": "Blind Billy",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "A",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 95,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1130,
+   "title": "Yellow Legs",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 138,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1131,
+   "title": "Give Us a Drink of Water",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 102,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1132,
+   "title": "My Mind Will Never Be \"Aisy\"",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "Em",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1133,
+   "title": "Will You Come In?",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 88,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1134,
+   "title": "The Boys of Ballysadare",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 99,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1135,
+   "title": "The Wild Colt",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 72,
+   "written_out_by": "Michael Hogan",
+   "file": "1116-1135_mh.abc"
+  },
+  {
+   "number": 1136,
+   "title": "A Whack at the Whigs",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 60,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1137,
+   "title": "The Irish Girl",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "A",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 104,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1138,
+   "title": "Sir Philip McHugh",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 61,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1139,
+   "title": "Terry Hiegh Ho the Grinder. 1st Setting",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 93,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1140,
+   "title": "Terry Hiegh Ho the Grinder. 2nd Setting",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 65,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1141,
+   "title": "Silvermore",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 64,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1143,
+   "title": "Paddy Now Wont You Be Easy?",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0,
+   "notes": 102,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1144,
+   "title": "Ellen O'Grady",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "A",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 98,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1145,
+   "title": "Barney Brallaghan",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0,
+   "notes": 106,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1146,
+   "title": "The Funny Mistake",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "C",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 64,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1147,
+   "title": "Dever the Dancer",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 102,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1148,
+   "title": "Tipperary Hills",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 63,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1149,
+   "title": "Jack on the Green",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 63,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1150,
+   "title": "Here's Good Health to the Piper!",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "A",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 63,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1151,
+   "title": "I'm the Boy for Bewitching Them",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 103,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1152,
+   "title": "Reaping the Rye",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "Em",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 92,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1153,
+   "title": "Hunting the Hare",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 60,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1154,
+   "title": "Melancholy Martin",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "A",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 58,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1155,
+   "title": "The Kid on the Mountain",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0,
+   "notes": 207,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1156,
+   "title": "A Bunch of Haws",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 108,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1157,
+   "title": "Riding a Mile. 1st Setting",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "A",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 74,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1158,
+   "title": "Riding a Mile. 2nd Setting",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 59,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1159,
+   "title": "Dont Leave Me Alone",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 60,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1160,
+   "title": "Up and Down Again",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 72,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1161,
+   "title": "Biddy from Limerick",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 59,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1162,
+   "title": "Hills of Ireland. The",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 64,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1163,
+   "title": "Another Jig Will Do!",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0,
+   "notes": 71,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1164,
+   "title": "Dublin Streets",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "Em",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 91,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1165,
+   "title": "Dress Her Out in Fine Clothes",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 85,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1166,
+   "title": "Jerry Houlihan",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0,
+   "notes": 195,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1167,
+   "title": "The Crow's Nest",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 81,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1168,
+   "title": "Magowan's Jig",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "C",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 102,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1170,
+   "title": "The Road to Athlone",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "F",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 69,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1171,
+   "title": "Gurty's Frolics",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 36,
+   "bars_with_the_repeats": 72,
+   "upbeat_in_beats": 0,
+   "notes": 315,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1172,
+   "title": "Come Up Stairs with Me",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "G",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 99,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1173,
+   "title": "Johnny O'Shea",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "Em",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 71,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1174,
+   "title": "A Fig for a Kiss",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "Em",
+   "parts_in_bars": [
+    4,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 12,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 88,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  },
+  {
+   "number": 1175,
+   "title": "Paddy O'Snap",
+   "metre": "9/8",
+   "beats_in_a_bar": 3,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 62,
+   "written_out_by": "Stephen Foy",
+   "file": "1136-1175.abc"
+  }
+ ]
+}

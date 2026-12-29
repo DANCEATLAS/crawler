@@ -1,32 +1,5 @@
 [
  {
-  "stage": "health",
-  "started": "2026-12-22T16:56:46Z",
-  "finished": "2026-12-22T16:56:47Z",
-  "counters": {
-   "scale_pct": 100
-  },
-  "notes": [
-   "tuning: models healthy (13 of 642 questions unanswered); budgets at 100%",
-   "lessons: 1799 QC records in 30 days; top gate failures [('sections_filled', 194), ('not_duplicate', 193), ('banned_phrasing', 171)]; top script gaps [('a verified recording to listen to', 1292), ('tempo (bpm)', 1209), ('licensed reference footage', 988)]"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "audit",
-  "started": "2026-12-22T16:56:47Z",
-  "finished": "2026-12-22T16:56:47Z",
-  "counters": {
-   "retired_or_merged_total": 137
-  },
-  "notes": [
-   "audit: 137 entries retired/merged of 1014; judged so far 919"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "pairs",
   "started": "2026-12-22T16:56:47Z",
   "finished": "2026-12-22T17:02:14Z",
@@ -11770,6 +11743,63 @@
   "notes": [
    "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
    "weakest domains: B The mentor's body (19 of 20 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "tunes",
+  "started": "2026-12-29T04:41:00Z",
+  "finished": "2026-12-29T04:41:05Z",
+  "counters": {
+   "tables_written": 4,
+   "files_read": 25,
+   "tunes_in_the_book's_dance_sections": 1080,
+   "written_out": 1075,
+   "written_out_twice": 158,
+   "every_bar_adds_up": 1011,
+   "a_bar_does_not_add_up": 63,
+   "the_transcriber_names_another_kind": 1,
+   "not_read": 0,
+   "dances_that_may_be_taught": 1172,
+   "dances_of_ireland": 15,
+   "of_them_whose_research_names_a_kind_of_tune": 13,
+   "files_written": 13,
+   "dances_with_tunes_written_as_notes": 13,
+   "of_them_the_metre_agrees_for_every_kind": 9,
+   "tunes_a_dance's_own_research_names": 0,
+   "played_to_a_learner": 0
+  },
+  "notes": [
+   "tunes written as notes: 1075 of the book's 1080 dance tunes were written out, and every bar adds up in 1011 (double jig 392, slip jig 58, reel 345, hornpipe 216); joined to 13 dances of 15 of Ireland; a dance's own research names 0 of the tunes; played to a learner: 0"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "inner",
+  "started": "2026-12-29T04:41:05Z",
+  "finished": "2026-12-29T04:41:05Z",
+  "counters": {
+   "files_written": 486,
+   "dances_with_an_inner_film": 486,
+   "with_a_count": 483,
+   "with_a_count_two_teachers_hold": 138,
+   "with_steps_two_readers_wrote_the_same": 107,
+   "steps": 256,
+   "steps_whose_first_foot_two_readers_name_the_same": 105,
+   "steps_on_which_the_readers_name_different_feet": 18,
+   "with_rows_count_by_count": 17,
+   "rows": 60,
+   "with_a_whole_pattern_drawn_as_frames": 1,
+   "patterns_two_readers_wrote_the_same_that_a_body_cannot_do": 3,
+   "with_the_speed_of_the_music": 100,
+   "with_a_speed_of_the_music_two_witnesses_hold": 13,
+   "with_music_that_may_be_played_and_slowed": 8,
+   "with_a_count_tied_to_a_beat_of_the_music": 0
+  },
+  "notes": [
+   "inner films: 486 dances; a count two teachers hold for 138; steps two readers wrote the same for 107; rows count by count for 17; a whole pattern drawn for 1; tunes written as notes for 8; a count tied to a beat for 0; joints for 0"
   ],
   "errors": [],
   "version": "v3.3"

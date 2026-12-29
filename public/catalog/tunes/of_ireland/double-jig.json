@@ -1,0 +1,8482 @@
+{
+ "contract": "da_tune_table_v0",
+ "kind": "double jig",
+ "of": "Ireland",
+ "updated": "2026-12-29",
+ "what_this_is": "The tunes of one kind from O'Neill's Music of Ireland (Chicago, 1903), with what the notes of each say about themselves: the metre, the beats in a bar, the bars of each part, the upbeat. Only tunes in which every bar adds up to its metre are listed. The notes are not here: `the_notes_are_at` and the tune's `file` give the address, and in that file the tune is the one whose line X: carries its number.",
+ "the_notes_are_at": "https://raw.githubusercontent.com/cuthbertLab/music21/596c8ec7546a39449fe6d51da3a888436c631430/music21/corpus/oneills1850/",
+ "the_book": "O'Neill's Music of Ireland, Chicago, 1903",
+ "rights": {
+  "the_tunes": "printed in Chicago in 1903 in O'Neill's Music of Ireland; the page of the project that wrote them out says the book has been out of copyright for many years",
+  "the_writing_out": "by the contributors to the O'Neill's Project, 1997 to 2000, who keep its copyright and give it under the GNU General Public License, version 2 or any later one",
+  "asked_of_whoever_uses_it": "due credit to the transcribers; the whole collection is not mirrored without asking the one who keeps it",
+  "what_this_library_does": "reads the notes where a copy stands in the open, copies none of them, and publishes numbers about each tune, who wrote it out, and where its notes are",
+  "what_a_player_does": "takes the notes of one tune from where they stand, plays them, and names the transcriber and the project",
+  "read_on_the_pages": [
+   "https://trillian.mit.edu/~jc/music/book/ONeills/_1850/Copyright.html",
+   "https://trillian.mit.edu/~jc/music/book/ONeills/_1850/"
+  ],
+  "read_by_a_session_on": "2026-12-29",
+  "this_is": "a reading of what public pages say, not legal advice"
+ },
+ "tunes": [
+  {
+   "number": 701,
+   "title": "Doctor O'Neill",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 40,
+   "bars_with_the_repeats": 80,
+   "upbeat_in_beats": 0.33,
+   "notes": 220,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 702,
+   "title": "The King Of The Pipers",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "bars_once_through": 40,
+   "bars_with_the_repeats": 72,
+   "upbeat_in_beats": 0.33,
+   "notes": 252,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 703,
+   "title": "Denis Delaney",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 143,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 704,
+   "title": "The Walls Of Liscarroll",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 705,
+   "title": "The Pipe On The Hob",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 123,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 706,
+   "title": "The Yellow Little Boy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 92,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 707,
+   "title": "Guiry's Favorite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 708,
+   "title": "The Gold Ring",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 56,
+   "bars_with_the_repeats": 112,
+   "upbeat_in_beats": 0.33,
+   "notes": 320,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 709,
+   "title": "Malowney's Wife",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 138,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 710,
+   "title": "The One-legged Man",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 89,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 711,
+   "title": "The Humors Of Bantry",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 121,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 712,
+   "title": "Off To The Hunt",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 713,
+   "title": "The Highway To Dublin",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 714,
+   "title": "When Sick Is It Tea You Want?",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 88,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 715,
+   "title": "The Eaves Dropper",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 716,
+   "title": "Kitty Magee",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Dmix",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 67,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 718,
+   "title": "Saddle The Pony",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 97,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 719,
+   "title": "East At Glendart",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 720,
+   "title": "Have A Drink On Me",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "A. Lee Worman",
+   "file": "0701-0720.abc"
+  },
+  {
+   "number": 721,
+   "title": "The Hag with the Money",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 91,
+   "written_out_by": "mvhplank",
+   "file": "0721-0730.abc"
+  },
+  {
+   "number": 722,
+   "title": "I Know What You Like",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "mvhplank",
+   "file": "0721-0730.abc"
+  },
+  {
+   "number": 723,
+   "title": "The Night Cap",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "mvhplank",
+   "file": "0721-0730.abc"
+  },
+  {
+   "number": 725,
+   "title": "Sergt. Early's Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "mvhplank",
+   "file": "0721-0730.abc"
+  },
+  {
+   "number": 726,
+   "title": "Nolan the Soldier",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 83,
+   "written_out_by": "mvhplank",
+   "file": "0721-0730.abc"
+  },
+  {
+   "number": 727,
+   "title": "Castle Donovan",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "mvhplank",
+   "file": "0721-0730.abc"
+  },
+  {
+   "number": 728,
+   "title": "Jackson's Freize Coat",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 141,
+   "written_out_by": "mvhplank",
+   "file": "0721-0730.abc"
+  },
+  {
+   "number": 729,
+   "title": "Contentment Is Wealth",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 141,
+   "written_out_by": "mvhplank",
+   "file": "0721-0730.abc"
+  },
+  {
+   "number": 730,
+   "title": "Cherish the Ladies",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 48,
+   "bars_with_the_repeats": 96,
+   "upbeat_in_beats": 0.33,
+   "notes": 288,
+   "written_out_by": "mvhplank",
+   "file": "0721-0730.abc"
+  },
+  {
+   "number": 731,
+   "title": "The Priest with the Collar",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 129,
+   "written_out_by": null,
+   "file": "0731-0731.abc"
+  },
+  {
+   "number": 732,
+   "title": "The Kerry Cobbler",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 733,
+   "title": "Welcome To Cork",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 734,
+   "title": "The Widow Brady",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 735,
+   "title": "The Basket of Turf",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 736,
+   "title": "Kelly The Rake",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Dmix",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 98,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 737,
+   "title": "Moll In The Wad",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Dmix",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 82,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 738,
+   "title": "The Merry Old Maid",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 86,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 739,
+   "title": "Tim The Thatcher",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 82,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 740,
+   "title": "The Kilkenny Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 87,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 741,
+   "title": "Do You Want Anymore?",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 742,
+   "title": "Friendly Jack",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 66,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 743,
+   "title": "The Storyteller",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 744,
+   "title": "Galway Tom",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Bm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 745,
+   "title": "Galway Tom",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Bn",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 40,
+   "bars_with_the_repeats": 80,
+   "upbeat_in_beats": 0,
+   "notes": 249,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 746,
+   "title": "Money In Both Pockets",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 87,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 747,
+   "title": "Nothing Can Sadden Us",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 136,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 748,
+   "title": "Father Dollard's Favorite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 93,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 749,
+   "title": "Tell Her I Am",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 750,
+   "title": "The Mountainy Boy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 751,
+   "title": "Miss Bruce",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 752,
+   "title": "The Kilkenny Girl",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 80,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 753,
+   "title": "A Visit To Ireland",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 754,
+   "title": "Jerry's Beaver Hat",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 755,
+   "title": "The Templehouse Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 92,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 756,
+   "title": "The Templehouse Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 106,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 757,
+   "title": "Move Up To Me",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 758,
+   "title": "The Absent Minded Man",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Bob Safranek",
+   "file": "0732-0758_bs.abc"
+  },
+  {
+   "number": 759,
+   "title": "Paddy Whack",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 760,
+   "title": "Out With the Boys. 1st Setting",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 80,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 761,
+   "title": "Out With the Boys. 2nd Setting",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 40,
+   "upbeat_in_beats": 0.33,
+   "notes": 134,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 762,
+   "title": "Katie's Fancy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 138,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 763,
+   "title": "Nell Flaherty's Drake",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 764,
+   "title": "Paddy From Portlaw",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 765,
+   "title": "The Miller of Glanmire",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 86,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 766,
+   "title": "The Hare in the Corn. No. 1",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 100,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 767,
+   "title": "The Hare in the Corn. No. 2",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Dmix",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 131,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 768,
+   "title": "Pretty Jane",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 770,
+   "title": "Get Up Early",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Gm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 84,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 771,
+   "title": "The Old Woman Tossed Up in a Blanket",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 86,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 773,
+   "title": "The White Petticoat",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 774,
+   "title": "Red Stockings",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 775,
+   "title": "Tobin's Favorite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 98,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 776,
+   "title": "Banish Misfortune",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 160,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 777,
+   "title": "The Wheels of the World",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 108,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 778,
+   "title": "Kitty Come Over",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 779,
+   "title": "The Humors of Cappa",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 780,
+   "title": "The Blazing Turf Fire",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 781,
+   "title": "The Priest's Leap",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 782,
+   "title": "All Covered With Moss",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 112,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 783,
+   "title": "The Book of Rights",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 784,
+   "title": "The Humors of Whiskey",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 785,
+   "title": "Fiddlers' Heaven",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Amix",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 788,
+   "title": "A Night at the Fair",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 789,
+   "title": "Darby the Driver",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 87,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 790,
+   "title": "Ballahaboy Fair",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 85,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 791,
+   "title": "John White's Mother",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 792,
+   "title": "Tie the Petticoat Tighter",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.67,
+   "notes": 104,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 793,
+   "title": "The Humors of Tralibane",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 794,
+   "title": "Connie the Soldier",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 90,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 795,
+   "title": "Out on the Ocean",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 796,
+   "title": "Philip O'Neill",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 90,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 797,
+   "title": "The Besom in Bloom",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Dmix",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.33,
+   "notes": 87,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 798,
+   "title": "Courtney's Favorite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 107,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 799,
+   "title": "The Merry Old Woman. 1st Setting",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 85,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 800,
+   "title": "The Merry Old Woman. 2nd Setting",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 112,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 801,
+   "title": "Con Casey's Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Ddor",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 802,
+   "title": "A Trip to the Cottage",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 803,
+   "title": "Slattery's Fancy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 85,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 804,
+   "title": "Old Man Dillon",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 110,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 805,
+   "title": "Julia McMahon",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 111,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 806,
+   "title": "Drive the Cows Home",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 110,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 808,
+   "title": "The Joy of My Life",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 114,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 809,
+   "title": "The Grumbling Rustic",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 105,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 810,
+   "title": "The Humors of Bally Castle",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Stephen Foy",
+   "file": "0759-0810.abc"
+  },
+  {
+   "number": 811,
+   "title": "Doherty's Fancy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 812,
+   "title": "The Girls of Banbridge",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 813,
+   "title": "Wellington's Advance",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 814,
+   "title": "Shandon Bells",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 815,
+   "title": "The Piper's Picnic",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 97,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 816,
+   "title": "Hartigan's Fancy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 817,
+   "title": "Trip It Up Stairs",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0,
+   "notes": 122,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 818,
+   "title": "The Yellow Flail",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 129,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 819,
+   "title": "The Old Man's Delight",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 820,
+   "title": "Blackeyed Biddy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 85,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 821,
+   "title": "Lame Crowley",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 84,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 822,
+   "title": "The Jolly Corkonian",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 823,
+   "title": "Willy Walsh's Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 824,
+   "title": "The New Pair of Shoes",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 825,
+   "title": "The Boys of the Town",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 116,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 826,
+   "title": "Petticoat Loose",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 98,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 827,
+   "title": "The Tailor's Thimble",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 101,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 828,
+   "title": "The Humors of Ballingarry",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 829,
+   "title": "Palm Sunday",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 84,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 830,
+   "title": "The Road to Lurgan",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.67,
+   "notes": 80,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 831,
+   "title": "The Sheep on the Mountains",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    16,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 137,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 832,
+   "title": "Our Own Little Isle",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 83,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 833,
+   "title": "The Straw Seat",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 834,
+   "title": "Sergt. Cahill's Favorite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 62,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 835,
+   "title": "The Flaxdresser",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 143,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 836,
+   "title": "The Races at Carrick",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 86,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 837,
+   "title": "The Orange Rogue",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 81,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 838,
+   "title": "Condon's Frolics",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 839,
+   "title": "The Idle Road",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 840,
+   "title": "Billy Barlow",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 841,
+   "title": "A Merry Christmas",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 842,
+   "title": "Will You Come Home With Me?",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 843,
+   "title": "Will You Come Home With Me?",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 844,
+   "title": "The Gobby O",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 81,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 845,
+   "title": "The Humors of Mullinafauna",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 87,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 846,
+   "title": "Father O'Carrol",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 847,
+   "title": "The Rakes of Kildare",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 82,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 848,
+   "title": "The Tailor's Wedding",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 849,
+   "title": "My Former Wife",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 850,
+   "title": "The Sporting Bachelor",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 84,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 851,
+   "title": "The first Night in America",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 852,
+   "title": "The Best in the Bag",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 853,
+   "title": "The Maid on the Green",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 854,
+   "title": "Stagger the Buck",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 855,
+   "title": "The Thrush's Nest",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 101,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 856,
+   "title": "Rory O'Moore",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 857,
+   "title": "The Highlander",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 81,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 858,
+   "title": "Lannigan's Ball",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 82,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 859,
+   "title": "Hide and Go Seek",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 860,
+   "title": "Fasten the Leg In Her",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 861,
+   "title": "The Cliffs of Moher",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 98,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 862,
+   "title": "Charley the Prayermaster",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 84,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 863,
+   "title": "Young Francis Mooney",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 864,
+   "title": "Grandfather's Pet",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 81,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 865,
+   "title": "Was'nt She Fond of Me?",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 98,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 866,
+   "title": "Old Nora",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 48,
+   "bars_with_the_repeats": 96,
+   "upbeat_in_beats": 0.33,
+   "notes": 261,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 867,
+   "title": "The Butcher's March",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 83,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 868,
+   "title": "The Day After the Fair",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Gm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 869,
+   "title": "Larry O'Gaff",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 117,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 871,
+   "title": "The Cat in the Corner",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 872,
+   "title": "The Charming Young Widow",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 873,
+   "title": "Is It the Priest You Want?",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 78,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 874,
+   "title": "Whiskey and Water",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 87,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 876,
+   "title": "The Humors of Limerick",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 73,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 877,
+   "title": "Ballyhooley",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 88,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 878,
+   "title": "The Bow-legged Tailor",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 879,
+   "title": "Larry Grogan",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 880,
+   "title": "The Killashandra Lasses",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 114,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 882,
+   "title": "The Active Old Man",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    32
+   ],
+   "parts_marked_to_repeat": [
+    false
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 181,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 883,
+   "title": "Young Tim Murphy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 86,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 884,
+   "title": "Boiled Goats' Milk",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 885,
+   "title": "Father Jack Walsh",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 133,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 886,
+   "title": "The Victor's Return",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 887,
+   "title": "Tip the Cruiskeen",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "F#m",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 82,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 888,
+   "title": "One Before We Go",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 889,
+   "title": "Snug in the Blanket",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 134,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 890,
+   "title": "How Are You Kitty?",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 128,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 891,
+   "title": "The Silken Vallet",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 105,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 892,
+   "title": "The Boy From the Glens",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 893,
+   "title": "Behind the Haystack",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 137,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 894,
+   "title": "Gallant Tipperary",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.33,
+   "notes": 180,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 895,
+   "title": "The Jolly Old Man",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 102,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 896,
+   "title": "Handy With the Stick",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 897,
+   "title": "The House in the Glen",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Bm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 898,
+   "title": "Jackson's Bottle of Brandy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 92,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 899,
+   "title": "Jackson's Morning Brush",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    16,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "bars_once_through": 40,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.33,
+   "notes": 226,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0811-0899.abc"
+  },
+  {
+   "number": 900,
+   "title": "Jackson's Cravat",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 901,
+   "title": "The Kinnegad Slashers",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 140,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 902,
+   "title": "The Rakes of Clonmel",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 160,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 904,
+   "title": "Farewell Sweet Nora",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 93,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 905,
+   "title": "Jackson's Fancy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 92,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 906,
+   "title": "Tatter the Road",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0.33,
+   "notes": 74,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 907,
+   "title": "The Fat Man's Fancy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 908,
+   "title": "Young Tom Ennis",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 909,
+   "title": "Huish the Cat",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Gmix",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 80,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 910,
+   "title": "Joy Be With You",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 89,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 911,
+   "title": "The Antrim Lasses",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 82,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 912,
+   "title": "A Draught of Ale",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 913,
+   "title": "The Humors of Castle of Comer",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 87,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 914,
+   "title": "Off She Goes!",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 78,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 915,
+   "title": "The Black Rogue",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 916,
+   "title": "The Ranting Rake",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 86,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 917,
+   "title": "The Blooming Meadows. 1st Setting",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 105,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 918,
+   "title": "The Blooming Meadows. 2nd Setting",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 127,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 919,
+   "title": "The New Cloak",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 920,
+   "title": "Kiss Me Darling",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 78,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 921,
+   "title": "Jackson's Rambles",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 111,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 922,
+   "title": "The Humors of Winter",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 923,
+   "title": "The Redhaired Hag",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    9,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 17,
+   "bars_with_the_repeats": 34,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 924,
+   "title": "The Fairhaired Boy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 114,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 925,
+   "title": "My Darling Asleep",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 926,
+   "title": "The Goats' Horns",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 927,
+   "title": "The Kneebuckle",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 928,
+   "title": "The Sod of Turf",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 87,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 929,
+   "title": "The Tenpenny Bit. 1st Setting",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 930,
+   "title": "The Tenpenny Bit. 2nd Setting",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 931,
+   "title": "The Fisherman's Widow",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 103,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 932,
+   "title": "Wait Awhile",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Dlyd",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 933,
+   "title": "Bridget McRory",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 934,
+   "title": "The Ladies of Carrick",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 96,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 935,
+   "title": "Charlie Stewart",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 936,
+   "title": "Jack-Of-All-Trades",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 82,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 937,
+   "title": "The Boys of Ballinamore",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0.5,
+   "notes": 95,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 938,
+   "title": "The One Legged Man",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 939,
+   "title": "The Barndoor Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 88,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 940,
+   "title": "The Humours of Passage",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 86,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 941,
+   "title": "Ask My Father",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 73,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 942,
+   "title": "Easter Sunday",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 943,
+   "title": "Jackson's Rolling Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 84,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 944,
+   "title": "When William At Eve",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 946,
+   "title": "Black Donald The Piper",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 90,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 947,
+   "title": "The Top Of The Hill",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 83,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 948,
+   "title": "The Dandy Bonnet",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 949,
+   "title": "The Humors Of Trim",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 87,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 950,
+   "title": "The End Of The Day",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Tom Keays",
+   "file": "0900-0950.abc"
+  },
+  {
+   "number": 951,
+   "title": "Owen Malone",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 952,
+   "title": "The Christening",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 84,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 953,
+   "title": "Bessy Murphy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 954,
+   "title": "Paddy O'Rafferty",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 40,
+   "bars_with_the_repeats": 80,
+   "upbeat_in_beats": 0,
+   "notes": 236,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 956,
+   "title": "The Gaelic Club",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 957,
+   "title": "Bolt the Door",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 1.0,
+   "notes": 98,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 958,
+   "title": "The Market Town",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 110,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 959,
+   "title": "The Humors of Castlelyons",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 99,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 960,
+   "title": "The Dancingmaster",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 961,
+   "title": "Farewell to My Troubles",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 962,
+   "title": "The Tongs by the Fire",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 963,
+   "title": "The Thief of Lough Erne",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 109,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 964,
+   "title": "Paddy the Piper",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 160,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 965,
+   "title": "Smash the Windows",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 119,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 967,
+   "title": "Scatter the Mud",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 968,
+   "title": "The Priest and His Boots",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 969,
+   "title": "The Three Little Drummers",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 141,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 970,
+   "title": "The Unfortunate Rake",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 971,
+   "title": "Garryowen",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 972,
+   "title": "The Holly Tree",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 87,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 973,
+   "title": "The Limerick Tinker",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0,
+   "notes": 126,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 975,
+   "title": "The Woodcock",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 150,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 976,
+   "title": "Threshing the Barley",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 977,
+   "title": "Dunmanway Lasses",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 978,
+   "title": "The Boys of Ballinafad",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 979,
+   "title": "The Bucks of Westmeath",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 118,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 980,
+   "title": "The Beauties of Ireland",
+   "metre": "12/8",
+   "beats_in_a_bar": 4,
+   "key": "D",
+   "parts_in_bars": [
+    4,
+    4
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 8,
+   "bars_with_the_repeats": 16,
+   "upbeat_in_beats": 0,
+   "notes": 92,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 981,
+   "title": "The Short Grass",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 113,
+   "written_out_by": "Dan G. Petersen",
+   "file": "0951-0981.abc"
+  },
+  {
+   "number": 982,
+   "title": "Miss Monroe's Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 983,
+   "title": "The Spotted Cow",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0,
+   "notes": 139,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 985,
+   "title": "Biddy's Wedding",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 89,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 986,
+   "title": "Paddy O'Carroll",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 987,
+   "title": "Haste to the Wedding",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 87,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 988,
+   "title": "The Little House Under the Hill",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 138,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 990,
+   "title": "Breeches Mary",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 991,
+   "title": "Jimmy O'Brian's Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 137,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 992,
+   "title": "I Will If I Can",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 994,
+   "title": "Green Sleeves",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 995,
+   "title": "The Miners of Wicklow",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 120,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 996,
+   "title": "My Brother Tom",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 116,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 997,
+   "title": "Paddy's Resource",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 998,
+   "title": "Ellis's Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 73,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 999,
+   "title": "Before I Was Married",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 1000,
+   "title": "The Old Grey Goose",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 48,
+   "bars_with_the_repeats": 96,
+   "upbeat_in_beats": 0.33,
+   "notes": 275,
+   "written_out_by": "Robert Thorpe",
+   "file": "0981-1000.abc"
+  },
+  {
+   "number": 1001,
+   "title": "Come Now Or Stay",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1002,
+   "title": "Buttermilk Mary",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1003,
+   "title": "The Connachtman's Rambles",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Bm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1004,
+   "title": "Father Fielding's Favourite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1005,
+   "title": "Father Tom's Wager",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1006,
+   "title": "Fishing for Eels",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1007,
+   "title": "The Laccaroo Boys",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 98,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1008,
+   "title": "O'Gallagher's Frolics",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Dm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1009,
+   "title": "The Rambler From Clare",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1010,
+   "title": "Biddy Maloney",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 56,
+   "bars_with_the_repeats": 112,
+   "upbeat_in_beats": 0.33,
+   "notes": 344,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1011,
+   "title": "The Newmarried Couple",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1012,
+   "title": "Tim Hogan's Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 135,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1013,
+   "title": "Come To Dinner",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1014,
+   "title": "The Jolly Joker",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 92,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1015,
+   "title": "Mixing the Punch",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1016,
+   "title": "Finerty's Frolic",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1017,
+   "title": "Old as the Hills",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1018,
+   "title": "Long John's Wedding",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 73,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1020,
+   "title": "The Lark in the Morning",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1021,
+   "title": "Kit O'Mahony's Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.33,
+   "notes": 189,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1022,
+   "title": "The Humours of Drinagh",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.33,
+   "notes": 193,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1024,
+   "title": "The Fardown Farmer",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1025,
+   "title": "The Northern Road",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1026,
+   "title": "The Old Horned Sheep",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1027,
+   "title": "Dick Sullivan's Favorite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0,
+   "notes": 149,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1028,
+   "title": "Sergt Stack' Favorite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1029,
+   "title": "The Ruins of Killmallock",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1030,
+   "title": "The Mountaineer's March",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1031,
+   "title": "The Top of Cork Road",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": "Dan G. Petersen",
+   "file": "1001-1031.abc"
+  },
+  {
+   "number": 1032,
+   "title": "Hinchy's Delight",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1033,
+   "title": "The Monaghan Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0,
+   "notes": 138,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1034,
+   "title": "The Mooncoin Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 148,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1035,
+   "title": "The Boys of the West",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1036,
+   "title": "The Thatcher",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1037,
+   "title": "The Bashful Maid",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1038,
+   "title": "The Barronstown Races",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.33,
+   "notes": 191,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1039,
+   "title": "The Flitch of Bacon",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 87,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1040,
+   "title": "Paddy in London",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 158,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1042,
+   "title": "The Cook in the Kitchen",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 130,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1043,
+   "title": "Kitty's Rambles",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.33,
+   "notes": 188,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1044,
+   "title": "The Humors of Dingle",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Amix",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1045,
+   "title": "McArdle's Favorite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 92,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1046,
+   "title": "Morgan Rattler",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    16,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 88,
+   "bars_with_the_repeats": 160,
+   "upbeat_in_beats": 0.33,
+   "notes": 496,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1048,
+   "title": "Wallop the Potlid",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 48,
+   "bars_with_the_repeats": 96,
+   "upbeat_in_beats": 0,
+   "notes": 289,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1049,
+   "title": "Felix the Wrestler",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 110,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1050,
+   "title": "Put on your Clothes",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 113,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1051,
+   "title": "The Frieze Breeches",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    16,
+    8,
+    8,
+    8,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "bars_once_through": 64,
+   "bars_with_the_repeats": 96,
+   "upbeat_in_beats": 0.33,
+   "notes": 348,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1052,
+   "title": "Strike the Young Harp",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 24,
+   "upbeat_in_beats": 0,
+   "notes": 140,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1053,
+   "title": "The Connachman",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1054,
+   "title": "The Bunch of Roses",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Gm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 82,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1055,
+   "title": "Bold John O'Leary",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1056,
+   "title": "The Humors of Cavan",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1057,
+   "title": "The Humors of Cork",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1058,
+   "title": "The Spinner's Lilt",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 87,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1059,
+   "title": "O'Reilly's Favorite",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1060,
+   "title": "The Banks of Lough Gowna",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 82,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1061,
+   "title": "The Twopenny Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "F",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 117,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1062,
+   "title": "The Green Meadow",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 114,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1063,
+   "title": "The Merry Maiden",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1064,
+   "title": "Blue Bonnet's Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 88,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1065,
+   "title": "The Field of Flowers",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "F",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1066,
+   "title": "Jackson's Maid",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1067,
+   "title": "The Butcher's Cave",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 97,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1068,
+   "title": "Drink and Be Merry",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1069,
+   "title": "The Little Grey Church",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 93,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1070,
+   "title": "The Kilfinane Jig",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1071,
+   "title": "Maguire's Kick",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    16
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    false
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 116,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1072,
+   "title": "Walk Out of It Hogan",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "bars_once_through": 40,
+   "bars_with_the_repeats": 40,
+   "upbeat_in_beats": 0,
+   "notes": 238,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1073,
+   "title": "The Boys of Coomanore",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1074,
+   "title": "The Barefoot Boy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 110,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1075,
+   "title": "Doctor O'Halloran",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Dm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 91,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1076,
+   "title": "Jack Loughlin",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 89,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1077,
+   "title": "The Onehorned Cow",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 93,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1078,
+   "title": "The Glens of Mayo",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1079,
+   "title": "What Ails You?",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 74,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1080,
+   "title": "The Spring Well",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 87,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1081,
+   "title": "The Humors of Ballinafauna",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 79,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1082,
+   "title": "Kiss Me Sweetheart",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 81,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1083,
+   "title": "I'll Neither Spin Nor Weave",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 84,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1084,
+   "title": "Sweet Biddy Daly",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 92,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1085,
+   "title": "The Geese in the Bog",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 100,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1086,
+   "title": "Going to Donnybrook",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 105,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1087,
+   "title": "Wallop the Spot",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0,
+   "notes": 171,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1088,
+   "title": "The House in the Glen",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1089,
+   "title": "Take It Easy",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 123,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1090,
+   "title": "Kitty of Oulart",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 137,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1091,
+   "title": "Get Up Old Woman And Shake Yourself",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 83,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1092,
+   "title": "Strop the Razor",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 90,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1093,
+   "title": "Strop the Razor",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 186,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1094,
+   "title": "Miss Casey",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 112,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1095,
+   "title": "Child of My Heart",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 84,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1096,
+   "title": "The Man Who Died and Rose Again",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0,
+   "notes": 89,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1097,
+   "title": "The Humors of Ballydehob",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1098,
+   "title": "The Luck Penny",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 142,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1099,
+   "title": "The Blarney Pilgrim",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0,
+   "notes": 126,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1100,
+   "title": "The Dairy Maid",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "F",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 83,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1101,
+   "title": "The Dairy Maid",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1102,
+   "title": "How Much Has She Got?",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 88,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1103,
+   "title": "The Rivals",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "A",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 143,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1104,
+   "title": "Come In from the Rain",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 68,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1105,
+   "title": "All Alive",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Gm",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1106,
+   "title": "Barney O'Neill",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "D",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 86,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1107,
+   "title": "Johnny the Jumper",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "C",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 95,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1108,
+   "title": "Paddy \"Go Easy\"",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Edor",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 134,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1110,
+   "title": "Gillan's Apples",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Amix",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.33,
+   "notes": 178,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1111,
+   "title": "Apples in Winter",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Em",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 96,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1112,
+   "title": "Crabs in the Skillet",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Gm",
+   "parts_in_bars": [
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 24,
+   "bars_with_the_repeats": 48,
+   "upbeat_in_beats": 0.33,
+   "notes": 131,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1113,
+   "title": "Knocknagow",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "bars_once_through": 32,
+   "bars_with_the_repeats": 64,
+   "upbeat_in_beats": 0.33,
+   "notes": 187,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1114,
+   "title": "Behind the Bush in the Garden",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "Am",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 85,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  },
+  {
+   "number": 1115,
+   "title": "The Gudgeon of Maurice's Car",
+   "metre": "6/8",
+   "beats_in_a_bar": 2,
+   "key": "G",
+   "parts_in_bars": [
+    8,
+    8
+   ],
+   "parts_marked_to_repeat": [
+    true,
+    true
+   ],
+   "bars_once_through": 16,
+   "bars_with_the_repeats": 32,
+   "upbeat_in_beats": 0.33,
+   "notes": 94,
+   "written_out_by": null,
+   "file": "1031-1115.abc"
+  }
+ ]
+}
