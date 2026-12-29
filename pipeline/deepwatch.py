@@ -540,8 +540,12 @@ NEAR, NEARISH = 30, 60   # of a thousand of the picture: how far apart two reade
 MOVED = 25               # of a thousand: an ankle that went further than this between two moments has moved
 A_LEAP = 300             # of a thousand in half a second: no ankle does it; the reader lost the body, or the film was cut
 ENOUGH_MOMENTS = 100
-THE_POINTS_GATE = ("two readers of different models put both ankles within %d of a thousand of the picture of each other at nine moments of ten (a hundred moments at least), "
-                   "and name the same moving ankle between nine pairs of moments of ten" % NEAR)
+THE_POINTS_GATE = ("two readers of different models put both ankles within %d of a thousand of the picture of each other at nine moments of ten (a hundred moments at least); "
+                   "an ankle moves, by either reader's account, between at least one pair of moments in four; and where an ankle moved the two name the same ankle nine times of ten" % NEAR)
+# The gate as first written asked only that the two name the same moving ankle between nine pairs of ten. In the first trial (29 December 2026) one reader gave
+# one place for each ankle at every moment of every window: two such readers agree that nothing moved at every pair, and would have passed. Read before any
+# reading could pass it, and changed the same day (VULNERABILITIES.md, J67).
+WHY_THE_GATE_CHANGED = "a reader that gives one place for every moment agrees with another such reader that nothing moved: two still pictures would have passed"
 POINT_SYSTEM = (
     "You are shown a short part of a dance lesson in which one person, the teacher, shows a step. You are given a list of moments. For each moment look at the "
     "frame of the film at that moment and give the place in the picture of the teacher's two ankles. \"a\" is the ankle that is further to the LEFT of the "
@@ -636,9 +640,16 @@ def added_points(pairs):
 
 
 def points_gate(total):
-    """The gate written before the first trial was read: both ankles near at nine moments of ten, a hundred at least, and the same moving ankle nine times of ten."""
+    """The gate: both ankles near at nine moments of ten, a hundred at least; an ankle moved between one pair of moments in four at least; and where one moved, the same ankle nine times of ten."""
     n, m = total.get("moments_both_gave") or 0, total.get("pairs_of_moments_compared") or 0
-    return bool(n >= ENOUGH_MOMENTS and total.get("within_near", 0) * 10 >= n * 9 and m and total.get("same_moving_ankle", 0) * 10 >= m * 9)
+    moved, same = total.get("of_them_an_ankle_moved") or 0, total.get("same_where_an_ankle_moved") or 0
+    return bool(n >= ENOUGH_MOMENTS and total.get("within_near", 0) * 10 >= n * 9 and m and moved * 4 >= m and same * 10 >= moved * 9)
+
+
+def still(reading):
+    """A reading in which no ankle ever moves between two moments: a still picture given for a film."""
+    m = moving((reading or {}).get("samples") or [])
+    return bool(m) and set(m.values()) == {"none"}
 
 
 def point(llm, yid, start, end, only):
@@ -648,20 +659,22 @@ def point(llm, yid, start, end, only):
     seconds = end - start
     jd = llm.json(POINT_SYSTEM, "THE PART OF THE LESSON: from second %d to second %d of the film. THE MOMENTS, in seconds from the start of the part: %s."
                   % (start, end, ", ".join("%.1f" % t for t in moments(seconds))),
-                  strong=False, temperature=0.0, max_tokens=4000, video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=seconds, video_start=start,
-                  avoid=writers | others, video_fps=POINTS_FPS, video_detail=True)
+                  strong=only in writers, temperature=0.0, max_tokens=4000, video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=seconds, video_start=start,
+                  avoid=others if only in writers else writers | others, video_fps=POINTS_FPS, video_detail=True)
     return tidy_points(jd, seconds), llm.last_model
 
 
-def run_points(root=".", llm=None, pace=None, windows=None):
-    """By hand: the windows of the feet test, each asked of two readers for the places of the two ankles, and the two set against each other by arithmetic."""
+def run_points(root=".", llm=None, pace=None, windows=None, strong=False):
+    """By hand: the windows of the feet test, each asked of two readers for the places of the two ankles, and the two set against each other by arithmetic.
+    The first trial asked the two lighter free watchers. `strong` asks the two heavier ones instead: a few questions of theirs are free each day and the night
+    writes with them, so a session asks this only in the hours before their day begins again (08:00 UTC), when what is left would be lost."""
     rep, day = Report("points"), today()
     if llm is None:
         from .common import LLM
         llm = LLM()
     pace = PACE if pace is None else pace
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
-    readers = list(llm.askable(video=True, avoid=writers))[:2]
+    readers = [m for m in llm.askable(strong=True, video=True) if m in writers][:2] if strong else list(llm.askable(video=True, avoid=writers))[:2]
     trial = jload(os.path.join(root, FILE), {}) or {}
     todo = [w for w in (trial.get("windows") or []) if isinstance(w, dict) and w.get("youtube_id")][:POINTS_WINDOWS if windows is None else windows]
     doc = jload(os.path.join(root, POINTS_FILE), {}) or {}
@@ -669,12 +682,15 @@ def run_points(root=".", llm=None, pace=None, windows=None):
                                    "teacher's two ankles are, every half second of a short part of a lesson, and two readers are set against each other by arithmetic. "
                                    "A place is [y, x] of a thousand, from the top and from the left; a is the ankle further left in the picture. Nothing here enters a "
                                    "profile or an inner film: a reading is a candidate nobody has set beside the screen.")
+    if doc.get("the_gate") and doc["the_gate"] != THE_POINTS_GATE:
+        doc.setdefault("earlier_gates", []).append({"until": day, "gate": doc["the_gate"], "why_it_was_changed": WHY_THE_GATE_CHANGED})
     doc["the_gate"] = THE_POINTS_GATE
     doc.setdefault("trials", [])
     if len(readers) < 2 or not todo:
         rep.note("the trial of points was not read: %d readers that watch film can be asked now, %d windows" % (len(readers), len(todo)))
         return rep.finish()
-    test, last = {"on": day, "readers": readers, "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}, 0.0
+    test, last = {"on": day, "readers": readers, "the_readers_are": "the heavier free watchers" if strong else "the lighter free watchers",
+                  "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}, 0.0
     for w in todo:
         row = {"slug": w.get("slug"), "youtube_id": w["youtube_id"], "start_s": w.get("start_s"), "end_s": w.get("end_s"), "moments_asked": len(moments(w["end_s"] - w["start_s"])), "readings": {}}
         for model in readers:
@@ -700,14 +716,19 @@ def run_points(root=".", llm=None, pace=None, windows=None):
     test["windows_read_by_two"] = len(read_by_two)
     test["between_two_readers"] = total = added_points([w["compare"] for w in read_by_two])
     test["the_gate_is_passed"] = points_gate(total)
+    readings = [r for w in test["windows"] for r in w["readings"].values()]
+    test["readings"], test["readings_in_which_no_ankle_ever_moves"] = len(readings), sum(1 for r in readings if still(r))
     doc["trials"].append(test)
     jsave(os.path.join(root, POINTS_FILE), doc)
-    for k in ("moments_both_gave", "within_near", "within_nearish", "pairs_of_moments_compared", "same_moving_ankle", "leaps"):
+    for k in ("moments_both_gave", "within_near", "within_nearish", "pairs_of_moments_compared", "same_moving_ankle", "of_them_an_ankle_moved", "same_where_an_ankle_moved", "leaps"):
         rep.inc(k, total[k])
+    rep.inc("readings_in_which_no_ankle_ever_moves", test["readings_in_which_no_ankle_ever_moves"])
     if not any(w["readings"] for w in test["windows"]):
         rep.error("the trial of points asked %d questions and no reader gave a place" % rep.counters.get("questions", 0))
     rep.note("the trial of points: %d windows, %d read by two (%s); both ankles given by both at %d moments, within %d of a thousand of each other at %d, within %d at %d, "
-             "in the middle %s apart; the same moving ankle between %d of %d pairs of moments; the gate is %s"
+             "in the middle %s apart; an ankle moved, by either reader, between %d of %d pairs of moments, and both name the same ankle at %d of them; "
+             "readings in which no ankle ever moves: %d of %d; the gate is %s"
              % (len(test["windows"]), len(read_by_two), ", ".join(readers), total["moments_both_gave"], NEAR, total["within_near"], NEARISH, total["within_nearish"],
-                total["apart_in_the_middle"], total["same_moving_ankle"], total["pairs_of_moments_compared"], "passed" if test["the_gate_is_passed"] else "not passed"))
+                total["apart_in_the_middle"], total["of_them_an_ankle_moved"], total["pairs_of_moments_compared"], total["same_where_an_ankle_moved"],
+                test["readings_in_which_no_ankle_ever_moves"], len(readings), "passed" if test["the_gate_is_passed"] else "not passed"))
     return rep.finish()

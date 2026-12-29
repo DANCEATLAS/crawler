@@ -57,6 +57,19 @@ class TheArithmetic(unittest.TestCase):
         self.assertFalse(D.points_gate(D.added_points([same] * 3 + [other] * 3)))
         self.assertIn("nine moments of ten", D.THE_POINTS_GATE)
 
+    def test_two_still_pictures_do_not_pass_the_gate(self):
+        # 29 December 2026, the first trial: one reader gave one place for each ankle at every moment of every window. Two such readers agree on every
+        # moment and on every pair of moments (nothing moved), and the gate as first written would have let them through.
+        one = {"samples": [{"t": k * 0.5, "a": [800, 400], "b": [800, 600]} for k in range(21)]}
+        two = {"samples": [{"t": k * 0.5, "a": [806, 410], "b": [806, 610]} for k in range(21)]}
+        got = D.agree_points(one, two)
+        self.assertEqual((got["moments_both_gave"], got["within_near"], got["same_moving_ankle"], got["of_them_an_ankle_moved"]), (21, 21, 20, 0))
+        self.assertFalse(D.points_gate(D.added_points([got] * 6)))
+        self.assertTrue(D.still(one))
+        self.assertFalse(D.still(steps()))
+        self.assertFalse(D.still({"samples": []}))
+        self.assertIn("an ankle moves", D.THE_POINTS_GATE)
+
 
 class TheTrial(unittest.TestCase):
     def world(self, root, windows=8):
@@ -67,9 +80,9 @@ class TheTrial(unittest.TestCase):
     def agent(self, readers=("reader-a-lite", "reader-b-lite")):
         class L:
             def gemini_models(self, strong=False):
-                return list(readers) + ["a-writer"]
-            def askable(self, **more):
-                return list(readers)
+                return list(readers) + ["a-writer", "b-writer"]
+            def askable(self, strong=False, video=False, avoid=None):
+                return [m for m in (["a-writer", "b-writer"] if strong else []) + list(readers) if m not in (avoid or ())]
         return L()
 
     def run_it(self, root, answer, **more):
@@ -93,6 +106,22 @@ class TheTrial(unittest.TestCase):
             self.assertEqual((rec["errors"], rec["counters"]["questions"], rec["counters"]["readings"], rec["counters"]["same_moving_ankle"]), ([], 12, 12, 120))
             self.assertEqual(open(os.path.join(root, D.FILE)).read(), before)                      # the feet test's own file is not touched
             self.assertEqual(sorted(os.listdir(os.path.join(root, "pipeline_state"))), sorted([os.path.basename(D.FILE), os.path.basename(D.POINTS_FILE)]))
+
+    def test_a_session_can_ask_the_heavier_watchers_and_a_changed_gate_keeps_the_one_before_it(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            json.dump({"the_gate": "the gate as first written", "trials": [{"on": "2026-12-29", "the_gate_is_passed": False}]}, open(os.path.join(root, D.POINTS_FILE), "w"))
+            asked = []
+            def point(llm, yid, start, end, only):
+                asked.append(only)
+                return ({"samples": [{"t": k * 0.5, "a": [800, 400], "b": [800, 600]} for k in range(21)]} if only == "a-writer" else steps()), only
+            with patch.object(D, "today", return_value="2026-12-30"), patch.object(D, "point", side_effect=point):
+                rec = D.run_points(root, llm=self.agent(), pace=0, strong=True)
+            doc = json.load(open(os.path.join(root, D.POINTS_FILE)))
+            t = doc["trials"][-1]
+            self.assertEqual((set(asked), t["readers"], t["the_readers_are"], len(doc["trials"])), ({"a-writer", "b-writer"}, ["a-writer", "b-writer"], "the heavier free watchers", 2))
+            self.assertEqual((t["readings"], t["readings_in_which_no_ankle_ever_moves"], rec["counters"]["readings_in_which_no_ankle_ever_moves"], t["the_gate_is_passed"]), (12, 6, 6, False))
+            self.assertEqual((doc["the_gate"], doc["earlier_gates"][0]["gate"], doc["earlier_gates"][0]["why_it_was_changed"]), (D.THE_POINTS_GATE, "the gate as first written", D.WHY_THE_GATE_CHANGED))
 
     def test_a_reader_that_gives_no_place_is_an_error_and_one_reader_alone_is_not_compared(self):
         with tempfile.TemporaryDirectory() as root:
