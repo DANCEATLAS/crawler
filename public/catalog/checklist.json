@@ -62,13 +62,13 @@
     "id": "L0.2",
     "says": "The widest knowledge",
     "state": "partial",
-    "rests_on": 335,
+    "rests_on": 336,
     "work": 26,
     "partly": 96,
-    "do_not": 213,
+    "do_not": 214,
     "by_hand": 181,
     "by_hand_that_do_not_work": 115,
-    "questions": 294,
+    "questions": 298,
     "weakest": [
      "V3",
      "M1.m1",
@@ -370,10 +370,10 @@
     "id": "L1.11",
     "says": "The library is locked in: enough dances stand ready on every line",
     "state": "partial",
-    "rests_on": 100,
+    "rests_on": 101,
     "work": 6,
     "partly": 30,
-    "do_not": 64,
+    "do_not": 65,
     "by_hand": 58,
     "by_hand_that_do_not_work": 27,
     "questions": 119,
@@ -448,26 +448,26 @@
   ]
  },
  "picture": {
-  "lines": 1398,
+  "lines": 1400,
   "written_by_hand": 634,
-  "counted_by_the_machine": 743,
+  "counted_by_the_machine": 745,
   "proposed_by_the_machine_and_confirmed_by_a_second_model": 21,
   "by_state": {
-   "nightly": 96,
+   "nightly": 97,
    "proven": 0,
    "kept": 27,
    "partial": 484,
    "unknown": 117,
    "nothing": 370,
    "paper": 101,
-   "gap": 203
+   "gap": 204
   },
-  "work": 123,
+  "work": 124,
   "partly": 484,
-  "do_not_work": 791,
-  "questions_nobody_has_answered": 874,
+  "do_not_work": 792,
+  "questions_nobody_has_answered": 878,
   "questions_asked_by_the_machine": 116,
-  "never_gone_over_by_a_session": 816,
+  "never_gone_over_by_a_session": 818,
   "gone_over_more_than_30_days_ago": 0,
   "still_one_line": 413,
   "say_nothing_of_what_is_not_understood": 96,
@@ -517,9 +517,9 @@
    "lines_a_reading_bears_on": 30
   },
   "moved_in_the_last_7_days": {
-   "better": 56,
-   "worse": 4,
-   "new": 90,
+   "better": 57,
+   "worse": 5,
+   "new": 92,
    "gone": 0
   },
   "shield": {
@@ -540,7 +540,7 @@
    "long_lead_items_not_begun": 6,
    "ties_that_can_be_judged_today": 188
   },
-  "grew_by": 5,
+  "grew_by": 7,
   "since": "2026-12-28",
   "last_grew_on": "2026-12-29",
   "days_since_it_grew": 0
@@ -1502,7 +1502,7 @@
    ]
   },
   "where_the_night_goes": {
-   "lines_the_night_feeds": 388,
+   "lines_the_night_feeds": 389,
    "of_them_in_the_weakest_domains": 39,
    "the_weakest_domains": [
     "B",
@@ -1612,18 +1612,18 @@
     {
      "id": "X",
      "name": "Truth",
-     "lines": 190,
-     "do_not_work": 124,
+     "lines": 191,
+     "do_not_work": 125,
      "fed_by_the_night": 23,
-     "rose_in_30_days": 28,
+     "rose_in_30_days": 27,
      "share_that_does_not_work": 0.65
     },
     {
      "id": "N",
      "name": "The machine",
-     "lines": 190,
+     "lines": 191,
      "do_not_work": 122,
-     "fed_by_the_night": 53,
+     "fed_by_the_night": 54,
      "rose_in_30_days": 15,
      "share_that_does_not_work": 0.64
     },
@@ -1651,7 +1651,7 @@
      "lines": 129,
      "do_not_work": 65,
      "fed_by_the_night": 17,
-     "rose_in_30_days": 11,
+     "rose_in_30_days": 12,
      "share_that_does_not_work": 0.5
     },
     {
@@ -2172,11 +2172,11 @@
    "name": "Truth",
    "he": "אמת",
    "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
-   "lines": 190,
+   "lines": 191,
    "by_hand": 102,
    "work": 6,
    "partly": 60,
-   "do_not": 124,
+   "do_not": 125,
    "questions": 235,
    "share_that_does_not_work": 0.65,
    "not_reached_from_the_launch": 0
@@ -2186,9 +2186,9 @@
    "name": "The machine",
    "he": "המכונה",
    "why": "The nightly work, its engines, its window, its records.",
-   "lines": 190,
+   "lines": 191,
    "by_hand": 23,
-   "work": 40,
+   "work": 41,
    "partly": 28,
    "do_not": 122,
    "questions": 39,
@@ -2233,7 +2233,7 @@
    "work": 17,
    "partly": 47,
    "do_not": 65,
-   "questions": 153,
+   "questions": 157,
    "share_that_does_not_work": 0.5,
    "not_reached_from_the_launch": 0
   },
@@ -9770,25 +9770,25 @@
     "line": "M2",
     "state": "partial",
     "waits_for": "A11.27.10",
-    "whose_state_is": "nothing"
+    "whose_state_is": "paper"
    },
    {
     "line": "M6",
     "state": "partial",
     "waits_for": "A11.27.10",
-    "whose_state_is": "nothing"
+    "whose_state_is": "paper"
    },
    {
     "line": "A11.18.7",
     "state": "partial",
     "waits_for": "A11.27.11",
-    "whose_state_is": "paper"
+    "whose_state_is": "nothing"
    },
    {
     "line": "A11.18.2",
     "state": "partial",
     "waits_for": "A11.27.11",
-    "whose_state_is": "paper"
+    "whose_state_is": "nothing"
    },
    {
     "line": "N1.10",
@@ -10631,6 +10631,34 @@
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-29",
+   "id": "N.hole.J67",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "A11.27.11",
+   "how": "worse",
+   "from": "paper",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "A11.27.10",
+   "how": "better",
+   "from": "nothing",
+   "to": "paper"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "N.stage.tunes",
+   "how": "new",
+   "to": "nightly",
+   "by": "what the machine counts"
+  },
   {
    "day": "2026-12-29",
    "id": "N.open.62",
@@ -12002,34 +12030,6 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-20",
-   "id": "X1.6.2.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-20",
-   "id": "X1.6.1.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-20",
-   "id": "N.hole.J39",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-20",
-   "id": "X.chair.musician_of_the_style",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
   }
  ],
  "forecasts": [
@@ -12147,7 +12147,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 816,
+  "never_gone_over_by_a_session": 818,
   "still_one_line": [
    "L1.1.1",
    "L1.1.2",
@@ -24755,6 +24755,19 @@
    }
   },
   {
+   "id": "N.stage.tunes",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The night's stage: tunes",
+   "state": "nightly",
+   "figure": "last ran 2026-12-29; no error",
+   "added": "2026-12-29",
+   "bound": {
+    "kind": "stage",
+    "ref": "tunes"
+   }
+  },
+  {
    "id": "N.stage.tempo",
    "parent": "N1",
    "domain": "N",
@@ -33607,7 +33620,7 @@
    "domain": "N",
    "text": "The night's stage: inner",
    "state": "nightly",
-   "figure": "last ran 2026-12-28; no error",
+   "figure": "last ran 2026-12-29; no error",
    "added": "2026-12-27",
    "bound": {
     "kind": "stage",
@@ -34398,7 +34411,8 @@
    "state": "nothing",
    "not_understood": [
     "Read 27 December: every current browser corrects the pitch by default when the speed of playback changes, so the slowing itself needs nothing built. How a recording sounds at half speed: not heard.",
-    "29 December, read on the web: an open tracker gives the beats and the first beat of each bar of a recording, runs without a graphics card and is under the MIT licence. Hearing the 756 recordings can give the beat that is the one as well as the speed. Not tried on uneven metres."
+    "29 December, read on the web: an open tracker gives the beats and the first beat of each bar of a recording, runs without a graphics card and is under the MIT licence. Hearing the 756 recordings can give the beat that is the one as well as the speed. Not tried on uneven metres.",
+    "29 December: music joined for the first time, as notes and not as sound: tunes of four kinds for dances of Ireland (A11.27.10). No recording is joined, and none has been heard."
    ],
    "with": [
     "M9",
@@ -34490,11 +34504,12 @@
    "parent": "A11.27",
    "domain": "A",
    "text": "Music from notes: a tune free of rights, played by the machine at any speed, every beat and bar known from the notation",
-   "state": "nothing",
+   "state": "paper",
    "not_understood": [
-    "29 December, read on the web: one open set holds 216,284 Irish tunes in text notation and states all are in the public domain; others hold jigs, reels, hornpipes, waltzes, polkas, Morris and country-dance tunes, Balkan and Israeli dance tunes. A tune played from its notes needs no stretching and no hearing of its beat.",
-    "It is practice music and not a band: the owner asked for music that feels live (1 December).",
-    "29 December, the licences read in the collections themselves: the largest collection of session tunes forbids any use with language models and is closed to us; a second database mixes traditional tunes with tunes by living composers, under a copyleft licence; the printed collections of 1903 and 1907 are out of copyright and the transcription of the first is under the GNU General Public License. A tune is taken only where the tune itself is free of rights and the terms of its transcription are kept."
+    "29 December, the terms read on the project's own pages: the book is out of copyright; the writing-out is its contributors' under the GNU General Public License; due credit is asked, and the whole collection is not mirrored without asking. So no note is copied: numbers about each tune, who wrote it out, and where its notes stand.",
+    "A second, independent reader of the notation counted the same sounded notes in 133 of 136 tunes of a sample; the 3 differ where a grace note stands inside a group of three.",
+    "Not known: which of the tunes a dance's own teachers play; how fast; how a count sits on the bars; how it sounds. Nobody has heard one played. It is practice music and not a band: the owner asked for music that feels live (1 December).",
+    "Closed or not taken: the largest collection of session tunes forbids any use with language models; a second database mixes traditional tunes with tunes by living composers; two older printed collections (1778, 1883) stand as notes in the same open library with no terms stated in their files."
    ],
    "with": [
     "A11.27.4",
@@ -34510,9 +34525,11 @@
    "parent": "A11.27",
    "domain": "A",
    "text": "The one watcher that may be given a film by its address is asked for places, not words: the two ankles as numbers, every half second",
-   "state": "paper",
+   "state": "nothing",
    "not_understood": [
-    "29 December: a reader of joints needs the film in its hands and the video service's terms do not let a machine take one. The service's own pages say its models can point at a thing in a frame as two numbers and follow it through a film. Whether the small free readers do so for a dancer's ankles is what the trial asks."
+    "29 December: a reader of joints needs the film in its hands and the video service's terms do not let a machine take one. The wall is the door, not the eye: the ability to read a body from a camera exists where the reader holds the film.",
+    "The gate as first written could be passed by two still pictures (the register, J67); mended the same day.",
+    "Not tried when this was written: the two heavier free watchers; the service's model made for pointing, which the guard of spending does not list. One light reader gave moving places in one part (23 of 32 pairs) with no second reader beside it."
    ],
    "with": [
     "A11.18.7",
@@ -34632,6 +34649,19 @@
    "bound": {
     "kind": "hole",
     "ref": "J66"
+   }
+  },
+  {
+   "id": "N.hole.J67",
+   "parent": "X1",
+   "domain": "X",
+   "text": "A gate that two still pictures would have passed, and a reader that answers a question about a film with a shape.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J67)",
+   "added": "2026-12-29",
+   "bound": {
+    "kind": "hole",
+    "ref": "J67"
    }
   },
   {
