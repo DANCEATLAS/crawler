@@ -148,7 +148,7 @@ def main(argv=None):
             elif st == "returns":          # 14 December 2026: what each automation gave back for what it spent, by rule from the records; a stage that ran is not a stage that gave something
                 from . import returns; results[st] = returns.run()
             elif st == "watch":            # 13 December 2026: one question a night about the world outside, to a free model that searches; a reading with its addresses, never a fact
-                from . import watch; results[st] = watch.run()
+                from . import watch; results[st] = watch.run(only=None if daily else only)
             elif st == "places":           # 19 December 2026: the map of every place where knowledge about dances lives (kept by hand), counted; the open places that have an address are asked whether they answer the night; the road from crumbs to the agent in four links. No model
                 from . import places; results[st] = places.run()
             elif st == "outside":          # 19 December 2026: the brief any outside mind can read, written from the machine's own files; and two questions a night to a model of another maker, through the repository's own free service. Candidates, never the truth
