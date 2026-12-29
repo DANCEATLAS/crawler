@@ -219,23 +219,31 @@ class TheShelf(unittest.TestCase):
                       open(P("pipeline_state", "shelves.json"), "w"))
             os.chdir(root)
             try:
-                self.assertEqual(PED.shelf_candidates(), [])                                                     # a trial's candidates are not watched
-                self.assertEqual([(s, y) for s, y, _ in PED.pick_targets(100)], [("odzemek", "s-found")])
-                with patch.object(R, "DAILY", list(R.DAILY) + ["shelves"]):
-                    got = PED.pick_targets(100)
+                with patch.object(R, "DAILY", [s for s in R.DAILY if s != "shelves"]):                           # while the shelves were a trial, its candidates were not watched
+                    self.assertEqual(PED.shelf_candidates(), [])
+                    self.assertEqual([(s, y) for s, y, _ in PED.pick_targets(100)], [("odzemek", "s-found")])
+                got = PED.pick_targets(100)
+                json.dump({"rules": 2, "waiting": {"f-pair": {"slugs": ["verbunk", "karicka"], "title": "Verbunk and Karicka tutorial", "channel": "A teacher", "level": "general"}}},
+                          open(P("pipeline_state", "shelves.json"), "w"))
+                pair = PED.pick_targets(100)
             finally:
                 os.chdir(before)
+            self.assertEqual(sorted(y for _, y, _ in pair), ["f-pair", "s-found"])                                   # a film whose title names two dances is studied once, not once for each
             # one film a dance a night: the search's own find before the shelf's; a lesson for beginners before an advanced one;
             # a film the study already answered (f-not) and a dance whose lessons are not looked for (held-back) are left
             self.assertEqual(sorted((s, y) for s, y, _ in got), [("karicka", "f-two"), ("odzemek", "s-found"), ("verbunk", "f-beg")])
             row = next(l for s, y, l in got if y == "f-beg")
             self.assertEqual((row["title"], row["channel"], row.get("ratio")), ("Verbunk for beginners", "A teacher", None))   # no figure of the viewers comes with it
 
-    def test_it_is_run_by_hand_until_its_first_run_is_read(self):
-        self.assertIn("shelves", R.BY_HAND)
-        self.assertNotIn("shelves", R.DAILY)
+    def test_the_shelves_are_read_every_night_after_the_nights_other_questions_to_the_service(self):
+        self.assertIn("shelves", R.DAILY)                                                                        # since 29 December 2026, after runs 177 and 178 were read by name
+        self.assertNotIn("shelves", R.BY_HAND)
+        self.assertGreater(R.DAILY.index("shelves"), R.DAILY.index("films"))                                     # it takes what the others leave of the day's units
+        self.assertGreater(R.DAILY.index("shelves"), R.DAILY.index("hero_qc"))
+        self.assertGreater(R.DAILY.index("shelves"), R.DAILY.index("pedagogy"))                                  # a night's finds are watched the night after
         src = open(S.__file__, encoding="utf-8").read()
         self.assertNotIn("comment" + "Threads", src)                                                             # no comment is asked for
+        self.assertNotIn("statistics", src)                                                                      # nor a count of likes or views
 
 
 if __name__ == "__main__":
