@@ -1,6 +1,6 @@
 # Dance Atlas: what it is for, and the whole list
 
-_The machine wrote this page on 2026-12-28 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
+_The machine wrote this page on 2026-12-29 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
 
 ## What it is for
 
@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 331 | 26 | 96 | 209 |
+| **L0.2** The widest knowledge | partial | 332 | 26 | 96 | 210 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 27 | 82 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -111,18 +111,18 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 58, worse: 9, new: 119, gone: 0
+better: 56, worse: 4, new: 86, gone: 0
+- better: **F.watch.movement_and_music_together** from nothing to partial (2026-12-29)
+- better: **F.watch.music_that_follows_the_dancer** from nothing to partial (2026-12-29)
+- better: **F.watch.joints_from_one_camera** from nothing to partial (2026-12-29)
+- better: **F.watch.eyes_for_movement** from nothing to partial (2026-12-29)
 - better: **X.chair.rights_lawyer** from nothing to partial (2026-12-28)
 - better: **N.stage.feet** from unknown to nightly (2026-12-27)
 - better: **X.chair.childrens_safety_regulator** from nothing to partial (2026-12-27)
 - better: **A11.18.6** from paper to partial (2026-12-27)
 - better: **A11.18.5** from paper to partial (2026-12-27)
 - better: **A11.18.2** from nothing to partial (2026-12-27)
-- better: **O14.26** from paper to nightly (2026-12-27)
-- better: **A11.25** from paper to nightly (2026-12-27)
-- better: **A11.24** from paper to nightly (2026-12-27)
-- better: **C7.6** from paper to partial (2026-12-27)
-- and 57 more: `CHECKLIST.md` has each
+- and 50 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -134,7 +134,7 @@ better: 58, worse: 9, new: 119, gone: 0
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
   - and 16 more: `CHECKLIST.md` has each
 - Candidates of the red team waiting for a judgement: 59.
-- Lines never gone over by a session: 814.
+- Lines never gone over by a session: 815.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
@@ -656,11 +656,11 @@ better: 58, worse: 9, new: 119, gone: 0
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (741), by kind
+## The lines the machine counts (742), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 147 lines: 0 work, 144 in part, 3 do not
-- `hole`: 128 lines: 0 work, 0 in part, 128 do not
+- `hole`: 129 lines: 0 work, 0 in part, 129 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
 - `ledger`: 92 lines: 0 work, 0 in part, 92 do not
 - `stage`: 49 lines: 33 work, 12 in part, 4 do not
@@ -669,7 +669,7 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `drill`: 40 lines: 4 work, 18 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
 - `chair`: 27 lines: 0 work, 17 in part, 10 do not
-- `watch`: 19 lines: 0 work, 8 in part, 11 do not
+- `watch`: 19 lines: 0 work, 12 in part, 7 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 76874 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 76986 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

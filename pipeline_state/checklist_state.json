@@ -191,6 +191,18 @@
    "do_not_fit": 38,
    "the_owner_said": 190,
    "day": "2026-12-28"
+  },
+  {
+   "lines": 1394,
+   "by_hand": 631,
+   "by_the_machine": 21,
+   "questions": 862,
+   "questions_by_the_machine": 116,
+   "ties": 1222,
+   "hold": 12,
+   "do_not_fit": 38,
+   "the_owner_said": 190,
+   "day": "2026-12-29"
   }
  ],
  "states": {
@@ -462,11 +474,11 @@
   "F.watch.natural_behaviour_with_a_person": "partial",
   "F.watch.machines_that_befriend": "partial",
   "F.watch.what_dancing_does": "partial",
-  "F.watch.eyes_for_movement": "nothing",
-  "F.watch.joints_from_one_camera": "nothing",
+  "F.watch.eyes_for_movement": "partial",
+  "F.watch.joints_from_one_camera": "partial",
   "F.watch.doors_of_the_video_platforms": "nothing",
-  "F.watch.music_that_follows_the_dancer": "nothing",
-  "F.watch.movement_and_music_together": "nothing",
+  "F.watch.music_that_follows_the_dancer": "partial",
+  "F.watch.movement_and_music_together": "partial",
   "A5": "partial",
   "A5.1": "nightly",
   "A13": "partial",
@@ -1556,6 +1568,7 @@
   "N.hole.J64": "gap",
   "N1.11": "paper",
   "N.hole.J65": "gap",
+  "N.hole.J66": "gap",
   "A11.18.1": "nothing",
   "A11.18.2": "partial",
   "A11.18.3": "nothing",
@@ -1589,40 +1602,6 @@
   "M1.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-13",
-   "id": "R17",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "V11.m1",
-   "how": "gone",
-   "from": "unknown"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "F.watch.why_people_stay",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "T.topic.the_caller",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "T.topic.hearing_a_voice_over_music",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
   {
    "day": "2026-12-14",
    "id": "T.topic.words_set_to_a_tune",
@@ -5778,6 +5757,41 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "F.watch.eyes_for_movement",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "F.watch.joints_from_one_camera",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "F.watch.music_that_follows_the_dancer",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "F.watch.movement_and_music_together",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "N.hole.J66",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

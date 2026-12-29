@@ -220,11 +220,11 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": null,
-    "last_read": null,
-    "current": false,
-    "read": 0,
-    "kept": 0
+    "index": "arXiv (preprints)",
+    "last_read": "2026-12-29",
+    "current": true,
+    "read": 5,
+    "kept": 3
    }
   },
   "joints_from_one_camera": {
@@ -235,11 +235,11 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": null,
-    "last_read": null,
-    "current": false,
-    "read": 0,
-    "kept": 0
+    "index": "Europe PMC and arXiv (preprints)",
+    "last_read": "2026-12-29",
+    "current": true,
+    "read": 5,
+    "kept": 1
    }
   },
   "doors_of_the_video_platforms": {
@@ -265,11 +265,11 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": null,
-    "last_read": null,
-    "current": false,
-    "read": 0,
-    "kept": 0
+    "index": "Europe PMC and arXiv (preprints)",
+    "last_read": "2026-12-29",
+    "current": true,
+    "read": 5,
+    "kept": 3
    }
   },
   "movement_and_music_together": {
@@ -280,15 +280,175 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": null,
-    "last_read": null,
-    "current": false,
-    "read": 0,
-    "kept": 0
+    "index": "arXiv (preprints)",
+    "last_read": "2026-12-29",
+    "current": true,
+    "read": 5,
+    "kept": 3
    }
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-29",
+   "subject": "movement_and_music_together",
+   "title": "Beyond Beat Alignment: Measuring and Improving Music-Motion Coupling in 3D Dance Generation",
+   "published": "2026-12-01",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.01167",
+   "says": "MMC-Dance combines attention masking with beat-phase and intensity coupling to improve beat-phase locking and intensity-motion coupling over baseline models.",
+   "touches": "B5",
+   "how": "supports",
+   "why": "Supports ensuring the figure's body lands exactly on the musical beat and intensity count.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "movement_and_music_together",
+   "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+   "published": "2026-12-03",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.06159",
+   "says": "RoboMo uses a motion-tracking-policy-guided differentiable world model to backpropagate tracking errors, improving physical executability and whole-body motion generation for humanoids.",
+   "touches": "L1.5",
+   "how": "supports",
+   "why": "Supports ensuring the figure dances well enough and with physical feasibility.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "movement_and_music_together",
+   "title": "Dance Like Nobody's Listening: Wrong-Music Controls for the Beat Alignment Score",
+   "published": "2026-12-21",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.35127",
+   "says": "Standard beat alignment scores can be misleading, as periodic motions matching tempo and phase score high without real music coupling; new tests requiring response to delayed music better evaluate generators.",
+   "touches": "B10",
+   "how": "supports",
+   "why": "Supports having a non-maker measure to validate whether generated dance movements truly align with the music.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "music_that_follows_the_dancer",
+   "title": "Social synchrony in the arts: From shared experience to co-creation",
+   "published": "2026-11-11",
+   "journal": "Current opinion in psychology",
+   "address": "https://europepmc.org/article/MED/43118836",
+   "says": "Arts engagement, including dance, facilitates interpersonal synchrony, which aligns brain and body signals and is linked to social coordination and wellbeing.",
+   "touches": "L12.2",
+   "how": "supports",
+   "why": "Confirms that dance-based interpersonal synchrony is a valid mechanism for connecting people.",
+   "by": {
+    "read": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "music_that_follows_the_dancer",
+   "title": "The body as a network, rhythm as the principle: a FREQ-NESS analysis of human movement",
+   "published": "2026-11-27",
+   "journal": "a preprint",
+   "address": "https://europepmc.org/article/PPR/PPR1380179",
+   "says": "Interpersonal coordination in dance is driven by specific rhythmic networks centered on the musical beat, which align bodily dynamics between partners.",
+   "touches": "K12",
+   "how": "supports",
+   "why": "Validates that the beat is the primary mechanism for social synchrony and shared movement.",
+   "by": {
+    "read": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "music_that_follows_the_dancer",
+   "title": "LC-Beating: An Online System for Beat and Downbeat Tracking using Latency-Controlled Mechanism",
+   "published": "2026-12-04",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.07074",
+   "says": "A new latency-controlled mechanism allows online beat and downbeat tracking with minimal look-ahead, achieving performance levels comparable to offline models.",
+   "touches": "L1.7",
+   "how": "supports",
+   "why": "Enables real-time, accurate beat tracking necessary for music to play in time with the figure.",
+   "by": {
+    "read": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "joints_from_one_camera",
+   "title": "MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model",
+   "published": "2026-12-08",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.12622",
+   "says": "MimicPhys uses a differentiable world model to improve humanoid imitation of video, achieving a 8.438 cm pelvis-local link error and reducing falls in dance clips.",
+   "touches": "L1.5",
+   "how": "supports",
+   "why": "Demonstrates a technique to make BDF's body movements more stable and accurate when imitating human dance.",
+   "by": {
+    "read": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "eyes_for_movement",
+   "title": "Robust, Then Precise: Making Video Models Great Point Trackers",
+   "published": "2026-12-08",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.13468",
+   "says": "VimoTracker adapts video diffusion models into point trackers using global trajectory prediction and lightweight local refinement, improving mean PCK.",
+   "touches": "E3",
+   "how": "supports",
+   "why": "Advances fine-grained point tracking and movement reading from video.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "eyes_for_movement",
+   "title": "Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models",
+   "published": "2026-12-11",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.18710",
+   "says": "StreamODA couples online sensing and discourse controls in streaming VLMs, matching fixed-frame-rate accuracy while processing far fewer tokens.",
+   "touches": "D7",
+   "how": "supports",
+   "why": "Reduces computational and memory budgets for streaming vision models on devices.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "eyes_for_movement",
+   "title": "Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection",
+   "published": "2026-12-12",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.19737",
+   "says": "Semantic Decoupled MIL trains WS-FVAD by preserving anomaly semantics and enhancing normal semantics to prevent video-level labels from suppressing normal responses.",
+   "touches": "E3",
+   "how": "supports",
+   "why": "Better temporal localization of movement and anomaly events.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-28",
    "subject": "what_dancing_does",
@@ -1090,8 +1250,8 @@
    }
   }
  ],
- "studies_read": 80,
- "readings_kept": 50,
+ "studies_read": 100,
+ "readings_kept": 60,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -1099,12 +1259,17 @@
   "rights_in_a_dance",
   "funders",
   "the_market",
-  "eyes_for_movement",
-  "joints_from_one_camera",
-  "doors_of_the_video_platforms",
-  "music_that_follows_the_dancer",
-  "movement_and_music_together"
+  "doors_of_the_video_platforms"
  ],
+ "subjects_nothing_answers_at_night": {
+  "glasses": "the monthly check of the web, part a",
+  "assistants": "the monthly check of the web, part b",
+  "children_and_the_law": "the monthly check of the web, part e",
+  "rights_in_a_dance": "nowhere",
+  "funders": "nowhere",
+  "the_market": "nowhere",
+  "doors_of_the_video_platforms": "the monthly check of the web, part g"
+ },
  "forecasts_it_scored": {},
  "models": {
   "gemini-2.5-flash-lite": {
@@ -1125,5 +1290,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
