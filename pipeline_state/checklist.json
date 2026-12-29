@@ -9894,14 +9894,15 @@
    "id": "A7.2",
    "parent": "A7",
    "text": "A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own title",
-   "state": "paper",
+   "state": "partial",
    "added": "2026-12-29",
    "examined": "2026-12-29",
-   "shown_by": "`pipeline/shelves.py`, by hand until its first run is read; `pipeline/test_shelves.py`, eight tests. The rule for a title, measured on the titles of the 1,157 lessons held: it names the lesson's own dance and no other for 730 by the title alone, 894 with the dance the teacher is held for.",
+   "shown_by": "`pipeline/shelves.py` (rules 2), by hand until a run of the rule as it stands is read; `pipeline/test_shelves.py`, nine tests. Run 177, 29 December, against the service: 103 units, 25 of 865 shelves, 2,415 titles, 97 candidates for 48 dances, 10 of them dances with no lesson held; read by name, six named a dance by an accident of letters and the rule was mended the same day.",
    "not_understood": [
     "29 December: the watcher may watch 100 lessons a night and was given about 20; of 1,765 lessons the search holds, 4 waited. The finding was short, not the watching: a search costs a hundred units and finds what the service ranks first.",
-    "Not known until the watcher has judged them: how many candidates teach the dance their title names. Of the 1,705 films the search found and the watcher judged, 1,157 teach their dance.",
-    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet."
+    "A title cannot tell whether a film teaches its dance: of the 548 films the watcher found to be no lesson of their dance, the title rule would still name 453. The watcher's verdict is the measure; of the 1,705 films the search found and the watcher judged, 1,157 teach their dance.",
+    "Not known: what share of the shelves' candidates the watcher finds to teach; no candidate has been watched yet.",
+    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet; the library's own doubles (one dance under two entries) send a film to either."
    ]
   },
   {

@@ -475,11 +475,13 @@ def pick_targets(budget, only=None):
                 continue
             # published dances first, then the pages closest to active-ready, the lesson viewers liked most, one video per dance per day
             cands.append(place(slug) + (i, -(float(l.get("ratio") or 0)), slug, yid, l))
-    # after the search's own finds for a dance: the films found on the shelves of the teachers the library holds, a lesson for beginners first
+    # after the search's own finds for a dance: the films found on the shelves of the teachers the library holds; among dances that
+    # stand alike, the dance with fewer lessons held first; for one dance, a lesson for beginners first
     taken = {c[6] for c in cands}
+    holds = Counter(v.get("slug") for v in done.values() if v.get("status") == "ok")
     for slug, yid, level, l in shelf_candidates(only):
         if yid not in taken and not (yid in done and not retry_ok(done[yid])):
-            cands.append(place(slug) + (4, float(level), slug, yid, l))
+            cands.append(place(slug) + (4 + min(holds[slug], 5), float(level), slug, yid, l))
     cands.sort(key=lambda c: c[:5])
     out, seen = [], set()
     for c in cands:

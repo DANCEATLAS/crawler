@@ -104,7 +104,38 @@ class TheShelf(unittest.TestCase):
         common = S.common_names(held, names)
         self.assertEqual(common, {"step"})                                                                           # counted from the lessons held, not listed by hand
         self.assertEqual(S.dances_named("Basic step tutorial", names, primary, common=common), [])
-        self.assertEqual(S.dances_named("Basic step tutorial", names, primary, here={"stepping"}, common=common), ["stepping"])
+        self.assertEqual(S.dances_named("Basic step tutorial", names, primary, here={"stepping"}, common=common), [])    # another name of the dance, and common: for nobody
+        swing = S.names_of([{"slug": "swing", "name": "Swing", "aliases": []}], {})
+        self.assertEqual(S.dances_named("Swing tutorial", swing, {"swing": "swing"}, common={"swing"}), [])
+        self.assertEqual(S.dances_named("Swing tutorial", swing, {"swing": "swing"}, here={"swing"}, common={"swing"}), ["swing"])   # the dance's own name, for a teacher held for it
+
+    def test_a_name_stands_as_whole_words_and_a_teachers_own_field_decides_between_two_dances(self):
+        # What the first run against the service showed when its 97 candidates were read by name (29 December 2026, run 177).
+        dances = [{"slug": "khaleegy", "name": "Khaleegy", "aliases": ["Hair dance"], "country": "Gulf states"},
+                  {"slug": "tutting", "name": "Tutting", "aliases": ["King Tut"], "country": "United States"},
+                  {"slug": "pogo", "name": "Pogo", "aliases": ["pateo"], "country": "United Kingdom"},
+                  {"slug": "kopacka", "name": "Kopachka", "aliases": [], "country": "North Macedonia"},
+                  {"slug": "horo-bulgaria", "name": "Horo", "aliases": [], "country": "Bulgaria"},
+                  {"slug": "hora-romania", "name": "Hora", "aliases": ["Horo"], "country": "Romania"},
+                  {"slug": "pravo-horo", "name": "Pravo horo", "aliases": [], "country": "Bulgaria"},
+                  {"slug": "straight-dance", "name": "Straight dance", "aliases": [], "country": "United States"},
+                  {"slug": "daychovo", "name": "Daychovo", "aliases": [], "country": "Bulgaria"}]
+        names = S.names_of(dances, {})
+        primary = {d["slug"]: d["name"].lower() for d in dances}
+        country = {d["slug"]: d["country"].lower() for d in dances}
+        named = lambda title, here=(): S.dances_named(title, names, primary, here, (), country)
+        self.assertEqual(named("Burlesque Chair Dance for Beginners"), [])                                           # "hair dance" inside "chair dance"
+        self.assertEqual(named("Hair dance tutorial"), ["khaleegy"])
+        self.assertEqual(named("Beginner Breaking Tutorial"), [])                                                    # "king tut" inside "breaking tutorial"
+        self.assertEqual(named("Tutorial zapateo criollo"), [])                                                      # "pateo" inside "zapateo"
+        self.assertTrue(S.stands_in("урок: право хоро!", "право хоро"))                                              # whole words in any alphabet
+        self.assertFalse(S.stands_in("правохороводи", "право хоро"))
+        bulgarian = {"daychovo"}                                                                                     # a teacher held for a dance of Bulgaria
+        self.assertEqual(named("Horo tutorial", bulgarian), ["horo-bulgaria"])                                        # a shared name: the dance of the teacher's country
+        self.assertEqual(named("Horo tutorial"), ["horo-bulgaria"])                                                  # nobody's country: the dance whose own name it is
+        self.assertEqual(named("Kopachka horo tutorial", bulgarian), ["kopacka"])                                    # a name no other dance carries, before the shared one
+        self.assertEqual(named("Pravo horo / Straight dance tutorial", bulgarian), ["pravo-horo"])                    # two such names: the teacher's country
+        self.assertEqual(named("Pravo horo / Straight dance tutorial"), ["pravo-horo", "straight-dance"])            # nothing known of the teacher: both
 
     def test_a_long_shelf_is_read_over_several_nights_and_what_the_service_gave_is_asked_again_or_dropped(self):
         with tempfile.TemporaryDirectory() as root, patch.object(S, "Report", Rep):
