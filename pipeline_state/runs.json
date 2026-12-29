@@ -1,55 +1,5 @@
 [
  {
-  "stage": "qc",
-  "started": "2026-12-22T18:28:14Z",
-  "finished": "2026-12-22T18:40:25Z",
-  "counters": {
-   "restriction_open": 11,
-   "restriction_failed": 1,
-   "gate_publish": 47,
-   "gate_review": 6,
-   "gate_reject": 7,
-   "llm_calls": 90,
-   "llm_failures": 10,
-   "llm_requests": 82,
-   "llm_unanswered": 3,
-   "llm_unserved": 3
-  },
-  "notes": [
-   "profiles marked by keywords alone, to read for a restriction: 12",
-   "profiles without the word living, revived or historical, to read: 0",
-   "qc targets: 60 (judge enabled=True)",
-   "model trouble: waited_seconds 45, overloaded 5, timeout_or_network 3, model_gone 2",
-   "answered by: gemini-3.5-flash-lite 42, gemini-3.1-flash-lite 37"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "hero_qc",
-  "started": "2026-12-22T18:40:25Z",
-  "finished": "2026-12-22T18:42:58Z",
-  "counters": {
-   "new_video_requeued": 13,
-   "gone_film_requeued": 0,
-   "videos_fetched": 25,
-   "verdict_fail": 12,
-   "evicted_for_recrawl": 12,
-   "verdict_pass": 2,
-   "llm_calls": 27,
-   "llm_failures": 2,
-   "llm_requests": 24,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "hero qc targets: 14 of 1787 heroes (vision=True)",
-   "model trouble: overloaded 2",
-   "answered by: gemini-3.1-flash-lite 22, gemini-3.5-flash-lite 2"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "build",
   "started": "2026-12-22T18:42:58Z",
   "finished": "2026-12-22T18:43:42Z",
@@ -11799,6 +11749,86 @@
    "shield_long_lead_items_not_begun": 6,
    "shield_ties_that_can_be_judged_today": 188,
    "grew_by": 7
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (19 of 20 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "points",
+  "started": "2026-12-29T05:20:39Z",
+  "finished": "2026-12-29T05:27:28Z",
+  "counters": {
+   "questions": 3,
+   "questions_no_watcher_answered": 2,
+   "readings": 1,
+   "moments_with_both_ankles": 8,
+   "moments_asked_of_a_reader": 49,
+   "windows": 2,
+   "moments_both_gave": 0,
+   "within_near": 0,
+   "within_nearish": 0,
+   "pairs_of_moments_compared": 0,
+   "same_moving_ankle": 0,
+   "of_them_an_ankle_moved": 0,
+   "same_where_an_ankle_moved": 0,
+   "leaps": 0,
+   "readings_in_which_no_ankle_ever_moves": 0
+  },
+  "notes": [
+   "the trial of points was stopped: no watcher answered 2 questions in a row (the service said it was unavailable, or gave nothing)",
+   "the trial of points: 2 windows, 0 read by two (gemini-3.8-flash, gemini-3.7-flash); both ankles given by both at 0 moments, within 30 of a thousand of each other at 0, within 60 at 0, in the middle None apart; an ankle moved, by either reader, between 0 of 0 pairs of moments, and both name the same ankle at 0 of them; readings in which no ankle ever moves: 0 of 1; the gate is not passed"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-29T05:27:28Z",
+  "finished": "2026-12-29T05:27:28Z",
+  "counters": {
+   "page_read_in_full_characters": 77506,
+   "lines": 1401,
+   "written_by_hand": 634,
+   "proposed_by_the_machine": 21,
+   "moved_in_7_days_better": 58,
+   "moved_in_7_days_worse": 5,
+   "moved_in_7_days_new": 93,
+   "moved_in_7_days_gone": 0,
+   "do_not_work": 792,
+   "work_in_part": 485,
+   "work": 124,
+   "questions_nobody_has_answered": 880,
+   "ties_declared": 1234,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 38,
+   "ties_open": 1184,
+   "never_gone_over_by_a_session": 819,
+   "still_one_line": 413,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 211,
+   "shield_said_and_every_line_at_nothing": 55,
+   "shield_oldest_said_at_nothing_days": 48,
+   "shield_messages_of_the_chat": 94,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 190,
+   "grew_by": 8
   },
   "notes": [
    "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",

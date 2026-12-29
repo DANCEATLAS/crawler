@@ -64,11 +64,11 @@
     "state": "partial",
     "rests_on": 336,
     "work": 26,
-    "partly": 96,
-    "do_not": 214,
+    "partly": 97,
+    "do_not": 213,
     "by_hand": 181,
-    "by_hand_that_do_not_work": 115,
-    "questions": 298,
+    "by_hand_that_do_not_work": 114,
+    "questions": 299,
     "weakest": [
      "V3",
      "M1.m1",
@@ -448,26 +448,26 @@
   ]
  },
  "picture": {
-  "lines": 1400,
+  "lines": 1401,
   "written_by_hand": 634,
-  "counted_by_the_machine": 745,
+  "counted_by_the_machine": 746,
   "proposed_by_the_machine_and_confirmed_by_a_second_model": 21,
   "by_state": {
    "nightly": 97,
    "proven": 0,
    "kept": 27,
-   "partial": 484,
+   "partial": 485,
    "unknown": 117,
    "nothing": 370,
-   "paper": 101,
-   "gap": 204
+   "paper": 100,
+   "gap": 205
   },
   "work": 124,
-  "partly": 484,
+  "partly": 485,
   "do_not_work": 792,
-  "questions_nobody_has_answered": 878,
+  "questions_nobody_has_answered": 880,
   "questions_asked_by_the_machine": 116,
-  "never_gone_over_by_a_session": 818,
+  "never_gone_over_by_a_session": 819,
   "gone_over_more_than_30_days_ago": 0,
   "still_one_line": 413,
   "say_nothing_of_what_is_not_understood": 96,
@@ -477,7 +477,7 @@
    "do_not_fit": 38,
    "open": 1184,
    "a_line_ahead_of_the_line_it_needs": 410,
-   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 188,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 190,
    "lines_by_hand_tied_to_nothing": 82,
    "do_not_fit_proposed_by_the_machine": 1
   },
@@ -517,9 +517,9 @@
    "lines_a_reading_bears_on": 30
   },
   "moved_in_the_last_7_days": {
-   "better": 57,
+   "better": 58,
    "worse": 5,
-   "new": 92,
+   "new": 93,
    "gone": 0
   },
   "shield": {
@@ -538,9 +538,9 @@
    "least_ready_part_of_the_world": "Africa",
    "its_share_ready": 0.082,
    "long_lead_items_not_begun": 6,
-   "ties_that_can_be_judged_today": 188
+   "ties_that_can_be_judged_today": 190
   },
-  "grew_by": 7,
+  "grew_by": 8,
   "since": "2026-12-28",
   "last_grew_on": "2026-12-29",
   "days_since_it_grew": 0
@@ -1621,8 +1621,8 @@
     {
      "id": "N",
      "name": "The machine",
-     "lines": 191,
-     "do_not_work": 122,
+     "lines": 192,
+     "do_not_work": 123,
      "fed_by_the_night": 54,
      "rose_in_30_days": 15,
      "share_that_does_not_work": 0.64
@@ -1649,9 +1649,9 @@
      "id": "A",
      "name": "The library",
      "lines": 129,
-     "do_not_work": 65,
+     "do_not_work": 64,
      "fed_by_the_night": 17,
-     "rose_in_30_days": 12,
+     "rose_in_30_days": 13,
      "share_that_does_not_work": 0.5
     },
     {
@@ -1901,7 +1901,7 @@
    ]
   },
   "ties_to_judge_first": {
-   "can_be_judged_today": 188,
+   "can_be_judged_today": 190,
    "first": [
     {
      "between": [
@@ -2177,7 +2177,7 @@
    "work": 6,
    "partly": 60,
    "do_not": 125,
-   "questions": 235,
+   "questions": 236,
    "share_that_does_not_work": 0.65,
    "not_reached_from_the_launch": 0
   },
@@ -2186,11 +2186,11 @@
    "name": "The machine",
    "he": "המכונה",
    "why": "The nightly work, its engines, its window, its records.",
-   "lines": 191,
+   "lines": 192,
    "by_hand": 23,
    "work": 41,
    "partly": 28,
-   "do_not": 122,
+   "do_not": 123,
    "questions": 39,
    "share_that_does_not_work": 0.64,
    "not_reached_from_the_launch": 0
@@ -2231,9 +2231,9 @@
    "lines": 129,
    "by_hand": 106,
    "work": 17,
-   "partly": 47,
-   "do_not": 65,
-   "questions": 157,
+   "partly": 48,
+   "do_not": 64,
+   "questions": 158,
    "share_that_does_not_work": 0.5,
    "not_reached_from_the_launch": 0
   },
@@ -9767,16 +9767,16 @@
     "whose_state_is": "nothing"
    },
    {
-    "line": "M2",
+    "line": "A11.27.10",
     "state": "partial",
-    "waits_for": "A11.27.10",
-    "whose_state_is": "paper"
+    "waits_for": "A11.27.4",
+    "whose_state_is": "nothing"
    },
    {
-    "line": "M6",
+    "line": "A11.27.10",
     "state": "partial",
-    "waits_for": "A11.27.10",
-    "whose_state_is": "paper"
+    "waits_for": "A11.8",
+    "whose_state_is": "unknown"
    },
    {
     "line": "A11.18.7",
@@ -10605,6 +10605,14 @@
     "M2"
    ],
    [
+    "A11.27.10",
+    "M2"
+   ],
+   [
+    "A11.27.10",
+    "M6"
+   ],
+   [
     "O14.26",
     "O14.25"
    ],
@@ -10631,6 +10639,20 @@
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-29",
+   "id": "N.open.63",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "A11.27.10",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
   {
    "day": "2026-12-29",
    "id": "N.hole.J67",
@@ -12016,20 +12038,6 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-21",
-   "id": "X1.9",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-20",
-   "id": "X1.6.2.m2",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
   }
  ],
  "forecasts": [
@@ -12147,7 +12155,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 818,
+  "never_gone_over_by_a_session": 819,
   "still_one_line": [
    "L1.1.1",
    "L1.1.2",
@@ -30783,7 +30791,8 @@
    "state": "nothing",
    "not_understood": [
     "He asked for the maverick teachers. A teacher few people watch is found by nothing here.",
-    "No measure."
+    "No measure.",
+    "29 December, the owner: films chosen by the community around them, the most authentic and the most correct. Nothing reads who answers a film or which teachers name which."
    ],
    "with": [
     "T1",
@@ -30791,7 +30800,7 @@
     "K7"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-14"
+   "examined": "2026-12-29"
   },
   {
    "id": "X15.12",
@@ -34360,7 +34369,8 @@
    "state": "partial",
    "not_understood": [
     "From where the one is learned: lessons in which the teacher counts over music; not tried.",
-    "29 December, a lead (one model's reading of a preprint's abstract, read by no session): the field's usual score for a dance being on the beat can be passed by a periodic motion that does not hear the music. The tie of a count to a beat needs a measure of its own."
+    "29 December, a lead (one model's reading of a preprint's abstract, read by no session): the field's usual score for a dance being on the beat can be passed by a periodic motion that does not hear the music. The tie of a count to a beat needs a measure of its own.",
+    "29 December: for dances that now have tunes as notes the bars are known (713 of 1,011 tunes have two parts of eight bars). What ties a count to a bar is still one more witness: how the dance's own teachers count against the music."
    ],
    "with": [
     "B5",
@@ -34504,7 +34514,7 @@
    "parent": "A11.27",
    "domain": "A",
    "text": "Music from notes: a tune free of rights, played by the machine at any speed, every beat and bar known from the notation",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
     "29 December, the terms read on the project's own pages: the book is out of copyright; the writing-out is its contributors' under the GNU General Public License; due credit is asked, and the whole collection is not mirrored without asking. So no note is copied: numbers about each tune, who wrote it out, and where its notes stand.",
     "A second, independent reader of the notation counted the same sounded notes in 133 of 136 tunes of a sample; the 3 differ where a grace note stands inside a group of three.",
@@ -34529,7 +34539,7 @@
    "not_understood": [
     "29 December: a reader of joints needs the film in its hands and the video service's terms do not let a machine take one. The wall is the door, not the eye: the ability to read a body from a camera exists where the reader holds the film.",
     "The gate as first written could be passed by two still pictures (the register, J67); mended the same day.",
-    "Not tried when this was written: the two heavier free watchers; the service's model made for pointing, which the guard of spending does not list. One light reader gave moving places in one part (23 of 32 pairs) with no second reader beside it."
+    "The two heavier free watchers were asked the same day (run 174): the service answered \"unavailable\" for half an hour and nothing was read; the trial now stops after two questions nobody answers. The service's model made for pointing is not on the guard of spending's list and was not asked. One light reader gave moving places in one part (23 of 32 pairs) with no second reader beside it."
    ],
    "with": [
     "A11.18.7",
@@ -34838,6 +34848,19 @@
    "bound": {
     "kind": "ledger",
     "ref": "open 62"
+   }
+  },
+  {
+   "id": "N.open.63",
+   "parent": "N12",
+   "domain": "N",
+   "text": "Open work 63: Films read for movement, a memory of movement, and music the mentor plays itself: what was tried on 29 December and what it showed",
+   "state": "gap",
+   "figure": "LEDGER.md, open, in order",
+   "added": "2026-12-29",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 63"
    }
   },
   {
