@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "feet", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
+DAILY = ["bootstrap", "health", "feet", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
 BY_HAND = ("deepwatch", "joints", "itself", "examine", "points")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
 
@@ -113,6 +113,8 @@ def main(argv=None):
                 from . import tempo; results[st] = tempo.run(budget=_env_int("TEMPO_BUDGET", 200) if daily else _env_int("TEMPO_BACKLOG", 600))
             elif st == "free_music": # 2 December 2026, night: recordings a mentor may play by itself (free licences on Wikimedia Commons), looked for every night; candidates until read
                 from . import free_music; results[st] = free_music.run(budget=_env_int("FREE_MUSIC_BUDGET", 40) if daily else _env_int("FREE_MUSIC_BACKLOG", 150))
+            elif st == "tunes":      # 29 December 2026: music written as notes that a mentor may play by itself at any speed; the notes are read and added up, and none is copied
+                from . import tunes; results[st] = tunes.run()
             elif st == "near":       # 2 December 2026: which dances stand near which, by rule, from the door's files; no model, no service
                 from . import near; results[st] = near.run()
             elif st == "survival":   # how long each film, lesson, picture and recording has held; the clock starts the first night
@@ -176,7 +178,7 @@ def main(argv=None):
             elif st == "feet":             # 27 December 2026: the night's own turn at the feet test, once in four weeks; on every other night it asks nothing. Early in the night: the test
                 from . import deepwatch; results[st] = deepwatch.run_feet(force=not daily)    # needs two readers with free questions left, and by the night's end one of them has none
             elif st == "points":           # 29 December 2026, by hand only: the lawful watcher of a film asked for the places of the ankles as numbers, not for words
-                from . import deepwatch; results[st] = deepwatch.run_points()
+                from . import deepwatch; results[st] = deepwatch.run_points(strong="strong" in (only or []))      # `--only strong`: the two heavier free watchers, asked only in the hours before their day begins again
             elif st == "itself":           # 27 December 2026, by hand only: the feet test asked in the service's other way of watching, in which the model moves along the film itself
                 from . import deepwatch; results[st] = deepwatch.run_itself()
             elif st == "deepwatch":        # 21 December 2026, by hand only: is a step seen when the window of a lesson is watched at eight frames a second and in full detail, by two readers
