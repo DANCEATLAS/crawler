@@ -853,13 +853,11 @@
      "id": "U3",
      "name": "A database of traditional tunes by type of dance (The Session)",
      "holds": "jigs, reels, polkas, waltzes: the tunes with their notes",
-     "state": "open",
+     "state": "closed",
      "takes": "nothing",
-     "probe": {
-      "address": "https://thesession.org/tunes/search?q=polka&format=json&perpage=1",
-      "expect": "\"tunes\""
-     },
-     "checked": "not checked: written from general knowledge on 19 December 2026"
+     "checked": "2026-12-29: the licence read",
+     "note": "nothing of it was read beyond the licence and the readme of the copy of its data on GitHub; the night no longer asks its address",
+     "why": "its terms: the licence of its published data forbids using or processing the material with large language models in any way (read 29 December 2026)"
     },
     {
      "id": "U4",
@@ -896,6 +894,15 @@
      "takes": "nothing",
      "note": "free to reuse with the makers named",
      "checked": "named by a mind from outside; its own page read by a session on 19 December 2026"
+    },
+    {
+     "id": "U9",
+     "name": "The printed collections of Irish dance music of 1903 and 1907, written out as notes (the O'Neill's project)",
+     "holds": "some 1,850 and 1,001 tunes by kind: double jigs, slip jigs, reels, hornpipes, long dances, marches; each with its notes",
+     "state": "open",
+     "takes": "nothing",
+     "note": "the books are out of copyright; the pages of the transcription say the transcriptions of the first book are the contributors' and under the GNU General Public License: a copy kept here keeps that licence and names them. The terms of the second book's transcription were not read. Not reachable from a session's own shell: the night's machine reads it",
+     "checked": "2026-12-29: the project's page on copyright read through a search; no tune read"
     }
    ]
   },
