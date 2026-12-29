@@ -540,6 +540,7 @@ NEAR, NEARISH = 30, 60   # of a thousand of the picture: how far apart two reade
 MOVED = 25               # of a thousand: an ankle that went further than this between two moments has moved
 A_LEAP = 300             # of a thousand in half a second: no ankle does it; the reader lost the body, or the film was cut
 ENOUGH_MOMENTS = 100
+SILENT_ENOUGH = 2        # questions in a row that no watcher answers: the service is not there now, and a trial by hand does not wait an hour to learn it
 THE_POINTS_GATE = ("two readers of different models put both ankles within %d of a thousand of the picture of each other at nine moments of ten (a hundred moments at least); "
                    "an ankle moves, by either reader's account, between at least one pair of moments in four; and where an ankle moved the two name the same ankle nine times of ten" % NEAR)
 # The gate as first written asked only that the two name the same moving ankle between nine pairs of ten. In the first trial (29 December 2026) one reader gave
@@ -691,9 +692,14 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False):
         return rep.finish()
     test, last = {"on": day, "readers": readers, "the_readers_are": "the heavier free watchers" if strong else "the lighter free watchers",
                   "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}, 0.0
+    silent = 0                                      # questions in a row that no watcher answered at all
     for w in todo:
+        if silent >= SILENT_ENOUGH:
+            break
         row = {"slug": w.get("slug"), "youtube_id": w["youtube_id"], "start_s": w.get("start_s"), "end_s": w.get("end_s"), "moments_asked": len(moments(w["end_s"] - w["start_s"])), "readings": {}}
         for model in readers:
+            if silent >= SILENT_ENOUGH:
+                break
             wait = pace - (time.time() - last)
             if wait > 0:
                 time.sleep(wait)
@@ -703,6 +709,8 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False):
                 reading, by = None, None
             last = time.time()
             rep.inc("questions")
+            silent = silent + 1 if by is None else 0
+            rep.inc("questions_no_watcher_answered", 1 if by is None else 0)
             if reading and by == model:
                 row["readings"][model] = reading
                 rep.inc("readings")
@@ -718,13 +726,18 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False):
     test["the_gate_is_passed"] = points_gate(total)
     readings = [r for w in test["windows"] for r in w["readings"].values()]
     test["readings"], test["readings_in_which_no_ankle_ever_moves"] = len(readings), sum(1 for r in readings if still(r))
+    if silent >= SILENT_ENOUGH:
+        test["stopped"] = "no watcher answered %d questions in a row" % silent
     doc["trials"].append(test)
     jsave(os.path.join(root, POINTS_FILE), doc)
     for k in ("moments_both_gave", "within_near", "within_nearish", "pairs_of_moments_compared", "same_moving_ankle", "of_them_an_ankle_moved", "same_where_an_ankle_moved", "leaps"):
         rep.inc(k, total[k])
     rep.inc("readings_in_which_no_ankle_ever_moves", test["readings_in_which_no_ankle_ever_moves"])
-    if not any(w["readings"] for w in test["windows"]):
-        rep.error("the trial of points asked %d questions and no reader gave a place" % rep.counters.get("questions", 0))
+    asked, unanswered = rep.counters.get("questions", 0), rep.counters.get("questions_no_watcher_answered", 0)
+    if silent >= SILENT_ENOUGH:
+        rep.note("the trial of points was stopped: no watcher answered %d questions in a row (the service said it was unavailable, or gave nothing)" % silent)
+    if not readings and asked > unanswered:         # a watcher answered and gave no place: that is a fault of the question or of the reading
+        rep.error("the trial of points asked %d questions, a watcher answered %d, and no reader gave a place" % (asked, asked - unanswered))
     rep.note("the trial of points: %d windows, %d read by two (%s); both ankles given by both at %d moments, within %d of a thousand of each other at %d, within %d at %d, "
              "in the middle %s apart; an ankle moved, by either reader, between %d of %d pairs of moments, and both name the same ankle at %d of them; "
              "readings in which no ankle ever moves: %d of %d; the gate is %s"

@@ -123,6 +123,21 @@ class TheTrial(unittest.TestCase):
             self.assertEqual((t["readings"], t["readings_in_which_no_ankle_ever_moves"], rec["counters"]["readings_in_which_no_ankle_ever_moves"], t["the_gate_is_passed"]), (12, 6, 6, False))
             self.assertEqual((doc["the_gate"], doc["earlier_gates"][0]["gate"], doc["earlier_gates"][0]["why_it_was_changed"]), (D.THE_POINTS_GATE, "the gate as first written", D.WHY_THE_GATE_CHANGED))
 
+    def test_a_service_that_does_not_answer_stops_the_trial_after_two_questions_and_fails_no_run(self):
+        # 29 December 2026, run 174: the two heavier free watchers answered "unavailable" for half an hour; the trial would have
+        # asked twelve questions, waited minutes on each, and ended the run with an error nobody could act on.
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            asked = []
+            def point(llm, yid, start, end, only):
+                asked.append(only)
+                return None, None                                                              # nobody answered
+            with patch.object(D, "today", return_value="2026-12-29"), patch.object(D, "point", side_effect=point):
+                rec = D.run_points(root, llm=self.agent(), pace=0, strong=True)
+            t = json.load(open(os.path.join(root, D.POINTS_FILE)))["trials"][-1]
+            self.assertEqual((len(asked), rec["errors"], rec["counters"]["questions_no_watcher_answered"], t["readings"], t["stopped"]), (2, [], 2, 0, "no watcher answered 2 questions in a row"))
+            self.assertTrue(any("was stopped" in n for n in rec["notes"]))
+
     def test_a_reader_that_gives_no_place_is_an_error_and_one_reader_alone_is_not_compared(self):
         with tempfile.TemporaryDirectory() as root:
             self.world(root)
