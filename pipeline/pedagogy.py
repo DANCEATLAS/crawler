@@ -483,11 +483,11 @@ def pick_targets(budget, only=None):
         if yid not in taken and not (yid in done and not retry_ok(done[yid])):
             cands.append(place(slug) + (4 + min(holds[slug], 5), float(level), slug, yid, l))
     cands.sort(key=lambda c: c[:5])
-    out, seen = [], set()
+    out, seen, films = [], set(), set()
     for c in cands:
-        if c[5] in seen:
+        if c[5] in seen or c[6] in films:           # one film a dance a night; and one study a film: a title that names two dances is watched for the first of them
             continue
-        seen.add(c[5]); out.append((c[5], c[6], c[7]))
+        seen.add(c[5]); films.add(c[6]); out.append((c[5], c[6], c[7]))
         if len(out) >= budget:
             break
     return out

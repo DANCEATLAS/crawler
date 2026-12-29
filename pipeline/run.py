@@ -29,9 +29,9 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "feet", "points", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
+DAILY = ["bootstrap", "health", "feet", "points", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "shelves", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
-BY_HAND = ("deepwatch", "joints", "itself", "examine", "shelves")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
+BY_HAND = ("deepwatch", "joints", "itself", "examine")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
 
 
 def stages_of(stage):
@@ -113,7 +113,7 @@ def main(argv=None):
                 from . import tempo; results[st] = tempo.run(budget=_env_int("TEMPO_BUDGET", 200) if daily else _env_int("TEMPO_BACKLOG", 600))
             elif st == "free_music": # 2 December 2026, night: recordings a mentor may play by itself (free licences on Wikimedia Commons), looked for every night; candidates until read
                 from . import free_music; results[st] = free_music.run(budget=_env_int("FREE_MUSIC_BUDGET", 40) if daily else _env_int("FREE_MUSIC_BACKLOG", 150))
-            elif st == "shelves":    # 29 December 2026, by hand until its first run is read: the shelves of the teachers whose lessons the library holds, read through the video service's own interface
+            elif st == "shelves":    # 29 December 2026: the shelves of the teachers whose lessons the library holds, read through the video service's own interface. In the night since two runs by hand were read by name (runs 177 and 178); after `films`, so that it takes only what the night's other questions leave of the day's units. A run by hand is a trial of 25 shelves.
                 from . import shelves; results[st] = shelves.run(trial=not daily)
             elif st == "tunes":      # 29 December 2026: music written as notes that a mentor may play by itself at any speed; the notes are read and added up, and none is copied
                 from . import tunes; results[st] = tunes.run()
