@@ -30,6 +30,16 @@ always one claim that is false by construction: a checker that says the abstract
 A reading that repeats a run of the abstract's own words is dropped: a source's text is not copied.
 The other subjects ask about products, prices, laws, rights, grants and the market. No open index of studies answers
 those; they stay unanswered until a model searches, and the list says so.
+
+29 December 2026: what a session did with that, and the guard. On 27 December five subjects were added for what the owner
+calls the heart of the product (reading movement from film; the whole body; the doors of the video platforms; music that
+follows the dancer; movement and music together). They were added to the round of the search only, the half no free model
+has ever answered, and the ledger said the night asks them. The list's own page said "nothing" beside each; no session read
+it. Read again that day on the provider's price page: the search tool is not available on the free tier for its current
+text models. So four of the five now ask the open indexes, each question tried on the real service by a hand-run that names
+the subject and keeps the titles the index gave for a session to read; a subject may be read from the second index alone.
+Every subject now either has an index or is named in ONLY_A_SEARCH_ANSWERS with where it is read instead, and a test fails
+when a subject is added with neither: a subject cannot be put where nothing answers without saying so.
 """
 import hashlib
 import json
@@ -83,6 +93,13 @@ STUDIES = OrderedDict((                                 # the subjects studies c
     ("natural_behaviour_with_a_person", '(ABSTRACT:"conversational agent" OR ABSTRACT:"spoken dialogue" OR ABSTRACT:"virtual agent" OR ABSTRACT:"voice assistant" OR ABSTRACT:"social robot") AND (ABSTRACT:"turn-taking" OR ABSTRACT:proactive OR ABSTRACT:backchannel OR ABSTRACT:rapport OR ABSTRACT:"co-speech gesture" OR ABSTRACT:"long-term interaction")'),
     ("machines_that_befriend", '(ABSTRACT:"AI companion" OR ABSTRACT:"companion chatbot" OR ABSTRACT:"social chatbot" OR ABSTRACT:"AI chatbot" OR ABSTRACT:"conversational AI") AND (ABSTRACT:loneliness OR ABSTRACT:"emotional dependence" OR ABSTRACT:"problematic use" OR ABSTRACT:attachment OR ABSTRACT:wellbeing OR ABSTRACT:"well-being")'),
     ("what_dancing_does", '(ABSTRACT:dance OR ABSTRACT:dancing) AND (ABSTRACT:randomized OR ABSTRACT:randomised OR ABSTRACT:"meta-analysis") AND (ABSTRACT:"muscle strength" OR ABSTRACT:balance OR ABSTRACT:cognition OR ABSTRACT:depression OR ABSTRACT:mood OR ABSTRACT:sleep OR ABSTRACT:loneliness OR ABSTRACT:"self-esteem")'),
+    # 29 December 2026: the subjects of the heart of the product (the ledger, open items 60 and 61). None: the first index, one of the life sciences, is not asked;
+    # the subject is read from the second index alone. Where the first is asked it is asked what trials with people measure: how exact a body read from one camera is,
+    # and what is known about a person moving to a beat at their own speed.
+    ("eyes_for_movement", None),
+    ("joints_from_one_camera", '(ABSTRACT:"markerless motion capture" OR ABSTRACT:markerless OR ABSTRACT:"human pose estimation") AND (ABSTRACT:smartphone OR ABSTRACT:monocular OR ABSTRACT:"single camera" OR ABSTRACT:"single video" OR ABSTRACT:"one camera") AND (ABSTRACT:accuracy OR ABSTRACT:validity OR ABSTRACT:validation OR ABSTRACT:agreement)'),
+    ("music_that_follows_the_dancer", '(ABSTRACT:dance OR ABSTRACT:dancing OR ABSTRACT:"moving to music" OR ABSTRACT:"movement to music") AND (ABSTRACT:tempo OR ABSTRACT:"musical beat" OR ABSTRACT:entrainment OR ABSTRACT:"sensorimotor synchronization" OR ABSTRACT:"sensorimotor synchronisation")'),
+    ("movement_and_music_together", None),
 ))
 THE_INDEX_OF_STUDIES = "Europe PMC"
 # A second index for the subjects whose field posts its newest work as preprints (the list's line F8.1.4, open since 13 December 2026).
@@ -98,9 +115,26 @@ ALSO_ASKED = OrderedDict((
     ("children_and_devices", '(abs:"virtual reality" OR abs:"augmented reality" OR abs:chatbot OR abs:"AI companion" OR abs:"conversational agent" OR abs:"smart glasses") AND (abs:children OR abs:adolescents) AND (abs:safety OR abs:harm OR abs:wellbeing OR abs:"screen time" OR abs:privacy)'),
     ("natural_behaviour_with_a_person", '(abs:"conversational agent" OR abs:"spoken dialogue" OR abs:"virtual agent" OR abs:"voice assistant" OR abs:"social robot") AND (abs:"turn-taking" OR abs:proactive OR abs:backchannel OR abs:rapport OR abs:"co-speech gesture" OR abs:"long-term interaction")'),
     ("machines_that_befriend", '(abs:"AI companion" OR abs:"companion chatbot" OR abs:"social chatbot" OR abs:"AI chatbot" OR abs:"conversational AI") AND (abs:loneliness OR abs:"emotional dependence" OR abs:"problematic use" OR abs:attachment OR abs:wellbeing OR abs:"well-being")'),
+    # 29 December 2026: each put to the index by a hand-run that names the subject (run(only=...)), and the titles it gave read by a session
+    ("eyes_for_movement", '(abs:"fine-grained motion" OR abs:"motion understanding" OR abs:"fine-grained action" OR abs:"fine-grained video") AND (abs:benchmark OR abs:"video language model" OR abs:"vision-language model" OR abs:"multimodal large language model") AND (abs:video)'),
+    ("joints_from_one_camera", '(abs:"whole-body" OR abs:"expressive human" OR abs:"SMPL-X" OR abs:"hand and face" OR abs:"hands and face") AND (abs:monocular OR abs:"single video" OR abs:"in-the-wild" OR abs:"single camera") AND (abs:"pose estimation" OR abs:"mesh recovery" OR abs:"motion capture" OR abs:"pose and shape")'),
+    ("music_that_follows_the_dancer", '(abs:"beat tracking" OR abs:downbeat OR abs:"tempo estimation" OR abs:"time-scale modification" OR abs:"time stretching" OR abs:"tempo control" OR abs:"tempo-conditioned") AND (abs:music)'),
+    ("movement_and_music_together", '(abs:"beat alignment" OR abs:"beat-aligned" OR abs:"rhythm-aware" OR abs:"music-dance" OR abs:"dance-music" OR abs:"dance-to-music" OR abs:"music and dance") AND (abs:dance) AND (abs:music)'),
+))
+# The subjects no open index of studies answers, each with where it is read instead, or None when it is read nowhere. A subject of the watch is in STUDIES
+# or here, never in neither: whoever adds a subject says which, and a subject is not put where nothing answers without the list saying so (29 December 2026).
+ONLY_A_SEARCH_ANSWERS = OrderedDict((
+    ("glasses", "the monthly check of the web, part a"),
+    ("assistants", "the monthly check of the web, part b"),
+    ("children_and_the_law", "the monthly check of the web, part e"),
+    ("rights_in_a_dance", None),
+    ("funders", None),
+    ("the_market", None),
+    ("doors_of_the_video_platforms", "the monthly check of the web, part g"),
 ))
 STUDIES_A_NIGHT, STUDIES_FETCHED, STUDIES_NO_OLDER_THAN, STUDY_TEXT = 5, 25, 730, 1800      # read a night; asked of the index; days; characters of an abstract shown to a model
-STUDIES_FRESH_FOR = 30                                  # days a subject's studies count as current: the round of eight takes eight nights
+STUDIES_FRESH_FOR = 30                                  # days a subject's studies count as current: the round of twelve takes twelve nights
+TITLES_KEPT = 12                                        # by hand: the titles an index gave, kept for a session to read what a question brings
 STUDIES_KEPT = {"found": 400, "nights": 200, "seen": 500}
 READ_STUDIES = """You read new studies for a project and say what each one means for the project's checklist. The checklist holds every element the product depends on, as a tree of lines; its main lines are in the INDEX.
 
@@ -269,7 +303,8 @@ def indexes_of(subject):
     """Where a subject's studies are read from, in words."""
     if subject not in STUDIES:
         return None
-    return THE_INDEX_OF_STUDIES + (" and %s (preprints)" % THE_SECOND_INDEX if subject in ALSO_ASKED else "")
+    second = "%s (preprints)" % THE_SECOND_INDEX if subject in ALSO_ASKED else ""
+    return " and ".join(x for x in (THE_INDEX_OF_STUDIES if STUDIES[subject] else "", second) if x) or None
 
 
 def in_its_own_words(says, abstract, run=8):
@@ -350,25 +385,29 @@ def read_studies(llm, subject, papers, doc, lines, kids, idx, day):
     return kept, "read", count
 
 
-def studies_tonight(root, llm, state, day, rep, index=None, second=None):
+def studies_tonight(root, llm, state, day, rep, index=None, second=None, subject=None):
     """One subject's newest studies, read against the list. The round moves on unless nobody could be asked or no index answered.
-    index, second: stand-ins for the two indexes. With a stand-in for the first and none for the second, the second is not asked."""
+    index, second: stand-ins for the two indexes. With a stand-in for the first and none for the second, the second is not asked.
+    subject: by hand, this subject is read now and the round keeps its place; the titles the indexes gave are kept for a session to read."""
     from .common import jload
     st = state.setdefault("studies", {})
     for key, kind in (("seen", dict), ("last_read", dict), ("read", dict), ("kept", dict), ("found", list), ("nights", list)):
         if not isinstance(st.get(key), kind):
             st[key] = kind()
-    turn = int(st.get("turn") or 0)
-    subject = list(STUDIES)[turn % len(STUDIES)]
+    turn, by_hand = int(st.get("turn") or 0), subject is not None
+    subject = subject or list(STUDIES)[turn % len(STUDIES)]
     night = OrderedDict((("day", day), ("subject", subject)))
-    away, asked = [], 1
-    try:
-        papers, newest_first = (index or newest_studies)(STUDIES[subject], day)
-    except Exception as e:
-        papers, newest_first = [], False
-        away.append((THE_INDEX_OF_STUDIES, what_it_said(e)))
+    if by_hand:
+        night["by_hand"] = True
+    away, asked, papers, newest_first = [], 0, [], False
+    if STUDIES[subject]:
+        asked += 1
+        try:
+            papers, newest_first = (index or newest_studies)(STUDIES[subject], day)
+        except Exception as e:
+            away.append((THE_INDEX_OF_STUDIES, what_it_said(e)))
     if subject in ALSO_ASKED and (second is not None or index is None):
-        asked = 2
+        asked += 1
         try:
             more = (second or newest_preprints)(ALSO_ASKED[subject], day)
             have = {p["address"] for p in papers}
@@ -377,6 +416,10 @@ def studies_tonight(root, llm, state, day, rep, index=None, second=None):
             rep.inc("studies_in_the_second_index", len(more))
         except Exception as e:
             away.append((THE_SECOND_INDEX, what_it_said(e)))
+    if not asked:                                               # a rehearsal with a stand-in for the first index only, and the subject is read from the second alone
+        if not by_hand:
+            st["turn"] = turn + 1
+        return
     if len(away) == asked:
         rep.inc("the_index_of_studies_did_not_answer")
         rep.note("the open index of papers did not answer tonight (%s): the same subject is read tomorrow" % "; ".join(said for _, said in away))
@@ -387,7 +430,9 @@ def studies_tonight(root, llm, state, day, rep, index=None, second=None):
         rep.note("%s did not answer tonight (%s): %s is read from the other index" % (away[0][0], away[0][1], subject))
     seen = list(st["seen"].get(subject) or [])
     new = [p for p in papers if p["address"] not in seen][:STUDIES_A_NIGHT]
-    night.update(in_the_index=len(papers), given_newest_first=bool(newest_first), new=len(new))
+    night.update(in_the_index=len(papers), given_newest_first=bool(newest_first) if STUDIES[subject] else True, new=len(new))
+    if by_hand:
+        night["titles_the_indexes_gave"] = ["%s (%s)" % (p["title"][:150], p["published"]) for p in papers[:TITLES_KEPT]]
     rep.inc("studies_in_the_index", len(papers))
     rep.inc("studies_new", len(new))
     how, kept, count = "nothing new", [], {}
@@ -420,7 +465,8 @@ def studies_tonight(root, llm, state, day, rep, index=None, second=None):
             rep.inc("readings_dropped_as_copied", count.get("dropped_as_copied", 0))
             rep.inc("readings_dropped_as_unplaced", count.get("dropped_as_unplaced", 0))
     night.update(how=how, kept=len(kept or []))
-    st["turn"] = turn + 1
+    if not by_hand:
+        st["turn"] = turn + 1
     st["nights"] = (st["nights"] + [night])[-STUDIES_KEPT["nights"]:]
 
 
@@ -459,12 +505,15 @@ def public(state, day):
                         ("read_outside", list(reversed(found))[:80]),
                         ("studies_read", sum(int(v or 0) for v in (st.get("read") or {}).values())), ("readings_kept", len(found)),
                         ("subjects_no_open_index_answers", [k for k in SUBJECTS if k not in STUDIES]),
+                        ("subjects_nothing_answers_at_night", OrderedDict((k, ONLY_A_SEARCH_ANSWERS.get(k) or "nowhere") for k in SUBJECTS
+                                                                          if k not in STUDIES and not subjects[k]["last_answered"])),
                         ("forecasts_it_scored", state.get("forecasts") or {}),
                         ("models", state.get("models") or {}),
                         ("answered", sum(1 for s in subjects.values() if s["last_answered"])), ("current", sum(1 for s in subjects.values() if s["current"]))))
 
 
-def run(root=".", llm=None, index=None, second=None):
+def run(root=".", llm=None, index=None, second=None, only=None):
+    """only: by hand, the subjects of studies named are read now, each from its indexes, and nothing else is asked."""
     from .common import Report, jload, jsave, today
     rep, day = Report("watch"), today()
     path = os.path.join(root, "pipeline_state", "watch.json")
@@ -477,7 +526,7 @@ def run(root=".", llm=None, index=None, second=None):
         rep.note("no model can be asked: the watch asked nothing tonight")
     elif not getattr(llm, "gemini_key", ""):
         rep.note("no model that could search can be asked: the watch searched nothing tonight")
-    else:
+    elif not only:
         turn = int(state.get("turn") or 0)
         key = list(SUBJECTS)[turn % len(SUBJECTS)]
         got = ask(llm, state, ASK % (day, SUBJECTS[key]), day, rep)
@@ -498,7 +547,15 @@ def run(root=".", llm=None, index=None, second=None):
             rep.note("no free model answered with a search tonight" + (" (" + said + ")" if said else ""))
     if getattr(llm, "enabled", False) and callable(getattr(llm, "json", None)):
         asked = int(getattr(llm, "requests", 0) or 0)
-        studies_tonight(root, llm, state, day, rep, index, second)
+        if only:
+            for name in only:
+                if name in STUDIES:
+                    rep.inc("subjects_read_by_hand")
+                    studies_tonight(root, llm, state, day, rep, index, second, subject=name)
+                else:
+                    rep.note("%s is not a subject an index of studies is asked about: nothing was read for it" % name)
+        else:
+            studies_tonight(root, llm, state, day, rep, index, second)
         rep.inc("questions_about_studies", int(getattr(llm, "requests", 0) or 0) - asked)
     if json.dumps(state, sort_keys=True) != before:
         jsave(path, state)
@@ -509,6 +566,9 @@ def run(root=".", llm=None, index=None, second=None):
     rep.inc("subjects_current", out["current"])
     rep.inc("models_that_search", sum(1 for v in (state.get("models") or {}).values() if v.get("searches")))
     rep.inc("subjects_read_from_studies_so_far", sum(1 for s in out["subjects"].values() if s["studies"]["last_read"]))
+    rep.inc("subjects_an_index_of_studies_is_asked_about", len(STUDIES))
+    rep.inc("subjects_nothing_answers_at_night", len(out["subjects_nothing_answers_at_night"]))
+    rep.inc("of_them_read_nowhere_else", sum(1 for v in out["subjects_nothing_answers_at_night"].values() if v == "nowhere"))
     rep.inc("readings_of_studies_kept_so_far", out["readings_kept"])
     if hasattr(llm, "record") and int(getattr(llm, "requests", 0) or 0):
         llm.record(rep)

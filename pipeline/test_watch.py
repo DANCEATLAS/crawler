@@ -331,3 +331,80 @@ class Studies(Base):
             text = fh.read()
         self.assertIn("## What the watch read outside (1 readings of studies", text)
         self.assertIn("**against T2** · Roughly one beginner in two had left by week six", text)
+
+
+class EverySubjectHasARoute(Base):
+    """29 December 2026. On 27 December five subjects of what the owner calls the heart of the product were added to the round of the search only,
+    the half no free model has ever answered, and the ledger said the night asks them. The list's page said "nothing" beside each, and no session read it."""
+
+    def root(self, **files):
+        return self.folder(**dict({"pipeline_state/checklist.json": source()}, **files))
+
+    def test_a_subject_is_read_from_an_index_or_is_named_as_one_only_a_search_answers(self):
+        both = [k for k in W.SUBJECTS if k in W.STUDIES and k in W.ONLY_A_SEARCH_ANSWERS]
+        neither = [k for k in W.SUBJECTS if k not in W.STUDIES and k not in W.ONLY_A_SEARCH_ANSWERS]
+        self.assertEqual((both, neither, [k for k in list(W.STUDIES) + list(W.ONLY_A_SEARCH_ANSWERS) if k not in W.SUBJECTS]), ([], [], []))
+        self.assertTrue(all(W.STUDIES[k] or k in W.ALSO_ASKED for k in W.STUDIES))                               # a subject of studies has at least one index that is asked
+        for k in ("eyes_for_movement", "joints_from_one_camera", "music_that_follows_the_dancer", "movement_and_music_together"):
+            self.assertIn(k, W.STUDIES)                                                                           # the heart of the product is asked of an index that answers
+        self.assertEqual((W.indexes_of("eyes_for_movement"), W.indexes_of("doors_of_the_video_platforms")), ("arXiv (preprints)", None))
+
+    def test_the_public_file_names_the_subjects_nothing_answers_at_night_and_where_each_is_read_instead(self):
+        root = self.root()
+        rec = W.run(root, Models(), index_of())
+        out = self.read(root, "public", "catalog", "watch.json")["subjects_nothing_answers_at_night"]
+        self.assertEqual((list(out), out["doors_of_the_video_platforms"], out["funders"]), (list(W.ONLY_A_SEARCH_ANSWERS), "the monthly check of the web, part g", "nowhere"))
+        c = rec["counters"]
+        self.assertEqual((c["subjects_an_index_of_studies_is_asked_about"], c["subjects_nothing_answers_at_night"], c["of_them_read_nowhere_else"]), (len(W.STUDIES), 7, 3))
+        answered = {"answers": [{"on": rec["started"][:10], "subject": "funders", "model": "m", "says": "s", "sources": [{"url": "https://example.org"}], "searched": []}]}
+        root = self.root(**{"pipeline_state/watch.json": answered})                                              # the day a model searches, a subject it answered leaves this list by itself
+        W.run(root, Models(), index_of())
+        self.assertNotIn("funders", self.read(root, "public", "catalog", "watch.json")["subjects_nothing_answers_at_night"])
+
+    def test_a_subject_whose_field_is_in_the_second_index_only_is_read_from_it_alone(self):
+        subject = "eyes_for_movement"
+        self.assertIsNone(W.STUDIES[subject])
+        at = list(W.STUDIES).index(subject)
+        preprint = lambda n: {"address": "https://arxiv.org/abs/2612.1000%d" % n, "title": "A test of motion in video, number %d" % n, "published": "2026-12-1%d" % n,
+                              "journal": "arXiv (a preprint: not reviewed)", "text": ABSTRACT % n}
+
+        def second(query, day):
+            second.asked.append(query)
+            return [preprint(1), preprint(2)]
+        second.asked = []
+        first = index_of(study(1))
+        root = self.root(**{"pipeline_state/watch.json": {"studies": {"turn": at}}})
+        rec = W.run(root, Models({"studies": [{"n": 1, "nothing": True}, {"n": 2, "nothing": True}]}), first, second)
+        st = self.read(root, "pipeline_state", "watch.json")["studies"]
+        night = st["nights"][-1]
+        self.assertEqual((first.asked, second.asked, st["turn"], night["subject"], night["in_the_index"], night["from_the_second_index"], night["given_newest_first"], rec["errors"]),
+                         ([], [W.ALSO_ASKED[subject]], at + 1, subject, 2, 2, True, []))
+        # the second index away: nothing is read, the subject waits, and the night is no error
+        def down(query, day):
+            raise TimeoutError()
+        root = self.root(**{"pipeline_state/watch.json": {"studies": {"turn": at}}})
+        rec = W.run(root, Models(), first, down)
+        self.assertEqual((rec["errors"], rec["counters"]["the_index_of_studies_did_not_answer"], self.read(root, "pipeline_state", "watch.json")["studies"]["turn"]), ([], 1, at))
+
+    def test_by_hand_a_named_subject_is_read_now_with_its_titles_kept_and_the_round_keeps_its_place(self):
+        subject = "joints_from_one_camera"
+
+        def second(query, day):
+            second.asked.append(query)
+            return [{"address": "https://arxiv.org/abs/2612.20001", "title": "A whole body from one camera", "published": "2026-12-20", "journal": "arXiv (a preprint: not reviewed)", "text": ABSTRACT % 9}]
+        second.asked = []
+        first = index_of(study(1), study(2))
+        root = self.root(**{"pipeline_state/watch.json": {"studies": {"turn": 3}}})
+        llm = Models({"studies": [{"n": k, "nothing": True} for k in (1, 2, 3)]})
+        rec = W.run(root, llm, first, second, only=[subject, "glasses"])
+        st = self.read(root, "pipeline_state", "watch.json")["studies"]
+        night = st["nights"][-1]
+        self.assertEqual((first.asked, second.asked, st["turn"], len(st["nights"]), night["by_hand"], night["subject"], st["last_read"][subject], rec["counters"]["subjects_read_by_hand"]),
+                         ([W.STUDIES[subject]], [W.ALSO_ASKED[subject]], 3, 1, True, subject, night["day"], 1))  # the round's own subject is not read, and its turn is where it was
+        self.assertEqual(night["titles_the_indexes_gave"], ["A whole body from one camera (2026-12-20)", "A study of beginners, number 1 (2026-11-19)", "A study of beginners, number 2 (2026-11-18)"])
+        self.assertTrue(any("glasses is not a subject an index of studies is asked about" in n for n in rec["notes"]))
+        self.assertEqual(len(llm.asked), 1)                                                                      # one reader for the one subject; nothing new to check, so no second
+
+
+if __name__ == "__main__":
+    unittest.main()
