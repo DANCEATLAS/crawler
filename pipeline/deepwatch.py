@@ -541,6 +541,11 @@ MOVED = 25               # of a thousand: an ankle that went further than this b
 A_LEAP = 300             # of a thousand in half a second: no ankle does it; the reader lost the body, or the film was cut
 ENOUGH_MOMENTS = 100
 SILENT_ENOUGH = 2        # questions in a row that no watcher answers: the service is not there now, and a trial by hand does not wait an hour to learn it
+HEAVIER, LIGHTER = "the heavier free watchers", "the lighter free watchers"
+BY_THE_NIGHT = "the night itself"
+POINTS_WHOLE = 5         # parts read by two: a trial of the heavier watchers with this many is whole, and the night stops asking every night
+NIGHTLY_WAIT = "90"      # seconds the night's own trial may wait for a resting watcher: it stands at the night's start and does not spend the night's waiting
+NIGHTLY_SPEND = 36       # readings the night may take from the heavier watchers, over all its nights, without a whole trial: the night writes profiles with the same few questions
 THE_POINTS_GATE = ("two readers of different models put both ankles within %d of a thousand of the picture of each other at nine moments of ten (a hundred moments at least); "
                    "an ankle moves, by either reader's account, between at least one pair of moments in four; and where an ankle moved the two name the same ankle nine times of ten" % NEAR)
 # The gate as first written asked only that the two name the same moving ankle between nine pairs of ten. In the first trial (29 December 2026) one reader gave
@@ -653,6 +658,24 @@ def still(reading):
     return bool(m) and set(m.values()) == {"none"}
 
 
+def points_due(doc, day):
+    """Is the night's own trial due: every night until one whole trial of the heavier watchers is read; after it, as often as the feet test. The night
+    writes profiles with the same watchers' few free questions, so its trial has a purse: once the night has taken NIGHTLY_SPEND readings without a
+    whole trial, it asks only as often as the feet test."""
+    from datetime import date
+    heavier = [t for t in (doc or {}).get("trials") or [] if isinstance(t, dict) and t.get("the_readers_are") == HEAVIER]
+    whole = [str(t.get("on") or "") for t in heavier if (t.get("windows_read_by_two") or 0) >= POINTS_WHOLE]
+    nights = [t for t in heavier if t.get("asked_by") == BY_THE_NIGHT]
+    spent = sum(int(t.get("readings") or 0) for t in nights)
+    last = max(whole) if whole else max((str(t.get("on") or "") for t in nights), default="") if spent >= NIGHTLY_SPEND else ""
+    if not last:
+        return True
+    try:
+        return (date.fromisoformat(day) - date.fromisoformat(last)).days >= FEET_EVERY
+    except ValueError:
+        return True
+
+
 def point(llm, yid, start, end, only):
     """One reading of one window by the one model named in `only`: the places of the two ankles at fixed moments. -> (reading or None, the model that answered)"""
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
@@ -660,16 +683,38 @@ def point(llm, yid, start, end, only):
     seconds = end - start
     jd = llm.json(POINT_SYSTEM, "THE PART OF THE LESSON: from second %d to second %d of the film. THE MOMENTS, in seconds from the start of the part: %s."
                   % (start, end, ", ".join("%.1f" % t for t in moments(seconds))),
-                  strong=only in writers, temperature=0.0, max_tokens=4000, video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=seconds, video_start=start,
+                  strong=only in writers, temperature=0.0, max_tokens=8000 if only in writers else 4000,      # 29 December: the one reading a heavier watcher gave broke off after 8 moments of 49
+                  video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=seconds, video_start=start,
                   avoid=others if only in writers else writers | others, video_fps=POINTS_FPS, video_detail=True)
     return tidy_points(jd, seconds), llm.last_model
 
 
-def run_points(root=".", llm=None, pace=None, windows=None, strong=False):
-    """By hand: the windows of the feet test, each asked of two readers for the places of the two ankles, and the two set against each other by arithmetic.
+def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightly=False):
+    """The windows of the feet test, each asked of two readers for the places of the two ankles, and the two set against each other by arithmetic.
     The first trial asked the two lighter free watchers. `strong` asks the two heavier ones instead: a few questions of theirs are free each day and the night
-    writes with them, so a session asks this only in the hours before their day begins again (08:00 UTC), when what is left would be lost."""
+    writes with them, so a session asks this only in the hours before their day begins again (08:00 UTC), when what is left would be lost.
+    `nightly`: the night's own turn (29 December 2026, the owner: if it is not solved at once it is checked every day). At the night's start, while the
+    heavier watchers still have questions left, it asks them, twelve questions at most, until one whole trial of theirs is read; after that as often as the
+    feet test. It waits little, stops when nobody answers, and fails no night: what would be an error by hand is a note."""
     rep, day = Report("points"), today()
+    strong = strong or nightly
+    if nightly and not points_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
+        rep.note("the night's own trial of points is not due: a whole trial of the heavier watchers is held, or the night's purse of %d readings is spent; it asks again %d days after" % (NIGHTLY_SPEND, FEET_EVERY))
+        return rep.finish()
+    waits = os.environ.get("LLM_WAIT_STAGE_SECONDS")
+    if nightly:
+        os.environ["LLM_WAIT_STAGE_SECONDS"] = NIGHTLY_WAIT
+    try:
+        return _points(rep, day, root, llm, pace, windows, strong, nightly)
+    finally:
+        if nightly:
+            if waits is None:
+                os.environ.pop("LLM_WAIT_STAGE_SECONDS", None)
+            else:
+                os.environ["LLM_WAIT_STAGE_SECONDS"] = waits
+
+
+def _points(rep, day, root, llm, pace, windows, strong, nightly):
     if llm is None:
         from .common import LLM
         llm = LLM()
@@ -690,7 +735,7 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False):
     if len(readers) < 2 or not todo:
         rep.note("the trial of points was not read: %d readers that watch film can be asked now, %d windows" % (len(readers), len(todo)))
         return rep.finish()
-    test, last = {"on": day, "readers": readers, "the_readers_are": "the heavier free watchers" if strong else "the lighter free watchers",
+    test, last = {"on": day, "readers": readers, "the_readers_are": HEAVIER if strong else LIGHTER, "asked_by": BY_THE_NIGHT if nightly else "a session, by hand",
                   "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}, 0.0
     silent = 0                                      # questions in a row that no watcher answered at all
     for w in todo:
@@ -737,7 +782,7 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False):
     if silent >= SILENT_ENOUGH:
         rep.note("the trial of points was stopped: no watcher answered %d questions in a row (the service said it was unavailable, or gave nothing)" % silent)
     if not readings and asked > unanswered:         # a watcher answered and gave no place: that is a fault of the question or of the reading
-        rep.error("the trial of points asked %d questions, a watcher answered %d, and no reader gave a place" % (asked, asked - unanswered))
+        (rep.note if nightly else rep.error)("the trial of points asked %d questions, a watcher answered %d, and no reader gave a place" % (asked, asked - unanswered))
     rep.note("the trial of points: %d windows, %d read by two (%s); both ankles given by both at %d moments, within %d of a thousand of each other at %d, within %d at %d, "
              "in the middle %s apart; an ankle moved, by either reader, between %d of %d pairs of moments, and both name the same ankle at %d of them; "
              "readings in which no ankle ever moves: %d of %d; the gate is %s"

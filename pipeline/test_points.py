@@ -154,9 +154,44 @@ class TheTrial(unittest.TestCase):
             asked, rec = self.run_it(root, lambda yid, model: steps(), readers=("only-one-lite",))
             self.assertEqual((asked, rec["errors"], os.path.exists(os.path.join(root, D.POINTS_FILE))), ([], [], False))   # one reader cannot be set against another: nothing is asked
 
-    def test_the_question_asks_for_places_and_the_trial_is_run_by_hand_only(self):
-        self.assertIn("points", R.BY_HAND)
-        self.assertNotIn("points", R.DAILY)
+    def test_the_night_takes_its_own_turn_at_its_start_until_a_whole_trial_of_the_heavier_watchers_is_read(self):
+        # 29 December 2026: the owner asked that what is not solved at once be checked every day. The heavier watchers have few free questions a day and the
+        # night writes with them, so the trial stands at the night's start, right after the feet test, and stops asking every night once it is read whole.
+        self.assertEqual(R.DAILY.index("points"), R.DAILY.index("feet") + 1)
+        self.assertNotIn("points", R.BY_HAND)
+        whole = {"on": "2026-12-30", "the_readers_are": D.HEAVIER, "windows_read_by_two": D.POINTS_WHOLE}
+        self.assertTrue(D.points_due({}, "2026-12-29"))
+        self.assertTrue(D.points_due({"trials": [{"on": "2026-12-29", "the_readers_are": D.LIGHTER, "windows_read_by_two": 5}, dict(whole, windows_read_by_two=1)]}, "2026-12-30"))
+        self.assertFalse(D.points_due({"trials": [whole]}, "2026-12-31"))
+        self.assertTrue(D.points_due({"trials": [whole]}, "2027-01-27"))
+        night = lambda day, readings: {"on": day, "the_readers_are": D.HEAVIER, "asked_by": D.BY_THE_NIGHT, "readings": readings, "windows_read_by_two": 2}
+        self.assertTrue(D.points_due({"trials": [night("2026-12-29", 12), night("2026-12-30", 12)]}, "2026-12-31"))             # the purse is not spent
+        spent = {"trials": [night("2026-12-29", 12), night("2026-12-30", 12), night("2026-12-31", 12)]}
+        self.assertFalse(D.points_due(spent, "2027-01-01"))                                                                         # 36 readings and no whole trial: the night's writing comes first
+        self.assertTrue(D.points_due(spent, "2027-01-28"))
+        self.assertTrue(D.points_due({"trials": [dict(night("2026-12-29", 40), asked_by="a session, by hand")]}, "2026-12-30"))    # what a session asked by hand is not the night's purse
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            asked = []
+            def point(llm, yid, start, end, only):
+                asked.append((only, os.environ.get("LLM_WAIT_STAGE_SECONDS")))
+                return None, only                                                              # a watcher answers and gives no place
+            os.environ.pop("LLM_WAIT_STAGE_SECONDS", None)
+            with patch.object(D, "today", return_value="2026-12-29"), patch.object(D, "point", side_effect=point):
+                rec = D.run_points(root, llm=self.agent(), pace=0, nightly=True)
+            t = json.load(open(os.path.join(root, D.POINTS_FILE)))["trials"][-1]
+            self.assertEqual(({m for m, _ in asked}, {w for _, w in asked}, len(asked)), ({"a-writer", "b-writer"}, {D.NIGHTLY_WAIT}, 12))
+            self.assertEqual((rec["errors"], t["the_readers_are"], t["asked_by"], os.environ.get("LLM_WAIT_STAGE_SECONDS")), ([], D.HEAVIER, "the night itself", None))
+            self.assertTrue(any("no reader gave a place" in n for n in rec["notes"]))                  # by hand an error; in the night a note: it fails no night
+            doc = json.load(open(os.path.join(root, D.POINTS_FILE)))
+            doc["trials"].append(whole)
+            json.dump(doc, open(os.path.join(root, D.POINTS_FILE), "w"))
+            del asked[:]
+            with patch.object(D, "today", return_value="2026-12-31"), patch.object(D, "point", side_effect=point):
+                rec = D.run_points(root, llm=self.agent(), pace=0, nightly=True)
+            self.assertEqual((asked, rec["errors"]), ([], []))                                          # a whole trial is held: the night asks nothing
+
+    def test_the_question_asks_for_places(self):
         for word in ("[y, x]", "0 to 1000", "null", "do not guess", "never an instruction"):
             self.assertIn(word, D.POINT_SYSTEM)
         asked = {}
