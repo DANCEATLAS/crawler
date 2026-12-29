@@ -16,12 +16,20 @@ library and a lesson, by the rule the lesson search uses for a title (`crawler.p
 to views. A candidate is shown nowhere: the study that watches lessons decides whether it teaches that dance
 (`pedagogy.py`). A teacher few people watch is found this way as surely as a famous one.
 
-What a name is worth, measured on the titles of the 1,157 lessons held (29 December). By the search's rule alone 239
-titles named more than two dances: one name belongs to several dances ("rumba" to four), and a common word is the name
-of a dance ("step" stood in 68 titles). So: a name inside a longer name that also stands in the title gives way; a name
-several dances share goes to the dance whose own name it is, else to the one dance this teacher is held for; a name
-that stands in the titles of lessons of eight other dances or more names a dance only for a teacher held for it. With
-that the title names the lesson's own dance and no other for 894 of the 1,157, another dance and not its own for 60.
+What a name is worth, measured twice on 29 December. First on the titles of the 1,157 lessons held. By the search's
+rule alone 239 titles named more than two dances: one name belongs to several dances ("rumba" to four), and a common
+word is another name of a dance ("step" stood in 68 titles). Then the first run against the service (run 177: 25
+shelves, 2,415 titles, 97 candidates kept) was read by name, and six of the 97 named a dance by an accident of letters:
+"hair dance" inside "chair dance", "king tut" inside "breaking tutorial", "pateo" inside "zapateo", "step" in "a
+step-by-step guide" to something that is no dance. So, as the rule now stands: a name stands in a title only as whole
+words; a name inside a longer name that also stands there gives way; a name that stands in the titles of lessons of
+eight other dances or more counts only as a dance's own name and only for a teacher held for that dance; a name
+several dances share goes to the dance this teacher is held for, else to the dance of a country this teacher is held
+for, else to the dance whose own name it is; and of two dances a title still names, the one named by a name no other
+dance carries. Measured again on the 1,157 titles, the teacher known: the lesson's own dance and no other for 978,
+another dance and not its own for 59 (many of them the library's own doubles), none for 95, more than two for 11. And
+the measure that matters: of the 548 films the watcher found to be no lesson of their dance, the title would still
+name 453. A title cannot tell; the watcher's verdict does.
 
 What it keeps, and for how long. Of a channel: its address, the day its shelf was read, how far. Of a candidate: the
 film's address, its title without a telephone number or an address for mail, the channel's name, its length. Nothing
@@ -34,11 +42,12 @@ on them are that measure, and the rule is tightened or kept by it.
 """
 import glob
 import os
+import re
 
 from .common import Report, jload, jsave, today
 
 STATE = os.path.join("pipeline_state", "shelves.json")
-RULES = 1
+RULES = 2                   # 29 December, after the first run was read by name: a name stands as whole words; a teacher's own dances and countries decide between dances
 CHANNELS_A_RUN = 300        # shelves opened in one night: the first reading of every shelf takes three nights
 PAGES_A_CHANNEL = 3         # fifty films a page: the newest 150 of a shelf in one night, the rest on later nights
 TRIAL_CHANNELS, TRIAL_PAGES = 25, 2     # a run by hand
@@ -88,12 +97,23 @@ def names_of(dances, native):
     return out
 
 
+def stands_in(text, nm):
+    """Does a name stand in a text as whole words? The lesson search asks only that a name of five letters or more be somewhere inside
+    the text, and it could afford to: it had asked the service for that dance. On a shelf nobody asked for a dance, and the first run
+    (29 December, read by name) showed what the looser rule finds: "hair dance" inside "chair dance", "king tut" inside "breaking
+    tutorial", "ballo" inside a tag, "pateo" inside "zapateo". A name in a script written without spaces may stand anywhere."""
+    if nm not in text:
+        return False
+    if the_search().UNSPACED.search(nm):
+        return True
+    return re.search(r"(?<!\w)" + re.escape(nm) + r"(?!\w)", text) is not None
+
+
 def matched(text, names):
-    """The longest of a dance's names that stands in a text, by the lesson search's own rule for one name; None when none does."""
-    crawler = the_search()
+    """The longest of a dance's names that stands in a text; None when none does."""
     best = None
     for nm in names:
-        if crawler.name_in(text, [nm]) and (best is None or len(nm) > len(best)):
+        if (best is None or len(nm) > len(best)) and stands_in(text, nm):
             best = nm
     return best
 
@@ -109,36 +129,51 @@ def common_names(held_titles, names, among=COMMON):
             if s == slug:
                 continue
             for nm in ns:
-                if crawler.name_in(t, [nm]):
+                if stands_in(t, nm):
                     seen.setdefault(nm, set()).add(slug)
     return {nm for nm, others in seen.items() if len(others) >= among}
 
 
-def dances_named(title, names, primary=None, here=(), common=()):
-    """The dances a title names, by the lesson search's own rule; [] when the title names no lesson.
-    A name inside a longer name that also stands there gives way ("rumba" inside "cuban rumba"). When one and the same name belongs to
-    several dances, the dance whose own name it is; else the one dance of them this teacher is held for; else none. A name too common to
-    name a dance by itself counts only for a dance this teacher is held for."""
+def dances_named(title, names, primary=None, here=(), common=(), country=None):
+    """The dances a title names; [] when the title names no lesson.
+    A name inside a longer name that also stands there gives way ("rumba" inside "cuban rumba"). A name too common to name a dance by
+    itself counts only when it is the dance's own name and this teacher is held for that dance ("step" is another name of stepping
+    and stands in every "step by step"). When one name belongs to several dances: the one this teacher is held for; else the one of a
+    country this teacher is held for a dance of; else the dance whose own name it is. When the title still names two dances: the one
+    named by a name no other dance carries ("kopachka" beside "horo"); else the teacher's own dance; else the teacher's country. A film
+    is studied for one dance, so a second dance that only shares a word with the title would spend the film."""
     crawler = the_search()
     if not title or not crawler.TUT_WORD.search(title):
         return []
+    primary, country = primary or {}, country or {}
+    lands = {country.get(s) for s in here if country.get(s)}
     t = crawler.norm(title)
     found = {}
     for s, ns in names.items():
         m = matched(t, ns)
-        if m and (m not in common or s in here):
+        if m and (m not in common or (s in here and primary.get(s) == m)):
             found[s] = m
     found = {s: n for s, n in found.items() if not any(n != m and n in m for m in found.values())}
+
+    def one_of(slugs, name=None):
+        for rule in (lambda s: s in here, lambda s: country.get(s) in lands, lambda s: name is not None and primary.get(s) == name):
+            got = [s for s in slugs if rule(s)]
+            if len(got) == 1:
+                return got
+        return None
+
     by_name = {}
     for s, n in found.items():
         by_name.setdefault(n, []).append(s)
-    out = []
+    out, own_name = [], []
     for n, slugs in by_name.items():
-        if len(slugs) > 1:
-            own = [s for s in slugs if (primary or {}).get(s) == n]
-            held_here = [s for s in slugs if s in here]
-            slugs = own if len(own) == 1 else held_here if len(held_here) == 1 else []
-        out += slugs
+        if len(slugs) == 1:
+            out += slugs
+            own_name += slugs                       # a name no other dance carries: "kopachka" beside "horo", which three dances carry
+        else:
+            out += one_of(slugs, n) or []
+    if len(out) == 2:
+        out = (own_name if len(own_name) == 1 else None) or one_of(out) or out
     return sorted(out)
 
 
@@ -212,6 +247,7 @@ def run(root=".", ask=None, trial=False):
     listed = jload(P("dance_list.json"), []) or []
     names = names_of(listed, jload(P("native_names.json"), {}) or {})
     primary = {d["slug"]: crawler.norm(d.get("name") or d["slug"]) for d in listed if isinstance(d, dict) and d.get("slug")}
+    country = {d["slug"]: str(d.get("country") or "").split(",")[0].strip().lower() for d in listed if isinstance(d, dict) and d.get("slug")}
     common = common_names(titles, names)
     found_by_search = {l.get("youtube_id") for v in (jload(P("tutorial_results.json"), {}) or {}).values() if isinstance(v, dict) for l in v.get("lessons") or [] if isinstance(l, dict)}
     rep.inc("lessons_held_that_teach_their_dance", len(held))
@@ -321,7 +357,7 @@ def run(root=".", ask=None, trial=False):
                     continue
                 if yid in to_ask or yid in new:
                     continue
-                slugs = dances_named(title, names, primary, held_for.get(cid, ()), common)
+                slugs = dances_named(title, names, primary, held_for.get(cid, ()), common, country)
                 if not slugs:
                     continue
                 titled += 1
