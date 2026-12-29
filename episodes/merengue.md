@@ -1,6 +1,6 @@
 # Merengue — episode pack
 
-*Status: complete · built 2026-12-26 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-29 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand facing partner in closed ballroom hold, knees slightly soft.
 NARRATION: Step on the spot or slightly side-to-side on count 1, shifting full weight to the stepping foot.
-NARRATION: Count it: 5-6-7-8.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,17 +118,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Stand facing partner in closed ballroom hold, knees slightly soft.
 NARRATION: Step 2: Step on the spot or slightly side-to-side on count 1, shifting full weight to the stepping foot.
 NARRATION: Footwork from the sources: One foot marks the beat while the other steps or drags along the floor, executing one step per beat with continuous weight shifts.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step on the opposite foot on count 2, shifting weight and allowing natural, alternating hip settle.
 NARRATION: Step 4: Maintain a steady marching cadence with one foot marking tempo and the other tracking smoothly along the floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -185,10 +185,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Progress the partnership smoothly in circular paths around the floor without breaking frame.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Paso básico (Basic March): Continuous weight transfers on every beat (1-2) with a dragging or stepping foot, producing natural lateral hip drop.
@@ -196,7 +196,7 @@ NARRATION: Paseo (Promenade): A stately, relaxed promenade walk performed during
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,7 +214,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples navigating circular travel around the social floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -244,7 +244,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -254,17 +254,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a steady marching cadence with one foot marking tempo and the other tracking smoothly along the floor.
 NARRATION: Step 2: Progress the partnership smoothly in circular paths around the floor without breaking frame.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lady's Turn / Vuelta cerrada: A synchronized rotational turn for the follower executed over multiple counts while retaining partner hand contact.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -282,7 +282,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples navigating circular travel around the social floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -321,10 +321,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: bend one knee at the time; keep your feet flat on the floor; drag your feet; keep elbows down
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 3
+Cues: marcha; cadera; abre abre cierra cierra; adelante atrs; flexiona; hombros; bend one knee at the time; keep your feet flat on the floor; drag your feet; keep elbows down
 Common mistakes the studied teachers name: hitting each other's legs when bending knees; letting hand go during turns (spaghetti arms)
 
 Sources (8): https://en.wikipedia.org/wiki/Merengue_music; https://www.wikidata.org/wiki/Q282131; https://es.wikipedia.org/wiki/Merengue_(género_musical); https://fr.wikipedia.org/wiki/Merengue; https://pt.wikipedia.org/wiki/Merengue; https://de.wikipedia.org/wiki/Merengue; https://ich.unesco.org/en/RL/01162; https://archive.org/details/ERIC_ED146720

@@ -28899,15 +28899,30 @@
   "history": []
  },
  "gambhira-bangladesh": {
-  "checked_at": "2026-12-27T17:21:42Z",
-  "hero": "0qm5DHnt8xU",
-  "verdict": "fail",
-  "hard_fail": [
-   "another_dance"
+  "checked_at": "2026-12-29T17:44:49Z",
+  "hero": "bd4baThB_Vw",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "not_vertical"
   ],
-  "soft_fail": [],
   "checks": {
-   "another_dance": "Gomira mask dance of North Bengal; Gomira mask dance of West Bengal"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
@@ -28915,17 +28930,15 @@
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 10,
-   "reason": "High-quality professional photograph showing performers in traditional Gomira masks and costumes in an outdoor setting."
+   "quality": 7,
+   "reason": "Performer in traditional Gombhira folk dance costume outdoors."
   },
-  "history": [],
-  "remove_from_db": true,
-  "namesake": true
+  "history": []
  },
  "ganggangsullae-korea": {
   "checked_at": "2026-11-08T17:21:05Z",
@@ -29110,33 +29123,46 @@
   "history": []
  },
  "ghoomar-india": {
-  "checked_at": "2026-12-27T17:22:00Z",
-  "hero": "9L7sQHXsvkU",
-  "verdict": "fail",
-  "hard_fail": [
-   "another_dance"
+  "checked_at": "2026-12-29T17:45:05Z",
+  "hero": "mmnBkix5ZJA",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "not_vertical"
   ],
-  "soft_fail": [],
   "checks": {
-   "another_dance": "Bollywood film-style choreography based on the movie Padmaavat; Bollywood film choreography inspired by Ghoomar"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 5,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": true,
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 10,
-   "reason": "High-quality professional thumbnail showing a dancer performing Ghoomar in traditional attire."
+   "quality": 7,
+   "reason": "Dancers in traditional Rajasthani attire performing Ghoomar in a studio setting."
   },
-  "history": [],
-  "remove_from_db": true,
-  "namesake": true
+  "history": []
  },
  "gigue": {
   "checked_at": "2026-11-08T17:21:26Z",
@@ -48501,29 +48527,47 @@
   "history": []
  },
  "aragonaise": {
-  "checked_at": "2026-12-27T17:22:50Z",
-  "hero": "qFG5zGlEfEI",
+  "checked_at": "2026-12-29T17:45:07Z",
+  "hero": "LU8OBAJ9ZK8",
   "verdict": "fail",
   "hard_fail": [
-   "another_dance"
+   "dance_visible",
+   "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
   "checks": {
-   "another_dance": "a modern flamenco-inspired stage choreography to Bizet's Carmen music; Carmen suite choreography by Maria Rääk"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": false,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 4
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 2,
+   "dance_visible": false,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "yes",
-   "quality": 8,
-   "reason": "Two female dancers in Spanish-style costumes performing choreography."
+   "looks_like_named_dance": "no",
+   "quality": 4,
+   "reason": "Thumbnail shows someone playing the piano, not dancing."
   },
   "history": [
    {
@@ -48536,8 +48580,7 @@
     ]
    }
   ],
-  "remove_from_db": true,
-  "namesake": true
+  "remove_from_db": false
  },
  "azerbaijani-folk-dance": {
   "checked_at": "2026-11-15T18:01:03Z",

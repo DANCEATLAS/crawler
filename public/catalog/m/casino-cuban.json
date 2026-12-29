@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
-  "one_witness": 9,
+  "held": 3,
+  "one_witness": 8,
   "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
@@ -75,6 +75,18 @@
    "state": "held",
    "value": [
     {
+     "step": "basic step",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "Messina Dance",
+     "lesson": "1BBrzrV1Pl0"
+    },
+    {
+     "step": "pivot",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "Messina Dance",
+     "lesson": "1BBrzrV1Pl0"
+    },
+    {
      "step": "Two Step",
      "counts": "1-2-3-4-5-6-7-8",
      "teacher": "Messina Dance",
@@ -97,18 +109,6 @@
      "counts": "quick-quick-slow",
      "teacher": "Messina Dance",
      "lesson": "9Sj-ePJNlGg"
-    },
-    {
-     "step": "Walk & Pivot",
-     "counts": "quick-quick-slow",
-     "teacher": "Messina Dance",
-     "lesson": "9Sj-ePJNlGg"
-    },
-    {
-     "step": "Guapea",
-     "counts": "1-2-3, 5-6-7",
-     "teacher": "Daniel Rosas",
-     "lesson": "Wy4arKpPZE4"
     }
    ],
    "witnesses": [
@@ -180,14 +180,18 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "call": "1-2-3",
-     "teachers": 1
+     "teachers": 2
     },
     {
      "call": "5-6-7",
+     "teachers": 2
+    },
+    {
+     "call": "5-6-7-8",
      "teachers": 1
     },
     {
@@ -235,5 +239,5 @@
   "the_tradition_is_named": "Cuba, Havana",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-29"
 }

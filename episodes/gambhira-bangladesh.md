@@ -1,8 +1,8 @@
 # Gambhira — episode pack
 
-*Status: draft · built 2026-12-28 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; posture, arms and hands; the music & instruments section; two or more connections; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; posture, arms and hands; the music & instruments section; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Laughter Before Power: The Grandfather-Grandson Satire
 NARRATION: This is Gambhira. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (bd4baThB_Vw)
 ON SCREEN: Title card: Gambhira · Bangladesh · Traditional
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: The performance is enacted by two individuals who consistently personify a man and his maternal grandfather.
 NARRATION: Moving to a distinctive rhythm, the two performers dance while engaging in dialogue on specific social issues, directing movement and satirical critique toward the surrounding crowd.
 NARRATION: Watch for Intergenerational Dialogue Duet.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (bd4baThB_Vw)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two performers in open community space interacting directly with spectators
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -279,7 +279,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'bd4baThB_Vw', 'checked_by_vision_model': True, 'title': 'old malda gombhira famous mosankali nach#martin #oldmalda#viral#viralvideo #aparjun#anuradhapaudwal'}
 Images: 5 licensed — Jonoikobangali / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Wikimedia Commons / Public domain (Public domain); Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Ami.bangali / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Anup Sadi / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: Gambhira — https://archive.org/details/Gambhira
 Motifs: Neem and fig wood carved masks, Chaitra Sankranti festival gathering, The expressive interplay between older and younger generations

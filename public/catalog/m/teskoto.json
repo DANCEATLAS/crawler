@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "teskoto",
  "name": "Teskoto",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 5,
-  "missing": 24
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,7 +49,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Bulgarian folk dancing  tutorial with Petya, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -58,7 +64,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Basic step",
+     "counts": "1-2-3",
+     "teacher": "Bulgarian folk dancing  tutorial with Petya",
+     "lesson": "Om1pNehGWfg"
+    },
+    {
+     "step": "Back cross",
+     "counts": "4-2-3",
+     "teacher": "Bulgarian folk dancing  tutorial with Petya",
+     "lesson": "Om1pNehGWfg"
+    },
+    {
+     "step": "Front cross",
+     "counts": "5-2-3",
+     "teacher": "Bulgarian folk dancing  tutorial with Petya",
+     "lesson": "Om1pNehGWfg"
+    }
+   ],
+   "witnesses": [
+    "the teacher Bulgarian folk dancing  tutorial with Petya, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -117,7 +146,44 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "2-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "3-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "4-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "5-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "6-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "7-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "8-2-3",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -141,5 +207,5 @@
   "the_tradition_is_named": "North Macedonia, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-29"
 }

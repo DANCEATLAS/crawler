@@ -9,12 +9,12 @@
   "original: it leans on no one song and no one voice"
  ],
  "meter": {
-  "dances": 1172,
-  "ready": 4,
-  "ready_on_the_starting_line": 4,
+  "dances": 1173,
+  "ready": 5,
+  "ready_on_the_starting_line": 5,
   "complete": 0,
   "ready_with_a_label_that_names_its_tradition": 0,
-  "pieces_wanted": 10,
+  "pieces_wanted": 12,
   "one_fact_away": {
    "danced_to": [
     {
@@ -76,6 +76,10 @@
      "has": "missing"
     },
     {
+     "dance": "polka",
+     "has": "one witness"
+    },
+    {
      "dance": "samba",
      "has": "one witness"
     },
@@ -110,33 +114,29 @@
      "has": "missing"
     },
     {
-     "dance": "merengue",
-     "has": "one witness"
-    },
-    {
      "dance": "zouk-french-antilles",
      "has": "missing"
     }
    ]
   },
   "lacking": {
-   "danced_to": 1071,
-   "tempo": 1160,
-   "counted": 1034
+   "danced_to": 1072,
+   "tempo": 1161,
+   "counted": 1028
   },
   "lacking_together": {
-   "danced_to + tempo + counted": 953,
-   "danced_to + tempo": 116,
-   "tempo + counted": 74,
-   "tempo": 17,
-   "counted": 6,
+   "danced_to + tempo + counted": 949,
+   "danced_to + tempo": 121,
+   "tempo + counted": 73,
+   "tempo": 18,
+   "counted": 5,
    "danced_to + counted": 1,
    "danced_to": 1
   },
   "the_sound": {
    "instruments": {
     "authenticated": 0,
-    "one_witness": 935
+    "one_witness": 936
    },
    "rhythm_as_a_grid": {
     "authenticated": 0,
@@ -156,7 +156,7 @@
    },
    "form": {
     "authenticated": 0,
-    "one_witness": 842
+    "one_witness": 843
    }
   }
  },
@@ -387,6 +387,119 @@
    "the_label_names_its_tradition": false
   },
   {
+   "slug": "merengue",
+   "name": "Merengue",
+   "on_the_starting_line": true,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Merengue",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 120-180 bpm",
+     "witnesses": [
+      "the dance's research",
+      "a measure of Enamorame, Papi Sánchez",
+      "a measure of Tu sonrisa, Elvis Crespo",
+      "a measure of Dándole (remix), Gocho & Jowell & Omega el Fuerte",
+      "a measure of El Niágara en bicicleta, Juan Luis Guerra 440",
+      "a measure of Mujer Amiga, Luys Bien"
+     ],
+     "beats_a_minute": [
+      120,
+      180
+     ],
+     "measured": [
+      117.0,
+      125.1,
+      128.1,
+      129.0,
+      152.0
+     ],
+     "say_otherwise": 0
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Baila Facilito, in a filmed lesson",
+      "the teacher Kennedy Center Education Digital Learning, in a filmed lesson"
+     ],
+     "count": 8,
+     "say_otherwise": 0
+    },
+    "key_and_mode": {
+     "value": {
+      "major": 3,
+      "minor": 2,
+      "keys": {
+       "A# major": 1,
+       "C major": 1,
+       "F minor": 1,
+       "F major": 1,
+       "D minor": 1
+      }
+     },
+     "witnesses": [
+      "a measure of the sound of 5 recordings (AcousticBrainz)"
+     ]
+    },
+    "length": {
+     "value": {
+      "shortest": 243,
+      "middle": 265,
+      "longest": 349
+     },
+     "witnesses": [
+      "the length of 5 real recordings"
+     ]
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "slow",
+     "beats_a_minute": 120
+    },
+    {
+     "level": "full",
+     "beats_a_minute": 128
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Merengue. The music: Merengue. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  },
+  {
    "slug": "salsa",
    "name": "Salsa",
    "on_the_starting_line": true,
@@ -423,7 +536,8 @@
      "witnesses": [
       "the teacher Addicted2Salsa, in a filmed lesson",
       "the teacher Bachata Dance Academy, in a filmed lesson",
-      "the teacher Passion4dancing, in a filmed lesson"
+      "the teacher Passion4dancing, in a filmed lesson",
+      "the teacher Social Dance Online, in a filmed lesson"
      ],
      "count": 7,
      "say_otherwise": 0
@@ -623,5 +737,5 @@
   "pieces_refused": 0,
   "kept_and_not_heard_by_a_person": 0
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

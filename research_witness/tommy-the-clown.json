@@ -1,0 +1,153 @@
+{
+ "slug": "tommy-the-clown",
+ "version": 4,
+ "fingerprint": "62a0f011f5b60b0b",
+ "asked_at": "2026-12-29T18:48:21Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tommy_the_Clown",
+   "kind": "encyclopedia",
+   "chars": 2860
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Tommy_the_Clown",
+   "kind": "encyclopedia",
+   "chars": 1344
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Tommy_the_Clown",
+   "kind": "encyclopedia",
+   "chars": 4399
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Thomas Johnson invented the clowning style of dance in 1992 to enhance birthday party entertainment.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tommy_the_Clown",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Tommy_the_Clown",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Johnson entwickelte den Tanzstil 1992, um Clownauftritte auf Geburtstagspartys interessanter zu gestalten."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance style developed in Los Angeles as a response to the 1992 riots.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tommy_the_Clown",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Tommy_the_Clown",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Durch seine Erfahrungen mit Kindern und Jugendlichen bei dieser Geburtstagsfeier und anderen Events und als Reaktion auf die Unruhen in Los Angeles 1992 erkannte er, dass er nicht nur Unterhalter auf diesen Partys war, sondern von den Kindern und Jugendlichen als Vorbild angesehen wurde."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Johnson created strict behavioral and educational requirements for dancers in his crew.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tommy_the_Clown",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Tommy_the_Clown",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die einzigen Regeln, die er für die Gruppe aufstellte, lauten: „No gangs, No drugs, Do well in school (grades, attendance and behavior) and be a role model by living a positive lifestyle at all times.“"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Over 60 clown dance groups had formed across Los Angeles by the year 2000.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tommy_the_Clown",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tommy the Clown was central to David LaChapelle's 2005 documentary film Rize.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tommy_the_Clown",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Tommy_the_Clown",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Internationale Bekanntheit erlangte er im Jahre 2005 durch die Dokumentation RIZE von David LaChapelle."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Johnson was born in Detroit on January 9, 1969.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tommy_the_Clown",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The League of Clowns is a performance group trained by Tommy that spreads the dance style.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tommy_the_Clown",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Clowning spread through disadvantaged neighborhoods and developed into krump.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tommy_the_Clown",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 4,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Tommy_the_Clown",
+   "quote": "Tommy apparaît dans le film-documentaire Rize.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Tommy_the_Clown",
+   "quote": "Thomas Johnson, aussi connu sous le nom de « Tommy the Clown », né à Détroit en 1969",
+   "why": "part"
+  },
+  {
+   "statement": 7,
+   "source": "https://de.wikipedia.org/wiki/Tommy_the_Clown",
+   "quote": "Er erschuf die Tanzstile „Clowning“ und „Krumping“ als Möglichkeit für Jugendliche, nicht in die gleichen Probleme zu geraten wie er.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

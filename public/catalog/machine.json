@@ -1,34 +1,26 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-28T20:55:07Z",
+ "generated_at": "2026-12-29T18:28:45Z",
  "last_night": {
-  "date": "2026-12-28",
-  "started": "2026-12-28T20:08:33Z",
-  "finished": "2026-12-28T20:55:04Z",
-  "minutes": 47,
-  "questions": 130,
-  "unanswered": 0,
-  "stages": 21,
+  "date": "2026-12-29",
+  "started": "2026-12-29T17:22:52Z",
+  "finished": "2026-12-29T18:28:43Z",
+  "minutes": 66,
+  "questions": 138,
+  "unanswered": 5,
+  "stages": 23,
   "errors": [],
   "trouble": [
-   "pairs: model trouble: waited_seconds 45, overloaded 2, model_gone 1",
-   "research: model trouble: overloaded 1",
-   "qc: model trouble: overloaded 1",
-   "teaching: model trouble: waited_seconds 41",
-   "for_whom: model trouble: waited_seconds 39",
-   "pedagogy: model trouble: overloaded 6, timeout_or_network 1, model_gone 1",
-   "pictures: model trouble: overloaded 1, timeout_or_network 1, model_gone 1",
-   "episodes: model trouble: overloaded 1"
+   "pairs: model trouble: waited_seconds 45, overloaded 3, model_gone 1, timeout_or_network 1",
+   "research: model trouble: overloaded 3",
+   "teaching: model trouble: overloaded 7, timeout_or_network 2, model_gone 1, unusable_answer 1",
+   "for_whom: model trouble: waited_seconds 191, overloaded 4, model_gone 1, timeout_or_network 1",
+   "pedagogy: model trouble: waited_seconds 67, overloaded 10, key_refused 7, model_gone 2, no_model_available 2, timeout_or_network 1",
+   "episodes: model trouble: overloaded 1",
+   "translate: model trouble: overloaded 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-12-22",
-   "minutes": 201,
-   "questions": 642,
-   "unanswered": 7,
-   "errors": 0
-  },
   {
    "date": "2026-12-23",
    "minutes": 151,
@@ -66,22 +58,29 @@
   },
   {
    "date": "2026-12-28",
-   "minutes": 47,
-   "questions": 130,
-   "unanswered": 0,
+   "minutes": 61,
+   "questions": 261,
+   "unanswered": 2,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-29",
+   "minutes": 66,
+   "questions": 138,
+   "unanswered": 5,
    "errors": 0
   }
  ],
  "counts": {
   "listed": 1888,
   "researched": 1815,
-  "published": 1605,
-  "active_ready": 255,
-  "one_short": 207,
-  "two_short": 180,
+  "published": 1606,
+  "active_ready": 260,
+  "one_short": 204,
+  "two_short": 179,
   "three_to_five_short": 384,
-  "story_ready_teaching_withheld": 257,
-  "lessons_studied": 1157,
+  "story_ready_teaching_withheld": 258,
+  "lessons_studied": 1188,
   "performances_observed": 1146
  },
  "line": [
@@ -444,31 +443,40 @@
    "active_ready": 255,
    "lessons_studied": 1157,
    "performances_observed": 1146
+  },
+  {
+   "date": "2026-12-29",
+   "listed": 1888,
+   "researched": 1815,
+   "published": 1606,
+   "active_ready": 260,
+   "lessons_studied": 1188,
+   "performances_observed": 1146
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 19.2,
-   "published": 34.3,
-   "active_ready": 5.2
+   "listed": 17.1,
+   "published": 29.8,
+   "active_ready": 5.1
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 689
+   "profiles": 686
   },
   {
    "key": "study_video",
    "label": "a lesson the machine studied, with timestamps",
-   "profiles": 591
+   "profiles": 590
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 388
+   "profiles": 385
   },
   {
    "key": "lesson_plan",
@@ -478,17 +486,17 @@
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 290
+   "profiles": 291
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 225
+   "profiles": 224
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 153
+   "profiles": 152
   },
   {
    "key": "posture",
@@ -523,7 +531,7 @@
   {
    "key": "status",
    "label": "known to be living, revived or historical",
-   "profiles": 2
+   "profiles": 1
   }
  ],
  "closest": [
@@ -778,8 +786,8 @@
    ]
   },
   {
-   "slug": "bulgarian-folk-dance",
-   "name": "Bulgarian Folk Dance",
+   "slug": "breaking-bboying",
+   "name": "Breaking (B-boying)",
    "needs": [
     "the steps with their counts"
    ],
@@ -940,36 +948,33 @@
    "topics": 78,
    "read": 75
   },
-  "papers_read": 95,
-  "lessons_studied": 498,
-  "teachers_studied": 446,
-  "findings_checked": 670,
+  "papers_read": 97,
+  "lessons_studied": 507,
+  "teachers_studied": 452,
+  "findings_checked": 677,
   "practices": 43,
   "practices_in_dna": 39
  },
  "last_crawl": {
-  "at": "2026-12-28T18:58:43Z",
+  "at": "2026-12-29T16:30:16Z",
   "hero": {
-   "to_try": 3,
-   "tried": 3,
-   "found": 0,
+   "to_try": 4,
+   "tried": 4,
+   "found": 3,
    "once_more_under_the_new_search": 0,
    "still_waiting_for_it": 0,
-   "looked_for_with_a_name_in_its_own_language": 2,
+   "looked_for_with_a_name_in_its_own_language": 3,
    "found_as_a_small_film": 0,
    "videos_left_out_by_reason": {
-    "a music video, a song or a film": 19,
-    "its title and description do not name the dance": 32,
-    "fewer than 5 likes": 1,
-    "too short or too long": 2
+    "its title and description do not name the dance": 28
    }
   },
   "lessons": {
-   "due": 28,
-   "looked_at": 25,
-   "found": 12,
-   "second_looks": 7,
-   "one_more_lesson": 6,
+   "due": 7,
+   "looked_at": 7,
+   "found": 4,
+   "second_looks": 0,
+   "one_more_lesson": 2,
    "without_a_wider_articles_names": 0
   },
   "viral": {

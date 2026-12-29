@@ -36,6 +36,16 @@
     "name": "Triple Step",
     "counts": "1-and-2",
     "from_lesson": "fzh4oZiO_sg"
+   },
+   {
+    "name": "Paso 1",
+    "counts": "1-2-3-4",
+    "from_lesson": "TK1a2f8VbF4"
+   },
+   {
+    "name": "Paso 2",
+    "counts": "1-2-3",
+    "from_lesson": "TK1a2f8VbF4"
    }
   ],
   "avoid": "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples."
@@ -43,7 +53,8 @@
  "teach": {
   "what_goes_wrong": [
    "Zigzagging instead of staying in a straight line",
-   "Blurring the lines of which triple has the turn"
+   "Blurring the lines of which triple has the turn",
+   "separar las piernas"
   ],
   "what_teachers_say": [
    "right foot left foot right foot",
@@ -53,9 +64,12 @@
   ],
   "pictures_teachers_use": [
    "the polka is an exercise",
-   "Walking a tightrope with polka"
+   "Walking a tightrope with polka",
+   "marchita con los dos pies"
   ],
-  "care": [],
+  "care": [
+   "no levantar tanto los pies"
+  ],
   "from": "the lessons studied for this dance, as a machine read them"
  },
  "show": [
@@ -126,6 +140,14 @@
      "say_they_are_stuck": 1,
      "say_it_fell_into_place": 1
     }
+   },
+   {
+    "youtube_id": "TK1a2f8VbF4",
+    "title": "LAS ORIHUELA - TUTORIAL POLKA",
+    "level": "beginner",
+    "counting": "1-2-3-4",
+    "works": "The teacher breaks down the steps into small, manageable parts.",
+    "hinders": "The video only shows the front angle, which can make it difficult to see the footwork clearly."
    }
   ]
  },
@@ -402,7 +424,7 @@
     ]
    },
    "count": {
-    "grade": "read",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson"
@@ -446,14 +468,14 @@
    }
   },
   "counts": {
-   "held": 0,
+   "held": 1,
    "general": 0,
    "otherwise": 0,
-   "read": 1,
+   "read": 0,
    "not_compared": 3,
    "one": 9
   }
  },
  "more": "d/polka.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-29"
 }

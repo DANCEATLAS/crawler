@@ -1,6 +1,6 @@
 # Plena — episode pack
 
-*Status: draft · built 2026-12-28 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out
 

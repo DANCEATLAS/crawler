@@ -1,0 +1,139 @@
+{
+ "slug": "assiko-cameroon",
+ "version": 4,
+ "fingerprint": "189905b2819a0659",
+ "asked_at": "2026-12-29T18:54:46Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Assiko",
+   "kind": "encyclopedia",
+   "chars": 1526
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Assiko",
+   "kind": "encyclopedia",
+   "chars": 1866
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Assiko is a popular dance from the South of Cameroon originating in Bassa country.",
+   "stands_on": "https://en.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Assiko comes from 'assi' meaning earth/ground and 'koo' meaning foot.",
+   "stands_on": "https://en.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Assiko costume includes a T-shirt and full skirt with a billowing waistline.",
+   "stands_on": "https://en.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Assiko",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'assiko se danse vêtu d’un pagne et souvent pieds nus."
+    }
+   ]
+  },
+  {
+   "text": "Dancers perform small close walks at standing or crouching levels, giving a floating illusion.",
+   "stands_on": "https://en.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Assiko percussion includes metal knives and forks played on an empty bottle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Assiko was originally a traditional healing dance turned festive dance among Bassa and Beti communities.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers move with fluid hip rotations and balance bottles on their heads while doing acrobatics.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jean Bikoko, alias Aladin, popularized Assiko music.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 0,
+  "otherwise": 1,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Assiko",
+   "quote": "L'assiko est une danse traditionnelle camerounaise de guérison transformée en danse de fête. On trouve surtout cette danse chez les Bassa et les Betis.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Assiko",
+   "quote": "De nos jours, le rythme de bouteilles vides entrechoquées.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Assiko",
+   "quote": "Assiko is a local variant of palm wine music (see Sierra Leone).",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Assiko",
+   "quote": "There are also demonstrations of sense of balance, contortions and physical strength calling to the exhilalaration of dance or trance.",
+   "why": "part"
+  },
+  {
+   "statement": 7,
+   "source": "https://en.wikipedia.org/wiki/Assiko",
+   "quote": "Leds Jean Bikoko \"Aladin is the creator of this rhythm is one of the well known assiko artist of Cameroon.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

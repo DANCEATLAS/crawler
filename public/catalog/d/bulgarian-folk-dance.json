@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bulgarian-folk-dance",
  "name": "Bulgarian Folk Dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BG"
@@ -369,15 +369,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -496,6 +491,128 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "EBuHolgvrOc",
+   "url": "https://www.youtube.com/watch?v=EBuHolgvrOc",
+   "title": "79. Сатовчанско хоро- урок/ Satovchansko horo- tutorial ♥️ 🌹🌸🍀🌹🌸🍀♥️",
+   "channel": "Bulgarian folk dancing  tutorial with Petya",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "Bulgarian",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "3:48",
+     "seconds": 228,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first figure of the dance."
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the second figure of the dance."
+    },
+    {
+     "t": "4:19",
+     "seconds": 259,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the third figure of the dance."
+    },
+    {
+     "t": "4:45",
+     "seconds": 285,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and explains the structure."
+    },
+    {
+     "t": "6:27",
+     "seconds": 387,
+     "segment": "slow_practice",
+     "note": "The teacher practices the first figure slowly."
+    },
+    {
+     "t": "7:27",
+     "seconds": 447,
+     "segment": "slow_practice",
+     "note": "The teacher practices the second figure slowly."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Първа фигура",
+     "counts": "1-2-3",
+     "description": "A sequence of three steps repeated four times."
+    },
+    {
+     "name": "Втора фигура",
+     "counts": "1-2-3",
+     "description": "A sequence of steps involving a cross, a high braid, and a turn."
+    },
+    {
+     "name": "Трета фигура",
+     "counts": "1-2-3",
+     "description": "A sequence of steps that starts after the first figure."
+    }
+   ],
+   "cues": [
+    "Раз, два, три",
+    "стъпка, кръстосана",
+    "висока косичка с ляв"
+   ],
+   "images": [
+    "висока косичка (high braid)"
+   ],
+   "common_mistakes": [
+    "The teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement."
+   ],
+   "safety": [
+    "The teacher advises on the proper execution of the 'spusak' movement to avoid injury."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions, breaking down complex sequences into manageable figures. She uses a combination of verbal counting and physical demonstration to ensure the students understand the rhythm and footwork.",
+   "distinctive_method": "The teacher uses a 'spusak' (descent) movement where the foot does not touch the ground, which is a specific technique in this dance.",
+   "what_works": [
+    "The teacher breaks down the dance into three distinct figures.",
+    "The teacher uses clear, repetitive counting."
+   ],
+   "what_hinders": [
+    "The video is in Bulgarian, which may be a barrier for non-Bulgarian speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 349,
+     "end_s": 359,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first figure of the dance, moving her feet in a specific pattern while counting.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 400,
+     "end_s": 410,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the second figure of the dance, incorporating a turn and a specific foot movement.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 419,
+     "end_s": 429,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the third figure of the dance, showing the footwork and arm movements.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -552,6 +669,6 @@
   "polished": false,
   "file": "episodes/bulgarian-folk-dance.json"
  },
- "fingerprint": "74c48fd7147f9fb5",
- "updated": "2026-12-26"
+ "fingerprint": "6dae0d72fd649dec",
+ "updated": "2026-12-29"
 }

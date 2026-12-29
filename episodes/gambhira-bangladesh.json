@@ -2,7 +2,7 @@
  "slug": "gambhira-bangladesh",
  "name": "Gambhira",
  "pack_version": "e2",
- "built_at": "2026-12-28T20:54:09Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-12-16T04:57:09Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Gambhira. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (bd4baThB_Vw)",
      "Title card: Gambhira · Bangladesh · Traditional"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Intergenerational Dialogue Duet."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (bd4baThB_Vw)",
      "Captions name each signature move as it appears",
      "Formation: Two performers in open community space interacting directly with spectators"
     ],
@@ -685,7 +685,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "bd4baThB_Vw",
+   "checked_by_vision_model": true,
+   "title": "old malda gombhira famous mosankali nach#martin #oldmalda#viral#viralvideo #aparjun#anuradhapaudwal"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -785,7 +789,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "posture, arms and hands",
   "the music & instruments section",
   "two or more connections",
@@ -798,6 +801,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a10751ba318271f921183d7392656c8566b3c106c7eb99b02b9642dbe118b418",
- "hero_checked": "fail"
+ "input_fingerprint": "7cf8cdce888c7d2a274ec437e0d2c71078643ab90b61af67a9ea8a8a2e2379c2",
+ "hero_checked": "pass"
 }

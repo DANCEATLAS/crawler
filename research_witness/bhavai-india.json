@@ -1,0 +1,126 @@
+{
+ "slug": "bhavai-india",
+ "version": 4,
+ "fingerprint": "b7231049b05a1598",
+ "asked_at": "2026-12-29T18:55:14Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bhavai_dance",
+   "kind": "encyclopedia",
+   "chars": 1545
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Baile_Bhavai",
+   "kind": "encyclopedia",
+   "chars": 673
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Bhavai is a solo folk dance genre from Rajasthan.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bhavai_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers balance on sword edges and glass bottles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bhavai_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performers can balance up to 22 brass or metal pitchers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bhavai_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is accompanied by pakhawaj, dholak, and sarangi.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bhavai_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance evolved from desert water-carrying skills.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bhavai_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mrs. Krishna Vyas Chhangani was the first Bhavai dancer of India.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bhavai_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is linked to specific communities like the Jat and Kalbelia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bhavai_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is currently practiced in Rajasthan.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bhavai_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Baile_Bhavai",
+   "quote": "Bhavai es un género de danza folclórica popular en el estado de Rajasthan, en el norte de India.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Baile_Bhavai",
+   "quote": "Los artistas equilibran unas vasijas de barro o metal sobre sus cabezas mientras bailan ágilmente, haciendo piruetas y luego balanceándose con las plantas de los pies posadas sobre la parte superior de una botella de vidrio, en el filo de l",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Baile_Bhavai",
+   "quote": "El acompañamiento de la danza lo proporcionan los artistas masculinos que cantan canciones melodiosas y tocan varios instrumentos musicales, que incluyen pakhawaj, dholak, jhanjhar, sarangi y armonio.",
+   "why": "part"
+  },
+  {
+   "statement": 7,
+   "source": "https://es.wikipedia.org/wiki/Baile_Bhavai",
+   "quote": "Bhavai es un género de danza folclórica popular en el estado de Rajasthan, en el norte de India.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "slug": "assiko",
+ "version": 4,
+ "fingerprint": "2de4c376abf4f3d8",
+ "asked_at": "2026-12-29T18:54:42Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Assiko",
+   "kind": "encyclopedia",
+   "chars": 1526
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Assiko",
+   "kind": "encyclopedia",
+   "chars": 1866
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The name Assiko comes from the Bassa words for earth and foot.",
+   "stands_on": "https://en.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features a specific costume designed to highlight hip movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers perform small steps at various heights, creating a floating effect.",
+   "stands_on": "https://en.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm is traditionally kept using a bottle and metal utensils.",
+   "stands_on": "https://en.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Assiko is a traditional healing dance that became a festive one.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers balance bottles on their heads while performing acrobatics.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jean Bikoko is the primary figure associated with popularizing the genre.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Assiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves a sensual rotation of the hips.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Assiko",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Assiko",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The Assiko is danced dressed in a simple T-shirt and a full skirt with a pronounced, billowing waistline that emphasizes hip movement."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Assiko",
+   "quote": "L'assiko se danse vêtu d’un pagne et souvent pieds nus.",
+   "why": "no"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Assiko",
+   "quote": "Les danseurs évoluent à petits pas en se déhanchant sensuellement.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Assiko",
+   "quote": "De nos jours, le rythme de bouteilles vides entrechoquées.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Assiko",
+   "quote": "Leds Jean Bikoko \"Aladin is the creator of this rhythm is one of the well known assiko artist of Cameroon.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

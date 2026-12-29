@@ -1,6 +1,6 @@
 # Bulgarian Folk Dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -119,7 +119,7 @@ NEEDS: tempo
 NARRATION: Step 1: Paydushko step-hop: perform a series of four hop-steps moving to the right
 NARRATION: Step 2: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat
 NARRATION: Footwork from the sources: Intricate footwork including hop-steps, cross steps in front or behind, stamps, foot slaps, and scissor steps.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -140,6 +140,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid cutting in at the head of the dance line in front of the line leader.
+NARRATION: Teachers of this dance warn against: the teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -185,7 +186,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Paydushko step-hop: perform a series of four hop-steps moving to the right
 NARRATION: Step 2: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -209,6 +210,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid cutting in at the head of the dance line in front of the line leader.
+NARRATION: Teachers of this dance warn against: the teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -254,7 +256,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat
 NARRATION: Step 2: Paydushko line retreat: move backward using four hop-steps
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -277,6 +279,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid cutting in at the head of the dance line in front of the line leader.
+NARRATION: Teachers of this dance warn against: the teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -318,9 +321,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front; tempo progression: slow → full
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
 Cues: one two three four; and one two three four
+Common mistakes the studied teachers name: the teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement
 
 Sources (3): https://en.wikipedia.org/wiki/Bulgarian_folk_dance; https://www.wikidata.org/wiki/Q3015619; https://fr.wikipedia.org/wiki/Danse_bulgare

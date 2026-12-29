@@ -50,7 +50,10 @@
   "avoid": "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
  },
  "teach": {
-  "what_goes_wrong": [],
+  "what_goes_wrong": [
+   "not keeping the heels slightly lifted",
+   "not maintaining the bouncy quality of the steps"
+  ],
   "what_teachers_say": [
    "Derecha izquierda",
    "Adelante y atrás",
@@ -59,10 +62,12 @@
   ],
   "pictures_teachers_use": [
    "Como que tengamos en nuestra mano una rueca",
-   "Consejo de conejo"
+   "Consejo de conejo",
+   "como si tuviera un resorte en ellos"
   ],
   "care": [
-   "rehidratarte para poder seguir disfrutando"
+   "rehidratarte para poder seguir disfrutando",
+   "none"
   ],
   "from": "the lessons studied for this dance, as a machine read them"
  },
@@ -124,6 +129,14 @@
     "counting": "1-2-3-4-5-6-7-8",
     "works": "Starting with footwork close-up shots makes it easy to follow the steps",
     "hinders": "The initial setup and cleaning takes a bit of time before teaching begins"
+   },
+   {
+    "youtube_id": "p8d4Y6efMkA",
+    "title": "LAS ORIHUELA - TUTORIAL KULLAWA",
+    "level": "beginner",
+    "counting": "1-2 / 1-2-3",
+    "works": "The teacher breaks down the steps into small, manageable parts.",
+    "hinders": "The video lacks a back-view demonstration, which could make it harder to follow the footwork."
    }
   ]
  },
@@ -226,7 +239,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -236,11 +249,15 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hat",
+     "second": "hats"
+    }
    },
    "formation": {
     "grade": "not_compared",
@@ -250,18 +267,26 @@
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "otherwise",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "None",
+     "second": "Couples dancing together"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "Upright torso"
+    }
    },
    "arms": {
     "grade": "not_compared",
@@ -271,18 +296,22 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Side-to-side swaying",
+     "second": "Stepping side to side"
+    },
     "grades": [
      "core.basic_steps"
     ]
    },
    "count": {
-    "grade": "read",
+    "grade": "held",
     "kinds": [
      "lesson"
     ],
@@ -300,11 +329,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Bombo (bass drum)",
+     "second": "percussion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -313,7 +346,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -325,14 +358,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
-   "otherwise": 0,
-   "read": 1,
-   "not_compared": 9,
+   "held": 3,
+   "general": 2,
+   "otherwise": 1,
+   "read": 2,
+   "not_compared": 2,
    "one": 3
   }
  },
  "more": "d/kullawada.json",
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

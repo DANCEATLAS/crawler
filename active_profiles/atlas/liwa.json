@@ -1,54 +1,61 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Participants form a large outer circle while an inner line paces rhythmically around central drummers.",
+          "source": "https://en.wikipedia.org/wiki/Liwa_(music)"
+        }
+      ]
+    },
     "movement_profile": {
-      "arms_and_hands": "Clapping.",
-      "difficulty": "beginner",
-      "footwork": "Rhythmic pacing.",
-      "formation_and_space": "Circle formation with an inner line.",
-      "hips_and_torso": "Not described in sources.",
-      "levels_and_jumps": "Not described in sources.",
-      "partnering": "Not described in sources.",
-      "posture": "Not described in sources.",
+      "arms_and_hands": "Group handclapping synchronized with the percussion ensemble",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic pacing in a procession line around the inside of a stationary circle",
+      "formation_and_space": "Large outer circle with central drum core and an inner circular walking line",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; group circular formation with line pacing",
+      "posture": "not described in sources",
       "signature_moves": [],
-      "tempo_feel": "Starts slow, ends in a rapid swirl.",
-      "what_to_avoid": "Not described in sources."
+      "tempo_feel": "Slow opening leading into an accelerating high-tempo swirl",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
         "mizmar",
+        "surnai",
         "shindo",
         "jabwah",
         "jasser",
         "Peeper drum"
       ],
-      "meter": "Not described in sources.",
+      "meter": "not described in sources",
       "mood_keywords": [
-        "plaintive",
         "haunting",
+        "plaintive",
         "spirited",
-        "spectacular"
+        "energetic"
       ],
-      "musical_form": "Starts with a mizmar solo, followed by drums and vocals, building to a fast tempo.",
+      "musical_form": "Six-minute slow mizmar solo introduction followed by entrance of drums, singers, and gradual tempo acceleration",
       "reference_recordings": [],
-      "rhythm_pattern": "Not described in sources.",
-      "sound_description": "A haunting, oboe-like melody from the mizmar accompanied by a complex, layered percussion ensemble that accelerates over time.",
-      "tempo_bpm": "Not described in sources.",
-      "vocal_style": "Swahili singing."
+      "rhythm_pattern": "Accelerating rhythmic cycle building over 25 minutes",
+      "sound_description": "A sharp, oboe-like mizmar plays a haunting melody over a multi-drum percussion layer of shindo, jabwah, jasser, and Peeper drums, accompanied by Swahili vocal chants and group handclapping.",
+      "tempo_bpm": "",
+      "vocal_style": "Group singing in Swahili"
     },
     "teaching": {
-      "basic_steps": [
-        "Form a circle with drummers in the center.",
-        "Clap and dance in place within the circle.",
-        "Join the inner line to rhythmically pace around the drummers."
-      ],
-      "formation": "Circle with an inner line.",
-      "level_notes": "The dance begins with a slow tempo and increases in speed over 25 minutes.",
-      "rhythm": "Not described in sources."
+      "basic_steps": [],
+      "formation": "Large outer circle with drummers at the center and an inner pacing line",
+      "level_notes": "Beginners join the outer circle, matching handclaps and basic pacing before moving into the inner line.",
+      "rhythm": "Accelerating rhythmic pulse led by backing drums and a lead Peeper drum"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2cc1b7e2e326be25813d019e42d633564a7e69c6fffa7a8271485c38f534505e",
+  "fingerprint": "bd9a7aa341258c2224ef4c279ebfe837df566c9f79ffb09f5c62eeee7bf5406f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -57,8 +64,8 @@
     ],
     "research": [
       "movement: posture, what_to_avoid",
-      "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -74,7 +81,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific step mechanics and counts of the inner line pacing step? Evidence needed: Field video analysis of contemporary Liwa performances in Dubai or Kuwait."
     ]
   },
   "id": "atlas:liwa",
@@ -85,7 +93,17 @@
   ],
   "music_options": [],
   "name": "Liwa",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6c1a7139e39acf39",
+      "next_evidence": "Field video analysis of contemporary Liwa performances in Dubai or Kuwait.",
+      "question": "What are the specific step mechanics and counts of the inner line pacing step?",
+      "source": "https://en.wikipedia.org/wiki/Liwa_(music)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork details are not described in textual sources, preventing accurate motion instruction."
+    }
+  ],
   "research_file": "research_results/liwa.json",
   "runtime_active": false,
   "scope": {

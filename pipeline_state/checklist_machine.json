@@ -669,6 +669,40 @@
    },
    "added": "2026-12-28",
    "from": "NEXT_STEPS.md"
+  },
+  {
+   "id": "K6.m1",
+   "parent": "K6",
+   "text": "A system to document the specific cultural boundaries and permissions granted by each community.",
+   "why": "This ensures the product respects sacred or restricted elements as required by the community's own laws.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "P11.m1",
+   "parent": "P11",
+   "text": "A technical bridge between a user's music streaming service and the BDF dance library.",
+   "why": "Without this bridge, the system cannot use the person's own music as the way into the dance.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "B1.m1",
+   "parent": "B1",
+   "text": "Normalization of limb-length ratios for avatar scaling to allow learners to replicate mentor movements accurately.",
+   "why": "named by the red team: A learner cannot replicate a mentor's movement if the mentor's proportions are static and incompatible with the learner's anthropometry.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2026-12-29",
+   "from": "R53"
   }
  ],
  "ties": [
@@ -1217,6 +1251,45 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-27"
+  },
+  {
+   "between": [
+    "D9",
+    "C3"
+   ],
+   "kind": "needs",
+   "why": "Maintaining identity across visits must strictly respect the privacy of body, voice, and home without leaving unneeded traces.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "between": [
+    "D9",
+    "O12"
+   ],
+   "kind": "does_not_fit",
+   "why": "The rule against sign-in, e-mail, and trial accounts on the site directly opposes standard persistent tracking mechanisms.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "between": [
+    "P11",
+    "M7"
+   ],
+   "kind": "needs",
+   "why": "A playlist in the person's own service is essential for using their taste as the way in.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "added": "2026-12-29"
   }
  ],
  "questions": [
@@ -2263,6 +2336,60 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-28"
+  },
+  {
+   "line": "K6",
+   "asks": "How does the system handle a situation where a community changes its mind about representation after launch?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "line": "K6",
+   "asks": "What happens if no living community or representative can be found for an ancient or undocumented dance?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "line": "P11",
+   "asks": "How can the system identify a person's musical taste without storing a permanent profile that violates privacy?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "line": "P11",
+   "asks": "Which specific dance movements can be reliably taught using any arbitrary song from a person's library?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "line": "P13",
+   "asks": "How does BDF divide its attention when multiple people speak or move at once?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "line": "P13",
+   "asks": "What constitutes success when a family dances together with varying physical abilities?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-29"
   }
  ],
  "refused": [
@@ -3295,6 +3422,66 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-28"
+  },
+  {
+   "line": "D9",
+   "what": "A method to recognise the same device or browser session across different days without personal data.",
+   "said": "already on the list as D9. This is a solution/method, not an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-29"
+  },
+  {
+   "line": "D9",
+   "what": "How can BDF distinguish returning visitors without storing personal emails or requiring cloud sign-ins?",
+   "said": "This asks how to carry out a task, not a question about the list.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-29"
+  },
+  {
+   "line": "D9",
+   "what": "What local device storage mechanism persists across browser clearances while maintaining user privacy?",
+   "said": "This asks for a technical mechanism, not a question about the list.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-29"
+  },
+  {
+   "line": "K6",
+   "what": "A standard protocol for identifying and contacting the rightful cultural custodians of each dance.",
+   "said": "This is a task/solution, not an element that must exist on the list.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   },
+   "on": "2026-12-29"
+  },
+  {
+   "line": "P11",
+   "what": "A secure method to identify a person's musical preferences from their existing listening habits.",
+   "said": "This is a solution or a task rather than an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "on": "2026-12-29"
+  },
+  {
+   "line": "P13",
+   "what": "Group coordination mechanics mapping interpersonal spacing, collision avoidance, and shared rhythm alignment during joint practice.",
+   "said": "already on the list as O1. This is a solution/task related to funding, not a part of P13.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-29"
   }
  ],
  "nights": [
@@ -5477,6 +5664,125 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-29",
+   "visited": [
+    {
+     "line": "D9",
+     "how": "gone over",
+     "needed": [
+      "A local identifier kept on the device without cloud sign-in",
+      "Secure cryptographic keys stored locally for return recognition",
+      "Consent framework for local persistent memory",
+      "Methods to link returning data without personal identifiers",
+      "Rules for child privacy regarding persistent profiles",
+      "A guest mode fallback when identifiers are cleared"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "K6",
+     "how": "gone over",
+     "needed": [
+      "A process to identify authorized representatives for each dance community",
+      "A mechanism to record and verify community consent for digital representation",
+      "Clear criteria for what constitutes respectful representation of a culture",
+      "A method to resolve conflicting community views on representation",
+      "Documentation of the specific customs or restrictions for each dance",
+      "A secure channel for community members to provide feedback on representation"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "P11",
+     "how": "gone over",
+     "needed": [
+      "A way to link a person's music library to specific dance styles",
+      "A catalog of music tracks categorized by dance genre and rhythm",
+      "A method to identify a person's musical taste without direct questioning",
+      "Permissions to access and play music from the user's local collection",
+      "A mechanism to match a preferred song to a suitable movement lesson",
+      "A way to maintain privacy while learning a user's musical preferences"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "P13",
+     "how": "gone over",
+     "needed": [
+      "Who leads and who follows in a shared space",
+      "How multiple bodies are tracked simultaneously",
+      "Synchronizing audio across separated participants",
+      "Managing social dynamics and shared attention",
+      "Rules for group consent and safety",
+      "Adapting instruction pace for mixed ability groups"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 3
+    }
+   ],
+   "documents": [
+    {
+     "document": "STANDARD.md",
+     "part": 1,
+     "of": 1,
+     "how": "the checker failed the control",
+     "depends_on": [
+      "Research and structural preparation of dance profiles",
+      "Validation of instructional correctness and cultural approval",
+      "Verification of asset rights and music licensing",
+      "Validation of learning outcomes",
+      "Editor approval of dance profiles",
+      "Automated QC gates for published pages",
+      "Weekly report and deepening pass for research",
+      "Separate validation for production and teaching"
+     ],
+     "returned": 3,
+     "offered": 3
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R52",
+     "how": "known"
+    },
+    {
+     "candidate": "R53",
+     "how": "new"
+    }
+   ],
+   "proposed": 20,
+   "confirmed": 12,
+   "refused": 6,
+   "control_failed": 1,
+   "new_lines": 3,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3-flash-preview",
+    "gemini-3.7-flash"
+   ]
   }
  ],
  "visited": {
@@ -5550,7 +5856,11 @@
   "K2": "2026-12-28",
   "V9": "2026-12-28",
   "R4": "2026-12-28",
-  "R13": "2026-12-28"
+  "R13": "2026-12-28",
+  "D9": "2026-12-29",
+  "K6": "2026-12-29",
+  "P11": "2026-12-29",
+  "P13": "2026-12-29"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -5890,26 +6200,46 @@
    "on": "2026-12-28",
    "why": "The requirement for precise foot placement verification is a detail of checking steps via sensors.",
    "as": "V13"
+  },
+  "R52": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-29",
+   "why": "",
+   "as": "E8"
+  },
+  "R53": {
+   "verdict": "new",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-29",
+   "why": "",
+   "as": "B1.m1"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 306,
-   "refused": 97,
-   "confirmed": 205,
+   "proposed": 314,
+   "refused": 101,
+   "confirmed": 209,
    "thrown_out_by_a_session": 14,
    "checked": 13,
    "failed_the_control": 1
   },
   "gemini-3.1-flash-lite": {
-   "checked": 299,
+   "checked": 307,
    "failed_the_control": 2,
-   "proposed": 32,
-   "refused": 6,
-   "confirmed": 7
+   "proposed": 44,
+   "refused": 8,
+   "confirmed": 14
   },
   "gemini-3.6-flash": {
-   "checked": 3
+   "checked": 7
+  },
+  "gemini-3-flash-preview": {
+   "checked": 5
+  },
+  "gemini-3.7-flash": {
+   "failed_the_control": 1
   }
  },
  "contract": "da_checklist_machine_v1",

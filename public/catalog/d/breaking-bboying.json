@@ -478,19 +478,146 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "4OJwFMYUIVI",
+   "url": "https://www.youtube.com/watch?v=4OJwFMYUIVI",
+   "title": "How to Breakdance | Back Hook Footwork Combination | Beginner Breaking Tutorial",
+   "channel": "VincaniTV",
+   "analysed_on": "2026-12-29",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "step-hook-step-back",
+   "parts": [
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson and the specific move being taught."
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps of the back hook footwork combination."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "slow_practice",
+     "note": "The teacher leads the students through five sets of five repetitions of the move."
+    },
+    {
+     "t": "4:18",
+     "seconds": 258,
+     "segment": "breakdown",
+     "note": "The teacher provides additional tips on the hook freeze."
+    },
+    {
+     "t": "4:43",
+     "seconds": 283,
+     "segment": "music_practice",
+     "note": "The teacher performs the move with variations in angle and height."
+    }
+   ],
+   "steps": [
+    {
+     "name": "back hook footwork",
+     "counts": "step-hook-step-back",
+     "description": "a footwork combination that transitions from a push-up position into a hook freeze"
+    }
+   ],
+   "cues": [
+    "step",
+    "hook",
+    "step",
+    "back"
+   ],
+   "images": [
+    "a little tiny bubble around you",
+    "the hook is the freeze and the highlight of this step"
+   ],
+   "common_mistakes": [
+    "dropping to the side of the foot",
+    "dropping the heel",
+    "dragging the feet"
+   ],
+   "safety": [
+    "give yourself a chance to rest",
+    "if your knees are hurting take a seat",
+    "we want to push ourselves but we don't want to hurt ourselves"
+   ],
+   "teacher_style": "The teacher is encouraging and emphasizes the importance of exploring different angles and variations of basic steps. He frequently reminds students to prioritize safety and proper form to prevent injury.",
+   "distinctive_method": "the teacher emphasizes exploring all angles and variations of a basic step to deepen understanding and creativity",
+   "what_works": [
+    "the teacher breaks down the move into small, manageable steps",
+    "the teacher provides clear, concise instructions",
+    "the teacher demonstrates the move from multiple angles"
+   ],
+   "what_hinders": [
+    "the teacher does not provide a full-speed demonstration of the move with music"
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "the teacher performs the back hook footwork combination",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 228,
+     "end_s": 233,
+     "topic": "teaching",
+     "observation": "the teacher demonstrates the step-hook-step-back sequence",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 303,
+     "end_s": 310,
+     "topic": "movement",
+     "observation": "the teacher performs the first set of the back hook footwork",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 444,
+     "end_s": 451,
+     "topic": "movement",
+     "observation": "the teacher performs the back hook footwork with a straight-up hook",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 453,
+     "end_s": 458,
+     "topic": "movement",
+     "observation": "the teacher performs the back hook footwork on the other side",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "6TtY-FN2htE",
@@ -562,6 +689,6 @@
   "polished": false,
   "file": "episodes/breaking-bboying.json"
  },
- "fingerprint": "2f3373b7a0c203a9",
- "updated": "2026-12-26"
+ "fingerprint": "483162868f948869",
+ "updated": "2026-12-29"
 }

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "one_witness": 15,
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -74,7 +74,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "back hook footwork",
+     "counts": "step-hook-step-back",
+     "teacher": "VincaniTV",
+     "lesson": "4OJwFMYUIVI"
+    }
+   ],
+   "witnesses": [
+    "the teacher VincaniTV, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "one witness",
@@ -194,7 +205,24 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "back",
+     "teachers": 1
+    },
+    {
+     "call": "hook",
+     "teachers": 1
+    },
+    {
+     "call": "step",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -218,5 +246,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-29"
 }

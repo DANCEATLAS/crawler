@@ -2,7 +2,7 @@
  "slug": "waltz",
  "name": "Waltz",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-11-30T23:31:20Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -313,7 +313,9 @@
      "duration_s": 60,
      "narration": [
       "Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns",
-      "Teachers of this dance warn against: pulling on the frame instead of keeping it constant"
+      "Teachers of this dance warn against: pulling on the frame instead of keeping it constant",
+      "Teachers of this dance warn against: turning before stepping the partner forward",
+      "Teachers of this dance warn against: grabbing the hand prematurely"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -455,7 +457,9 @@
      "duration_s": 60,
      "narration": [
       "Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns",
-      "Teachers of this dance warn against: pulling on the frame instead of keeping it constant"
+      "Teachers of this dance warn against: pulling on the frame instead of keeping it constant",
+      "Teachers of this dance warn against: turning before stepping the partner forward",
+      "Teachers of this dance warn against: grabbing the hand prematurely"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -596,7 +600,9 @@
      "duration_s": 60,
      "narration": [
       "Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns",
-      "Teachers of this dance warn against: pulling on the frame instead of keeping it constant"
+      "Teachers of this dance warn against: pulling on the frame instead of keeping it constant",
+      "Teachers of this dance warn against: turning before stepping the partner forward",
+      "Teachers of this dance warn against: grabbing the hand prematurely"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -770,26 +776,32 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full"
   ],
   "cues": [
    "1-2-3-4-5-6",
    "forward-side-together",
-   "back-side-together"
+   "back-side-together",
+   "step the partner forward first then guide the turn",
+   "circle hand smoothly around follower without grabbing prematurely"
   ],
   "common_mistakes": [
-   "pulling on the frame instead of keeping it constant"
+   "pulling on the frame instead of keeping it constant",
+   "turning before stepping the partner forward",
+   "grabbing the hand prematurely"
   ],
   "segment_order": [
-   "intro",
    "context",
-   "breakdown"
+   "intro",
+   "layering",
+   "breakdown",
+   "mistakes"
   ],
   "steps_as_taught": [
    {
@@ -806,6 +818,21 @@
     "name": "The Hesitation",
     "counts": "1-2-3-4",
     "description": "A balance step that breaks up the monotony of standard waltz counts."
+   },
+   {
+    "name": "Left Underarm Turn",
+    "counts": "1-2-3-4-5-6",
+    "description": "Left turn for the follower with underarm guidance"
+   },
+   {
+    "name": "Right Underarm Turn",
+    "counts": "1-2-3-4-5-6",
+    "description": "Right turn for the follower with underarm guidance"
+   },
+   {
+    "name": "Syncopated Turn",
+    "counts": "1-2-and-3",
+    "description": "Syncopated variation adding extra footwork timing"
    }
   ]
  },
@@ -825,6 +852,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3694cd228ac549ca90766c053fe5d70c3e141906d6f910e237fc5b661c627aec",
+ "input_fingerprint": "9e314468517b2ce2c047278024aa50e3ddb46d46c82a30a78aa323cbc729036f",
  "hero_checked": "pass"
 }

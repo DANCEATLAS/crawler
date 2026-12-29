@@ -1,0 +1,171 @@
+{
+ "slug": "butoh-japan",
+ "version": 4,
+ "fingerprint": "2f38fb4462d1fe14",
+ "asked_at": "2026-12-29T18:55:44Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Butoh",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Butō",
+   "kind": "encyclopedia",
+   "chars": 6877
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Butō",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Butoh",
+   "kind": "encyclopedia",
+   "chars": 4205
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Butoh",
+   "kind": "encyclopedia",
+   "chars": 6040
+  },
+  {
+   "url": "https://doi.org/10.60923/issn.2036-1599/23619",
+   "kind": "study",
+   "chars": 1376,
+   "index": "doaj",
+   "title": "L’atlante e la danza: percorsi di una ricerca coreo-drammaturgica tra il butoh di Hijikata e la filosofia delle immagini"
+  },
+  {
+   "url": "https://hal.science/hal-05226894v1",
+   "kind": "study",
+   "chars": 2183,
+   "index": "hal",
+   "title": "Des décentreurs de danse : Lucien de Samosate, le butô et les dionysiaques d'aujourd'hui / “Decenterers” of Dance: Lucian of Samosata, Butoh and Today’s Dionysians"
+  },
+  {
+   "url": "https://doi.org/10.5209/mira.80723",
+   "kind": "study",
+   "chars": 894,
+   "index": "doaj",
+   "title": "La danza butoh y danzas «híbridas» en América Latina"
+  },
+  {
+   "url": "https://doi.org/10.5195/jll.2019.78",
+   "kind": "study",
+   "chars": 1477,
+   "index": "doaj",
+   "title": "Bodies in Pain, Pleasure, and Flux: Transgressive Femininity in Japanese Media and Literature"
+  },
+  {
+   "url": "https://doi.org/10.1186/s12868-024-00894-9",
+   "kind": "study",
+   "chars": 1798,
+   "index": "doaj",
+   "title": "Dance as mindful movement: a perspective from motor learning and predictive coding"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The first butoh piece, Forbidden Colors (禁色, Kinjiki) by Tatsumi Hijikata, premiered at a dance festival in 1959.",
+   "stands_on": "https://en.wikipedia.org/wiki/Butoh",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term means 'dance of darkness', and the form was built on a vocabulary of 'crude physical gestures and uncouth habits... a direct assault on the refinement (miyabi) and understatement (shibui) so valued in Japanese aesthetics.'",
+   "stands_on": "https://en.wikipedia.org/wiki/Butoh",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hijikata is seen as 'the architect of butoh'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Butoh",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Butō",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "mientras que Hijikata es visto como “el arquitecto del butō”."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ohno is regarded as 'the soul of butoh'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Butoh",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hijikata Tatsumi did have a substantive methodical body of movement techniques called Butoh Fu.",
+   "stands_on": "https://en.wikipedia.org/wiki/Butoh",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Butoh is a form of Japanese dance theatre that encompasses a diverse range of activities, techniques and motivations for dance, performance, or movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Butoh",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Butō",
+   "quote": "En esta presentación, realizada por primera vez en 1959, expone ideas sobre la periferia y las relaciones entre varones",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Butoh",
+   "quote": "Die erste Aufführung war Hijikatas Kinjiki im Jahre 1959.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Butō",
+   "quote": "Por tanto, el ankoku butō es la danza del descendimiento en la oscuridad.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Butō",
+   "quote": "Ōno es reconocido como “el espíritu del butō”",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 7,
+  "hal": 1,
+  "eric": 0
+ }
+}

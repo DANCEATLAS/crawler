@@ -1,6 +1,6 @@
 # Irish dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -118,7 +118,7 @@ NEEDS: tempo
 NARRATION: Step 1: Five-position foot placement with turnout
 NARRATION: Step 2: Soft shoe light reel travelling steps
 NARRATION: Footwork from the sources: intricate and fast footwork performed high on the balls of the feet
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-and · repetitions: 3
@@ -141,6 +141,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: arms moving away from the sides during strict competition routines
 NARRATION: Teachers of this dance warn against: tripping yourself over when bringing the leg down
+NARRATION: Teachers of this dance warn against: knees being pliéed
+NARRATION: Teachers of this dance warn against: knees going in opposite directions
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -186,7 +188,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Five-position foot placement with turnout
 NARRATION: Step 2: Soft shoe light reel travelling steps
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-and · repetitions: 3
@@ -212,6 +214,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: arms moving away from the sides during strict competition routines
 NARRATION: Teachers of this dance warn against: tripping yourself over when bringing the leg down
+NARRATION: Teachers of this dance warn against: knees being pliéed
+NARRATION: Teachers of this dance warn against: knees going in opposite directions
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -257,7 +261,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hard shoe treble jig basic stamp and hop
 NARRATION: Step 2: Ceili figure progression in square formation
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-and · repetitions: 3
@@ -281,6 +285,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: arms moving away from the sides during strict competition routines
 NARRATION: Teachers of this dance warn against: tripping yourself over when bringing the leg down
+NARRATION: Teachers of this dance warn against: knees being pliéed
+NARRATION: Teachers of this dance warn against: knees going in opposite directions
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -322,10 +328,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-and
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: right foot point; switch point; touch the floor with our big toe; push off your back foot
-Common mistakes the studied teachers name: tripping yourself over when bringing the leg down
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: right foot point; switch point; touch the floor with our big toe; push off your back foot; knees locked; heels together; toes out; arms back; turnout engaged; inside ankles forward
+Common mistakes the studied teachers name: tripping yourself over when bringing the leg down; knees being pliéed; knees going in opposite directions; sitting
 
 Sources (7): https://en.wikipedia.org/wiki/Irish_dance; https://www.wikidata.org/wiki/Q1146185; https://es.wikipedia.org/wiki/Danza_irlandesa; https://fr.wikipedia.org/wiki/Danse_irlandaise; https://de.wikipedia.org/wiki/Irish_Dance; https://it.wikipedia.org/wiki/Danza_irlandese; https://archive.org/details/aschersirishdancefolio

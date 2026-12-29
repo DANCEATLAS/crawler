@@ -1,6 +1,6 @@
 # Red River Jig — episode pack
 
-*Status: draft · built 2026-12-28 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
@@ -303,9 +303,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3 / 1-2-3-kick
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: one two three; one two three kick; four times; hop; backstep; the stomp
+Cues: one two three; one two three kick; four times; hop; backstep; the stomp; heel up 2 3; kick it out bring it back
 
 Sources (3): https://en.wikipedia.org/wiki/Red_River_Jig; https://www.wikidata.org/wiki/Q7304850; https://archive.org/details/P010353

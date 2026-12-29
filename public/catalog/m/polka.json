@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 5,
+  "held": 6,
   "one_witness": 12,
-  "missing": 12
+  "missing": 11
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -63,12 +63,13 @@
    ]
   },
   "counted": {
-   "state": "one witness",
-   "value": "teachers count it aloud to three or six",
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Simply Polish, in a filmed lesson"
+    "the teacher Country Dance X, in a filmed lesson",
+    "the teacher Las Orihuela, in a filmed lesson"
    ],
-   "count": 3,
+   "count": 4,
    "say_otherwise": 1
   },
   "rhythm_cell": {
@@ -85,6 +86,24 @@
    "state": "held",
    "value": [
     {
+     "step": "Paso 1",
+     "counts": "1-2-3-4",
+     "teacher": "Las Orihuela",
+     "lesson": "TK1a2f8VbF4"
+    },
+    {
+     "step": "Paso 2",
+     "counts": "1-2-3",
+     "teacher": "Las Orihuela",
+     "lesson": "TK1a2f8VbF4"
+    },
+    {
+     "step": "Paso 3",
+     "counts": "1-2-3",
+     "teacher": "Las Orihuela",
+     "lesson": "TK1a2f8VbF4"
+    },
+    {
      "step": "Basic Polka Step",
      "counts": "1 2 3",
      "teacher": "Simply Polish",
@@ -99,6 +118,7 @@
    ],
    "witnesses": [
     "the teacher Country Dance X, in a filmed lesson",
+    "the teacher Las Orihuela, in a filmed lesson",
     "the teacher Simply Polish, in a filmed lesson"
    ]
   },
@@ -579,6 +599,18 @@
      "teachers": 1
     },
     {
+     "call": "adelante, atrás",
+     "teachers": 1
+    },
+    {
+     "call": "derecho, derecho",
+     "teachers": 1
+    },
+    {
+     "call": "en mi sitio",
+     "teachers": 1
+    },
+    {
      "call": "Start and finish",
      "teachers": 1
     },
@@ -604,7 +636,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -617,5 +655,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-29"
 }

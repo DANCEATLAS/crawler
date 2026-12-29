@@ -665,6 +665,148 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "wYz9i2FtQ6Y",
+   "url": "https://www.youtube.com/watch?v=wYz9i2FtQ6Y",
+   "title": "How to Ballroom Dance for Beginners | Your First Lesson",
+   "channel": "Social Dance Online",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3 / 4-5-6 / slow-quick-quick",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the instructors and the goal of the lesson."
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "breakdown",
+     "note": "Breakdown of the basic steps for ballroom dance."
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "Explanation of the closed hold frame and the box step."
+    },
+    {
+     "t": "2:41",
+     "seconds": 161,
+     "segment": "breakdown",
+     "note": "Introduction to the turning box step."
+    },
+    {
+     "t": "4:21",
+     "seconds": 261,
+     "segment": "breakdown",
+     "note": "Demonstration of the slow underarm turn."
+    },
+    {
+     "t": "6:46",
+     "seconds": 406,
+     "segment": "context",
+     "note": "Introduction to Rumba and its rhythm."
+    },
+    {
+     "t": "7:00",
+     "seconds": 420,
+     "segment": "breakdown",
+     "note": "Explanation of Rumba steps using the same footwork as the waltz but with a different rhythm."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Box Step",
+     "counts": "1-2-3, 4-5-6",
+     "description": "A basic step pattern involving forward, side, and together movements."
+    },
+    {
+     "name": "Turning Box",
+     "counts": "1-2-3, 4-5-6",
+     "description": "A variation of the box step that incorporates a turn."
+    },
+    {
+     "name": "Slow Underarm Turn",
+     "counts": "1-2-3, 4-5-6",
+     "description": "A turn where the leader guides the follower under their arm."
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "4-5-6",
+    "slow-quick-quick",
+    "side-together-side",
+    "forward-side-together"
+   ],
+   "images": [
+    "Follower's hand drapes like a towel on a towel bar",
+    "Curve out like a candy cane"
+   ],
+   "common_mistakes": [
+    "Not changing weight on counts 3 and 6",
+    "Rushing back into closed hold"
+   ],
+   "safety": [
+    "None mentioned"
+   ],
+   "teacher_style": "The teachers use a friendly, encouraging tone and break down complex movements into simple, manageable steps. They focus on clear, repetitive instructions and provide helpful visual cues to ensure students understand the mechanics of each dance.",
+   "distinctive_method": "The teacher uses a 'towel on a towel bar' metaphor to explain the follower's hand placement, which is a unique and effective way to visualize the connection.",
+   "what_works": [
+    "Clear, step-by-step instructions",
+    "Repetitive practice",
+    "Visual cues and demonstrations"
+   ],
+   "what_hinders": [
+    "None identified"
+   ],
+   "evidence": [
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic forward and backward steps, emphasizing the weight transfer.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 127,
+     "end_s": 140,
+     "topic": "teaching",
+     "observation": "The teacher explains the hand placement for the closed hold, using the towel metaphor.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the box step with a partner, counting aloud.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 425,
+     "end_s": 435,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the slow underarm turn, showing the hand guidance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -718,6 +860,6 @@
   "polished": false,
   "file": "episodes/ballroom-dance.json"
  },
- "fingerprint": "bb397e126d4d65eb",
- "updated": "2026-12-26"
+ "fingerprint": "aa9e850b22bbee66",
+ "updated": "2026-12-29"
 }

@@ -2,7 +2,7 @@
  "slug": "flamenco",
  "name": "Flamenco",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-12-11T03:46:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -831,16 +831,19 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
+   "views used by most teachers: front, mirror, back",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
+   "venga vamos",
+   "eso es",
+   "ol",
    "1 2 3 4",
    "golpe y palmas",
    "derecha",
@@ -849,10 +852,7 @@
    "bajamos a la mitad",
    "bajamos hasta la altura del ombligo",
    "poner en funcionamiento las muecas",
-   "hacer crculos hacia dentro y hacia fuera",
-   "separando dedo por dedo",
-   "stay in compas",
-   "rounded arms"
+   "hacer crculos hacia dentro y hacia fuera"
   ],
   "common_mistakes": [
    "que no se nos caigan los codos hacia abajo",
@@ -868,6 +868,16 @@
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Zapateado",
+    "counts": "",
+    "description": "Rhythmic footwork performed with the heels and soles of the shoes."
+   },
+   {
+    "name": "Braceo",
+    "counts": "",
+    "description": "Coordinated arm movements that flow with the rhythm of the dance."
+   },
    {
     "name": "Paso 1",
     "counts": "1-2-3-4",
@@ -920,6 +930,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a12cab12d23a366f2fffa2d42f6365a27254a6201d3fc32be22a94bec7f0f700",
+ "input_fingerprint": "01a56ea140f947afa9bc4c1c2e1d0d1c997958a2567656306907fc06b7aaaaca",
  "hero_checked": "pass"
 }

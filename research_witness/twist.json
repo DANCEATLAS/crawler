@@ -1,0 +1,147 @@
+{
+ "slug": "twist",
+ "version": 4,
+ "fingerprint": "deb3b0becba28771",
+ "asked_at": "2026-12-29T18:49:30Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "kind": "encyclopedia",
+   "chars": 12439
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Twist_(baile)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Twist",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Twist",
+   "kind": "encyclopedia",
+   "chars": 5599
+  },
+  {
+   "url": "http://liar.ui.ac.ir/article_21340_79844aa30d2aae78da5cb7907dcf858d.pdf",
+   "kind": "study",
+   "chars": 2590,
+   "index": "doaj",
+   "title": "Structural and aesthetic analysis of Nafast-ol-Masdoor"
+  },
+  {
+   "url": "https://hal.science/hal-03981951v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "“Renewing the Discipline: William Forsythe’s Blake Works I”"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ762959",
+   "kind": "study",
+   "chars": 1347,
+   "index": "eric",
+   "title": "High School Organizes Takeoff on &quot;Dancing with the Stars&quot;"
+  },
+  {
+   "url": "https://doi.org/10.1017/aee.2025.10052",
+   "kind": "study",
+   "chars": 1358,
+   "index": "doaj",
+   "title": "What Were We Thinking? A Climate Fiction Beginning and Ending, Told Inside and Outside and Backward and Forward"
+  },
+  {
+   "url": "https://hal.science/hal-04005235v1",
+   "kind": "study",
+   "chars": 1998,
+   "index": "hal",
+   "title": "Slow. Désir et désillusion"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Twist is a dance that was inspired by rock and roll music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "From 1959 to the early sixties it became a worldwide dance craze.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance became passé among teenagers as it became acceptable among adults.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The hips, torso, and legs rotate on the balls of the feet as a single unit.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The feet grind back and forth on the floor, and the dance can be varied in speed.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The twist is a dance without contact that requires little space.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Twist",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Twist_(baile)",
+   "quote": "El twist es un baile basado en el rock and roll muy popular a comienzos de la década de 1960",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Twist_(baile)",
+   "quote": "Por el contrario, el twist es un baile sin contacto que requiere poco espacio y se puede realizar en solitario, en fila o en una multitud caótica.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 6,
+  "eric": 5
+ }
+}

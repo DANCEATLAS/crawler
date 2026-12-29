@@ -1,6 +1,6 @@
 # Ballroom dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -143,6 +143,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.
+NARRATION: Teachers of this dance warn against: not changing weight on counts 3 and 6
+NARRATION: Teachers of this dance warn against: rushing back into closed hold
 NARRATION: Teachers of this dance warn against: not changing body weight on the together steps
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -213,6 +215,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.
+NARRATION: Teachers of this dance warn against: not changing weight on counts 3 and 6
+NARRATION: Teachers of this dance warn against: rushing back into closed hold
 NARRATION: Teachers of this dance warn against: not changing body weight on the together steps
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -282,6 +286,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.
+NARRATION: Teachers of this dance warn against: not changing weight on counts 3 and 6
+NARRATION: Teachers of this dance warn against: rushing back into closed hold
 NARRATION: Teachers of this dance warn against: not changing body weight on the together steps
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -326,10 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3 / slow-quick-quick / 1-to-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: walk walk walk walk; forward side together; 1 2 3; change body weight; left leg forward; triple step
-Common mistakes the studied teachers name: not changing body weight on the together steps
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk walk walk; forward side together; 1 2 3; 1-2-3; 4-5-6; slow-quick-quick; side-together-side; forward-side-together; change body weight; left leg forward; triple step
+Common mistakes the studied teachers name: not changing weight on counts 3 and 6; rushing back into closed hold; not changing body weight on the together steps
 
 Sources (9): https://en.wikipedia.org/wiki/Ballroom_dance; https://www.wikidata.org/wiki/Q1085001; https://es.wikipedia.org/wiki/Baile_de_salón; https://fr.wikipedia.org/wiki/Danse_de_salon; https://pt.wikipedia.org/wiki/Dança_de_salão; https://it.wikipedia.org/wiki/Ballo_da_sala; https://archive.org/details/sim_after-dark_1961-07_2_7; https://archive.org/details/sim_after-dark_1961-12_2_12

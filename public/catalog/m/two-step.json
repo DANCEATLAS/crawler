@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 3,
-  "one_witness": 3,
-  "missing": 23
+  "one_witness": 4,
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -57,13 +57,37 @@
    "state": "one witness",
    "value": [
     {
-     "step": "Basic Step",
+     "step": "The Basket Whip",
      "counts": "quick-quick-slow-slow",
      "teacher": "Social Dance Online",
-     "lesson": "yy4buT2AYvk"
+     "lesson": "imlpSd949xE"
     },
     {
-     "step": "Promenade",
+     "step": "Whip with Inside Turn",
+     "counts": "quick-quick-slow-slow",
+     "teacher": "Social Dance Online",
+     "lesson": "imlpSd949xE"
+    },
+    {
+     "step": "The Lariat",
+     "counts": "quick-quick-slow-slow",
+     "teacher": "Social Dance Online",
+     "lesson": "imlpSd949xE"
+    },
+    {
+     "step": "Whip with Outside Turn",
+     "counts": "quick-quick-slow-slow",
+     "teacher": "Social Dance Online",
+     "lesson": "imlpSd949xE"
+    },
+    {
+     "step": "The Belt Loop Weave",
+     "counts": "quick-quick-slow-slow",
+     "teacher": "Social Dance Online",
+     "lesson": "imlpSd949xE"
+    },
+    {
+     "step": "Basic Step",
      "counts": "quick-quick-slow-slow",
      "teacher": "Social Dance Online",
      "lesson": "yy4buT2AYvk"
@@ -156,7 +180,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Going behind the partner instead of through where the partner is at",
+     "teacher": "Social Dance Online"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -174,5 +207,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-29"
 }

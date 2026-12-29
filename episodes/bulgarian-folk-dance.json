@@ -2,7 +2,7 @@
  "slug": "bulgarian-folk-dance",
  "name": "Bulgarian Folk Dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-12-25T17:06:15Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -275,7 +275,7 @@
       "Footwork from the sources: Intricate footwork including hop-steps, cross steps in front or behind, stamps, foot slaps, and scissor steps."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -316,7 +316,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid cutting in at the head of the dance line in front of the line leader."
+      "Avoid cutting in at the head of the dance line in front of the line leader.",
+      "Teachers of this dance warn against: the teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -416,7 +417,7 @@
       "Step 2: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -460,7 +461,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid cutting in at the head of the dance line in front of the line leader."
+      "Avoid cutting in at the head of the dance line in front of the line leader.",
+      "Teachers of this dance warn against: the teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -560,7 +562,7 @@
       "Step 2: Paydushko line retreat: move backward using four hop-steps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -603,7 +605,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid cutting in at the head of the dance line in front of the line leader."
+      "Avoid cutting in at the head of the dance line in front of the line leader.",
+      "Teachers of this dance warn against: the teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -804,23 +807,28 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "one two three four",
    "and one two three four"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "the teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement"
+  ],
   "segment_order": [
    "full_demo",
    "breakdown",
    "follow_along",
+   "intro",
+   "slow_practice",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -828,6 +836,21 @@
     "name": "Basic Horo step",
     "counts": "1-2-3-4",
     "description": "A series of steps involving weight shifts and leg lifts in a circle."
+   },
+   {
+    "name": "Първа фигура",
+    "counts": "1-2-3",
+    "description": "A sequence of three steps repeated four times."
+   },
+   {
+    "name": "Втора фигура",
+    "counts": "1-2-3",
+    "description": "A sequence of steps involving a cross, a high braid, and a turn."
+   },
+   {
+    "name": "Трета фигура",
+    "counts": "1-2-3",
+    "description": "A sequence of steps that starts after the first figure."
    }
   ]
  },
@@ -843,6 +866,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a95cc855b907c14968cc7f29b93725c92ed7705889f1357f2bb8cc45a6378127",
+ "input_fingerprint": "8fbe0a86e4c17f07917973bf3fcc996b38435171c1e4fbd18be2a5471b0449bf",
  "hero_checked": "pass"
 }

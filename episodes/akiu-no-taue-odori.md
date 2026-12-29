@@ -1,6 +1,6 @@
 # Akiu no Taue Odori — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -18,18 +18,18 @@ ON SCREEN: Title card: Akiu no Taue Odori · Japan · 17th century to present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The dance emerged in the late seventeenth century in the Akiu region of northern Japan.
-NARRATION: It was originally a ritual for the Lunar New Year, intended to secure a successful rice harvest through sympathetic magic—simulating the work to ensure the result.
-NARRATION: Over centuries, it evolved from a religious necessity into a community-based folk performance.
+NARRATION: The dance emerged in the late 17th century in the Akiu region of northern Japan.
+NARRATION: It began as a Lunar New Year ritual using sympathetic magic to ensure a successful rice harvest by simulating the work.
+NARRATION: Over the centuries, it transitioned from a religious necessity into a community folk performance.
 ON SCREEN: Map: Japan · East Asia
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Originally performed at the Lunar New Year to pray for a good harvest, the dance now takes place during spring and autumn festivals.
-NARRATION: It represents the community's reliance on rice and their shared agricultural history.
-NARRATION: While it has lost its primary role as a religious guarantor of crop yields due to modern farming, it remains a vital symbol of group identity and local heritage in Sendai.
-NARRATION: Today it is a living tradition.
+NARRATION: Originally performed at the Lunar New Year, the dance now occurs during spring and autumn festivals.
+NARRATION: It reflects the community's agricultural history and reliance on rice.
+NARRATION: While modern farming has replaced its role as a religious guarantor of yields, it remains a vital symbol of local heritage and identity in Sendai.
+NARRATION: Today, it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -44,10 +44,10 @@ ON SCREEN: Formation: Dancers align themselves in one or two rows
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The musical accompaniment is provided by a traditional ensemble featuring the yokobue (a Japanese transverse flute), drums, and bells.
-NARRATION: These instruments provide the rhythmic framework for the simulated planting motions.
-NARRATION: Listen for the yokobue (flute), drums, bells.
-NARRATION: The sound is dominated by the high-pitched, melodic lines of the yokobue flute, punctuated by the sharp strikes of bells and the grounding pulse of traditional Japanese drums.
+NARRATION: A traditional ensemble provides the accompaniment, featuring a yokobue flute, drums, and bells.
+NARRATION: These instruments create the rhythmic framework for the planting motions.
+NARRATION: Listen for the yokobue flute, drums, and bells.
+NARRATION: The sound is defined by the high-pitched melodic lines of the flute, punctuated by sharp bell strikes and the pulse of the drums.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -55,24 +55,24 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Female dancers wear brightly colored kimonos and distinctive, large floral headdresses that are a hallmark of the tradition.
-NARRATION: They carry fans or bells as hand props.
-NARRATION: Performances traditionally take place outdoors at temples or shrines during spring and autumn festivals, often on a flat ground area that serves as a temporary stage for the community to gather around.
+NARRATION: The dancers wear bright kimonos and distinctive, large floral headdresses.
+NARRATION: They carry fans or bells as props.
+NARRATION: Performances take place outdoors at temples or shrines during festivals, using a flat area of ground as a community stage.
 ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: The sources do not name individual historical figures, as the dance is maintained by the collective residents of the town of Akiu.
-NARRATION: While the Akiu version is the most recognized, the sources note that similar rice-planting dances (taue odori) were performed in various communities throughout the northern region of Japan since the seventeenth century.
-NARRATION: Akiu no Taue Odori is a specific subclass of 'taue odori' (rice-planting dances), a broader category of Japanese folk performance related to agricultural rituals.
+NARRATION: No individual historical figures are named, as the dance is maintained by the collective residents of Akiu.
+NARRATION: While the Akiu version is the most recognized, similar rice-planting dances, or taue odori, have been performed across northern Japan since the 17th century.
+NARRATION: Akiu no Taue Odori is a specific subclass of taue odori, a broader category of Japanese agricultural ritual performance.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Akiu no Taue Odori is parent of Taue Odori: Akiu no Taue Odori is a specific regional variant of the broader Japanese rice-planting dance tradition.
+NARRATION: Akiu no Taue Odori is a specific regional variant of the broader Japanese rice-planting dance tradition.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
@@ -84,8 +84,8 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: In the heart of Sendai, ten women in floral crowns recreate a 300-year-old ritual to ensure the survival of their community's harvest.
-NARRATION: Sources: 4 references are listed with the profile.
+NARRATION: In the heart of Sendai, ten women in floral crowns recreate a 300-year-old ritual to honor their community's harvest.
+NARRATION: Four references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
@@ -98,9 +98,9 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Bending motions to evoke the gestures of the rice cycle
-NARRATION: Holding fans or bells; gestures designed to evoke rice transplantation
-NARRATION: Bending and straightening to simulate field work
+NARRATION: Use bending motions to evoke the rice cycle.
+NARRATION: Hold fans or bells to simulate rice transplantation.
+NARRATION: Bend and straighten to mimic field work.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -137,8 +137,8 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Follow the count-in.
+NARRATION: Perform the full sequence at tempo, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -160,9 +160,9 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Bending motions to evoke the gestures of the rice cycle
-NARRATION: Holding fans or bells; gestures designed to evoke rice transplantation
-NARRATION: Bending and straightening to simulate field work
+NARRATION: Use bending motions to evoke the rice cycle.
+NARRATION: Hold fans or bells to simulate rice transplantation.
+NARRATION: Bend and straighten to mimic field work.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -181,7 +181,7 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Taue simulation: Movements designed to evoke the gestures of transplanting seedlings into a large rice field filled with water
+NARRATION: Taue simulation: Use movements that evoke transplanting seedlings into a water-filled rice field.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -200,8 +200,8 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers align themselves in one or two rows
+NARRATION: Follow the count-in.
+NARRATION: Perform the full sequence at tempo, twice. Dancers align in one or two rows.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -223,9 +223,9 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Bending motions to evoke the gestures of the rice cycle
-NARRATION: Holding fans or bells; gestures designed to evoke rice transplantation
-NARRATION: Bending and straightening to simulate field work
+NARRATION: Use bending motions to evoke the rice cycle.
+NARRATION: Hold fans or bells to simulate rice transplantation.
+NARRATION: Bend and straighten to mimic field work.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -244,7 +244,7 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Taue simulation: Movements designed to evoke the gestures of transplanting seedlings into a large rice field filled with water
+NARRATION: Taue simulation: Use movements that evoke transplanting seedlings into a water-filled rice field.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -263,8 +263,8 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers align themselves in one or two rows
+NARRATION: Follow the count-in.
+NARRATION: Perform the full sequence at tempo, twice. Dancers align in one or two rows.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full

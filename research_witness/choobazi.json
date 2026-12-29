@@ -1,0 +1,121 @@
+{
+ "slug": "choobazi",
+ "version": 4,
+ "fingerprint": "3c1156a6b5f85450",
+ "asked_at": "2026-12-29T18:58:05Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Choobazi",
+   "kind": "encyclopedia",
+   "chars": 1609
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Chub_bazi",
+   "kind": "encyclopedia",
+   "chars": 1877
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Choobazi is one of the Lorry dances and mostly common among Bakhtiari lorr",
+   "stands_on": "https://en.wikipedia.org/wiki/Choobazi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The number of Choobazi players is two and the game includes two timber means",
+   "stands_on": "https://en.wikipedia.org/wiki/Choobazi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Attacker screams loud during his attack and try to undermine opponent's morale",
+   "stands_on": "https://en.wikipedia.org/wiki/Choobazi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Someone who is skillful in the game and can rotate the playing field without fatigue is called stunting doer",
+   "stands_on": "https://en.wikipedia.org/wiki/Choobazi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le chub bāzi est une danse traditionnelle qu'on retrouve dans différentes régions d'Iran",
+   "stands_on": "https://fr.wikipedia.org/wiki/Chub_bazi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "deux adversaires masculins s'affrontent à tour de rôle sur une chorégraphie improvisée",
+   "stands_on": "https://fr.wikipedia.org/wiki/Chub_bazi",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Choobazi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sometimes it may be a woman or a man to play."
+    }
+   ]
+  },
+  {
+   "text": "Il s'agit d'une danse pratiquée à deux ou à plusieurs où chaque danseur tient un petit bâton dans chaque main",
+   "stands_on": "https://fr.wikipedia.org/wiki/Chub_bazi",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 1,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Chub_bazi",
+   "quote": "La première, que l'on retrouve chez les tribus Lors (en particulier Bakhtiaris), ainsi que chez les Kachkaïs, est un jeu qui a généralement lieu au début d'un mariage.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Choobazi",
+   "quote": "Choobazi is one of the Lorry dances and mostly common among \"Bakhtiari lorr\" and some common among villagers' and nomadic of Lorestan and is often implemented accompanied by dancing at weddings.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Choobazi",
+   "quote": "The number of Choobazi players is two and the game includes two timber means a timber approximately one and a half meters and a little shorter than that. One player takes longer wood stick and others shorter and attack and defense against e",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

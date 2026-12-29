@@ -1,0 +1,165 @@
+{
+ "slug": "arkan-dance",
+ "version": 4,
+ "fingerprint": "00142e1832b5a943",
+ "asked_at": "2026-12-29T18:54:37Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Arkan_(dance)",
+   "kind": "encyclopedia",
+   "chars": 1619
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Arkan_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1190
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+   "kind": "encyclopedia",
+   "chars": 1374
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Arkan is a circle dance of the Hutsul people in southwestern Ukraine.",
+   "stands_on": "https://en.wikipedia.org/wiki/Arkan_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Arkan_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Arkan (en ukrainien : Aркан, Aрґан) est une danse en cercle qui vient des peuples Hutsul de l'Ukraine (de Hutsulshchyna, une région dans le sud-ouest de l'Ukraine)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Arkan means lasso and is derived from Turkic roots.",
+   "stands_on": "https://en.wikipedia.org/wiki/Arkan_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Arkan_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le mot signifie lasso, emprunté à la langue turque."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il nome è di origine turcica e significa letteralmente lazo"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was a rite of passage for 20-year-old men to become 'lehin'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Arkan_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic step involves a side step, a cross behind, and a high-knee hop.",
+   "stands_on": "https://en.wikipedia.org/wiki/Arkan_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers perform with their arms on each other's shoulders.",
+   "stands_on": "https://en.wikipedia.org/wiki/Arkan_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Arkan_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les bras des hommes sont sur les épaules des autres."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "i partecipanti, ponendosi vicendevolmente le braccia sulle spalle e disponendosi a cerchio o semicerchio"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is traditionally performed around a bonfire.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Arkan_(danse)",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "un riferimento sia alla disposizione dei danzatori – in origine attorno ad un falò"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Arkan is performed in a 2/4 rhythm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Arkan_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A leader directs the group with vocal signals to change the dance.",
+   "stands_on": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 6,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+   "quote": "L'arkàn (in ucraino aркaн?, o meno frequentemente aрґан, traslitterato argan) è una danza di gruppo in cerchio, maschile, tradizionale del gruppo etnico ucraino degli Hutsuli stanziati nelle oblast' di Ivano-Frankivs'k, Černivci e della Tra",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Arkan_(danse)",
+   "quote": "La danse commence avec le pied droit faisant un pas sur le côté (ou un double piétinement), le pied gauche croise en derrière, le pied droit se déplace à nouveau sur le côté et le pied gauche saute devant le danseur avec un genou plié.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+   "quote": "la sequenza dei passi laterali comincia con il piede destro verso destra, seguito dal sinistro che lo incrocia posteriormente e da un altro spostamento del piede destro sul suo lato.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

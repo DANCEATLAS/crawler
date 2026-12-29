@@ -597,6 +597,172 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "t5SLaiw2fNo",
+   "url": "https://www.youtube.com/watch?v=t5SLaiw2fNo",
+   "title": "LAS ORIHUELA - TUTORIAL ZAMACUECA",
+   "channel": "Las Orihuela",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance routine to music."
+    },
+    {
+     "t": "0:46",
+     "seconds": 46,
+     "segment": "intro",
+     "note": "The teacher welcomes the viewers and introduces the tutorial."
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "context",
+     "note": "The teacher explains the basic posture and stance for the dance."
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic step and arm movements."
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "breakdown",
+     "note": "The teacher introduces and explains the first step."
+    },
+    {
+     "t": "3:21",
+     "seconds": 201,
+     "segment": "breakdown",
+     "note": "The teacher explains the second step."
+    },
+    {
+     "t": "4:09",
+     "seconds": 249,
+     "segment": "breakdown",
+     "note": "The teacher explains the third step."
+    },
+    {
+     "t": "5:37",
+     "seconds": 337,
+     "segment": "layering",
+     "note": "The teacher adds a jumping element to the previous steps."
+    },
+    {
+     "t": "5:53",
+     "seconds": 353,
+     "segment": "music_practice",
+     "note": "The teacher performs the full routine with the added jumps to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico",
+     "counts": "1-2-3",
+     "description": "A marching-like step with arm movements."
+    },
+    {
+     "name": "Paso 1",
+     "counts": "1-2-3",
+     "description": "A step involving hip movement and arm coordination."
+    },
+    {
+     "name": "Paso 2",
+     "counts": "1-2-3",
+     "description": "A step focusing on the right arm movement while the left remains still."
+    },
+    {
+     "name": "Paso 3",
+     "counts": "1-2-3",
+     "description": "A step involving rotation of the body and alternating arm movements."
+    }
+   ],
+   "cues": [
+    "Adelante y atrás",
+    "Meneando todo el tiempo",
+    "Arriba, adelante, arriba, atrás"
+   ],
+   "images": [
+    "El paso básico es como marchando",
+    "El pañuelo va por delante hacia arriba"
+   ],
+   "common_mistakes": [
+    "Not moving the hips enough",
+    "Not coordinating the arm and leg movements"
+   ],
+   "safety": [
+    "Mantener las rodillas flexionadas"
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, using clear, repetitive verbal instructions. She breaks down complex movements into manageable, sequential steps, ensuring the student understands the mechanics of each part.",
+   "distinctive_method": "The teacher uses a 'layering' approach, where she teaches the basic steps first and then adds more complex elements like jumps later in the lesson.",
+   "what_works": [
+    "Clear, step-by-step breakdown",
+    "Repetitive practice of each step",
+    "Visual demonstration of the steps"
+   ],
+   "what_hinders": [
+    "The fast pace of the music during the full demo"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher performs the dance with a handkerchief in each hand, moving her hips and feet in a rhythmic, marching-like pattern.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 125,
+     "end_s": 135,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the arm movement, showing how one arm goes up while the other goes down in an undulating motion.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 157,
+     "end_s": 165,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork, showing how the right foot moves forward and backward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 225,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the arm and leg coordination, showing how the right arm moves with the right foot.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 305,
+     "end_s": 315,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a turn, showing how to rotate the body while continuing the basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -659,6 +825,6 @@
   "polished": false,
   "file": "episodes/zamacueca.json"
  },
- "fingerprint": "f25705eb6a17f5fb",
- "updated": "2026-12-27"
+ "fingerprint": "cc48d917ac07ea90",
+ "updated": "2026-12-29"
 }

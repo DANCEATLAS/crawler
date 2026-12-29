@@ -2,7 +2,7 @@
  "slug": "hasapiko",
  "version": 4,
  "fingerprint": "118cd4ffe2962371",
- "asked_at": "2026-12-28T20:56:06Z",
+ "asked_at": "2026-12-29T18:33:59Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,18 +24,119 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance originated as a battle mime with swords by the Greek butchers' guild in the Middle Ages.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hasapiko",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hasapiko",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Fue la danza de la asociación de carniceros griegos, que la adoptó de los militares de la época bizantina durante la Edad Media como una pantomima de batalla con espadas"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The slow version is called hasapikos varys and typically uses a 4/4 meter.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hasapiko",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hasapiko",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La versión lenta de la danza llamada de distintas maneras, como Argos o Baris (αργός η βαρής), Hasapiko variar (χασάπικο βαρύ) o hasapikos Varys (βαρύς χασάπικος), que por lo general emplea un ritmo 4/4."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers communicate the order of variations through shoulder taps.",
+   "stands_on": "https://es.wikipedia.org/wiki/Hasapiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed with hands on the shoulders of companions.",
+   "stands_on": "https://es.wikipedia.org/wiki/Hasapiko",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Chasapiko",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Er wird im 4/4-Rhythmus von einer oder mehreren Personen nebeneinander mit Schulterfassung getanzt."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Sirtaki was invented for the film Zorba the Greek because of an injury to Anthony Quinn.",
+   "stands_on": "https://es.wikipedia.org/wiki/Hasapiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance has no fixed step sequence and is performed in a line with shoulder hold.",
+   "stands_on": "https://de.wikipedia.org/wiki/Chasapiko",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hasapiko",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danza se realiza con las manos en los hombros de los compañeros y los bailarines improvisan el orden de las variaciones"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The fast version is known as Hasaposerviko, referencing Serbian and Balkan influences.",
+   "stands_on": "https://es.wikipedia.org/wiki/Hasapiko",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 8,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 4,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Chasapiko",
+   "quote": "Chasapiko, Hassapikos (griechisch Χασάπικο) oder auch Makelarikos (griechisch Μακελλάρικος) ist ein griechischer Volkstanz – ursprünglich der Tanz der Metzgergilde.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Chasapiko",
+   "quote": "Der Sirtaki wurde speziell für den Film kreiert und ist eine Umsetzung des Chasapiko.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Hasapiko",
+   "quote": "The fast version of the dance—variously called grigoro hasapiko (γρήγορο χασάπικο or the hasaposerviko (χασαποσέρβικο)—uses a 24 meter.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

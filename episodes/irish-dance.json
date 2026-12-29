@@ -2,7 +2,7 @@
  "slug": "irish-dance",
  "name": "Irish dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-12-02T07:36:20Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -274,7 +274,7 @@
       "Footwork from the sources: intricate and fast footwork performed high on the balls of the feet"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -317,7 +317,9 @@
      "duration_s": 60,
      "narration": [
       "arms moving away from the sides during strict competition routines",
-      "Teachers of this dance warn against: tripping yourself over when bringing the leg down"
+      "Teachers of this dance warn against: tripping yourself over when bringing the leg down",
+      "Teachers of this dance warn against: knees being pliéed",
+      "Teachers of this dance warn against: knees going in opposite directions"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -417,7 +419,7 @@
       "Step 2: Soft shoe light reel travelling steps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -463,7 +465,9 @@
      "duration_s": 60,
      "narration": [
       "arms moving away from the sides during strict competition routines",
-      "Teachers of this dance warn against: tripping yourself over when bringing the leg down"
+      "Teachers of this dance warn against: tripping yourself over when bringing the leg down",
+      "Teachers of this dance warn against: knees being pliéed",
+      "Teachers of this dance warn against: knees going in opposite directions"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -563,7 +567,7 @@
       "Step 2: Ceili figure progression in square formation"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -607,7 +611,9 @@
      "duration_s": 60,
      "narration": [
       "arms moving away from the sides during strict competition routines",
-      "Teachers of this dance warn against: tripping yourself over when bringing the leg down"
+      "Teachers of this dance warn against: tripping yourself over when bringing the leg down",
+      "Teachers of this dance warn against: knees being pliéed",
+      "Teachers of this dance warn against: knees going in opposite directions"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -863,28 +869,39 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-and",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back",
-   "tempo progression: slow → full"
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "right foot point",
    "switch point",
    "touch the floor with our big toe",
-   "push off your back foot"
+   "push off your back foot",
+   "knees locked",
+   "heels together",
+   "toes out",
+   "arms back",
+   "turnout engaged",
+   "inside ankles forward"
   ],
   "common_mistakes": [
-   "tripping yourself over when bringing the leg down"
+   "tripping yourself over when bringing the leg down",
+   "knees being pliéed",
+   "knees going in opposite directions",
+   "sitting"
   ],
   "segment_order": [
    "intro",
    "context",
+   "breakdown",
    "music_practice",
-   "breakdown"
+   "recap"
   ],
   "steps_as_taught": [
    {
@@ -901,6 +918,21 @@
     "name": "Cut",
     "counts": "3 and",
     "description": "Bringing the foot up and over in a dab-like motion."
+   },
+   {
+    "name": "First position",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Heels together, knees locked, toes out, arms back."
+   },
+   {
+    "name": "Second position (heel-to-toe)",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Heel of one foot placed against the toe of the other, turnout engaged."
+   },
+   {
+    "name": "Point",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Big toe pointed straight out in line with the belly button."
    },
    {
     "name": "point hop back",
@@ -921,16 +953,6 @@
     "name": "back 2, 3's",
     "counts": "",
     "description": "A variation of the 3's step performed while moving backward."
-   },
-   {
-    "name": "7's",
-    "counts": "",
-    "description": "A step involving seven weight changes."
-   },
-   {
-    "name": "jump overs",
-    "counts": "",
-    "description": "A step involving jumping and crossing the feet."
    }
   ]
  },
@@ -950,6 +972,6 @@
  "claims_verified": 7,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "7f8b80365a2c95acdc3c5c38321b4fa1a88185597860b86b35a82d5df0174661",
+ "input_fingerprint": "8eebf6417d92df12ab8cc1d0ba3c403adc18b4b99929111156b83e7c6ab1b0a1",
  "hero_checked": "pass"
 }

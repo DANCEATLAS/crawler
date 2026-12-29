@@ -1,6 +1,6 @@
 # Polka — episode pack
 
-*Status: complete · built 2026-12-26 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-29 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward or sideways with the leading foot (Count 1)
 NARRATION: Close the trailing foot to the leading foot (Count &)
-NARRATION: Count it: 1-and-2 / 3-and-4 / triple-1 / triple-2.
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-and-2 / 3-and-4 / triple-1 / triple-2. The meter is 2/4.
+NARRATION: Count: 1-2-3-4. The meter is 2/4.
 NARRATION: Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,17 +117,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step forward or sideways with the leading foot (Count 1)
 NARRATION: Step 2: Close the trailing foot to the leading foot (Count &)
 NARRATION: Footwork from the sources: Three quick steps followed by a hop; steps are small and 'half-sized' (půlka).
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward or sideways again with the leading foot (Count 2)
 NARRATION: Step 4: Perform a small hop or lift on the leading foot while bringing the other leg through (Count &)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,13 +139,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples.
+NARRATION: Teachers of this dance warn against: separar las piernas
 NARRATION: Teachers of this dance warn against: zigzagging instead of staying in a straight line
 NARRATION: Teachers of this dance warn against: blurring the lines of which triple has the turn
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-and-2 / 3-and-4 / triple-1 / triple-2.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -175,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-and-2 / 3-and-4 / triple-1 / triple-2. The meter is 2/4.
+NARRATION: Count: 1-2-3-4. The meter is 2/4.
 NARRATION: Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -185,10 +186,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward or sideways with the leading foot (Count 1)
 NARRATION: Step 2: Close the trailing foot to the leading foot (Count &)
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward or sideways again with the leading foot (Count 2)
@@ -198,7 +199,7 @@ NARRATION: The Rotation: A full 360-degree turn executed over two measures of mu
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,13 +211,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples.
+NARRATION: Teachers of this dance warn against: separar las piernas
 NARRATION: Teachers of this dance warn against: zigzagging instead of staying in a straight line
 NARRATION: Teachers of this dance warn against: blurring the lines of which triple has the turn
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-and-2 / 3-and-4 / triple-1 / triple-2.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples travel counter-clockwise around the dance floor in a circular path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -246,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-and-2 / 3-and-4 / triple-1 / triple-2. The meter is 2/4.
+NARRATION: Count: 1-2-3-4. The meter is 2/4.
 NARRATION: Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -256,10 +258,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward or sideways again with the leading foot (Count 2)
 NARRATION: Step 2: Perform a small hop or lift on the leading foot while bringing the other leg through (Count &)
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Polka Step: A chassis step (step-close-step) followed by a hop.
@@ -267,7 +269,7 @@ NARRATION: The Rotation: A full 360-degree turn executed over two measures of mu
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -279,13 +281,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples.
+NARRATION: Teachers of this dance warn against: separar las piernas
 NARRATION: Teachers of this dance warn against: zigzagging instead of staying in a straight line
 NARRATION: Teachers of this dance warn against: blurring the lines of which triple has the turn
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-and-2 / 3-and-4 / triple-1 / triple-2.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples travel counter-clockwise around the dance floor in a circular path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -324,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-and-2 / 3-and-4 / triple-1 / triple-2
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: triple step; start and finish; yes and no; right foot left foot right foot; 1 2 3
-Common mistakes the studied teachers name: zigzagging instead of staying in a straight line; blurring the lines of which triple has the turn
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: derecho derecho; adelante atrs; en mi sitio; triple step; start and finish; yes and no; right foot left foot right foot; 1 2 3
+Common mistakes the studied teachers name: separar las piernas; zigzagging instead of staying in a straight line; blurring the lines of which triple has the turn
 
 Sources (8): https://en.wikipedia.org/wiki/Polka; https://www.wikidata.org/wiki/Q153071; https://es.wikipedia.org/wiki/Polca; https://fr.wikipedia.org/wiki/Polka_(danse); https://pt.wikipedia.org/wiki/Polca; https://de.wikipedia.org/wiki/Polka; https://archive.org/details/danceman235; https://archive.org/details/concertinahowtop00devi

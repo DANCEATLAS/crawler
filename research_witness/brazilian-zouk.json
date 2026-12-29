@@ -1,0 +1,130 @@
+{
+ "slug": "brazilian-zouk",
+ "version": 4,
+ "fingerprint": "2b45db9fd280d7ae",
+ "asked_at": "2026-12-29T18:55:22Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+   "kind": "encyclopedia",
+   "chars": 5297
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Zouk_brasileiro",
+   "kind": "encyclopedia",
+   "chars": 4381
+  },
+  {
+   "url": "https://seer.ufrgs.br/index.php/presenca/article/view/134784",
+   "kind": "study",
+   "chars": 744,
+   "index": "doaj",
+   "title": "Tensions of the Historiographic Traces of Brazilian Zouk"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Brazilian Zouk originated in Brazil during the early 1990s as an evolution of Lambada.",
+   "stands_on": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name was standardized in 2006 to distinguish the dance from the music.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Zouk_brasileiro",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The most defining feature is the follower's off-axis upper body movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rio-style Zouk includes specific named patterns like Viradinha and Elástico.",
+   "stands_on": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Zouk_brasileiro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Zouk tradicional (ou zouk carioca) Criadores Adilio Porto (Zoukcreator ) e Renata Pecanha é um estilo de zouk brasileiro que pode ser tanto linear quanto circular, e contém um conjunto de elementos ou padrões básicos que são conhecidos por um determinado nome (em português), basico ,Lateral , Viradinha , Elástico.e Bon"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lamba Zouk is distinguished by its continuous, non-stop movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Zouk_brasileiro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Lamba zouk (ou zouk lambada, ou estilo Porto Seguro) tem a ligação mais próxima com a lambada. Caracteriza-se por um movimento constante e ininterrupto, ao contrário do estilo Tradicional."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance has incorporated modern genres like R'n'B and Hip Hop.",
+   "stands_on": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Zouk_brasileiro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Com o tempo, os dançarinos de zouk experimentaram e incorporaram outros estilos de música ao zouk, como R'n'B, pop, hip hop e contemporâneo."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 3,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Zouk_brasileiro",
+   "quote": "O zouk brasileiro é uma dança parceira que começou no Brasil no início dos anos 1990.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+   "quote": "The term \"Brazilian Zouk\" was adopted in order to distinguish the dance style from the musical genre.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

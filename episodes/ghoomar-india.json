@@ -2,7 +2,7 @@
  "slug": "ghoomar-india",
  "name": "Ghoomar",
  "pack_version": "e2",
- "built_at": "2026-12-28T20:54:09Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-12-17T17:09:10Z",
  "qc_score": 9.7,
  "status": "withheld-chapters",
@@ -64,7 +64,7 @@
      "This is Ghoomar. Bhil tribal origin; adopted by Rajput courts."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (mmnBkix5ZJA)",
      "Title card: Ghoomar · India · Bhil tribal origin; adopted by Rajput courts"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Twirling Pirouette."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (mmnBkix5ZJA)",
      "Captions name each signature move as it appears",
      "Formation: moving in and out of a wide circle"
     ],
@@ -267,7 +267,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "mmnBkix5ZJA",
+   "checked_by_vision_model": true,
+   "title": "Rajputana Ghoomar… #barkatarora"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -351,7 +355,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "two or more connections"
  ],
  "sources": [
@@ -362,6 +365,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4e1228d3cb6691dfd3f3fd05d581f90506ed7be9b0cb8d9bf92edbd809f00101",
- "hero_checked": "fail"
+ "input_fingerprint": "c5025b37c2bd9bea82615ae6f9a8349f237a6a20a1be2d789b49bbbcb9517782",
+ "hero_checked": "pass"
 }

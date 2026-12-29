@@ -2,7 +2,7 @@
  "slug": "lindy-hop",
  "name": "Lindy Hop",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-12-03T12:44:31Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -314,16 +314,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: not focusing on the standing leg",
+      "Teachers of this dance warn against: over-focusing on the kicking leg"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -460,16 +460,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: not focusing on the standing leg",
+      "Teachers of this dance warn against: over-focusing on the kicking leg"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -605,16 +605,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: not focusing on the standing leg",
+      "Teachers of this dance warn against: over-focusing on the kicking leg"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -839,12 +839,12 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "rock-step triple-step step-step triple-step",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, mirror",
    "tempo progression: full"
   ],
   "cues": [
@@ -852,12 +852,20 @@
    "triple step",
    "pop out",
    "circle",
-   "charleston time"
+   "charleston time",
+   "focus on that standing leg",
+   "don't even think about the kicking leg"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "not focusing on the standing leg",
+   "over-focusing on the kicking leg"
+  ],
   "segment_order": [
    "intro",
-   "breakdown"
+   "warmup",
+   "context",
+   "breakdown",
+   "follow_along"
   ],
   "steps_as_taught": [
    {
@@ -889,14 +897,18 @@
     "name": "Dip",
     "counts": "4-count",
     "description": "Partnered dip ending in a lowered posture."
+   },
+   {
+    "name": "Fall-off-the-log",
+    "counts": "8-count",
+    "description": "A jazz step involving a weight shift and a kick."
    }
   ]
  },
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to",
-  "what to avoid / common mistakes"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Lindy_Hop",
@@ -909,6 +921,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "192f6521740548ea7d259aaf2c056ed804fef86ec475acda9820a676bc063af7",
+ "input_fingerprint": "5b58d41789c5452201a02d20967dff74c3a3104051e6ad7fbcf1f4503160ee41",
  "hero_checked": "pass"
 }

@@ -351,8 +351,8 @@
    "oldest_since": "2026-12-25"
   },
   "picture": {
-   "held": 0,
-   "oldest_since": null
+   "held": 1,
+   "oldest_since": "2026-12-29"
   },
   "recording": {
    "held": 4,
@@ -370,57 +370,73 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "city",
+     "second": "urban area"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Primarily solo",
+     "second": "solo dancing"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "tension in the lower body",
+     "second": "knees bent dynamically"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Fast, rhythmic steps",
+     "second": "fast stepping"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -445,11 +461,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Synthesizers",
+     "second": "synthesizer"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -459,7 +479,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -471,14 +491,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 11,
+   "read": 4,
+   "not_compared": 2,
    "one": 1
   }
  },
  "more": "d/kuduro-angola.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-29"
 }

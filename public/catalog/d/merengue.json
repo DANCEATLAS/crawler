@@ -561,6 +561,139 @@
  },
  "lessons": [
   {
+   "youtube_id": "PtEvldgRhvw",
+   "url": "https://www.youtube.com/watch?v=PtEvldgRhvw",
+   "title": "Si no sabes nada de baile este video es para ti #bailafacilito #shortvideo  #merengue  #comobailar",
+   "channel": "Baila Facilito",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Welcomes viewers to a holiday mini-class for total beginners focusing on Merengue."
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "breakdown",
+     "note": "Demonstrates basic in-place marching and explains lifting the knees."
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "layering",
+     "note": "Introduces hip motion: stepping with the left foot pushes the right hip out and vice versa."
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "Teaches the 'V' step: stepping out, out, in, in."
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "breakdown",
+     "note": "Teaches forward and backward rock steps with a continuous turning step ('vueltita')."
+    },
+    {
+     "t": "1:27",
+     "seconds": 87,
+     "segment": "breakdown",
+     "note": "Teaches side-to-side steps with knee bending and shoulder movement."
+    },
+    {
+     "t": "1:44",
+     "seconds": 104,
+     "segment": "recap",
+     "note": "Chains all combinations together consecutively with back-view counts."
+    },
+    {
+     "t": "2:21",
+     "seconds": 141,
+     "segment": "other",
+     "note": "Closing remarks and invitation to practice with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Marcha básica con cadera",
+     "counts": "1-2-3-4",
+     "description": "Marching on the spot while pushing the hip to the side opposite to the stepped foot."
+    },
+    {
+     "name": "Paso en V",
+     "counts": "1-2-3-4",
+     "description": "Step forward-diagonal out with each foot, then return feet back to center."
+    },
+    {
+     "name": "Adelante y atrás con vuelta",
+     "counts": "1-2-3-4",
+     "description": "Rock step forward, step backward, and execute a 4-beat walking turn in place with hip action."
+    },
+    {
+     "name": "Laterales con hombros",
+     "counts": "1-2-1-2",
+     "description": "Side-to-side stepping with knee flexion and coordinated shoulder shimmy."
+    }
+   ],
+   "cues": [
+    "marcha",
+    "cadera",
+    "abre abre cierra cierra",
+    "adelante atrás",
+    "flexiona",
+    "hombros"
+   ],
+   "teacher_style": "Direct and encouraging, she uses clear back-facing demonstrations designed for absolute beginners. She breaks down footwork first before layering on opposite hip action and arm styling.",
+   "distinctive_method": "Explains Dominican merengue hip mechanics using an overt contra-lateral cue ('step left, hip goes right') before chaining four solo party variations.",
+   "what_works": [
+    "Teaching primarily from the back allows the viewer to follow feet without mentally reversing left and right.",
+    "Clear explanation that stepping onto one leg sends the opposite hip out."
+   ],
+   "what_hinders": [
+    "Quick pacing with minimal repetition before moving onto the next variation."
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Teacher stands back to camera, marching in place while alternately lifting heels, then introduces contra-body hip pop on each weight placement.",
+     "viewpoint": "back",
+     "cannot_infer": "Exact degree of sole contact inside high-heeled dance shoes.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 52,
+     "topic": "movement",
+     "observation": "Teacher steps left foot diagonally forward, right diagonally forward, then steps left back to center, right back to center.",
+     "viewpoint": "back",
+     "cannot_infer": "Exact width of stride relative to natural hip width.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 112,
+     "topic": "movement",
+     "observation": "Teacher completes a 360-degree rotation across four marching steps facing front halfway through.",
+     "viewpoint": "front and back",
+     "cannot_infer": "Weight distribution on balls of feet during rotation.",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "daaHi0jtHlw",
    "url": "https://www.youtube.com/watch?v=daaHi0jtHlw",
    "title": "Five(ish) Minute Dance Lesson: Merengue, Level 1",
@@ -737,13 +870,10 @@
   "languages": [
    "es",
    "fr",
-   "de",
-   "pt",
-   "it",
-   "ja"
+   "de"
   ],
   "file": "episodes/merengue.json"
  },
- "fingerprint": "b4f234b20e0134c1",
- "updated": "2026-12-28"
+ "fingerprint": "05df521d44c3b9ad",
+ "updated": "2026-12-29"
 }

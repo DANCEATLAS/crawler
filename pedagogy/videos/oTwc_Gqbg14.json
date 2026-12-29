@@ -1,0 +1,130 @@
+{
+ "youtube_id": "oTwc_Gqbg14",
+ "slug": "red-river-jig",
+ "dance": "Red River Jig",
+ "title": "Learn the Red River Jig for Competition with Courtney Anaquod",
+ "channel": "Bang Up Productions",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-29T18:08:08Z",
+ "url": "https://www.youtube.com/watch?v=oTwc_Gqbg14",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Courtney Anaquod teaches in a friendly, encouraging manner, demonstrating each step clearly from different angles. She breaks down the counts and transitions while adding encouraging remarks about the workout aspect of the dance.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title and introduction to the video"
+   },
+   {
+    "t": "0:19",
+    "segment": "context",
+    "note": "Courtney introduces herself and explains the purpose of the video"
+   },
+   {
+    "t": "1:11",
+    "segment": "breakdown",
+    "note": "Learning the basic steps of the Red River Jig"
+   },
+   {
+    "t": "3:22",
+    "segment": "slow_practice",
+    "note": "Practicing the steps at a slightly faster pace and slow motion"
+   },
+   {
+    "t": "6:22",
+    "segment": "breakdown",
+    "note": "Introduction to the changes or fancy steps, starting with the double toe tap"
+   }
+  ],
+  "counting_scheme": "1-2-3",
+  "cues": [
+   "heel up, 2, 3",
+   "kick it out, bring it back"
+  ],
+  "metaphors": [
+   "grandfather clock"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Jig Step",
+    "counts": "1-2-3",
+    "description": "Start by lifting the heel up on one, followed by two taps with the opposite foot while hopping."
+   },
+   {
+    "name": "Double Toe Tap",
+    "counts": "1-2-3",
+    "description": "Kick out the foot, bring it back, and perform a double toe tap."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal counting synchronized with foot movements",
+    "Demonstrations from multiple angles showing footwork up close"
+   ],
+   "what_hinders": [
+    "Some explanations of weight distribution are brief"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:20",
+    "text": "Good day, each and every one of you."
+   },
+   {
+    "t": "1:26",
+    "text": "I like to start off with my right foot just because that's my most strongest foot."
+   },
+   {
+    "t": "5:19",
+    "text": "Perfect. I hope you guys are getting it and enjoying this workout."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "A dancer performing traditional steps on a wooden deck outdoors.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact foot placement details due to distance",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 140,
+    "end_s": 150,
+    "topic": "teaching",
+    "observation": "Close-up of feet demonstrating the heel lift and weight shift.",
+    "viewpoint": "side, unknown",
+    "cannot_infer": "exact muscular engagement in the lower leg",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down traditional jigging steps by isolating the heel lift and toe tap counts before adding tempo variations."
+ },
+ "attempts": 1
+}

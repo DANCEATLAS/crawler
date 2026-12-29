@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 2,
   "one_witness": 10,
-  "missing": 18
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,10 +49,11 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to three or six",
    "witnesses": [
-    "the teacher Entre Gente Huancayo, in a filmed lesson"
+    "the teacher Entre Gente Huancayo, in a filmed lesson",
+    "the teacher Las Orihuela, in a filmed lesson"
    ],
    "count": 3,
    "say_otherwise": 1
@@ -89,20 +90,27 @@
      "lesson": "N6lXoe_MZkk"
     },
     {
-     "step": "Planta y media planta",
-     "counts": "8 counts",
-     "teacher": "bailaturitmo",
-     "lesson": "x7A04D1Zbc8"
+     "step": "Paso 1",
+     "counts": "1-2",
+     "teacher": "Las Orihuela",
+     "lesson": "p8d4Y6efMkA"
     },
     {
-     "step": "Rebote con los pies",
-     "counts": "4 counts per side",
-     "teacher": "bailaturitmo",
-     "lesson": "x7A04D1Zbc8"
+     "step": "Paso 2",
+     "counts": "1-2, 1-2-3",
+     "teacher": "Las Orihuela",
+     "lesson": "p8d4Y6efMkA"
+    },
+    {
+     "step": "Paso 3",
+     "counts": "1-2-3",
+     "teacher": "Las Orihuela",
+     "lesson": "p8d4Y6efMkA"
     }
    ],
    "witnesses": [
     "the teacher Entre Gente Huancayo, in a filmed lesson",
+    "the teacher Las Orihuela, in a filmed lesson",
     "the teacher bailaturitmo, in a filmed lesson"
    ]
   },
@@ -196,6 +204,14 @@
     {
      "call": "Plantas, plantas, plantas",
      "teachers": 1
+    },
+    {
+     "call": "rebota",
+     "teachers": 1
+    },
+    {
+     "call": "suavecito",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -211,7 +227,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -224,5 +246,5 @@
   "the_tradition_is_named": "Bolivia, Altiplano (Aymara)",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-29"
 }

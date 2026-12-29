@@ -1,6 +1,6 @@
 # Tondero — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -147,6 +147,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.
 NARRATION: Teachers of this dance warn against: hacer joroba
 NARRATION: Teachers of this dance warn against: separar mucho los pies
+NARRATION: Teachers of this dance warn against: saltar hacia arriba
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -216,6 +217,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.
 NARRATION: Teachers of this dance warn against: hacer joroba
 NARRATION: Teachers of this dance warn against: separar mucho los pies
+NARRATION: Teachers of this dance warn against: saltar hacia arriba
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -286,6 +288,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.
 NARRATION: Teachers of this dance warn against: hacer joroba
 NARRATION: Teachers of this dance warn against: separar mucho los pies
+NARRATION: Teachers of this dance warn against: saltar hacia arriba
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -329,10 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3 / 1-2 1-2
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: cabecezzamente; suavemente; en tres tiempos; 1-2; ta-ta-ka-ta-ta; derecha-izquierda; siempre sentados
-Common mistakes the studied teachers name: hacer joroba; separar mucho los pies
+Cues: cabecezzamente; suavemente; en tres tiempos; 1-2; ta-ta-ka-ta-ta; derecha-izquierda; siempre sentados; taco-punta; rebote hacia abajo; uno-dos
+Common mistakes the studied teachers name: hacer joroba; separar mucho los pies; saltar hacia arriba
 
 Sources (5): https://en.wikipedia.org/wiki/Tondero; https://www.wikidata.org/wiki/Q3531526; https://es.wikipedia.org/wiki/Tondero; https://fr.wikipedia.org/wiki/Tondero; https://it.wikipedia.org/wiki/Tondero

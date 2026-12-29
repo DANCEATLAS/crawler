@@ -1,6 +1,6 @@
 # Sanjuanero — episode pack
 
-*Status: draft · built 2026-12-28 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; teaching steps written out; what to avoid / common mistakes
 

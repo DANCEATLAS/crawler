@@ -6,9 +6,9 @@
  "teacher": "AGAVIK999",
  "teacher_key": "agavik999",
  "teacher_score": 74.3,
- "analysed_at": "2026-11-26T20:46:51Z",
+ "analysed_at": "2026-12-29T17:53:30Z",
  "url": "https://www.youtube.com/watch?v=VO1HD_VRCvs",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,50 +17,63 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher begins by establishing a warm, welcoming connection with the learner. He then leads a simple warm-up to prepare the body, followed by breaking down dance steps into small, manageable chunks. Finally, he guides the learner through practicing these steps with music to build confidence and rhythm.",
-  "signature": "The teacher's intense focus on building a personal, emotional connection with the learner through constant, encouraging, and warm verbal interaction throughout the entire lesson.",
+  "teacher_system": "The teacher starts with a full-body warm-up, then teaches posture and core engagement, breaks down step-by-step weight shifts and arm movements, and finally combines everything into a continuous repetition loop.",
+  "signature": "",
   "screen": {
    "views": [
     "front"
    ],
-   "on_screen": [],
+   "on_screen": [
+    "captions"
+   ],
    "editing": []
   },
   "practices": [
    {
-    "tag": "repetition",
-    "t": "2:46",
-    "what": "The teacher leads a repetitive warm-up sequence, counting aloud to guide the learner through the movements."
+    "tag": "chunking",
+    "t": "1:58",
+    "what": "The teacher moves arms side to side as part of the upper body warm-up."
+   },
+   {
+    "tag": "chunking",
+    "t": "2:08",
+    "what": "The teacher isolates hip movements side to side."
+   },
+   {
+    "tag": "chunking",
+    "t": "2:26",
+    "what": "The teacher raises arms overhead and reaches up."
+   },
+   {
+    "tag": "chunking",
+    "t": "3:05",
+    "what": "The teacher circles the hips in place."
+   },
+   {
+    "tag": "chunking",
+    "t": "3:44",
+    "what": "The teacher bends forward and arches the back for posture work."
+   },
+   {
+    "tag": "chunking",
+    "t": "4:13",
+    "what": "The teacher marches in place while moving the shoulders."
    },
    {
     "tag": "chunking",
     "t": "7:23",
-    "what": "The teacher breaks down the basic step into small, manageable parts, demonstrating each movement clearly before combining them."
-   },
-   {
-    "tag": "repetition",
-    "t": "7:48",
-    "what": "The teacher guides the learner through the basic step multiple times, counting aloud to ensure rhythm and coordination."
-   },
-   {
-    "tag": "repetition",
-    "t": "8:18",
-    "what": "The teacher repeats the basic step sequence, encouraging the learner to follow along and practice the movement."
-   },
-   {
-    "tag": "chunking",
-    "t": "9:33",
-    "what": "The teacher introduces a new movement, breaking it down into simple steps and coordinating it with arm movements."
+    "what": "The teacher steps back with the right foot and returns to center."
    }
   ],
   "adaptations": [],
   "entry_points": [
-   "rhythm_first"
+   "rhythm_first",
+   "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 158,
-   "pieces_taught": 2
+   "seconds_before_first_movement": 118,
+   "pieces_taught": 3
   },
   "mentor": {
    "voice": [
@@ -118,34 +131,16 @@
    "what_stays": "The teacher leaves the learner feeling capable and encouraged to continue their dance journey."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Difficulty learning all movements at once",
-     "tag": "other",
-     "count": 1
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "Simple and accessible teaching style",
-     "tag": "other",
-     "count": 4
-    }
-   ],
+   "struggles": [],
+   "clicked": [],
    "requests": [],
-   "meant": [
-    {
-     "theme": "Improved mood and joy",
-     "tag": "fun_and_energy",
-     "count": 10
-    }
-   ]
+   "meant": []
   },
-  "limits": "The video does not provide specific modifications for physical limitations or different skill levels, focusing instead on a general, accessible approach for beginners."
+  "limits": "No learner comments supplied in the data; audio is in Russian with auto-generated captions appearing on screen."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 2,
+ "attempts": 3,
  "mentor_look": {
   "at": "2026-11-17T06:45:34Z",
   "attempts": 1,

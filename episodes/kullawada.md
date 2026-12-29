@@ -1,6 +1,6 @@
 # Kullawada — episode pack
 
-*Status: draft · built 2026-12-28 · judge 9.5 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 9.5 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -143,6 +143,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu.
+NARRATION: Teachers of this dance warn against: not keeping the heels slightly lifted
+NARRATION: Teachers of this dance warn against: not maintaining the bouncy quality of the steps
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -213,6 +215,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu.
+NARRATION: Teachers of this dance warn against: not keeping the heels slightly lifted
+NARRATION: Teachers of this dance warn against: not maintaining the bouncy quality of the steps
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -281,6 +285,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu.
+NARRATION: Teachers of this dance warn against: not keeping the heels slightly lifted
+NARRATION: Teachers of this dance warn against: not maintaining the bouncy quality of the steps
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,9 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3 / derecho-izquierdo
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: derecha izquierda; adelante y atrs; derecha; izquierda; plantas plantas plantas; un dos tres cuatro cinco seis siete ocho
+Cues: derecha izquierda; adelante y atrs; derecha; izquierda; plantas plantas plantas; un dos tres cuatro cinco seis siete ocho; suavecito; rebota; como si estuviera pisando algodn
+Common mistakes the studied teachers name: not keeping the heels slightly lifted; not maintaining the bouncy quality of the steps
 
 Sources (4): https://en.wikipedia.org/wiki/Kullawada; https://www.wikidata.org/wiki/Q3200329; https://es.wikipedia.org/wiki/Kullawada; https://fr.wikipedia.org/wiki/Kullawa

@@ -1,6 +1,6 @@
 # Flamenco — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm)
 
@@ -331,10 +331,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1 2 3 4; golpe y palmas; derecha; izquierda; colocamos los brazos encima de nuestra cabeza; bajamos a la mitad; bajamos hasta la altura del ombligo; poner en funcionamiento las muecas; hacer crculos hacia dentro y hacia fuera; separando dedo por dedo; stay in compas; rounded arms
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: venga vamos; eso es; ol; 1 2 3 4; golpe y palmas; derecha; izquierda; colocamos los brazos encima de nuestra cabeza; bajamos a la mitad; bajamos hasta la altura del ombligo; poner en funcionamiento las muecas; hacer crculos hacia dentro y hacia fuera
 Common mistakes the studied teachers name: que no se nos caigan los codos hacia abajo; que esto no se me venga hacia acá; que no se me muevan los codos; keeping arms straight instead of rounded; moving arms along with the hands
 
 Sources (7): https://en.wikipedia.org/wiki/Flamenco; https://www.wikidata.org/wiki/Q9764; https://es.wikipedia.org/wiki/Flamenco; https://fr.wikipedia.org/wiki/Flamenco; https://pt.wikipedia.org/wiki/Flamenco; https://de.wikipedia.org/wiki/Flamenco; https://ich.unesco.org/en/RL/00363

@@ -1,6 +1,6 @@
 # Akdağmadeni halay — episode pack
 
-*Status: draft · built 2026-12-26 · judge 8.65 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 8.65 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -11,41 +11,41 @@
 ## Episode 1 · Meet Akdağmadeni halay · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Underground Origins of Turkey's National Dance
-NARRATION: This is Akdağmadeni halay. early 20th century.
+NARRATION: Discover the underground origins of Turkey's national dance.
+NARRATION: This is Akdağmadeni halay, dating back to the early 20th century.
 ON SCREEN: Hero video, first 10 seconds (ZfcNkEjAZE0)
 ON SCREEN: Title card: Akdağmadeni halay · Turkey · early 20th century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Akdağmadeni halay emerged in the early 20th century in the Akdağmadeni district of Yozgat Province in Central Anatolia.
-NARRATION: It was developed by Pontic Greek miners who migrated to the area from the Eastern Black Sea region.
-NARRATION: Known originally in Pontic Greek as Khalái (Χαλάι), the dance took its name from the refrain of a Turkish folk song popular among these Turkish-speaking Pontic Greek miners.
+NARRATION: Pontic Greek miners who migrated from the Eastern Black Sea region developed the dance.
+NARRATION: Originally known in Pontic Greek as Khalái, the dance takes its name from the refrain of a Turkish folk song popular among these Turkish-speaking miners.
 ON SCREEN: Map: Turkey · Middle East
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Originally performed by mining families as a social and community dance, it served as a shared cultural tradition among Pontic Greek and Anatolian communities in Yozgat.
-NARRATION: Today it is a living tradition.
+NARRATION: Mining families originally performed this as a social and community dance, bridging Pontic Greek and Anatolian cultures in Yozgat.
+NARRATION: Today, it remains a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance is performed in a semi-circular or line formation with participants holding each other by the fingers, hands, or shoulders.
-NARRATION: Dancers execute a slow-paced sequence characterized by intense bending movements and rhythmic foot strikes.
-NARRATION: The sequence begins on the right foot, taking three steps diagonally to the right.
-NARRATION: Watch for Left Foot Inward Placement.
+NARRATION: Dancers perform in a semi-circular or line formation, holding each other by the fingers, hands, or shoulders.
+NARRATION: The sequence is slow-paced, featuring intense bending movements and rhythmic foot strikes.
+NARRATION: It begins on the right foot with three diagonal steps to the right.
+NARRATION: Watch specifically for the left foot inward placement.
 ON SCREEN: Hero video full screen, 30–45 s (ZfcNkEjAZE0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Semi-circular or line formation moving along a curved spatial path
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The dance is traditionally accompanied by a musical ensemble comprising the violin, oud, zurna, and davul.
-NARRATION: The music begins slowly and gradually accelerates, driving the unison footwork of the line.
-NARRATION: Listen for the violin, oud, zurna, davul.
-NARRATION: A rich Central Anatolian acoustic blend featuring the resonant bowed tone of the violin and plucked oud, punctuated by the sharp, driving double-reed blast of the zurna and the booming bass rhythm of the davul drum.
+NARRATION: A musical ensemble of violin, oud, zurna, and davul traditionally accompanies the dance.
+NARRATION: The music starts slowly and gradually accelerates, driving the unison footwork.
+NARRATION: Listen for the violin, oud, zurna, and davul.
+NARRATION: The sound is a rich Central Anatolian blend, featuring the bowed violin and plucked oud, punctuated by the sharp zurna and the booming davul drum.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually
@@ -53,8 +53,8 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Performed at community gatherings and festive celebrations, dancers link hands or shoulders in a line or semi-circle.
-NARRATION: The first and last dancers in the chain frequently hold and wave a mendil, a traditional handkerchief.
+NARRATION: Dancers link hands or shoulders in a line or semi-circle at community gatherings and festive celebrations.
+NARRATION: The dancers at each end of the chain frequently hold and wave a mendil, a traditional handkerchief.
 ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
@@ -69,15 +69,14 @@ ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Akdağmadeni halay is parent of Halay: Akdağmadeni halay (Khalái) provided the name and early model for the wider Turkish halay genre.
-NARRATION: Akdağmadeni halay is sibling of Yallı: Shares line and circle floor patterns and similar instrumentation across Turkic/Anatolian traditions.
+NARRATION: Akdağmadeni halay provided the name and early model for the wider Turkish halay genre.
+NARRATION: It is a sibling to Yallı, sharing line and circle floor patterns and similar instrumentation across Turkic and Anatolian traditions.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Step right diagonally right (Count 1)
-NARRATION: Step left diagonally right (Count 2)
-NARRATION: Count it: .
+NARRATION: Before we go, try one step: step right diagonally right on count 1, then step left diagonally right on count 2.
+NARRATION: Count it.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -85,22 +84,22 @@ MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how Pontic Greek miners in Yozgat created a slow, bending line dance that gave Turkey its most famous folk genre.
-NARRATION: Sources: 2 references are listed with the profile.
+NARRATION: Two references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
 ## Chapter 1 · First steps — the first steps of Akdağmadeni halay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Akdağmadeni halay.
-NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 covers the first steps of Akdağmadeni halay.
+NARRATION: The level is beginner, with an overall dance difficulty of intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright torso with deep, intense knee-bending movements
-NARRATION: Linked by fingers, hands, or shoulders; lead and end dancers hold a mendil handkerchief
-NARRATION: Engaged in deep flexions corresponding to rhythmic foot strikes
+NARRATION: Maintain an upright torso with deep, intense knee-bending movements.
+NARRATION: Link by fingers, hands, or shoulders, with lead and end dancers holding a mendil handkerchief.
+NARRATION: Engage in deep flexions that correspond to rhythmic foot strikes.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -114,35 +113,35 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step right diagonally right (Count 1)
-NARRATION: Step 2: Step left diagonally right (Count 2)
-NARRATION: Footwork from the sources: Diagonal steps to the right followed by center extensions and backward left-foot placements with toe inward and heel outward
+NARRATION: Step 1: Step right diagonally right on count 1.
+NARRATION: Step 2: Step left diagonally right on count 2.
+NARRATION: Footwork involves diagonal steps to the right, center extensions, and backward left-foot placements with the toe inward and heel outward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step right diagonally right (Count 3)
-NARRATION: Step 4: Extend feet toward the center of the circle (Count 4)
+NARRATION: Step 3: Step right diagonally right on count 3.
+NARRATION: Step 4: Extend feet toward the center of the circle on count 4.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Perform Step A and Step B without stopping, starting slowly.
+NARRATION: Move to half tempo, then full tempo.
+NARRATION: The instructor mirrors you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid breaking line connection or rushing the initial slow tempo.
+NARRATION: Avoid breaking the line connection or rushing the initial slow tempo.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Follow the count-in.
+NARRATION: Dance the full sequence twice at full tempo.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -158,15 +157,15 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Akdağmadeni halay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Akdağmadeni halay.
-NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 focuses on building the dance of Akdağmadeni halay.
+NARRATION: The level is intermediate, with an overall dance difficulty of intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright torso with deep, intense knee-bending movements
-NARRATION: Linked by fingers, hands, or shoulders; lead and end dancers hold a mendil handkerchief
-NARRATION: Engaged in deep flexions corresponding to rhythmic foot strikes
+NARRATION: Maintain an upright torso with deep, intense knee-bending movements.
+NARRATION: Link by fingers, hands, or shoulders, with lead and end dancers holding a mendil handkerchief.
+NARRATION: Engage in deep flexions that correspond to rhythmic foot strikes.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -180,34 +179,34 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step backward with left foot, placing toe inward and heel outward (Count 5)
-NARRATION: Step 2: Return left foot to the center-extended position of count 4 (Count 6)
+NARRATION: Step 1: Step backward with the left foot, placing the toe inward and heel outward on count 5.
+NARRATION: Step 2: Return the left foot to the center-extended position of count 4 on count 6.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Left Foot Inward Placement: Stepping backward on the left foot while angling the toe inward and the heel outward.
+NARRATION: Left Foot Inward Placement: Step backward on the left foot while angling the toe inward and the heel outward.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Perform Step A and Step B without stopping, starting slowly.
+NARRATION: Move to half tempo, then full tempo.
+NARRATION: The instructor mirrors you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid breaking line connection or rushing the initial slow tempo.
+NARRATION: Avoid breaking the line connection or rushing the initial slow tempo.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Semi-circular or line formation moving along a curved spatial path
+NARRATION: Follow the count-in.
+NARRATION: Dance the full sequence twice at full tempo in a semi-circular or line formation moving along a curved spatial path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -223,15 +222,15 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Akdağmadeni halay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Akdağmadeni halay.
-NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 focuses on dancing Akdağmadeni halay fully.
+NARRATION: The level is advanced, with an overall dance difficulty of intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright torso with deep, intense knee-bending movements
-NARRATION: Linked by fingers, hands, or shoulders; lead and end dancers hold a mendil handkerchief
-NARRATION: Engaged in deep flexions corresponding to rhythmic foot strikes
+NARRATION: Maintain an upright torso with deep, intense knee-bending movements.
+NARRATION: Link by fingers, hands, or shoulders, with lead and end dancers holding a mendil handkerchief.
+NARRATION: Engage in deep flexions that correspond to rhythmic foot strikes.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -245,34 +244,34 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step backward with left foot, placing toe inward and heel outward (Count 5)
-NARRATION: Step 2: Return left foot to the center-extended position of count 4 (Count 6)
+NARRATION: Step 1: Step backward with the left foot, placing the toe inward and heel outward on count 5.
+NARRATION: Step 2: Return the left foot to the center-extended position of count 4 on count 6.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Left Foot Inward Placement: Stepping backward on the left foot while angling the toe inward and the heel outward.
+NARRATION: Left Foot Inward Placement: Step backward on the left foot while angling the toe inward and the heel outward.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Perform Step A and Step B without stopping, starting slowly.
+NARRATION: Move to half tempo, then full tempo.
+NARRATION: The instructor mirrors you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid breaking line connection or rushing the initial slow tempo.
+NARRATION: Avoid breaking the line connection or rushing the initial slow tempo.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Semi-circular or line formation moving along a curved spatial path
+NARRATION: Follow the count-in.
+NARRATION: Dance the full sequence twice at full tempo in a semi-circular or line formation moving along a curved spatial path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full

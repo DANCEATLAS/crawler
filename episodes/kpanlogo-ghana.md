@@ -1,6 +1,6 @@
 # Kpanlogo — episode pack
 
-*Status: draft · built 2026-12-28 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; the costume & setting section; what to avoid / common mistakes
 
@@ -310,9 +310,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p
 Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: hands in a triangle; hands apart; hands up; hands sideways; fists over the shoulders; one hand forward; hands on chest; hands outstretched
+Cues: hands in a triangle; hands apart; hands up; hands sideways; fists over the shoulders; one hand forward; hands on chest; hands outstretched; side to side; reach up to the sky; shake shake shake
 
 Sources (3): https://en.wikipedia.org/wiki/Kpanlogo; https://www.wikidata.org/wiki/Q16733731; https://fr.wikipedia.org/wiki/Kpanlogo_(danse)

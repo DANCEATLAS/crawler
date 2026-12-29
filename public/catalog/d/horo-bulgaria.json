@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "horo-bulgaria",
  "name": "Horo",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BG"
@@ -357,19 +357,161 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "5kO_iwjn5sI",
+   "url": "https://www.youtube.com/watch?v=5kO_iwjn5sI",
+   "title": "76. Камчийско хоро-урок по народни танци/ Kamchiisko horo- tutorial ♥️ 🍀🌹🌟♥️🙏🍀🌺🌹",
+   "channel": "Bulgarian folk dancing  tutorial with Petya",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "Bulgarian",
+   "counting_scheme": "1-2-2-2 / 3-2-4-2 / 5-2-6-2 / 7-2-8-2",
+   "parts": [
+    {
+     "t": "2:54",
+     "seconds": 174,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance, Kamchiisko horo."
+    },
+    {
+     "t": "3:05",
+     "seconds": 185,
+     "segment": "context",
+     "note": "She explains the rhythm and the structure of the dance."
+    },
+    {
+     "t": "3:14",
+     "seconds": 194,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps, demonstrating them slowly and counting aloud."
+    },
+    {
+     "t": "4:09",
+     "seconds": 249,
+     "segment": "breakdown",
+     "note": "She introduces the slower steps of the dance."
+    },
+    {
+     "t": "4:42",
+     "seconds": 282,
+     "segment": "breakdown",
+     "note": "She explains the forward and backward steps."
+    },
+    {
+     "t": "5:21",
+     "seconds": 321,
+     "segment": "music_practice",
+     "note": "The teacher performs the full dance with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "стъпка на място",
+     "counts": "1-2-2-2",
+     "description": "A step in place with the right foot, followed by a small hop with the left foot."
+    },
+    {
+     "name": "стъпка с десен",
+     "counts": "3-2-4-2",
+     "description": "A step with the right foot, followed by a cross-step with the left foot behind."
+    },
+    {
+     "name": "бавни стъпки",
+     "counts": "5-2-6-2",
+     "description": "Two slow steps, one with the right foot and one with the left foot."
+    },
+    {
+     "name": "стъпка напред",
+     "counts": "7-2-8-2",
+     "description": "A step forward with the right foot, followed by a step with the left foot."
+    }
+   ],
+   "cues": [
+    "стъпка на място",
+    "чукче",
+    "ръцете са горе",
+    "стъпка напред"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the dance in traditional attire. She breaks down the movements into manageable segments, emphasizing the rhythm and counting.",
+   "distinctive_method": "The teacher uses a specific counting scheme that corresponds to the rhythm of the music, which is a common practice in Bulgarian folk dance instruction.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "She counts aloud, which helps the student follow the rhythm.",
+    "The teacher demonstrates the steps slowly before performing them at full speed."
+   ],
+   "what_hinders": [
+    "The video is only in Bulgarian, which may be a barrier for non-Bulgarian speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 314,
+     "end_s": 320,
+     "topic": "movement",
+     "observation": "The teacher stands with her back to the camera, arms raised and slightly bent at the elbows.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 321,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "The teacher performs a step in place with her right foot, followed by a small hop with her left foot.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 337,
+     "end_s": 342,
+     "topic": "movement",
+     "observation": "The teacher steps with her right foot and crosses her left foot behind, while her arms drop.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 343,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "The teacher steps with her right foot and crosses her left foot in front, while her arms rise.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 413,
+     "end_s": 418,
+     "topic": "movement",
+     "observation": "The teacher performs two slow steps, one with her right foot and one with her left foot.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 419,
+     "end_s": 425,
+     "topic": "movement",
+     "observation": "The teacher steps with her right foot, crosses her left foot behind, and claps her hands.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "ueLhAxJ6Ndg",
    "url": "https://www.youtube.com/watch?v=ueLhAxJ6Ndg",
@@ -517,6 +659,6 @@
   "polished": false,
   "file": "episodes/horo-bulgaria.json"
  },
- "fingerprint": "d779f09e0cc2dabf",
- "updated": "2026-12-26"
+ "fingerprint": "266f56a1abf60b7f",
+ "updated": "2026-12-29"
 }

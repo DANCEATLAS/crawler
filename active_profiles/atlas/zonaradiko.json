@@ -1,17 +1,118 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Straightening the knees during movement breaks the stylistic requirement of the dance, especially in the tsestos section.",
+          "source": "https://en.wikipedia.org/wiki/Zonaradiko"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Basic twelve-count phrasing: perform the eight steps in an open circle holding adjacent belts while keeping knees continuously bent.",
+          "source": "https://de.wikipedia.org/wiki/Zonaradikos"
+        },
+        {
+          "description": "Spiral figure: follow the right-hand line leader as they coil into the center and uncoil back into open circle formation.",
+          "source": "https://en.wikipedia.org/wiki/Zonaradiko"
+        },
+        {
+          "description": "Tsestos transition: adapt to the faster tempo shift with pronounced knee flexion, optionally moving into an inner line.",
+          "source": "https://en.wikipedia.org/wiki/Zonaradiko"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Sustained knee flexion throughout multi-minute line dancing.",
+          "source": "https://en.wikipedia.org/wiki/Zonaradiko"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Mixed line or open circle of men and women holding neighbours by the zonari (belt), with the leader positioned on the right.",
+          "source": "https://en.wikipedia.org/wiki/Zonaradiko"
+        },
+        {
+          "description": "Western Thrace gendered line with men leading at the front and women following toward the end of the line.",
+          "source": "https://en.wikipedia.org/wiki/Zonaradiko"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Both hands grip the adjacent dancers' belts (zonaria)",
+      "difficulty": "intermediate",
+      "footwork": "Eight steps distributed over twelve counts",
+      "formation_and_space": "Open circle or line with leader on the right, spiraling inward to the center and untwisting",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Level maintained low through bent knees; no jumps described in sources",
+      "partnering": "Non-partnered group line; dancers are physically connected through belt handholds",
+      "posture": "Upright torso with knees bent continuously throughout the dance",
+      "signature_moves": [
+        {
+          "description": "Holding the zonaria (belts) of adjacent dancers on both sides.",
+          "name": "Belt hold"
+        },
+        {
+          "description": "The leader coils the line inwards into a tight spiral at the center, then reverses direction to uncoil.",
+          "name": "Spiral twist and untwist"
+        },
+        {
+          "description": "Transition into fast tsestos footwork, either within the main line or as a nested inner circle.",
+          "name": "Tsestos shift"
+        }
+      ],
+      "tempo_feel": "Starts steady and can accelerate into a fast tsestos",
+      "what_to_avoid": "Straightening the knees during the basic pattern or tsestos section, and breaking the belt grip during spiral turns."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "communal",
+        "driving",
+        "traditional",
+        "steady",
+        "accelerating"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Lianohortarouthyia (Λιανοχορταρούδια)"
+        },
+        {
+          "artist": "Traditional",
+          "title": "Steryios Pismanipsi (Στέργιος Πισμάνιψι)"
+        },
+        {
+          "artist": "Traditional",
+          "title": "Vasilkouda (Βασιλκούδα)"
+        },
+        {
+          "artist": "Yiannis Katevas",
+          "title": "Zonaradikos Thrace (Ζωναράδικος Θράκης)"
+        }
+      ],
+      "rhythm_pattern": "Twelve counts per basic dance cycle",
+      "sound_description": "A Thracian folk melody carrying vocal lines such as Lianohortarouthyia or Vasilkouda, built over a recurring twelve-count movement cycle. In northern Thracian settings, the musical flow shifts from a steady belt-line pace into a fast tsestos tempo.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Traditional Thracian folk song styling"
+    },
     "teaching": {
-      "basic_steps": [],
-      "formation": "Open circle or line holding adjacent dancers' belts (zonaria), led from the right.",
-      "level_notes": "Beginners must maintain bent knees and a firm belt grip while keeping tempo with the open-circle movement.",
-      "rhythm": "12 counts (8 steps in basic form)"
+      "basic_steps": [
+        "Grasp the belts of the dancers to your left and right, maintaining bent knees throughout",
+        "Execute the basic pattern consisting of 8 steps across 12 counts",
+        "Follow the right-hand leader along the open circle line",
+        "Wind into a spiral toward the center behind the leader when signaled, then untwist back to the open circle",
+        "Transition into faster tsestos steps with deepened knee flexion if called"
+      ],
+      "formation": "Open circle or mixed line holding belts",
+      "level_notes": "Continuous knee flexion is required; beginners must maintain a steady belt grip without tugging adjacent dancers during spiral figures.",
+      "rhythm": "12 counts per basic sequence"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "188d6772bfcc3fe53a80b86284c26f5375f1df0f1e373fd19b326490d10a75b7",
+  "fingerprint": "343d1d3948541b1839cdb4a8321309d032cc3a4f7fc2d6f8d70ec18377b9ffa1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -19,9 +120,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "Investigate: What is the exact musical meter and rhythmic subdivision of the 12-count basic Zonaradiko step across Thracian sub-regions? Evidence needed: Ethnomusicological field recordings and sheet music notations from Evros folklore archives."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -37,7 +137,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the 8 steps distributed across the 12 counts in visual timing? Evidence needed: Synchronized multi-angle video of traditional dancers demonstrating the 12-count Grundtanz."
     ]
   },
   "id": "atlas:zonaradiko",
@@ -48,7 +149,26 @@
   ],
   "music_options": [],
   "name": "Zonaradiko",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "1d2f5bf03a0123a1",
+      "next_evidence": "Ethnomusicological field recordings and sheet music notations from Evros folklore archives.",
+      "question": "What is the exact musical meter and rhythmic subdivision of the 12-count basic Zonaradiko step across Thracian sub-regions?",
+      "source": "https://de.wikipedia.org/wiki/Zonaradikos",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources confirm a 12-count, 8-step structure, but musical meter and subdivision are needed to align synthetic teaching cues."
+    },
+    {
+      "domain": "video",
+      "id": "4108403046e17433",
+      "next_evidence": "Synchronized multi-angle video of traditional dancers demonstrating the 12-count Grundtanz.",
+      "question": "How are the 8 steps distributed across the 12 counts in visual timing?",
+      "source": "https://de.wikipedia.org/wiki/Zonaradikos",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive motion tracking requires the exact count-to-step mapping (which counts hold weight transfers versus pauses/touches)."
+    }
+  ],
   "research_file": "research_results/zonaradiko.json",
   "runtime_active": false,
   "scope": {

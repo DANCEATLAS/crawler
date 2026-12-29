@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 2,
   "one_witness": 11,
-  "missing": 17
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,10 +49,11 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to three or six",
    "witnesses": [
-    "the teacher Dancefit Perú, in a filmed lesson"
+    "the teacher Dancefit Perú, in a filmed lesson",
+    "the teacher Las Orihuela, in a filmed lesson"
    ],
    "count": 3,
    "say_otherwise": 1
@@ -109,7 +110,8 @@
    ],
    "witnesses": [
     "the teacher Cultura PUCP, in a filmed lesson",
-    "the teacher Dancefit Perú, in a filmed lesson"
+    "the teacher Dancefit Perú, in a filmed lesson",
+    "the teacher Las Orihuela, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -182,6 +184,10 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Adelante y atrás",
+     "teachers": 1
+    },
+    {
      "call": "Agudo",
      "teachers": 1
     },
@@ -228,7 +234,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -241,5 +253,5 @@
   "the_tradition_is_named": "Peru, colonial coast",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-29"
 }

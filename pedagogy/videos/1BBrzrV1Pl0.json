@@ -1,0 +1,128 @@
+{
+ "youtube_id": "1BBrzrV1Pl0",
+ "slug": "casino-cuban",
+ "dance": "Casino",
+ "title": "casino 🇨🇺 beginner",
+ "channel": "Messina Dance",
+ "viewer_ratio": null,
+ "analysed_at": "2026-12-29T18:14:29Z",
+ "url": "https://www.youtube.com/watch?v=1BBrzrV1Pl0",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is direct and focuses on breaking down steps into manageable segments. He uses a combination of verbal instruction and physical demonstration to guide the students.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:28",
+    "segment": "warmup",
+    "note": "The teacher leads the group in a basic step warmup."
+   },
+   {
+    "t": "0:40",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the basic step and explains the weight transfer."
+   },
+   {
+    "t": "5:21",
+    "segment": "recap",
+    "note": "The teacher reviews the sequence of steps taught so far."
+   },
+   {
+    "t": "7:37",
+    "segment": "layering",
+    "note": "The teacher introduces pivots to the basic step."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "5-6-7-8",
+   "1-2-3",
+   "5-6-7"
+  ],
+  "metaphors": [
+   "support your center",
+   "support your weight"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [
+   "support your center",
+   "support your weight"
+  ],
+  "steps_taught": [
+   {
+    "name": "basic step",
+    "counts": "1-2-3, 5-6-7",
+    "description": "A basic step involving a backward step with the left foot."
+   },
+   {
+    "name": "pivot",
+    "counts": "1-2-3, 5-6-7",
+    "description": "A turn or rotation added to the basic step."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "The teacher uses clear, consistent counting."
+   ],
+   "what_hinders": [
+    "The video quality is a bit low, making it hard to see the footwork clearly."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:40",
+    "text": "Let's take it back to the basics."
+   },
+   {
+    "t": "5:21",
+    "text": "Let's go real quick, review our little sequence here."
+   },
+   {
+    "t": "7:37",
+    "text": "From there, we're just adding pivots."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of the class and gives instructions.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 40,
+    "end_s": 50,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic step.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a 'layering' approach, starting with a basic step and then adding more complex elements like pivots."
+ },
+ "attempts": 1
+}

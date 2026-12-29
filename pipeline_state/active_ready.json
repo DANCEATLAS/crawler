@@ -1,6 +1,6 @@
 {
  "standard": "AR-2",
- "evaluated_on": "2026-12-28",
+ "evaluated_on": "2026-12-29",
  "items": [
   "published",
   "story",
@@ -21,13 +21,13 @@
  "counts": {
   "listed": 1888,
   "researched": 1815,
-  "published": 1605,
-  "active_ready": 255,
-  "one_short": 207,
-  "two_short": 180,
+  "published": 1606,
+  "active_ready": 260,
+  "one_short": 204,
+  "two_short": 179,
   "three_to_five_short": 384,
-  "story_ready_teaching_withheld": 257,
-  "lessons_studied": 1157,
+  "story_ready_teaching_withheld": 258,
+  "lessons_studied": 1188,
   "performances_observed": 1146
  },
  "profiles": {
@@ -2908,7 +2908,7 @@
    "state": "building"
   },
   "bollywood": {
-   "have": 8,
+   "have": 9,
    "of": 15,
    "missing": [
     "story",
@@ -2916,13 +2916,13 @@
     "arms",
     "formation",
     "sound",
-    "mistakes",
     "hero_video"
    ],
    "via": {
     "footwork_counts": "lesson",
     "signature_moves": "lesson",
     "lesson_plan": "lesson",
+    "mistakes": "lesson",
     "study_video": "lesson"
    },
    "state": "building"
@@ -3332,13 +3332,14 @@
    "state": "building"
   },
   "breaking-bboying": {
-   "have": 13,
+   "have": 14,
    "of": 15,
    "missing": [
-    "footwork_counts",
-    "study_video"
+    "footwork_counts"
    ],
-   "via": {},
+   "via": {
+    "study_video": "lesson"
+   },
    "state": "building"
   },
   "breaking-usa": {
@@ -3529,15 +3530,14 @@
    "state": "active_ready"
   },
   "bulgarian-folk-dance": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
+   "missing": [],
    "via": {
+    "footwork_counts": "lesson",
     "study_video": "lesson"
    },
-   "state": "building"
+   "state": "active_ready"
   },
   "bullerengue": {
    "have": 15,
@@ -8050,7 +8050,7 @@
    "state": "active_ready"
   },
   "gambhira-bangladesh": {
-   "have": 6,
+   "have": 7,
    "of": 15,
    "missing": [
     "footwork_counts",
@@ -8060,7 +8060,6 @@
     "rhythm",
     "sound",
     "lesson_plan",
-    "hero_video",
     "study_video"
    ],
    "via": {},
@@ -8491,13 +8490,11 @@
    "state": "story_ready_teaching_withheld"
   },
   "ghoomar-india": {
-   "have": 5,
+   "have": 6,
    "of": 6,
-   "missing": [
-    "hero_video"
-   ],
+   "missing": [],
    "via": {},
-   "state": "teaching_withheld",
+   "state": "story_ready_teaching_withheld",
    "withheld_because": "same_dance"
   },
   "ghost-dance": {
@@ -9743,15 +9740,14 @@
    "state": "active_ready"
   },
   "horo-bulgaria": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
+   "missing": [],
    "via": {
+    "footwork_counts": "lesson",
     "study_video": "lesson"
    },
-   "state": "building"
+   "state": "active_ready"
   },
   "horon": {
    "have": 15,
@@ -12400,18 +12396,18 @@
    "state": "building"
   },
   "kpanlogo-ghana": {
-   "have": 8,
+   "have": 9,
    "of": 15,
    "missing": [
     "story",
     "footwork_counts",
     "arms",
     "formation",
-    "signature_moves",
     "mistakes",
     "picture"
    ],
    "via": {
+    "signature_moves": "lesson",
     "rhythm": "lesson",
     "study_video": "lesson"
    },
@@ -13317,17 +13313,16 @@
    "state": "building"
   },
   "lindy-hop": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "mistakes"
-   ],
+   "missing": [],
    "via": {
     "footwork_counts": "lesson",
     "lesson_plan": "lesson",
+    "mistakes": "lesson",
     "study_video": "lesson"
    },
-   "state": "building",
+   "state": "active_ready",
    "ritual_context": true
   },
   "lindy-hop-usa": {
@@ -13437,23 +13432,22 @@
    "state": "building"
   },
   "liwa": {
-   "have": 8,
+   "have": 9,
    "of": 15,
    "missing": [
-    "published",
-    "status",
     "footwork_counts",
     "signature_moves",
+    "lesson_plan",
     "mistakes",
     "study_video",
     "picture"
    ],
    "via": {
     "posture": "performance",
-    "arms": "performance",
     "rhythm": "performance"
    },
-   "state": "not_published"
+   "state": "building",
+   "ritual_context": true
   },
   "liwa-gulf": {
    "have": 10,
@@ -20525,19 +20519,18 @@
    "state": "building"
   },
   "square-dance": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
+   "missing": [],
    "via": {
+    "footwork_counts": "lesson",
     "posture": "performance",
     "rhythm": "lesson",
     "lesson_plan": "lesson",
     "mistakes": "lesson",
     "study_video": "lesson"
    },
-   "state": "building"
+   "state": "active_ready"
   },
   "st-louis-shag": {
    "have": 9,
@@ -21565,18 +21558,17 @@
    "state": "story_ready_teaching_withheld"
   },
   "teskoto": {
-   "have": 11,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts",
-    "signature_moves",
-    "mistakes",
-    "study_video"
-   ],
+   "missing": [],
    "via": {
-    "arms": "performance"
+    "footwork_counts": "lesson",
+    "arms": "performance",
+    "signature_moves": "lesson",
+    "mistakes": "lesson",
+    "study_video": "lesson"
    },
-   "state": "building"
+   "state": "active_ready"
   },
   "texas-tommy-dance": {
    "have": 15,
@@ -24203,20 +24195,14 @@
    "state": "not_published"
   },
   "zonaradiko": {
-   "have": 9,
+   "have": 12,
    "of": 15,
    "missing": [
-    "status",
     "footwork_counts",
-    "lesson_plan",
-    "mistakes",
     "study_video",
     "picture"
    ],
    "via": {
-    "posture": "performance",
-    "arms": "performance",
-    "signature_moves": "performance",
     "rhythm": "performance",
     "sound": "performance"
    },

@@ -1,6 +1,6 @@
 # Waltz — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -138,6 +138,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns
 NARRATION: Teachers of this dance warn against: pulling on the frame instead of keeping it constant
+NARRATION: Teachers of this dance warn against: turning before stepping the partner forward
+NARRATION: Teachers of this dance warn against: grabbing the hand prematurely
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -207,6 +209,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns
 NARRATION: Teachers of this dance warn against: pulling on the frame instead of keeping it constant
+NARRATION: Teachers of this dance warn against: turning before stepping the partner forward
+NARRATION: Teachers of this dance warn against: grabbing the hand prematurely
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -275,6 +279,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns
 NARRATION: Teachers of this dance warn against: pulling on the frame instead of keeping it constant
+NARRATION: Teachers of this dance warn against: turning before stepping the partner forward
+NARRATION: Teachers of this dance warn against: grabbing the hand prematurely
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -318,10 +324,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: 1-2-3-4-5-6; forward-side-together; back-side-together
-Common mistakes the studied teachers name: pulling on the frame instead of keeping it constant
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
+Cues: 1-2-3-4-5-6; forward-side-together; back-side-together; step the partner forward first then guide the turn; circle hand smoothly around follower without grabbing prematurely
+Common mistakes the studied teachers name: pulling on the frame instead of keeping it constant; turning before stepping the partner forward; grabbing the hand prematurely
 
 Sources (8): https://en.wikipedia.org/wiki/Waltz; https://www.wikidata.org/wiki/Q193434; https://de.wikipedia.org/wiki/Walzer_(Tanz); https://es.wikipedia.org/wiki/Vals; https://fr.wikipedia.org/wiki/Valse; https://pt.wikipedia.org/wiki/Valsa; https://archive.org/details/danceman056; https://archive.org/details/concertinahowtop00devi

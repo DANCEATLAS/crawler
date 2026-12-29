@@ -463,16 +463,6 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 3.3,
-     "ready": true,
-     "why": [
-      "Acrobatic Rock'n'Roll grew out of it",
-      "same meter"
-     ]
-    },
-    {
      "slug": "twist-dance",
      "name": "Twist (dance)",
      "score": 3.3,
@@ -480,6 +470,15 @@
      "why": [
       "it grew out of Acrobatic Rock'n'Roll",
       "same meter"
+     ]
+    },
+    {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 3.0,
+     "ready": true,
+     "why": [
+      "Acrobatic Rock'n'Roll grew out of it"
      ]
     },
     {
@@ -502,22 +501,13 @@
       "listed as related on its page",
       "same region"
      ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Acrobatic Rock'n'Roll's page"
-     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -3587,6 +3577,17 @@
      ]
     },
     {
+     "slug": "square-dance",
+     "name": "Square dance",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "bunny-hop",
      "name": "Bunny hop",
      "score": 1.8,
@@ -3606,17 +3607,6 @@
       "same country",
       "same family of dances",
       "both danced in a group"
-     ]
-    },
-    {
-     "slug": "cajun-two-step",
-     "name": "Cajun Two Step",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
      ]
     }
    ],
@@ -7484,8 +7474,8 @@
      ]
     },
     {
-     "slug": "hungarian-dance",
-     "name": "Hungarian dance",
+     "slug": "irish-set-dance",
+     "name": "Irish set dance",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -7496,8 +7486,8 @@
      ]
     },
     {
-     "slug": "irish-set-dance",
-     "name": "Irish set dance",
+     "slug": "hungarian-dance",
+     "name": "Hungarian dance",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -8119,6 +8109,17 @@
      ]
     },
     {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 5.3,
+     "ready": true,
+     "why": [
+      "siblings: they grew from one root",
+      "same country",
+      "both danced in a pair"
+     ]
+    },
+    {
      "slug": "charleston-stroll",
      "name": "Charleston Stroll",
      "score": 4.9,
@@ -8128,29 +8129,6 @@
       "same country",
       "same meter",
       "tempos that overlap",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 4.59,
-     "ready": true,
-     "why": [
-      "siblings: they grew from one root",
-      "same country",
-      "same meter",
-      "shared instruments: drum, piano"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 4.3,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same country",
       "both danced in a pair"
      ]
     },
@@ -8202,13 +8180,23 @@
       "same country",
       "same meter"
      ]
+    },
+    {
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
+     "score": 3.0,
+     "ready": false,
+     "why": [
+      "listed as related on Balboa's page",
+      "same country"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "sibling",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -9487,6 +9475,18 @@
      ]
     },
     {
+     "slug": "zonaradiko",
+     "name": "Zonaradiko",
+     "score": 3.8,
+     "ready": false,
+     "why": [
+      "listed as related on its page",
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "sirtaki",
      "name": "Sirtaki",
      "score": 3.5,
@@ -9504,17 +9504,6 @@
      "ready": false,
      "why": [
       "listed as related on Balos's page",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "zonaradiko",
-     "name": "Zonaradiko",
-     "score": 3.5,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
       "same country",
       "same family of dances"
      ]
@@ -10114,7 +10103,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 3.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same family of dances"
@@ -10188,7 +10177,7 @@
      "name": "square dancing",
      "relation": "variant",
      "slug": "square-dance",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "contra dancing",
@@ -12796,15 +12785,15 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 4.8,
+     "score": 4.9,
      "ready": true,
      "why": [
       "they share music",
       "same country",
       "same family of dances",
-      "same meter"
+      "shared instruments: bras, percussion"
      ]
     },
     {
@@ -12816,18 +12805,6 @@
       "they share music",
       "same country",
       "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.9,
-     "ready": false,
-     "why": [
-      "listed as related on Big Apple's page",
-      "same country",
-      "same family of dances",
-      "shared instruments: bras, percussion"
      ]
     },
     {
@@ -12885,13 +12862,24 @@
       "same country",
       "same meter"
      ]
+    },
+    {
+     "slug": "tranky-doo",
+     "name": "Tranky Doo",
+     "score": 2.8,
+     "ready": true,
+     "why": [
+      "listed as related on its page",
+      "same region",
+      "same meter"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "shares_music",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -13648,17 +13636,17 @@
      ]
     },
     {
-     "slug": "charleston",
-     "name": "Charleston",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Bird Dance's page"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "charleston",
+     "name": "Charleston",
      "score": 2.0,
      "ready": false,
      "why": [
@@ -13852,7 +13840,7 @@
      ]
     },
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 4.8,
      "ready": true,
@@ -13860,7 +13848,7 @@
       "it grew out of Black Bottom (dance)",
       "same country",
       "same family of dances",
-      "same meter"
+      "both danced in a pair"
      ]
     },
     {
@@ -13873,18 +13861,6 @@
       "same country",
       "same family of dances",
       "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on Black Bottom (dance)'s page",
-      "same country",
-      "same family of dances",
-      "both danced in a pair"
      ]
     },
     {
@@ -13936,6 +13912,18 @@
       "same meter",
       "both danced in a pair"
      ]
+    },
+    {
+     "slug": "zydeco",
+     "name": "Zydeco",
+     "score": 2.1,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
@@ -13948,7 +13936,7 @@
     {
      "name": "Lindy Hop",
      "relation": "child",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     }
    ]
@@ -14005,7 +13993,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Black Bottom's page",
       "same country",
@@ -14083,15 +14071,14 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 4.8,
+     "score": 4.5,
      "ready": true,
      "why": [
       "one influenced the other",
       "same country",
-      "same family of dances",
-      "same meter"
+      "same family of dances"
      ]
     },
     {
@@ -14130,17 +14117,6 @@
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.5,
-     "ready": false,
-     "why": [
-      "listed as related on Blues dance's page",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "foxtrot",
      "name": "Foxtrot",
      "score": 3.3,
@@ -14172,13 +14148,24 @@
       "same meter",
       "tempos that overlap"
      ]
+    },
+    {
+     "slug": "big-apple",
+     "name": "Big Apple",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "influence",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -14210,7 +14197,7 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 4.8,
      "ready": true,
@@ -14218,7 +14205,7 @@
       "siblings: they grew from one root",
       "same country",
       "same family of dances",
-      "same meter"
+      "both danced in a pair"
      ]
     },
     {
@@ -14259,18 +14246,6 @@
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on Blues dancing's page",
-      "same country",
-      "same family of dances",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "salsa",
      "name": "Salsa",
      "score": 3.6,
@@ -14302,13 +14277,26 @@
       "listed as related on Blues dancing's page",
       "same country"
      ]
+    },
+    {
+     "slug": "charleston-usa",
+     "name": "Charleston",
+     "score": 2.4,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "tempos that overlap",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "sibling",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -14822,21 +14810,21 @@
      ]
     },
     {
-     "slug": "plena-puerto-rico",
-     "name": "Plena",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "one influenced the other"
-     ]
-    },
-    {
      "slug": "plena-pr",
      "name": "Plena",
      "score": 3.0,
      "ready": false,
      "why": [
       "it grew out of Bomba del Chota"
+     ]
+    },
+    {
+     "slug": "plena-puerto-rico",
+     "name": "Plena",
+     "score": 3.0,
+     "ready": false,
+     "why": [
+      "one influenced the other"
      ]
     }
    ],
@@ -14951,7 +14939,7 @@
      ]
     },
     {
-     "slug": "plena-puerto-rico",
+     "slug": "plena-pr",
      "name": "Plena",
      "score": 3.0,
      "ready": false,
@@ -14961,7 +14949,7 @@
      ]
     },
     {
-     "slug": "plena-pr",
+     "slug": "plena-puerto-rico",
      "name": "Plena",
      "score": 3.0,
      "ready": false,
@@ -15326,19 +15314,19 @@
      ]
     },
     {
-     "slug": "breaking",
-     "name": "Breaking",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Boogaloo's page",
       "same country",
-      "same meter"
+      "both danced in a pair"
      ]
     },
     {
-     "slug": "charleston",
-     "name": "Charleston",
+     "slug": "breaking",
+     "name": "Breaking",
      "score": 3.3,
      "ready": false,
      "why": [
@@ -15924,12 +15912,12 @@
      ]
     },
     {
-     "slug": "kullawada",
-     "name": "Kullawada",
+     "slug": "horo-bulgaria",
+     "name": "Horo",
      "score": 2.5,
      "ready": true,
      "why": [
-      "listed as related on its page",
+      "listed as related on Bossa Nova's page",
       "same family of dances"
      ]
     }
@@ -16534,15 +16522,14 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 4.59,
+     "score": 4.3,
      "ready": true,
      "why": [
       "it grew out of Breakaway",
       "same country",
-      "same meter",
-      "shared instruments: drum, piano"
+      "both danced in a pair"
      ]
     },
     {
@@ -16635,7 +16622,7 @@
     {
      "name": "Lindy Hop",
      "relation": "child",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -16648,12 +16635,13 @@
   },
   "breaking-bboying": {
    "entry": {
-    "score": 35,
+    "score": 50,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
      "a lesson was found",
-     "a lesson is made for beginners"
+     "a lesson is made for beginners",
+     "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -17546,13 +17534,13 @@
      ]
     },
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.3,
      "ready": true,
      "why": [
       "one influenced the other",
-      "same meter"
+      "both danced in a pair"
      ]
     },
     {
@@ -17563,16 +17551,6 @@
      "why": [
       "listed as related on Bugg's page",
       "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "listed as related on Bugg's page",
       "both danced in a pair"
      ]
     },
@@ -17592,7 +17570,7 @@
     {
      "name": "Lindy Hop",
      "relation": "influence",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     }
    ]
@@ -17747,11 +17725,12 @@
   },
   "bulgarian-folk-dance": {
    "entry": {
-    "score": 42,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
      "a lesson was found",
-     "its steps are on record with counts"
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -17804,7 +17783,7 @@
      "slug": "horo-bulgaria",
      "name": "Horo",
      "score": 2.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -18202,7 +18181,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.6,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Bump's page",
       "same country",
@@ -19050,7 +19029,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Women's Fancy Shawl Dance's page",
       "same meter"
@@ -19154,7 +19133,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -20174,10 +20153,10 @@
      ]
     },
     {
-     "slug": "cakewalk",
-     "name": "Cakewalk",
+     "slug": "square-dance",
+     "name": "Square dance",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -20185,8 +20164,8 @@
      ]
     },
     {
-     "slug": "the-stroll",
-     "name": "The Stroll",
+     "slug": "cakewalk",
+     "name": "Cakewalk",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -20265,10 +20244,10 @@
      ]
     },
     {
-     "slug": "country-western-dance",
-     "name": "Country-western dance",
+     "slug": "square-dance",
+     "name": "Square dance",
      "score": 2.1,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -20277,8 +20256,8 @@
      ]
     },
     {
-     "slug": "square-dance",
-     "name": "Square dance",
+     "slug": "country-western-dance",
+     "name": "Country-western dance",
      "score": 2.1,
      "ready": false,
      "why": [
@@ -20411,10 +20390,10 @@
      ]
     },
     {
-     "slug": "cajun-music",
-     "name": "Cajun music",
+     "slug": "square-dance",
+     "name": "Square dance",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -20422,8 +20401,8 @@
      ]
     },
     {
-     "slug": "cakewalk",
-     "name": "Cakewalk",
+     "slug": "cajun-music",
+     "name": "Cajun music",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -20544,13 +20523,14 @@
      ]
     },
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 4.0,
+     "score": 4.3,
      "ready": true,
      "why": [
       "it grew out of Cakewalk",
-      "same country"
+      "same country",
+      "both danced in a pair"
      ]
     },
     {
@@ -20561,17 +20541,6 @@
      "why": [
       "siblings: they grew from one root",
       "same country"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.3,
-     "ready": false,
-     "why": [
-      "listed as related on Cakewalk's page",
-      "same country",
-      "both danced in a pair"
      ]
     },
     {
@@ -20615,6 +20584,17 @@
       "same family of dances",
       "both danced in a pair"
      ]
+    },
+    {
+     "slug": "contra-dance",
+     "name": "Contra Dance",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
@@ -20639,7 +20619,7 @@
     {
      "name": "Lindy Hop",
      "relation": "descendant",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     }
    ]
@@ -21396,10 +21376,12 @@
   },
   "capoeira": {
    "entry": {
-    "score": 40,
+    "score": 60,
     "because": [
      "its profile says of its difficulty: advanced",
      "a lesson was found",
+     "three lessons or more were found",
+     "a lesson is made for beginners",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
     ],
@@ -22211,7 +22193,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Carolina shag's page",
       "same country",
@@ -22446,6 +22428,16 @@
      ]
     },
     {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 3.0,
+     "ready": true,
+     "why": [
+      "listed as related on Castle Walk's page",
+      "same country"
+     ]
+    },
+    {
      "slug": "tango",
      "name": "Tango",
      "score": 3.0,
@@ -22477,16 +22469,6 @@
     {
      "slug": "charleston",
      "name": "Charleston",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "listed as related on Castle Walk's page",
-      "same country"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
      "score": 3.0,
      "ready": false,
      "why": [
@@ -23016,7 +22998,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Ceroc's page",
       "same meter"
@@ -24896,19 +24878,6 @@
      ]
     },
     {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 5.55,
-     "ready": true,
-     "why": [
-      "Charleston Stroll grew out of it",
-      "it grew out of Charleston Stroll",
-      "same country",
-      "same meter",
-      "shared instruments: drum, piano"
-     ]
-    },
-    {
      "slug": "black-bottom-dance",
      "name": "Black Bottom (dance)",
      "score": 5.35,
@@ -24918,6 +24887,18 @@
       "same country",
       "same meter",
       "shared instruments: banjo, clarinet, drum, piano",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 5.3,
+     "ready": true,
+     "why": [
+      "Charleston Stroll grew out of it",
+      "it grew out of Charleston Stroll",
+      "same country",
       "both danced in a pair"
      ]
     },
@@ -24947,6 +24928,18 @@
      ]
     },
     {
+     "slug": "lindy-hop-usa",
+     "name": "Lindy Hop",
+     "score": 4.55,
+     "ready": true,
+     "why": [
+      "it grew out of Charleston Stroll",
+      "same country",
+      "same meter",
+      "shared instruments: drum, piano"
+     ]
+    },
+    {
      "slug": "peabody",
      "name": "Peabody",
      "score": 4.55,
@@ -24968,24 +24961,13 @@
       "same country",
       "same meter"
      ]
-    },
-    {
-     "slug": "jazz-dance",
-     "name": "Jazz dance",
-     "score": 4.3,
-     "ready": true,
-     "why": [
-      "it grew out of Charleston Stroll",
-      "same country",
-      "both danced in a pair"
-     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -25029,25 +25011,12 @@
      ]
     },
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 5.13,
+     "score": 4.8,
      "ready": true,
      "why": [
       "it grew out of Charleston",
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum, piano"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on Charleston's page",
       "same country",
       "same family of dances",
       "both danced in a pair"
@@ -25116,13 +25085,26 @@
       "tempos that overlap",
       "both danced in a pair"
      ]
+    },
+    {
+     "slug": "balboa",
+     "name": "Balboa",
+     "score": 2.4,
+     "ready": false,
+     "why": [
+      "same country",
+      "same meter",
+      "tempos that overlap",
+      "shared instruments: bras, drum, piano",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "child",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -25153,18 +25135,6 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 4.8,
-     "ready": true,
-     "why": [
-      "it grew out of Charleston",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
      "slug": "black-bottom",
      "name": "Black Bottom",
      "score": 4.8,
@@ -25174,6 +25144,17 @@
       "same country",
       "same family of dances",
       "same meter"
+     ]
+    },
+    {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 4.5,
+     "ready": true,
+     "why": [
+      "it grew out of Charleston",
+      "same country",
+      "same family of dances"
      ]
     },
     {
@@ -25228,6 +25209,18 @@
      ]
     },
     {
+     "slug": "lindy-hop-usa",
+     "name": "Lindy Hop",
+     "score": 3.8,
+     "ready": true,
+     "why": [
+      "listed as related on its page",
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "black-bottom-dance",
      "name": "Black Bottom (dance)",
      "score": 3.8,
@@ -25238,24 +25231,13 @@
       "same family of dances",
       "same meter"
      ]
-    },
-    {
-     "slug": "quickstep-england",
-     "name": "Quickstep",
-     "score": 3.63,
-     "ready": true,
-     "why": [
-      "it grew out of Charleston",
-      "same meter",
-      "shared instruments: bras, drum"
-     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "child",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -25764,18 +25746,18 @@
    },
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Chiapanecas's page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -25857,13 +25839,14 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 4.0,
+     "score": 4.3,
      "ready": true,
      "why": [
       "one influenced the other",
-      "same country"
+      "same country",
+      "both danced in a pair"
      ]
     },
     {
@@ -25954,7 +25937,7 @@
     {
      "name": "Lindy Hop",
      "relation": "influence",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     }
    ]
@@ -26118,7 +26101,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Chinelos's page",
       "same meter"
@@ -27881,7 +27864,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 4.05,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Clogging's page",
       "same country",
@@ -28260,7 +28243,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Collegiate Shag's page",
       "same country"
@@ -28451,17 +28434,17 @@
      ]
     },
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Concheros's page"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.0,
      "ready": false,
      "why": [
@@ -28822,7 +28805,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 6.11,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same country",
@@ -28926,7 +28909,7 @@
      "name": "Square Dance",
      "relation": "sibling",
      "slug": "square-dance",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Quadrille",
@@ -29270,22 +29253,22 @@
      ]
     },
     {
-     "slug": "joget",
-     "name": "Joget",
-     "score": 3.5,
-     "ready": false,
-     "why": [
-      "it grew out of Corridinho",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "plena-pr",
      "name": "Plena",
      "score": 3.5,
      "ready": false,
      "why": [
       "siblings: they grew from one root",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "joget",
+     "name": "Joget",
+     "score": 3.5,
+     "ready": false,
+     "why": [
+      "it grew out of Corridinho",
       "same family of dances"
      ]
     },
@@ -29523,7 +29506,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 2.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Cotillion's page",
       "same family of dances",
@@ -29607,7 +29590,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 4.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same country",
@@ -29705,7 +29688,7 @@
      "name": "Square dance",
      "relation": "variant",
      "slug": "square-dance",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -29867,7 +29850,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.6,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Country Swing's page",
       "same country",
@@ -29977,7 +29960,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 5.1,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same country",
@@ -30059,7 +30042,7 @@
      "name": "Square dance",
      "relation": "variant",
      "slug": "square-dance",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Clogging",
@@ -31850,18 +31833,19 @@
      ]
     },
     {
-     "slug": "tarantella",
-     "name": "Tarantella",
-     "score": 2.5,
-     "ready": true,
+     "slug": "liwa",
+     "name": "Liwa",
+     "score": 2.8,
+     "ready": false,
      "why": [
       "listed as related on its page",
-      "same family of dances"
+      "same family of dances",
+      "both danced in a group"
      ]
     },
     {
-     "slug": "zeybek",
-     "name": "Zeybek",
+     "slug": "tarantella",
+     "name": "Tarantella",
      "score": 2.5,
      "ready": true,
      "why": [
@@ -32555,10 +32539,10 @@
    "entry": null,
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Dances of Universal Peace's page",
       "same country",
@@ -32566,8 +32550,8 @@
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 3.3,
      "ready": false,
      "why": [
@@ -33181,18 +33165,18 @@
    "entry": null,
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Danza de la Pluma's page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -33290,18 +33274,18 @@
      ]
     },
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Danza de los Diablos (Diablada)'s page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -33347,18 +33331,18 @@
    "entry": null,
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Danza de los Voladores's page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -35338,13 +35322,13 @@
      ]
     },
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.3,
      "ready": true,
      "why": [
       "one influenced the other",
-      "same meter"
+      "both danced in a pair"
      ]
     },
     {
@@ -35356,16 +35340,6 @@
       "listed as related on Double bugg's page",
       "same region",
       "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "listed as related on Double bugg's page",
-      "both danced in a pair"
      ]
     },
     {
@@ -35412,6 +35386,18 @@
       "same family of dances",
       "both danced in a pair"
      ]
+    },
+    {
+     "slug": "hand-jive",
+     "name": "Hand Jive",
+     "score": 1.6,
+     "ready": true,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
@@ -35424,7 +35410,7 @@
     {
      "name": "Lindy Hop",
      "relation": "influence",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -35752,6 +35738,16 @@
      ]
     },
     {
+     "slug": "irish-set-dance",
+     "name": "Irish set dance",
+     "score": 1.5,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "jig-ireland",
      "name": "Jig",
      "score": 1.5,
@@ -35764,16 +35760,6 @@
     {
      "slug": "step-dance-ireland",
      "name": "Irish stepdance",
-     "score": 1.5,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "barn-dance",
-     "name": "Barn dance",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -39047,6 +39033,17 @@
      ]
     },
     {
+     "slug": "square-dance",
+     "name": "Square dance",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "improv-tribal-style-belly-dance",
      "name": "Improv Tribal Style Belly Dance",
      "score": 1.8,
@@ -39071,17 +39068,6 @@
     {
      "slug": "cajun-two-step",
      "name": "Cajun Two Step",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "country-western-dance",
-     "name": "Country-western dance",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -39709,6 +39695,16 @@
      "why": [
       "they share music",
       "same region",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "liwa",
+     "name": "Liwa",
+     "score": 3.3,
+     "ready": false,
+     "why": [
+      "one is a variant of the other",
       "same meter"
      ]
     }
@@ -40775,7 +40771,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Flexing's page",
       "same country",
@@ -47753,6 +47749,18 @@
      ]
     },
     {
+     "slug": "zonaradiko",
+     "name": "Zonaradiko",
+     "score": 3.8,
+     "ready": false,
+     "why": [
+      "listed as related on Greek dance's page",
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "zeibekiko",
      "name": "Zeibekiko",
      "score": 3.5,
@@ -47779,17 +47787,6 @@
      "name": "Sirtaki",
      "score": 3.5,
      "ready": true,
-     "why": [
-      "listed as related on Greek dance's page",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "zonaradiko",
-     "name": "Zonaradiko",
-     "score": 3.5,
-     "ready": false,
      "why": [
       "listed as related on Greek dance's page",
       "same country",
@@ -49678,6 +49675,18 @@
    },
    "near": [
     {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 4.6,
+     "ready": true,
+     "why": [
+      "Hand dancing grew out of it",
+      "same country",
+      "same meter",
+      "both danced in a pair"
+     ]
+    },
+    {
      "slug": "swing",
      "name": "Swing",
      "score": 4.3,
@@ -49685,28 +49694,6 @@
      "why": [
       "Hand dancing grew out of it",
       "same country",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 4.0,
-     "ready": true,
-     "why": [
-      "Hand dancing grew out of it",
-      "same country"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.6,
-     "ready": false,
-     "why": [
-      "listed as related on Hand dancing's page",
-      "same country",
-      "same meter",
       "both danced in a pair"
      ]
     },
@@ -49765,13 +49752,24 @@
       "same family of dances",
       "both danced in a pair"
      ]
+    },
+    {
+     "slug": "peabody",
+     "name": "Peabody",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -50238,10 +50236,11 @@
   },
   "hasapiko": {
    "entry": {
-    "score": 42,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
      "a lesson was found",
+     "three lessons or more were found",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -52129,18 +52128,18 @@
    "entry": null,
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Hoop Dance's page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -52383,24 +52382,24 @@
      ]
     },
     {
-     "slug": "kolo-serbia",
-     "name": "Kolo",
+     "slug": "horo-bulgaria",
+     "name": "Horo",
      "score": 4.3,
      "ready": true,
      "why": [
-      "siblings: they grew from one root",
+      "one is a variant of the other",
       "same region",
       "same family of dances",
       "both danced in a group"
      ]
     },
     {
-     "slug": "horo-bulgaria",
-     "name": "Horo",
+     "slug": "kolo-serbia",
+     "name": "Kolo",
      "score": 4.3,
-     "ready": false,
+     "ready": true,
      "why": [
-      "one is a variant of the other",
+      "siblings: they grew from one root",
       "same region",
       "same family of dances",
       "both danced in a group"
@@ -52731,8 +52730,8 @@
      ]
     },
     {
-     "slug": "kolo-serbia",
-     "name": "Kolo",
+     "slug": "horo-bulgaria",
+     "name": "Horo",
      "score": 2.8,
      "ready": true,
      "why": [
@@ -52742,10 +52741,10 @@
      ]
     },
     {
-     "slug": "horo-bulgaria",
-     "name": "Horo",
+     "slug": "kolo-serbia",
+     "name": "Kolo",
      "score": 2.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on its page",
       "same family of dances",
@@ -53026,12 +53025,13 @@
   },
   "horo-bulgaria": {
    "entry": {
-    "score": 52,
+    "score": 62,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
      "a lesson was found",
-     "its steps are on record with counts"
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -53116,13 +53116,14 @@
      ]
     },
     {
-     "slug": "bossa-nova",
-     "name": "Bossa Nova",
+     "slug": "bulgarian-folk-dance",
+     "name": "Bulgarian Folk Dance",
      "score": 2.5,
-     "ready": false,
+     "ready": true,
      "why": [
-      "listed as related on its page",
-      "same family of dances"
+      "same country",
+      "same family of dances",
+      "shared instruments: gaida, tupan"
      ]
     }
    ],
@@ -53530,13 +53531,15 @@
      ]
     },
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 4.0,
+     "score": 4.6,
      "ready": true,
      "why": [
       "one influenced the other",
-      "same country"
+      "same country",
+      "same meter",
+      "both danced in a pair"
      ]
     },
     {
@@ -53561,18 +53564,6 @@
       "same country",
       "same family of dances",
       "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.6,
-     "ready": false,
-     "why": [
-      "listed as related on House Dance's page",
-      "same country",
-      "same meter",
-      "both danced in a pair"
      ]
     },
     {
@@ -53607,13 +53598,24 @@
       "same country",
       "same family of dances"
      ]
+    },
+    {
+     "slug": "footwork",
+     "name": "Footwork",
+     "score": 3.5,
+     "ready": false,
+     "why": [
+      "listed as related on its page",
+      "same country",
+      "same family of dances"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "influence",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -53696,7 +53698,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Huapango's page",
       "both danced in a pair"
@@ -54885,6 +54887,17 @@
      ]
     },
     {
+     "slug": "square-dance",
+     "name": "Square dance",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "bunny-hop",
      "name": "Bunny hop",
      "score": 1.8,
@@ -54904,17 +54917,6 @@
       "same country",
       "same family of dances",
       "both danced in a group"
-     ]
-    },
-    {
-     "slug": "cajun-two-step",
-     "name": "Cajun Two Step",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
      ]
     }
    ],
@@ -55722,7 +55724,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 3.1,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Irish set dance's page",
       "same family of dances",
@@ -57796,6 +57798,17 @@
      ]
     },
     {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 4.3,
+     "ready": true,
+     "why": [
+      "Jazz dance grew out of it",
+      "same country",
+      "both danced in a pair"
+     ]
+    },
+    {
      "slug": "western-swing",
      "name": "Western swing",
      "score": 4.3,
@@ -57804,17 +57817,6 @@
       "it grew out of Jazz dance",
       "same country",
       "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 4.29,
-     "ready": true,
-     "why": [
-      "Jazz dance grew out of it",
-      "same country",
-      "shared instruments: drum, piano"
      ]
     },
     {
@@ -57868,7 +57870,7 @@
     {
      "name": "Lindy hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -59073,18 +59075,18 @@
      ]
     },
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Jingle Dress Dance's page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -59187,13 +59189,24 @@
     {
      "slug": "lindy-hop-usa",
      "name": "Lindy Hop",
-     "score": 5.55,
+     "score": 4.55,
      "ready": true,
      "why": [
       "Jive grew out of it",
       "same country",
       "same meter",
       "shared instruments: drum, piano"
+     ]
+    },
+    {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 4.3,
+     "ready": true,
+     "why": [
+      "Jive grew out of it",
+      "same country",
+      "both danced in a pair"
      ]
     },
     {
@@ -59261,25 +59274,13 @@
       "shared instruments: drum, piano, saxophone, trombone",
       "both danced in a pair"
      ]
-    },
-    {
-     "slug": "the-stroll",
-     "name": "The Stroll",
-     "score": 2.17,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: double bas, drum, piano, saxophone",
-      "both danced in a pair"
-     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -60301,7 +60302,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -67268,7 +67269,7 @@
      "slug": "horo-bulgaria",
      "name": "Horo",
      "score": 4.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same region",
@@ -67325,7 +67326,7 @@
      "slug": "bulgarian-folk-dance",
      "name": "Bulgarian Folk Dance",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Kolo (dance)'s page",
       "same region",
@@ -67338,7 +67339,7 @@
      "name": "Horo",
      "relation": "sibling",
      "slug": "horo-bulgaria",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Oro",
@@ -67383,7 +67384,7 @@
      "slug": "horo-bulgaria",
      "name": "Horo",
      "score": 4.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same region",
@@ -67395,7 +67396,7 @@
      "slug": "bulgarian-folk-dance",
      "name": "Bulgarian Folk Dance",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Kolo's page",
       "same region",
@@ -67464,7 +67465,7 @@
      "name": "Horo",
      "relation": "sibling",
      "slug": "horo-bulgaria",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Oro",
@@ -67504,7 +67505,7 @@
      "slug": "horo-bulgaria",
      "name": "Horo",
      "score": 3.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same family of dances"
@@ -67582,7 +67583,7 @@
      "name": "Horo",
      "relation": "sibling",
      "slug": "horo-bulgaria",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Hora",
@@ -68305,7 +68306,7 @@
      "slug": "horo-bulgaria",
      "name": "Horo",
      "score": 4.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same country",
@@ -68329,7 +68330,7 @@
      "slug": "bulgarian-folk-dance",
      "name": "Bulgarian Folk Dance",
      "score": 4.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same country",
@@ -72756,7 +72757,7 @@
      "slug": "teskoto",
      "name": "Teskoto",
      "score": 4.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same country",
@@ -73948,10 +73949,9 @@
     {
      "slug": "charleston-stroll",
      "name": "Charleston Stroll",
-     "score": 5.55,
+     "score": 4.55,
      "ready": true,
      "why": [
-      "it grew out of Lindy Hop",
       "Lindy Hop grew out of it",
       "same country",
       "same meter",
@@ -73961,7 +73961,7 @@
     {
      "slug": "jive",
      "name": "Jive",
-     "score": 5.55,
+     "score": 4.55,
      "ready": false,
      "why": [
       "it grew out of Lindy Hop",
@@ -73971,12 +73971,34 @@
      ]
     },
     {
-     "slug": "charleston-usa",
+     "slug": "charleston",
      "name": "Charleston",
-     "score": 5.13,
+     "score": 3.8,
      "ready": false,
      "why": [
-      "Lindy Hop grew out of it",
+      "listed as related on Lindy Hop's page",
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "west-coast-swing",
+     "name": "West Coast Swing",
+     "score": 3.3,
+     "ready": false,
+     "why": [
+      "listed as related on Lindy Hop's page",
+      "same country",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "charleston-usa",
+     "name": "Charleston",
+     "score": 2.13,
+     "ready": false,
+     "why": [
       "same country",
       "same family of dances",
       "same meter",
@@ -73986,10 +74008,9 @@
     {
      "slug": "swing",
      "name": "Swing",
-     "score": 5.09,
+     "score": 2.09,
      "ready": true,
      "why": [
-      "it grew out of Lindy Hop",
       "same country",
       "same family of dances",
       "same meter",
@@ -73999,10 +74020,9 @@
     {
      "slug": "texas-tommy-dance",
      "name": "Texas Tommy (dance)",
-     "score": 5.09,
+     "score": 2.09,
      "ready": true,
      "why": [
-      "it grew out of Lindy Hop",
       "same country",
       "same family of dances",
       "same meter",
@@ -74010,39 +74030,15 @@
      ]
     },
     {
-     "slug": "big-apple",
-     "name": "Big Apple",
-     "score": 4.8,
-     "ready": true,
+     "slug": "black-bottom",
+     "name": "Black Bottom",
+     "score": 2.05,
+     "ready": false,
      "why": [
-      "they share music",
       "same country",
       "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "shim-sham",
-     "name": "Shim Sham",
-     "score": 4.8,
-     "ready": true,
-     "why": [
-      "they share music",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "blues-dance",
-     "name": "Blues dance",
-     "score": 4.8,
-     "ready": true,
-     "why": [
-      "one influenced the other",
-      "same country",
-      "same family of dances",
-      "same meter"
+      "same meter",
+      "shared instruments: piano"
      ]
     }
    ],
@@ -74069,13 +74065,14 @@
   },
   "lindy-hop": {
    "entry": {
-    "score": 57,
+    "score": 67,
     "because": [
      "its profile says of its difficulty: intermediate",
      "its music can be as slow as 70 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
-     "its steps are on record with counts"
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -74083,9 +74080,10 @@
     {
      "slug": "charleston-stroll",
      "name": "Charleston Stroll",
-     "score": 4.3,
+     "score": 5.3,
      "ready": true,
      "why": [
+      "it grew out of Lindy Hop",
       "Lindy Hop grew out of it",
       "same country",
       "both danced in a pair"
@@ -74094,7 +74092,7 @@
     {
      "slug": "balboa",
      "name": "Balboa",
-     "score": 4.3,
+     "score": 5.3,
      "ready": false,
      "why": [
       "siblings: they grew from one root",
@@ -74105,32 +74103,45 @@
     {
      "slug": "west-coast-swing",
      "name": "West Coast Swing",
-     "score": 4.0,
+     "score": 5.0,
      "ready": false,
      "why": [
       "one is a variant of the other",
+      "it grew out of Lindy Hop",
       "same country"
      ]
     },
     {
      "slug": "big-apple",
      "name": "Big Apple",
-     "score": 3.9,
+     "score": 4.9,
      "ready": true,
      "why": [
-      "listed as related on its page",
+      "they share music",
       "same country",
       "same family of dances",
       "shared instruments: bras, percussion"
      ]
     },
     {
-     "slug": "texas-tommy-dance",
-     "name": "Texas Tommy (dance)",
-     "score": 3.8,
+     "slug": "swing",
+     "name": "Swing",
+     "score": 4.8,
      "ready": true,
      "why": [
-      "listed as related on its page",
+      "it grew out of Lindy Hop",
+      "same country",
+      "same family of dances",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "texas-tommy-dance",
+     "name": "Texas Tommy (dance)",
+     "score": 4.8,
+     "ready": true,
+     "why": [
+      "it grew out of Lindy Hop",
       "same country",
       "same family of dances",
       "both danced in a pair"
@@ -74139,10 +74150,10 @@
     {
      "slug": "blues-dancing",
      "name": "Blues dancing",
-     "score": 3.8,
+     "score": 4.8,
      "ready": true,
      "why": [
-      "listed as related on its page",
+      "siblings: they grew from one root",
       "same country",
       "same family of dances",
       "both danced in a pair"
@@ -74151,22 +74162,10 @@
     {
      "slug": "charleston-usa",
      "name": "Charleston",
-     "score": 3.8,
+     "score": 4.8,
      "ready": false,
      "why": [
-      "listed as related on its page",
-      "same country",
-      "same family of dances",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "black-bottom",
-     "name": "Black Bottom",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
+      "Lindy Hop grew out of it",
       "same country",
       "same family of dances",
       "both danced in a pair"
@@ -74235,7 +74234,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 3.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on its page",
       "same country",
@@ -74681,7 +74680,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Litefeet's page",
       "same country",
@@ -74767,6 +74766,58 @@
     {
      "name": "Fann At-Tanbura",
      "relation": "shares_music",
+     "slug": "fann-at-tanbura",
+     "state": "teaching_withheld"
+    }
+   ]
+  },
+  "liwa": {
+   "entry": {
+    "score": 22,
+    "because": [
+     "its profile says of its difficulty: intermediate",
+     "no partner is needed"
+    ],
+    "measure": "a first rule of thumb; not tested with learners"
+   },
+   "near": [
+    {
+     "slug": "dabke",
+     "name": "Dabke",
+     "score": 2.8,
+     "ready": true,
+     "why": [
+      "listed as related on Liwa's page",
+      "same family of dances",
+      "both danced in a group"
+     ]
+    },
+    {
+     "slug": "hora",
+     "name": "Hora",
+     "score": 2.8,
+     "ready": false,
+     "why": [
+      "listed as related on Liwa's page",
+      "same family of dances",
+      "both danced in a group"
+     ]
+    },
+    {
+     "slug": "raqs-sharqi",
+     "name": "Raqs Sharqi",
+     "score": 2.3,
+     "ready": false,
+     "why": [
+      "listed as related on Liwa's page",
+      "same meter"
+     ]
+    }
+   ],
+   "named": [
+    {
+     "name": "Fann At-Tanbura",
+     "relation": "variant",
      "slug": "fann-at-tanbura",
      "state": "teaching_withheld"
     }
@@ -75189,18 +75240,18 @@
    "entry": null,
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Los Voladores's page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -75599,7 +75650,7 @@
      "slug": "horo-bulgaria",
      "name": "Horo",
      "score": 2.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Lundu's page",
       "same family of dances"
@@ -81074,18 +81125,18 @@
      ]
     },
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Men's Fancy Dance's page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -81485,7 +81536,7 @@
      ]
     },
     {
-     "slug": "plena-puerto-rico",
+     "slug": "plena-pr",
      "name": "Plena",
      "score": 1.6,
      "ready": false,
@@ -81497,8 +81548,8 @@
      ]
     },
     {
-     "slug": "habanera",
-     "name": "Habanera",
+     "slug": "plena-puerto-rico",
+     "name": "Plena",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -82708,18 +82759,18 @@
    "entry": null,
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Mitote's page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -83022,10 +83073,10 @@
      ]
     },
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Modern Dance's page",
       "same country",
@@ -83033,8 +83084,8 @@
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 3.3,
      "ready": false,
      "why": [
@@ -83967,11 +84018,12 @@
   },
   "mopacho": {
    "entry": {
-    "score": 62,
+    "score": 72,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
      "a lesson was found",
+     "three lessons or more were found",
      "a lesson is made for beginners",
      "its steps are on record with counts"
     ],
@@ -86618,10 +86670,10 @@
    "entry": null,
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Native American Hoop Dance's page",
       "same country",
@@ -86629,8 +86681,8 @@
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 3.3,
      "ready": false,
      "why": [
@@ -87029,18 +87081,18 @@
      ]
     },
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on New Vogue's page",
       "same meter"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -92927,7 +92979,7 @@
      "slug": "horo-bulgaria",
      "name": "Horo",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -92982,7 +93034,7 @@
      "slug": "bulgarian-folk-dance",
      "name": "Bulgarian Folk Dance",
      "score": 1.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances"
@@ -93991,6 +94043,26 @@
    },
    "near": [
     {
+     "slug": "horo-bulgaria",
+     "name": "Horo",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "bulgarian-folk-dance",
+     "name": "Bulgarian Folk Dance",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "paydushko-horo",
      "name": "Paydushko Horo",
      "score": 1.5,
@@ -94001,28 +94073,8 @@
      ]
     },
     {
-     "slug": "horo-bulgaria",
-     "name": "Horo",
-     "score": 1.5,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "kopanitsa",
      "name": "Kopanitsa",
-     "score": 1.5,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "bulgarian-folk-dance",
-     "name": "Bulgarian Folk Dance",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -94253,8 +94305,8 @@
      ]
     },
     {
-     "slug": "hungarian-dance",
-     "name": "Hungarian dance",
+     "slug": "irish-set-dance",
+     "name": "Irish set dance",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -94265,8 +94317,8 @@
      ]
     },
     {
-     "slug": "irish-set-dance",
-     "name": "Irish set dance",
+     "slug": "hungarian-dance",
+     "name": "Hungarian dance",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -95819,7 +95871,7 @@
      "name": "Choro",
      "relation": "child",
      "slug": "horo-bulgaria",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Norteño",
@@ -96971,8 +97023,8 @@
      ]
     },
     {
-     "slug": "bullerengue-colombia",
-     "name": "Bullerengue",
+     "slug": "sanjuanero",
+     "name": "Sanjuanero",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -96981,8 +97033,8 @@
      ]
     },
     {
-     "slug": "sanjuanero",
-     "name": "Sanjuanero",
+     "slug": "bullerengue-colombia",
+     "name": "Bullerengue",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -97285,10 +97337,20 @@
      "slug": "bulgarian-folk-dance",
      "name": "Bulgarian Folk Dance",
      "score": 4.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "zonaradiko",
+     "name": "Zonaradiko",
+     "score": 3.5,
+     "ready": false,
+     "why": [
+      "one is a variant of the other",
       "same family of dances"
      ]
     },
@@ -97304,10 +97366,10 @@
      ]
     },
     {
-     "slug": "paydushko-horo",
-     "name": "Paydushko Horo",
+     "slug": "horo-bulgaria",
+     "name": "Horo",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -97315,8 +97377,8 @@
      ]
     },
     {
-     "slug": "horo-bulgaria",
-     "name": "Horo",
+     "slug": "paydushko-horo",
+     "name": "Paydushko Horo",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -97339,17 +97401,6 @@
     {
      "slug": "tropanka",
      "name": "Tropanka",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "both danced in a group"
-     ]
-    },
-    {
-     "slug": "yove-male-mome",
-     "name": "Yove male mome",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -98025,8 +98076,8 @@
    "entry": null,
    "near": [
     {
-     "slug": "samba-de-roda-brazil",
-     "name": "Samba de Roda",
+     "slug": "capoeira",
+     "name": "Capoeira",
      "score": 4.0,
      "ready": true,
      "why": [
@@ -98035,8 +98086,8 @@
      ]
     },
     {
-     "slug": "capoeira",
-     "name": "Capoeira",
+     "slug": "samba-de-roda-brazil",
+     "name": "Samba de Roda",
      "score": 4.0,
      "ready": true,
      "why": [
@@ -98302,7 +98353,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 4.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "it grew out of Quadrille",
       "same family of dances",
@@ -98378,7 +98429,7 @@
      "name": "Square dance",
      "relation": "child",
      "slug": "square-dance",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -101305,18 +101356,18 @@
      ]
     },
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Ring shout's page",
       "same country"
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 3.0,
      "ready": false,
      "why": [
@@ -102551,6 +102602,26 @@
    },
    "near": [
     {
+     "slug": "horo-bulgaria",
+     "name": "Horo",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "bulgarian-folk-dance",
+     "name": "Bulgarian Folk Dance",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "paydushko-horo",
      "name": "Paydushko Horo",
      "score": 1.5,
@@ -102561,28 +102632,8 @@
      ]
     },
     {
-     "slug": "horo-bulgaria",
-     "name": "Horo",
-     "score": 1.5,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "kopanitsa",
      "name": "Kopanitsa",
-     "score": 1.5,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "bulgarian-folk-dance",
-     "name": "Bulgarian Folk Dance",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -104641,10 +104692,11 @@
   },
   "sanjuanero": {
    "entry": {
-    "score": 27,
+    "score": 37,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "a lesson was found"
+     "a lesson was found",
+     "three lessons or more were found"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -106391,7 +106443,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -107760,7 +107812,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 3.1,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Set Dance's page",
       "same family of dances",
@@ -108240,10 +108292,10 @@
    "entry": null,
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Shalako's page",
       "same country",
@@ -108251,8 +108303,8 @@
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 3.3,
      "ready": false,
      "why": [
@@ -108348,15 +108400,15 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 4.8,
+     "score": 4.75,
      "ready": true,
      "why": [
       "they share music",
       "same country",
       "same family of dances",
-      "same meter"
+      "shared instruments: bras"
      ]
     },
     {
@@ -108368,18 +108420,6 @@
       "siblings: they grew from one root",
       "same region",
       "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.75,
-     "ready": false,
-     "why": [
-      "listed as related on Shim Sham's page",
-      "same country",
-      "same family of dances",
-      "shared instruments: bras"
      ]
     },
     {
@@ -108427,6 +108467,17 @@
      ]
     },
     {
+     "slug": "lindy-hop-usa",
+     "name": "Lindy Hop",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "swing",
      "name": "Swing",
      "score": 1.8,
@@ -108442,7 +108493,7 @@
     {
      "name": "Lindy Hop",
      "relation": "shares_music",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     }
    ]
@@ -110090,8 +110141,8 @@
      ]
     },
     {
-     "slug": "jig-ireland",
-     "name": "Jig",
+     "slug": "irish-set-dance",
+     "name": "Irish set dance",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -112088,9 +112139,12 @@
   },
   "square-dance": {
    "entry": {
-    "score": 12,
+    "score": 52,
     "because": [
-     "its profile says of its difficulty: intermediate"
+     "its profile says of its difficulty: intermediate",
+     "a lesson was found",
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -112232,6 +112286,18 @@
      ]
     },
     {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 4.6,
+     "ready": true,
+     "why": [
+      "St. Louis shag grew out of it",
+      "same country",
+      "same meter",
+      "both danced in a pair"
+     ]
+    },
+    {
      "slug": "charleston-stroll",
      "name": "Charleston Stroll",
      "score": 4.3,
@@ -112239,28 +112305,6 @@
      "why": [
       "St. Louis shag grew out of it",
       "same country",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 4.0,
-     "ready": true,
-     "why": [
-      "St. Louis shag grew out of it",
-      "same country"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.6,
-     "ready": false,
-     "why": [
-      "listed as related on St. Louis shag's page",
-      "same country",
-      "same meter",
       "both danced in a pair"
      ]
     },
@@ -112306,13 +112350,24 @@
       "same meter",
       "both danced in a pair"
      ]
+    },
+    {
+     "slug": "square-dance",
+     "name": "Square dance",
+     "score": 1.6,
+     "ready": true,
+     "why": [
+      "same country",
+      "same meter",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -112853,7 +112908,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -114167,7 +114222,7 @@
      "slug": "teskoto",
      "name": "Teskoto",
      "score": 3.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Svadbarsko's page",
       "same country",
@@ -114369,16 +114424,15 @@
      ]
     },
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 5.09,
+     "score": 4.8,
      "ready": true,
      "why": [
       "Swing grew out of it",
       "same country",
       "same family of dances",
-      "same meter",
-      "shared instruments: drum, piano"
+      "both danced in a pair"
      ]
     },
     {
@@ -114445,7 +114499,7 @@
     {
      "name": "Lindy Hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -117793,11 +117847,12 @@
   },
   "teskoto": {
    "entry": {
-    "score": 25,
+    "score": 35,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
-     "its steps are on record with counts"
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -117922,16 +117977,15 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "name": "Lindy Hop",
-     "score": 5.09,
+     "score": 4.8,
      "ready": true,
      "why": [
       "Texas Tommy (dance) grew out of it",
       "same country",
       "same family of dances",
-      "same meter",
-      "shared instruments: drum, piano"
+      "both danced in a pair"
      ]
     },
     {
@@ -117954,18 +118008,6 @@
      "why": [
       "siblings: they grew from one root",
       "same country"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on Texas Tommy (dance)'s page",
-      "same country",
-      "same family of dances",
-      "both danced in a pair"
      ]
     },
     {
@@ -118016,13 +118058,25 @@
       "shared instruments: drum, piano",
       "both danced in a pair"
      ]
+    },
+    {
+     "slug": "blues-dancing",
+     "name": "Blues dancing",
+     "score": 2.1,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -121532,7 +121586,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 5.18,
-     "ready": false,
+     "ready": true,
      "why": [
       "Traditional Square Dance grew out of it",
       "same region",
@@ -121573,7 +121627,7 @@
      "name": "modern Western square dance",
      "relation": "parent",
      "slug": "square-dance",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "contra dance",
@@ -121669,18 +121723,6 @@
    },
    "near": [
     {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 4.09,
-     "ready": true,
-     "why": [
-      "siblings: they grew from one root",
-      "same region",
-      "same meter",
-      "shared instruments: drum, piano"
-     ]
-    },
-    {
      "slug": "shim-sham",
      "name": "Shim Sham",
      "score": 3.8,
@@ -121692,6 +121734,16 @@
      ]
     },
     {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 3.5,
+     "ready": true,
+     "why": [
+      "siblings: they grew from one root",
+      "same region"
+     ]
+    },
+    {
      "slug": "big-apple",
      "name": "Big Apple",
      "score": 2.8,
@@ -121700,16 +121752,6 @@
       "listed as related on Tranky Doo's page",
       "same region",
       "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 2.5,
-     "ready": false,
-     "why": [
-      "listed as related on Tranky Doo's page",
-      "same region"
      ]
     },
     {
@@ -121760,13 +121802,25 @@
       "same family of dances",
       "same meter"
      ]
+    },
+    {
+     "slug": "charleston-stroll",
+     "name": "Charleston Stroll",
+     "score": 1.68,
+     "ready": true,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum, piano, trumpet"
+     ]
     }
    ],
    "named": [
     {
      "name": "Lindy Hop",
      "relation": "sibling",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     },
     {
@@ -122633,7 +122687,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -123287,10 +123341,10 @@
      ]
     },
     {
-     "slug": "paydushko-horo",
-     "name": "Paydushko Horo",
+     "slug": "horo-bulgaria",
+     "name": "Horo",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -123298,8 +123352,8 @@
      ]
     },
     {
-     "slug": "horo-bulgaria",
-     "name": "Horo",
+     "slug": "paydushko-horo",
+     "name": "Paydushko Horo",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -123759,12 +123813,13 @@
     {
      "slug": "zonaradiko",
      "name": "Zonaradiko",
-     "score": 3.5,
+     "score": 4.8,
      "ready": false,
      "why": [
-      "listed as related on Tsestos's page",
+      "one is a variant of the other",
       "same country",
-      "same family of dances"
+      "same family of dances",
+      "same meter"
      ]
     },
     {
@@ -124431,7 +124486,7 @@
      "slug": "lindy-hop",
      "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Turfing's page",
       "same country",
@@ -124978,10 +125033,10 @@
      ]
     },
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Two-step's page",
       "same country",
@@ -124989,8 +125044,8 @@
      ]
     },
     {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
      "score": 3.3,
      "ready": false,
      "why": [
@@ -126304,7 +126359,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "both danced in a pair"
@@ -126390,7 +126445,7 @@
      "name": "Square Dance",
      "relation": "variant",
      "slug": "square-dance",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -129507,6 +129562,17 @@
    },
    "near": [
     {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 5.0,
+     "ready": true,
+     "why": [
+      "one is a variant of the other",
+      "West Coast Swing grew out of it",
+      "same country"
+     ]
+    },
+    {
      "slug": "whip-dance",
      "name": "Whip (dance)",
      "score": 4.5,
@@ -129515,27 +129581,6 @@
       "one is a variant of the other",
       "same country",
       "same family of dances"
-     ]
-    },
-    {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 4.3,
-     "ready": true,
-     "why": [
-      "West Coast Swing grew out of it",
-      "same country",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 4.0,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same country"
      ]
     },
     {
@@ -129559,6 +129604,17 @@
       "listed as related on its page",
       "same country",
       "same family of dances"
+     ]
+    },
+    {
+     "slug": "lindy-hop-usa",
+     "name": "Lindy Hop",
+     "score": 3.3,
+     "ready": true,
+     "why": [
+      "listed as related on its page",
+      "same country",
+      "same meter"
      ]
     },
     {
@@ -129597,7 +129653,7 @@
     {
      "name": "Lindy Hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     }
    ]
@@ -129616,7 +129672,7 @@
      "slug": "square-dance",
      "name": "Square dance",
      "score": 5.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "it grew out of Western promenade dance",
       "same country",
@@ -129725,7 +129781,7 @@
      "name": "Modern western square dance",
      "relation": "child",
      "slug": "square-dance",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -129861,6 +129917,18 @@
    },
    "near": [
     {
+     "slug": "lindy-hop",
+     "name": "Lindy Hop",
+     "score": 4.6,
+     "ready": true,
+     "why": [
+      "Whip (dance) grew out of it",
+      "same country",
+      "same meter",
+      "both danced in a pair"
+     ]
+    },
+    {
      "slug": "west-coast-swing",
      "name": "West Coast Swing",
      "score": 4.5,
@@ -129869,28 +129937,6 @@
       "one is a variant of the other",
       "same country",
       "same family of dances"
-     ]
-    },
-    {
-     "slug": "lindy-hop-usa",
-     "name": "Lindy Hop",
-     "score": 4.0,
-     "ready": true,
-     "why": [
-      "Whip (dance) grew out of it",
-      "same country"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.6,
-     "ready": false,
-     "why": [
-      "listed as related on Whip (dance)'s page",
-      "same country",
-      "same meter",
-      "both danced in a pair"
      ]
     },
     {
@@ -129950,6 +129996,17 @@
       "same family of dances",
       "both danced in a pair"
      ]
+    },
+    {
+     "slug": "hip-hop-dance",
+     "name": "Hip-Hop Dance",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
     }
    ],
    "named": [
@@ -129974,7 +130031,7 @@
     {
      "name": "Lindy Hop",
      "relation": "parent",
-     "slug": "lindy-hop-usa",
+     "slug": "lindy-hop",
      "state": "active_ready"
     }
    ]
@@ -131327,6 +131384,18 @@
      ]
     },
     {
+     "slug": "square-dance",
+     "name": "Square dance",
+     "score": 2.1,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "both danced in a pair"
+     ]
+    },
+    {
      "slug": "cajun-two-step",
      "name": "Cajun Two Step",
      "score": 2.1,
@@ -131341,18 +131410,6 @@
     {
      "slug": "country-western-dance",
      "name": "Country-western dance",
-     "score": 2.1,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "square-dance",
-     "name": "Square dance",
      "score": 2.1,
      "ready": false,
      "why": [
@@ -131886,7 +131943,7 @@
      "slug": "horo-bulgaria",
      "name": "Horo",
      "score": 2.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -131898,7 +131955,7 @@
      "slug": "bulgarian-folk-dance",
      "name": "Bulgarian Folk Dance",
      "score": 2.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -133129,7 +133186,7 @@
      "slug": "teskoto",
      "name": "Teskoto",
      "score": 4.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same country",
@@ -133220,7 +133277,7 @@
      "name": "Teshkoto",
      "relation": "variant",
      "slug": "teskoto",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Hasapiko",
@@ -133248,10 +133305,10 @@
    },
    "near": [
     {
-     "slug": "hasapiko",
-     "name": "Hasapiko",
+     "slug": "teskoto",
+     "name": "Teskoto",
      "score": 4.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same region",
@@ -133259,8 +133316,8 @@
      ]
     },
     {
-     "slug": "teskoto",
-     "name": "Teskoto",
+     "slug": "hasapiko",
+     "name": "Hasapiko",
      "score": 4.0,
      "ready": false,
      "why": [
@@ -133275,7 +133332,7 @@
      "name": "Teshkoto",
      "relation": "variant",
      "slug": "teskoto",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Hasapiko",
@@ -133691,17 +133748,49 @@
    ]
   },
   "zonaradiko": {
-   "entry": null,
+   "entry": {
+    "score": 27,
+    "because": [
+     "its profile says of its difficulty: intermediate",
+     "its steps are on record with counts"
+    ],
+    "measure": "a first rule of thumb; not tested with learners"
+   },
    "near": [
+    {
+     "slug": "tsestos",
+     "name": "Tsestos",
+     "score": 4.8,
+     "ready": false,
+     "why": [
+      "one is a variant of the other",
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
     {
      "slug": "greek-dance",
      "name": "Greek dance",
-     "score": 3.5,
+     "score": 3.8,
      "ready": true,
      "why": [
       "listed as related on its page",
       "same country",
-      "same family of dances"
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "balos",
+     "name": "Balos",
+     "score": 3.8,
+     "ready": false,
+     "why": [
+      "listed as related on Zonaradiko's page",
+      "same country",
+      "same family of dances",
+      "same meter"
      ]
     },
     {
@@ -133727,13 +133816,12 @@
      ]
     },
     {
-     "slug": "balos",
-     "name": "Balos",
+     "slug": "pravo-horo",
+     "name": "Pravo Horo",
      "score": 3.5,
      "ready": false,
      "why": [
-      "listed as related on Zonaradiko's page",
-      "same country",
+      "one is a variant of the other",
       "same family of dances"
      ]
     },
@@ -133749,38 +133837,30 @@
      ]
     },
     {
-     "slug": "tsestos",
-     "name": "Tsestos",
-     "score": 3.5,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "paydushko-horo",
-     "name": "Paydushko Horo",
-     "score": 2.5,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "bulgarian-folk-dance",
      "name": "Bulgarian Folk Dance",
      "score": 2.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on its page",
       "same family of dances"
      ]
     }
    ],
-   "named": []
+   "named": [
+    {
+     "name": "Pravo Trakijsko Horo",
+     "relation": "variant",
+     "slug": "pravo-horo",
+     "state": "building"
+    },
+    {
+     "name": "Tsestos",
+     "relation": "variant",
+     "slug": "tsestos",
+     "state": "building"
+    }
+   ]
   },
   "zouk-french-antilles": {
    "entry": {
@@ -135751,7 +135831,7 @@
     },
     {
      "slug": "ghoomar-india",
-     "state": "teaching_withheld"
+     "state": "story_ready_teaching_withheld"
     }
    ],
    [
@@ -136173,7 +136253,7 @@
    [
     {
      "slug": "lindy-hop",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "slug": "lindy-hop-usa",
@@ -136193,7 +136273,7 @@
    [
     {
      "slug": "liwa",
-     "state": "not_published"
+     "state": "building"
     },
     {
      "slug": "liwa-gulf",
@@ -136798,5 +136878,5 @@
    ]
   ]
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

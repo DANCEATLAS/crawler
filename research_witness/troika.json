@@ -1,0 +1,108 @@
+{
+ "slug": "troika",
+ "version": 4,
+ "fingerprint": "a4777754675ad005",
+ "asked_at": "2026-12-29T18:48:25Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "kind": "encyclopedia",
+   "chars": 1193
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Troïka_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1487
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Trojka_(danza)",
+   "kind": "encyclopedia",
+   "chars": 886
+  },
+  {
+   "url": "https://www.bstjournal.com/articles/232",
+   "kind": "study",
+   "chars": 954,
+   "index": "doaj",
+   "title": "Digital Dance Theatre: The Marriage of Computers, Choreography and Techno/Human Reactivity"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The first version was created by choreographer Nadezhda Nadezhdina for her folklore dance troupe Beryozka in 1948.",
+   "stands_on": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in groups of three, typically one man and two women, arranged in a circle.",
+   "stands_on": "https://it.wikipedia.org/wiki/Trojka_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is composed of four phases of equal duration that repeat in order.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Troïka_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance symbolizes the three-horse team that traditionally pulled noble carriages.",
+   "stands_on": "https://it.wikipedia.org/wiki/Trojka_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A German contra dance called triolet was recorded in 1829 for groups of one man and two women.",
+   "stands_on": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is included in the repertoires of virtually all Russian ethnographic dance ensembles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 7,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Troïka_(danse)",
+   "quote": "Apparentée au trojak polonais, elle se danse en trio formé de deux filles entourant un garçon.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

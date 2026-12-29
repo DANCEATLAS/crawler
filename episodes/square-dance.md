@@ -1,8 +1,8 @@
 # Square dance — episode pack
 
-*Status: draft · built 2026-12-28 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -131,9 +131,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: if you see the boys, they're going to be moving and you're going to want to move too, and that other boy will never get past you if you move to the side
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses rhythmic, rhyming calls that align with the.
@@ -195,9 +195,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: if you see the boys, they're going to be moving and you're going to want to move too, and that other boy will never get past you if you move to the side
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses rhythmic, rhyming calls that align with the.
@@ -259,9 +259,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: if you see the boys, they're going to be moving and you're going to want to move too, and that other boy will never get past you if you move to the side
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses rhythmic, rhyming calls that align with the.
@@ -303,9 +303,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher uses rhythmic, rhyming calls that align with the
-Demonstration: views used by most teachers: front, overhead; tempo progression: full
-Cues: circle to the left; do a right and left thru; do a left allemande; do a right hand star; forward and back
+Demonstration: views used by most teachers: front, overhead; tempo progression: slow → full
+Cues: circle to the left; do a right and left thru; do a left allemande; do a right hand star; forward and back; ladies chain; ladies center and men sashay; promenade; weave the ring
+Common mistakes the studied teachers name: if you see the boys, they're going to be moving and you're going to want to move too, and that other boy will never get past you if you move to the side
 
 Sources (8): https://en.wikipedia.org/wiki/Square_dance; https://www.wikidata.org/wiki/Q1156994; https://es.wikipedia.org/wiki/Square_dance; https://fr.wikipedia.org/wiki/Square_dance; https://de.wikipedia.org/wiki/Square_Dance; https://archive.org/details/advancedsquareda002160mbp; https://archive.org/details/Lab_News_C1_to_C18_January_19_1951_to_September_14_1951_combined; https://archive.org/details/squaredanceusamu00putn

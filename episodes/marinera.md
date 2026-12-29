@@ -1,6 +1,6 @@
 # Marinera — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
@@ -140,6 +140,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
 NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
+NARRATION: Teachers of this dance warn against: levantar el talón
+NARRATION: Teachers of this dance warn against: mover las caderas
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -210,6 +212,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
 NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
+NARRATION: Teachers of this dance warn against: levantar el talón
+NARRATION: Teachers of this dance warn against: mover las caderas
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -278,6 +282,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
 NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
+NARRATION: Teachers of this dance warn against: levantar el talón
+NARRATION: Teachers of this dance warn against: mover las caderas
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -321,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: mantener una postura recta; no olviden de sonrer
-Common mistakes the studied teachers name: tirarnos hacia adelante
+Cues: mantener una postura recta; no olviden de sonrer; arrastrar ligeramente el pie; sin mover las caderas; cierra y abre
+Common mistakes the studied teachers name: tirarnos hacia adelante; levantar el talón; mover las caderas
 
 Sources (6): https://en.wikipedia.org/wiki/Marinera; https://www.wikidata.org/wiki/Q222445; https://es.wikipedia.org/wiki/Marinera; https://fr.wikipedia.org/wiki/Marinera; https://pt.wikipedia.org/wiki/Marinera; https://de.wikipedia.org/wiki/Marinera

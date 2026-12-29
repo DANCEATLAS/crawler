@@ -1,8 +1,8 @@
 # Ghoomar — episode pack
 
-*Status: withheld-chapters · built 2026-12-28 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-29 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Swirling Splendor of Ghoomar
 NARRATION: This is Ghoomar. Bhil tribal origin; adopted by Rajput courts.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (mmnBkix5ZJA)
 ON SCREEN: Title card: Ghoomar · India · Bhil tribal origin; adopted by Rajput courts
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The dance core centers around turning and circular movement.
 NARRATION: Dancers wear highly pleated long skirts that form rotating umbrellas during fast turns, moving in and out of a wide circle while pirouetting.
 NARRATION: Watch for Twirling Pirouette.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (mmnBkix5ZJA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: moving in and out of a wide circle
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -101,7 +101,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'mmnBkix5ZJA', 'checked_by_vision_model': True, 'title': 'Rajputana Ghoomar… #barkatarora'}
 Images: 4 licensed — Kalpana / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); TrendSPLEND / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Ktorrespr / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Aali Jain / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: Ghoomar Dance by Rajmata Govardhan Kumari and Troupe — https://archive.org/details/dni.ncaa.ICCR-1758-VHS
 Motifs: Flowing ghaghara skirts forming rotating umbrellas, Ghoonghat veils covering the face, Traditional instruments like the nagara and dhol

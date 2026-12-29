@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "teskoto",
  "name": "Teskoto",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MK"
@@ -267,30 +267,136 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ],
   "via": {
-   "arms": "performance"
+   "footwork_counts": "lesson",
+   "arms": "performance",
+   "signature_moves": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "Om1pNehGWfg",
+   "url": "https://www.youtube.com/watch?v=Om1pNehGWfg",
+   "title": "106. Тежкото - урок/ Tejkoto horo- selftaught ❤️🍀🌹",
+   "channel": "Bulgarian folk dancing  tutorial with Petya",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "Bulgarian",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "5:21",
+     "seconds": 321,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and its origin."
+    },
+    {
+     "t": "5:27",
+     "seconds": 327,
+     "segment": "context",
+     "note": "The teacher explains the counting scheme."
+    },
+    {
+     "t": "5:44",
+     "seconds": 344,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps, starting with the basic movement."
+    },
+    {
+     "t": "6:05",
+     "seconds": 365,
+     "segment": "slow_practice",
+     "note": "The teacher demonstrates the steps slowly with counts."
+    },
+    {
+     "t": "7:13",
+     "seconds": 433,
+     "segment": "slow_practice",
+     "note": "The teacher continues the breakdown of the steps with counts."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3",
+     "description": "A simple step forward with a slight lift."
+    },
+    {
+     "name": "Back cross",
+     "counts": "4-2-3",
+     "description": "A step crossing behind the other foot."
+    },
+    {
+     "name": "Front cross",
+     "counts": "5-2-3",
+     "description": "A step crossing in front of the other foot."
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "2-2-3",
+    "3-2-3",
+    "4-2-3",
+    "5-2-3",
+    "6-2-3",
+    "7-2-3",
+    "8-2-3"
+   ],
+   "images": [
+    "kuch-burma"
+   ],
+   "common_mistakes": [
+    "The teacher mentions that men lift their legs higher and place them on the side with their thighs out."
+   ],
+   "teacher_style": "The teacher provides a clear, step-by-step breakdown of the dance, explaining the counting and movement mechanics. She demonstrates the steps from a front-facing perspective, ensuring the viewer can follow along easily.",
+   "distinctive_method": "The teacher uses a specific counting scheme (1-2-3) and breaks down the steps into small, manageable parts, which is helpful for beginners.",
+   "what_works": [
+    "The teacher's clear, step-by-step breakdown and counting make the dance easy to follow.",
+    "The teacher's demonstration from a front-facing perspective is helpful for beginners."
+   ],
+   "what_hinders": [
+    "The video is a bit long, and the teacher's explanations can be a bit repetitive."
+   ],
+   "evidence": [
+    {
+     "start_s": 321,
+     "end_s": 331,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step with a slight lift.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 360,
+     "end_s": 370,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the back cross step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 380,
+     "end_s": 390,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the front cross step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "EkM_jbc5eJw",
@@ -336,11 +442,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/teskoto.json"
  },
- "fingerprint": "fe1ee1206f12a549",
- "updated": "2026-12-26"
+ "fingerprint": "cc512ccf821c0bdb",
+ "updated": "2026-12-29"
 }

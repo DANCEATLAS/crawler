@@ -23,11 +23,88 @@
    "limits": "The instructor does not offer modifications or verbal safety guidance specifically tailored for beginners throughout this segment.",
    "made_for": "principiantes",
    "on": "2026-12-28"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 5,
+   "outside_the_stretch": 0,
+   "limits": "This stretch of the video shows only continuous dance steps and general motivational cues without specific beginner instructions or pacing adjustments.",
+   "made_for": "principiantes",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-29"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "10:18",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher encourages the learners by telling them they are doing an excellent job.",
+   "cue": "Lo estás haciendo excelente",
+   "case": "These learners are dancing.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "10:39",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher motivates them with positive affirmations, telling them they can do it and to make their best effort.",
+   "cue": "Haz tu mejor esfuerzo, You can do it",
+   "case": "These learners are beginners trying a dance workout.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:16",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher tells the learners to keep their breathing steady during the exercise.",
+   "cue": "Manten estable tu respiracion",
+   "case": "These learners are exerting themselves physically.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:26",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher gives encouraging words telling them they can do everything.",
+   "cue": "Vamos, tú puedes con todo",
+   "case": "These learners are working out.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "18:11",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher tells them not to give up and keeps encouraging them to continue.",
+   "cue": "Vamos, no te rindas",
+   "case": "These learners are in the middle of a long workout.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  }
+ ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "principiantes"

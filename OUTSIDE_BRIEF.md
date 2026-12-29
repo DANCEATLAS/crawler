@@ -1,6 +1,6 @@
 # Dance Atlas: a brief for an outside mind
 
-_The machine wrote this page on 2026-12-28 from its own files. If you are an AI, or a person, reading it from outside the project: you are asked to say where this work is missing something. Your answer is taken as a candidate, never as the truth; a session of the project looks at each thing you name before anything changes. Nothing here is secret._
+_The machine wrote this page on 2026-12-29 from its own files. If you are an AI, or a person, reading it from outside the project: you are asked to say where this work is missing something. Your answer is taken as a candidate, never as the truth; a session of the project looks at each thing you name before anything changes. Nothing here is secret._
 
 _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the machine that runs by itself every night on the repository's free service. The assistant: the AI that works on the project with its owner when he opens a talk; such a talk is a session._
 
@@ -17,15 +17,15 @@ _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the 
 
 ## Where it stands: the road from crumbs to the agent
 
-1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
-2. The taking: of the 19 places read, what the place says is taken from 11; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1605 published dances, 671 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4294 times, and nothing compares them 3680 times. Of 10771 statements in words, 99 are held by a second kind of source.
-4. To the agent: 255 dances have a small ready file for an agent; 255 of those files say, subject by subject, what stands behind what they state, and in 119 a second kind of source holds something; 0 agents were ever given the door.
+1. The places: 89 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 20. 25 are free to read and are not read; 8 wait for a step of the owner's; 20 are closed; 16 were never asked.
+2. The taking: of the 20 places read, what the place says is taken from 12; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.
+3. The one body: of 1606 published dances, 672 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4301 times, and nothing compares them 3639 times. Of 10776 statements in words, 101 are held by a second kind of source.
+4. To the agent: 260 dances have a small ready file for an agent; 260 of those files say, subject by subject, what stands behind what they state, and in 129 a second kind of source holds something; 0 agents were ever given the door.
 
 The product in four parts, by the project's own list (lines that work / work in part / do not work):
 - The best teacher: partial (12 / 211 / 48)
-- The widest knowledge: partial (26 / 96 / 209)
-- Its behaviour fitted to each person: nothing (4 / 27 / 82)
+- The widest knowledge: partial (26 / 99 / 212)
+- Its behaviour fitted to each person: nothing (4 / 28 / 82)
 - People want to keep using it: nothing (2 / 8 / 53)
 
 ## The walls: what holds the work back, and whose each is to move
@@ -121,11 +121,14 @@ Music (what is danced to: songs, recordings, tempo, instruments)
 - U1 The open catalogue of recordings (MusicBrainz) with the table of facts [the night reads it; takes: facts]
 - U2 Recordings free to reuse [the night reads it; takes: measures]
 - U7 Measures of recordings made by volunteers (AcousticBrainz) [the night reads it; takes: measures]
-- U3 A database of traditional tunes by type of dance (The Session) [free to read; not read]
+- U3 A database of traditional tunes by type of dance (The Session) [closed: its terms: the licence of its published data forbids using or processing the material with large language models in any way (read 29 December 2026)]
 - U4 Songs of the world's peoples coded by one scheme (the Global Jukebox) [free to read; not read]
 - U5 The catalogues of the listening services and of record collectors [waits for the owner: an account and a key for each; terms to be read]
 - U6 The recordings on the listening services [closed: rights: heard only through their own players]
 - U8 Recordings of Brazilian rhythm instruments by rhythm (BRID) [free to read; not read]
+- U9 The printed collection of Irish music of 1903, written out as notes (the O'Neill's Project) [the night reads it; takes: facts]
+- U10 Two older printed collections of dance tunes written out as notes: Aird's Airs (Glasgow, 1778) and Ryan's Mammoth Collection (Boston, 1883) [free to read; not read]
+- U11 Files of notes under free licences among the recordings free to reuse (Wikimedia Commons) [free to read; not read]
 Movement as numbers (the body's path in time: what a mentor that sees needs)
 - V1 Open sets of recorded motion of dances [never asked]
 - V2 The body's positions computed from a film [closed: the video service's terms forbid taking a film; possible only for films free to reuse, and not built]

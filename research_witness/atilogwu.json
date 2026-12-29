@@ -1,0 +1,108 @@
+{
+ "slug": "atilogwu",
+ "version": 4,
+ "fingerprint": "b84bc155d7535283",
+ "asked_at": "2026-12-29T18:54:51Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Atilogwu",
+   "kind": "encyclopedia",
+   "chars": 5257
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Atilogwu",
+   "kind": "encyclopedia",
+   "chars": 2335
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Atilogwu is a spirited youth dance from the Igbo ethnic group of Nigeria that focuses on vigorous body movement and often includes acrobatics.",
+   "stands_on": "https://en.wikipedia.org/wiki/Atilogwu",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Atilogwu translates to 'has magic, as in sorcery/witchcraft' in the Igbo language.",
+   "stands_on": "https://en.wikipedia.org/wiki/Atilogwu",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is traditionally performed at festivals, coronations, and marriage ceremonies.",
+   "stands_on": "https://en.wikipedia.org/wiki/Atilogwu",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The lead dancer, known as the 'Otu Ugo', guides the troupe and introduces movement variations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Atilogwu",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance ensemble includes various percussion instruments and the oja whistle-flute.",
+   "stands_on": "https://en.wikipedia.org/wiki/Atilogwu",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Atilogwu is a living tradition, with groups like the Nkpokiti dance group gaining institutional recognition.",
+   "stands_on": "https://es.wikipedia.org/wiki/Atilogwu",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Atilogwu",
+   "quote": "Atilogwu literalmente significa '¿Es esto magia?', pues es lo que exclamaba el público al verlos bailar.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Atilogwu",
+   "quote": "y se suele celebrar entre finales de agosto y principios de septiembre.",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Atilogwu",
+   "quote": "Cada grupo de danzas consta de bailadores y músicos, que tocan unos seis instrumentos: el ogene, el gedegwu, el ekwe, el osha, el alo y el oja.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "lindy-hop",
  "name": "Lindy Hop",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "lindy-hop-usa",
  "countries": [
   "US"
  ],
@@ -509,22 +508,152 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "71b_oebftR0",
+   "url": "https://www.youtube.com/watch?v=71b_oebftR0",
+   "title": "Make Your Beautiful Basics - Ankle Burner Edition! For Lindy Hop and Swing Dance",
+   "channel": "Laura Glaess",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "8-count",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the lesson and the concept of making basics beautiful."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "warmup",
+     "note": "Ankle rolls and calf raises to prepare for the dance."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "context",
+     "note": "Explanation of the importance of an active standing leg in jazz and Lindy Hop."
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Comparison of different weight distribution techniques using a fall-off-the-log step."
+    },
+    {
+     "t": "3:11",
+     "seconds": 191,
+     "segment": "follow_along",
+     "note": "Guided practice of basic moves focusing on the standing leg."
+    },
+    {
+     "t": "7:08",
+     "seconds": 428,
+     "segment": "other",
+     "note": "Outro, credits, and information about the music and channel."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Fall-off-the-log",
+     "counts": "8-count",
+     "description": "A jazz step involving a weight shift and a kick."
+    }
+   ],
+   "cues": [
+    "Focus on that standing leg",
+    "Don't even think about the kicking leg"
+   ],
+   "images": [
+    "Ankle burner",
+    "The thing that gives support and character"
+   ],
+   "common_mistakes": [
+    "Not focusing on the standing leg",
+    "Over-focusing on the kicking leg"
+   ],
+   "safety": [
+    "Roll your ankles",
+    "Do some calf raises"
+   ],
+   "teacher_style": "The teacher is enthusiastic and uses a conversational, encouraging tone to explain technical concepts. She frequently uses visual aids and side-by-side comparisons to illustrate the importance of weight distribution.",
+   "distinctive_method": "The teacher uses a split-screen, three-way comparison video to demonstrate how different weight distributions affect the look of a single dance step.",
+   "what_works": [
+    "The use of side-by-side video comparisons to show the difference in weight distribution.",
+    "The teacher's clear, focused verbal instructions."
+   ],
+   "what_hinders": [
+    "The fast pace of the demonstration might be challenging for absolute beginners to follow without pausing."
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher speaks directly to the camera, using hand gestures to emphasize her points.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 49,
+     "end_s": 58,
+     "topic": "movement",
+     "observation": "Archival footage of dancers performing high-kicking steps.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 117,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "Archival footage of dancers performing steps with a clear, rhythmic bounce.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 223,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "The teacher performs a fall-off-the-log step in three different ways simultaneously to compare weight distribution.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 339,
+     "end_s": 345,
+     "topic": "movement",
+     "observation": "The teacher and a partner perform a sequence of steps, focusing on the standing leg.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 407,
+     "end_s": 415,
+     "topic": "movement",
+     "observation": "The teacher and a partner perform a sequence of steps, focusing on the standing leg.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "EjaqRlmVMiQ",
    "url": "https://www.youtube.com/watch?v=EjaqRlmVMiQ",
@@ -738,11 +867,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/lindy-hop.json"
  },
- "fingerprint": "f8074d4a07647734",
- "updated": "2026-12-26"
+ "fingerprint": "ea569c097a70368b",
+ "updated": "2026-12-29"
 }

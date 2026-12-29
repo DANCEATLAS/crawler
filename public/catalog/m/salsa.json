@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 12,
-  "one_witness": 10,
+  "held": 13,
+  "one_witness": 9,
   "missing": 7
  },
  "a_first_piece_could_be_asked_for": true,
@@ -74,7 +74,8 @@
    "witnesses": [
     "the teacher Addicted2Salsa, in a filmed lesson",
     "the teacher Bachata Dance Academy, in a filmed lesson",
-    "the teacher Passion4dancing, in a filmed lesson"
+    "the teacher Passion4dancing, in a filmed lesson",
+    "the teacher Social Dance Online, in a filmed lesson"
    ],
    "count": 7,
    "say_otherwise": 0
@@ -93,6 +94,30 @@
    "state": "held",
    "value": [
     {
+     "step": "Basic Footwork",
+     "counts": "1-2-3 (hold 4) 5-6-7 (hold 8)",
+     "teacher": "Social Dance Online",
+     "lesson": "-oOwdY_CR0M"
+    },
+    {
+     "step": "Basic Turn",
+     "counts": "1-2-3 (hold 4) 5-6-7 (hold 8)",
+     "teacher": "Social Dance Online",
+     "lesson": "-oOwdY_CR0M"
+    },
+    {
+     "step": "Underarm Turn",
+     "counts": "1-2-3 (hold 4) 5-6-7 (hold 8)",
+     "teacher": "Social Dance Online",
+     "lesson": "-oOwdY_CR0M"
+    },
+    {
+     "step": "Lead's Turn",
+     "counts": "1-2-3 (hold 4) 5-6-7 (hold 8)",
+     "teacher": "Social Dance Online",
+     "lesson": "-oOwdY_CR0M"
+    },
+    {
      "step": "Fwd & Back Basic Step",
      "counts": "1-2-3-4-5-6-7-8",
      "teacher": "Passion4dancing",
@@ -103,36 +128,13 @@
      "counts": "1-2-3-4-5-6-7-8",
      "teacher": "Passion4dancing",
      "lesson": "C4MAFLeWY7c"
-    },
-    {
-     "step": "Basic Step on 1 Timing",
-     "counts": "1-2-3, 5-6-7",
-     "teacher": "Addicted2Salsa",
-     "lesson": "aVtWSZOttC0"
-    },
-    {
-     "step": "Right Turn",
-     "counts": "1-2-3, 5-6-7",
-     "teacher": "Addicted2Salsa",
-     "lesson": "aVtWSZOttC0"
-    },
-    {
-     "step": "Cross Body Lead",
-     "counts": "1-2-3, 5-6-7",
-     "teacher": "Addicted2Salsa",
-     "lesson": "aVtWSZOttC0"
-    },
-    {
-     "step": "Basic in place",
-     "counts": "1-2-3, 5-6-7",
-     "teacher": "Bachata Dance Academy",
-     "lesson": "jpIJMKjxkQ0"
     }
    ],
    "witnesses": [
     "the teacher Addicted2Salsa, in a filmed lesson",
     "the teacher Bachata Dance Academy, in a filmed lesson",
-    "the teacher Passion4dancing, in a filmed lesson"
+    "the teacher Passion4dancing, in a filmed lesson",
+    "the teacher Social Dance Online, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -722,7 +724,15 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2-3-5-6-7",
+     "teachers": 1
+    },
+    {
      "call": "left right left",
+     "teachers": 1
+    },
+    {
+     "call": "quick-quick-slow",
      "teachers": 1
     },
     {
@@ -746,8 +756,12 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "says": "bending over when changing hands behind the back",
+     "teacher": "Social Dance Online"
+    },
     {
      "says": "Lifting up feet on counts instead of transferring weight on the ball of the foot",
      "teacher": "Addicted2Salsa"
@@ -782,5 +796,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-29"
 }

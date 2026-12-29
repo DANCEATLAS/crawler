@@ -545,6 +545,140 @@
  },
  "lessons": [
   {
+   "youtube_id": "TK1a2f8VbF4",
+   "url": "https://www.youtube.com/watch?v=TK1a2f8VbF4",
+   "title": "LAS ORIHUELA - TUTORIAL POLKA",
+   "channel": "Las Orihuela",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "intro",
+     "note": "The teacher introduces the polka and its cultural significance."
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic polka step."
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "breakdown",
+     "note": "The teacher explains the second step."
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "breakdown",
+     "note": "The teacher explains the third step."
+    },
+    {
+     "t": "3:20",
+     "seconds": 200,
+     "segment": "music_practice",
+     "note": "The teacher practices the steps with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "counts": "1-2-3-4",
+     "description": "A marching step with alternating feet and hip movement."
+    },
+    {
+     "name": "Paso 2",
+     "counts": "1-2-3",
+     "description": "A forward and backward step with hip movement."
+    },
+    {
+     "name": "Paso 3",
+     "counts": "1-2-3",
+     "description": "A heel-toe step with a small hop on the second count."
+    }
+   ],
+   "cues": [
+    "derecho, derecho",
+    "adelante, atrás",
+    "en mi sitio"
+   ],
+   "images": [
+    "marchita con los dos pies"
+   ],
+   "common_mistakes": [
+    "separar las piernas"
+   ],
+   "safety": [
+    "no levantar tanto los pies"
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, using a friendly and accessible tone. She breaks down complex movements into simple, manageable steps for beginners.",
+   "distinctive_method": "The teacher emphasizes the importance of hip movement in the polka, which is not always highlighted in basic tutorials.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "The teacher uses clear verbal cues and demonstrates the steps slowly."
+   ],
+   "what_hinders": [
+    "The video only shows the front angle, which can make it difficult to see the footwork clearly."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic polka step with a marching motion.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 47,
+     "end_s": 57,
+     "topic": "teaching",
+     "observation": "The teacher explains the basic step as a march.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 135,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "The teacher counts out loud while demonstrating the steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 240,
+     "end_s": 250,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the heel-toe step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "The teacher performs the steps with music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "fYm-N2qiV_Q",
    "url": "https://www.youtube.com/watch?v=fYm-N2qiV_Q",
    "title": "POLKA Dancing Lesson - American Style Part 1",
@@ -814,13 +948,10 @@
   "languages": [
    "es",
    "fr",
-   "de",
-   "pt",
-   "it",
-   "ja"
+   "de"
   ],
   "file": "episodes/polka.json"
  },
- "fingerprint": "50c04dde889ee978",
- "updated": "2026-12-28"
+ "fingerprint": "1389c860f7d96a81",
+ "updated": "2026-12-29"
 }

@@ -5,11 +5,11 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 10,
-  "one_witness": 11,
+  "held": 12,
+  "one_witness": 9,
   "missing": 8
  },
- "a_first_piece_could_be_asked_for": false,
+ "a_first_piece_could_be_asked_for": true,
  "the_music": {
   "danced_to": {
    "state": "held",
@@ -74,9 +74,10 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher Baila Facilito, in a filmed lesson",
     "the teacher Kennedy Center Education Digital Learning, in a filmed lesson"
    ],
    "count": 8,
@@ -93,8 +94,32 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Marcha básica con cadera",
+     "counts": "1-2-3-4",
+     "teacher": "Baila Facilito",
+     "lesson": "PtEvldgRhvw"
+    },
+    {
+     "step": "Paso en V",
+     "counts": "1-2-3-4",
+     "teacher": "Baila Facilito",
+     "lesson": "PtEvldgRhvw"
+    },
+    {
+     "step": "Adelante y atrás con vuelta",
+     "counts": "1-2-3-4",
+     "teacher": "Baila Facilito",
+     "lesson": "PtEvldgRhvw"
+    },
+    {
+     "step": "Laterales con hombros",
+     "counts": "1-2-1-2",
+     "teacher": "Baila Facilito",
+     "lesson": "PtEvldgRhvw"
+    },
     {
      "step": "Basic Merengue Steps",
      "counts": "5-6-7-8",
@@ -109,6 +134,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Baila Facilito, in a filmed lesson",
     "the teacher Kennedy Center Education Digital Learning, in a filmed lesson"
    ]
   },
@@ -624,11 +650,31 @@
    "state": "one witness",
    "value": [
     {
+     "call": "adelante atrás",
+     "teachers": 1
+    },
+    {
+     "call": "cadera",
+     "teachers": 1
+    },
+    {
      "call": "drag your feet",
      "teachers": 1
     },
     {
+     "call": "flexiona",
+     "teachers": 1
+    },
+    {
+     "call": "hombros",
+     "teachers": 1
+    },
+    {
      "call": "keep elbows down",
+     "teachers": 1
+    },
+    {
+     "call": "marcha",
      "teachers": 1
     }
    ],
@@ -648,6 +694,7 @@
    "state": "held",
    "value": [
     "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance",
     "major or minor as the style's recordings are",
     "its length is that of real pieces"
    ],
@@ -666,5 +713,5 @@
   "the_tradition_is_named": "Dominican Republic, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-29"
 }

@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 11,
+  "held": 1,
+  "one_witness": 10,
   "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
@@ -55,7 +55,7 @@
     "the teacher DelNorteSoy, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -68,7 +68,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Cepillado Cruzado",
@@ -95,20 +95,21 @@
      "lesson": "0kEdmfEi1fM"
     },
     {
-     "step": "Media luna",
-     "counts": "1-2-3",
-     "teacher": "DelNorteSoy",
-     "lesson": "GIp48luydZ4"
+     "step": "Tijeras",
+     "counts": "1-2",
+     "teacher": "Las Orihuela",
+     "lesson": "6YwrLHlpcjM"
     },
     {
-     "step": "Hombro con hombro",
-     "counts": "1-2-3",
-     "teacher": "DelNorteSoy",
-     "lesson": "GIp48luydZ4"
+     "step": "Tijeras con zapateo",
+     "counts": "1-2",
+     "teacher": "Las Orihuela",
+     "lesson": "6YwrLHlpcjM"
     }
    ],
    "witnesses": [
-    "the teacher DelNorteSoy, in a filmed lesson"
+    "the teacher DelNorteSoy, in a filmed lesson",
+    "the teacher Las Orihuela, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -182,6 +183,10 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Adelante, atrás",
+     "teachers": 1
+    },
+    {
      "call": "barriguita metida",
      "teachers": 1
     },
@@ -214,11 +219,7 @@
      "teachers": 1
     },
     {
-     "call": "pie en punta",
-     "teachers": 1
-    },
-    {
-     "call": "punta y taco",
+     "call": "Pa-pa",
      "teachers": 1
     }
    ],
@@ -248,5 +249,5 @@
   "the_tradition_is_named": "Peru, Trujillo/La Libertad",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-29"
 }

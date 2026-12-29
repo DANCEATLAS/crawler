@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-28 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
+_Measured 2026-12-29 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
 
-## 255 profiles are active-ready
+## 260 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -14,36 +14,36 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 |---|---:|
 | In the atlas | 1,888 |
 | Researched from sources (in the atlas) | 1,815 |
-| Published (passed every gate) | 1,605 |
-| **Active-ready** | **255** |
-| One item short | 207 |
-| Two items short | 180 |
+| Published (passed every gate) | 1,606 |
+| **Active-ready** | **260** |
+| One item short | 204 |
+| Two items short | 179 |
 | Three to five short | 384 |
-| Story-ready, teaching withheld (sacred or restricted) | 257 |
+| Story-ready, teaching withheld (sacred or restricted) | 258 |
 
-Video studied so far: 1,157 lessons, 1,146 performances.
+Video studied so far: 1,188 lessons, 1,146 performances.
 
 Pace over the last two weeks: +36 active-ready a week.
-Pace over the last two weeks: +240 published a week.
+Pace over the last two weeks: +208 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 689 |
-| a lesson the machine studied, with timestamps | 591 |
-| what to avoid: common mistakes or safety | 388 |
+| the steps with their counts | 686 |
+| a lesson the machine studied, with timestamps | 590 |
+| what to avoid: common mistakes or safety | 385 |
 | ordered basic steps or a lesson ladder | 318 |
-| a licensed picture or licensed footage | 290 |
-| a hero video that passed the vision check | 225 |
-| two or more signature moves | 153 |
+| a licensed picture or licensed footage | 291 |
+| a hero video that passed the vision check | 224 |
+| two or more signature moves | 152 |
 | posture | 113 |
 | arms and hands | 106 |
 | origins, meaning and occasions, dress and setting — written from sources | 105 |
 | tempo, meter or the teacher's count | 96 |
 | the instruments and what the music sounds like | 86 |
 | formation and use of space | 45 |
-| known to be living, revived or historical | 2 |
+| known to be living, revived or historical | 1 |
 
 ## Closest to the line
 
@@ -72,7 +72,7 @@ Pace over the last two weeks: +240 published a week.
 - **Bossa Nova** — needs: a hero video that passed the vision check
 - **Branle** — needs: a hero video that passed the vision check
 - **Breaking** — needs: a hero video that passed the vision check
-- **Bulgarian Folk Dance** — needs: the steps with their counts
+- **Breaking (B-boying)** — needs: the steps with their counts
 - **Cachimbo** — needs: a licensed picture or licensed footage
 - **Cachucha** — needs: what to avoid: common mistakes or safety
 - **Cajun music** — needs: the steps with their counts

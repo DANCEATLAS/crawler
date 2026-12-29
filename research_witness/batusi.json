@@ -1,0 +1,130 @@
+{
+ "slug": "batusi",
+ "version": 4,
+ "fingerprint": "594a6b29ec8b7826",
+ "asked_at": "2026-12-29T18:55:08Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Batusi",
+   "kind": "encyclopedia",
+   "chars": 2390
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Batusi",
+   "kind": "encyclopedia",
+   "chars": 4913
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Batusi is a 1960s-style go-go dance invented for the Batman television series.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batusi",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Batusi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El Batusi (Pronunciado como Bat-tusi) es un estilo de baile a go-go creado en los años de 1960, inventado para la serie de televisión Batman."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name of the dance is a pun on the then-popular Watusi.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batusi",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Batusi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El nombre es un juego de palabras para el baile popular de los Watusi."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed by making a horizontal V-sign with the index and middle fingers across the eyes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batusi",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Batusi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El Batusi se realiza haciendo una señal en V horizontal con los dedos índice y medio de ambas manos, y dibujándolos frente a los ojos, alejándolos del centro de la cara simultáneamente, con los ojos aproximadamente entre los dedos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Batusi debuted in the premiere episode of the Batman television series on January 12, 1966.",
+   "stands_on": "https://es.wikipedia.org/wiki/Batusi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Adam West claimed credit in a 2005 interview for creating the Batusi's unique moves.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batusi",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Batusi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Pero en una entrevista de la revista Wizard 2005, Adam West reclama el crédito por crear los movimientos únicos del Bat-tusi."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "John Travolta danced a version in Pulp Fiction with palms facing out, whereas the original had palms facing the dancer's face.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batusi",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 4,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Batusi",
+   "quote": "The Batusi first appeared in the premiere episode (\"Hi Diddle Riddle\") of the 1960s American television series based on the comic book character Batman.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Batusi",
+   "quote": "También ha sido visto en películas como Pulp Fiction, Antz y Return to the Batcave: The Misadventures of Adam and Burt.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

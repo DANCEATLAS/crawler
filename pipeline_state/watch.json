@@ -76,7 +76,12 @@
     "https://europepmc.org/article/MED/43192213",
     "https://europepmc.org/article/MED/43165859",
     "https://europepmc.org/article/MED/43106173",
-    "https://europepmc.org/article/MED/43108562"
+    "https://europepmc.org/article/MED/43108562",
+    "https://europepmc.org/article/MED/43053013",
+    "https://europepmc.org/article/MED/43089628",
+    "https://europepmc.org/article/MED/42860833",
+    "https://europepmc.org/article/MED/42658516",
+    "https://europepmc.org/article/MED/42814653"
    ],
    "natural_behaviour_with_a_person": [
     "https://arxiv.org/abs/2612.28180",
@@ -148,7 +153,7 @@
    "why_people_stay": "2026-12-22",
    "teaching_with_devices": "2026-12-23",
    "makers_of_music": "2026-12-24",
-   "children_and_devices": "2026-12-25",
+   "children_and_devices": "2026-12-29",
    "natural_behaviour_with_a_person": "2026-12-26",
    "machines_that_befriend": "2026-12-27",
    "what_dancing_does": "2026-12-28",
@@ -162,7 +167,7 @@
    "why_people_stay": 10,
    "teaching_with_devices": 10,
    "makers_of_music": 10,
-   "children_and_devices": 10,
+   "children_and_devices": 15,
    "natural_behaviour_with_a_person": 10,
    "machines_that_befriend": 10,
    "what_dancing_does": 10,
@@ -176,7 +181,7 @@
    "why_people_stay": 8,
    "teaching_with_devices": 5,
    "makers_of_music": 6,
-   "children_and_devices": 5,
+   "children_and_devices": 8,
    "natural_behaviour_with_a_person": 4,
    "machines_that_befriend": 9,
    "what_dancing_does": 7,
@@ -1145,6 +1150,54 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.6-flash"
     }
+   },
+   {
+    "on": "2026-12-29",
+    "subject": "children_and_devices",
+    "title": "Integrating Artificial Intelligence (AI) Chatbots to Promote Health Behaviors in Adolescents",
+    "published": "2026-10-29",
+    "journal": "Children (Basel, Switzerland)",
+    "address": "https://europepmc.org/article/MED/43089628",
+    "says": "AI chatbots for adolescent health behavior promotion show favorable brief usability, but evidence of sustained engagement or behavioral efficacy remains limited, with safety and ethical concerns.",
+    "touches": "C1",
+    "how": "supports",
+    "why": "Confirms safety, ethical concerns, and uncertain sustained engagement for AI tools used by young people.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-29",
+    "subject": "children_and_devices",
+    "title": "Digital Defocus Vision Training Using Virtual Reality for Myopia Control: A Randomized Clinical Trial",
+    "published": "2026-10-01",
+    "journal": "JAMA ophthalmology",
+    "address": "https://europepmc.org/article/MED/42658516",
+    "says": "A randomized clinical trial found that 6 months of head-mounted virtual reality digital defocus vision training slowed axial length progression in children aged 6 to 12.",
+    "touches": "L1.2",
+    "how": "supports",
+    "why": "Demonstrates safe, effective use of head-mounted virtual reality vision training over months in children.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-29",
+    "subject": "children_and_devices",
+    "title": "Leveraging Immersive Virtual Reality to Prevent Child Injuries in the Home: Proof-of-Concept Study",
+    "published": "2026-09-30",
+    "journal": "JMIR pediatrics and parenting",
+    "address": "https://europepmc.org/article/MED/42814653",
+    "says": "An immersive virtual reality home safety program for parents successfully applied human-centered design to address home safety hazard identification and parental supervision.",
+    "touches": "P4",
+    "how": "supports",
+    "why": "Shows immersive virtual reality effectively engages parents around child safety and home environments.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -1501,8 +1554,23 @@
     ],
     "how": "read",
     "kept": 3
+   },
+   {
+    "day": "2026-12-29",
+    "subject": "children_and_devices",
+    "from_the_second_index": 24,
+    "in_the_index": 49,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 5,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 3
    }
   ],
-  "turn": 16
+  "turn": 17
  }
 }

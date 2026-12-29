@@ -271,7 +271,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -295,10 +295,6 @@
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
@@ -307,6 +303,7 @@
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -456,6 +453,145 @@
      "observation": "Executing shoulder pull movements with side taps.",
      "viewpoint": "front, unmirrored",
      "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "D5D4eyTFB1w",
+   "url": "https://www.youtube.com/watch?v=D5D4eyTFB1w",
+   "title": "DWD117 | GOVINDA Mix | 30mins Daily - Beginner Bollywood Dance Workout | #dancewithdeepti",
+   "channel": "DanceWithDeepti",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher does not use a formal counting scheme, instead r",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the 2-million subscriber special and the workout theme."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "warmup",
+     "note": "The teacher leads a group through an active, rhythmic warmup."
+    },
+    {
+     "t": "1:05",
+     "seconds": 65,
+     "segment": "breakdown",
+     "note": "The teacher introduces and demonstrates specific steps with verbal cues."
+    },
+    {
+     "t": "4:47",
+     "seconds": 287,
+     "segment": "breakdown",
+     "note": "The teacher introduces and demonstrates new steps with verbal cues."
+    },
+    {
+     "t": "7:06",
+     "seconds": 426,
+     "segment": "breakdown",
+     "note": "The teacher introduces and demonstrates new steps with verbal cues."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Side Sway",
+     "description": "A rhythmic swaying motion from side to side with arm movements."
+    },
+    {
+     "name": "Govinda style",
+     "description": "A specific leg movement inspired by the actor Govinda."
+    },
+    {
+     "name": "Sleep bends",
+     "description": "A side-bending movement with hands placed on the head."
+    },
+    {
+     "name": "Soft Shuffle",
+     "description": "A light, rhythmic shuffling step."
+    },
+    {
+     "name": "Cross Kick",
+     "description": "A kicking movement where the leg crosses over the other."
+    },
+    {
+     "name": "Reach and Squat",
+     "description": "A combination of reaching arms overhead and performing a deep squat."
+    }
+   ],
+   "cues": [
+    "Activate Arms",
+    "Activate legs",
+    "Activate Belly",
+    "Step and Back",
+    "Soft Shuffle",
+    "Cross Kick",
+    "Overhead hits",
+    "Reach and Squat"
+   ],
+   "images": [
+    "Govinda style",
+    "chicken wings",
+    "sleep bends",
+    "DWD style"
+   ],
+   "safety": [
+    "The teacher emphasizes the importance of staying active and maintaining energy throughout the workout."
+   ],
+   "teacher_style": "The teacher leads a high-energy, follow-along fitness routine. She provides clear, simple verbal cues and demonstrates the movements in a mirror-image format.",
+   "distinctive_method": "The teacher uses a 'follow-along' fitness approach, where the choreography is integrated into a continuous, high-energy workout, rather than a traditional, step-by-step dance class.",
+   "what_works": [
+    "The follow-along format and clear, repetitive verbal cues make the steps easy to learn.",
+    "The mirror-image demonstration helps the viewer follow the movements correctly."
+   ],
+   "what_hinders": [
+    "The lack of a formal counting scheme might make it difficult for some to keep track of the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera, speaking directly to the audience.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "The teacher and a group of students perform a rhythmic, side-to-side step with clapping.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a side-sway movement with arm extensions.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 235,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a side-bending movement with hands on the head.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
      "verification": "model_candidate"
     }
    ],
@@ -974,6 +1110,6 @@
   "polished": false,
   "file": "episodes/bollywood.json"
  },
- "fingerprint": "cf0ba11bbd3cbb29",
- "updated": "2026-12-26"
+ "fingerprint": "04612ca07a3a714d",
+ "updated": "2026-12-29"
 }

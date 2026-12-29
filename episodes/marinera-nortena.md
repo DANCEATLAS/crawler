@@ -1,6 +1,6 @@
 # Marinera Norteña — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -122,7 +122,7 @@ NEEDS: tempo
 NARRATION: Step 1: Hold handkerchief in right hand and raise above shoulder level
 NARRATION: Step 2: Execute side-to-side chassé steps while waving handkerchief in rhythm
 NARRATION: Footwork from the sources: Virtuosic short tapping steps (zapateo) mimicking a horse gait, combined with rapid turns and side-stepping.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -144,6 +144,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wearing shoes or footwear for women during official performance; breaking eye contact with partner.
+NARRATION: Teachers of this dance warn against: jumping too much instead of staying in half-toe
 NARRATION: Teachers of this dance warn against: not keeping the support leg straight during hip movements
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -189,7 +190,7 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lower head or sweep straw hat towards partner in formal bow
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -212,6 +213,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wearing shoes or footwear for women during official performance; breaking eye contact with partner.
+NARRATION: Teachers of this dance warn against: jumping too much instead of staying in half-toe
 NARRATION: Teachers of this dance warn against: not keeping the support leg straight during hip movements
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -258,7 +260,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute sharp zapateo foot taps in sync with percussive drum accents
 NARRATION: Step 2: Lower head or sweep straw hat towards partner in formal bow
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -281,6 +283,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wearing shoes or footwear for women during official performance; breaking eye contact with partner.
+NARRATION: Teachers of this dance warn against: jumping too much instead of staying in half-toe
 NARRATION: Teachers of this dance warn against: not keeping the support leg straight during hip movements
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -325,10 +328,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3
-Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 8
-Cues: vuelta y contravuelta; hago el ocho; media luna; hombro con hombro; crculo grande; fuga principal; cepillo; remate; barriguita metida; levanto mi mentn; siempre sonriendo; pie en punta
-Common mistakes the studied teachers name: not keeping the support leg straight during hip movements
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 2
+Cues: vuelta y contravuelta; hago el ocho; media luna; hombro con hombro; crculo grande; fuga principal; cepillo; remate; adelante atrs; punta adelante punta atrs; pa-pa; barriguita metida
+Common mistakes the studied teachers name: jumping too much instead of staying in half-toe; not keeping the support leg straight during hip movements
 
 Sources (6): https://en.wikipedia.org/wiki/Marinera; https://www.wikidata.org/wiki/Q222445; https://es.wikipedia.org/wiki/Marinera; https://fr.wikipedia.org/wiki/Marinera; https://pt.wikipedia.org/wiki/Marinera; https://de.wikipedia.org/wiki/Marinera

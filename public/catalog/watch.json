@@ -161,10 +161,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC and arXiv (preprints)",
-    "last_read": "2026-12-25",
+    "last_read": "2026-12-29",
     "current": true,
-    "read": 10,
-    "kept": 5
+    "read": 15,
+    "kept": 8
    }
   },
   "natural_behaviour_with_a_person": {
@@ -289,6 +289,54 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-29",
+   "subject": "children_and_devices",
+   "title": "Leveraging Immersive Virtual Reality to Prevent Child Injuries in the Home: Proof-of-Concept Study",
+   "published": "2026-09-30",
+   "journal": "JMIR pediatrics and parenting",
+   "address": "https://europepmc.org/article/MED/42814653",
+   "says": "An immersive virtual reality home safety program for parents successfully applied human-centered design to address home safety hazard identification and parental supervision.",
+   "touches": "P4",
+   "how": "supports",
+   "why": "Shows immersive virtual reality effectively engages parents around child safety and home environments.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "children_and_devices",
+   "title": "Digital Defocus Vision Training Using Virtual Reality for Myopia Control: A Randomized Clinical Trial",
+   "published": "2026-10-01",
+   "journal": "JAMA ophthalmology",
+   "address": "https://europepmc.org/article/MED/42658516",
+   "says": "A randomized clinical trial found that 6 months of head-mounted virtual reality digital defocus vision training slowed axial length progression in children aged 6 to 12.",
+   "touches": "L1.2",
+   "how": "supports",
+   "why": "Demonstrates safe, effective use of head-mounted virtual reality vision training over months in children.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-29",
+   "subject": "children_and_devices",
+   "title": "Integrating Artificial Intelligence (AI) Chatbots to Promote Health Behaviors in Adolescents",
+   "published": "2026-10-29",
+   "journal": "Children (Basel, Switzerland)",
+   "address": "https://europepmc.org/article/MED/43089628",
+   "says": "AI chatbots for adolescent health behavior promotion show favorable brief usability, but evidence of sustained engagement or behavioral efficacy remains limited, with safety and ethical concerns.",
+   "touches": "C1",
+   "how": "supports",
+   "why": "Confirms safety, ethical concerns, and uncertain sustained engagement for AI tools used by young people.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-29",
    "subject": "movement_and_music_together",
@@ -1250,8 +1298,8 @@
    }
   }
  ],
- "studies_read": 100,
- "readings_kept": 60,
+ "studies_read": 105,
+ "readings_kept": 63,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",

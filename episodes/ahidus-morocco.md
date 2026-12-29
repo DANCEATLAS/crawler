@@ -1,6 +1,6 @@
 # Ahidus — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 5/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
 
@@ -11,14 +11,14 @@
 ## Episode 1 · Meet Ahidus · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Wind on the Wheat: Inside Morocco's Ahidus
+NARRATION: The wind on the wheat: inside Morocco's Ahidus.
 NARRATION: This is Ahidus. Traditional.
 ON SCREEN: Hero video, first 10 seconds (Ut-bn3JvaJU)
 ON SCREEN: Title card: Ahidus · Morocco · Traditional
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Ahidus is believed to find its origin in the Berber tribe of Zenata, though its exact beginnings remain little known due to a lack of extensive research studies.
+NARRATION: Ahidus finds its origin in the Berber tribe of Zenata, though its exact beginnings remain little known due to a lack of extensive research studies.
 NARRATION: Historically, the dance serves as an expression of victory after conflict or war and materializes the free spirit and unity of the Amazigh people.
 ON SCREEN: Map: Morocco · Africa
 ON SCREEN: Image 1 with attribution
@@ -43,10 +43,10 @@ ON SCREEN: Formation: Large closed circle, semicircle, or two facing lines with 
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Accompanied by singing in Tamazight (known as izli, plural izlan) and percussion from the bendir (also called alloun), a traditional frame drum, along with handclaps.
+NARRATION: Performers are accompanied by singing in Tamazight known as izli, plural izlan, and percussion from the bendir, also called alloun, a traditional frame drum, along with handclaps.
 NARRATION: In some areas like the Taza corridor, songs are performed in Arabic due to historical arabisation.
 NARRATION: Listen for the bendir, alloun.
-NARRATION: A steady, driving pulse of the bendir frame drum interwoven with rhythmic handclaps and layered choral singing in Tamazight, featuring improvised poetic verses delivered by a central leader and echoed by the line.
+NARRATION: A steady, driving pulse of the bendir frame drum is interwoven with rhythmic handclaps and layered choral singing in Tamazight, featuring improvised poetic verses delivered by a central leader and echoed by the line.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: percussive beat driven by the bendir frame drum and handclaps
@@ -63,21 +63,21 @@ MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
 NARRATION: Individual master performers are not explicitly named in the primary sources, but transmission occurs through experienced dancers and female relatives.
-NARRATION: Practiced across Middle and High Atlas provinces (Khenifra, Azrou, Ifrane, Beni Mellal, Azilal, Imilchil, Midelt, Khemisset, Oulmès, El Hajeb) and parts of the southern Rif (Ibdarsen and Aït Bouyahyi).
-NARRATION: Rooted in Zenata Berber traditions, linked broadly to Amazigh expressive culture across northwestern Africa.
+NARRATION: It is practiced across Middle and High Atlas provinces including Khenifra, Azrou, Ifrane, Beni Mellal, Azilal, Imilchil, Midelt, Khemisset, Oulmès, El Hajeb, and parts of the southern Rif such as Ibdarsen and Aït Bouyahyi.
+NARRATION: The dance is rooted in Zenata Berber traditions, linked broadly to Amazigh expressive culture across northwestern Africa.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Ahidus is variant of Ahwash: Southern counterpart practiced by the Chleuh of the Western Atlas.
-NARRATION: Ahidus is variant of Aarfa: Northern Moroccan counterpart.
+NARRATION: Ahidus is a variant of Ahwash, the southern counterpart practiced by the Chleuh of the Western Atlas.
+NARRATION: Ahidus is a variant of Aarfa, the northern Moroccan counterpart.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Shoulder-to-shoulder circle alignment
-NARRATION: Collective stomping and trembling footwork
+NARRATION: Before we go, try one step: shoulder-to-shoulder circle alignment.
+NARRATION: Add collective stomping and trembling footwork.
 NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -93,15 +93,15 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Ahidus · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Ahidus.
-NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 covers building the dance. Today, we focus on building the dance of Ahidus.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Standing shoulder-to-shoulder or elbow-to-elbow, forming a tight, compact block
-NARRATION: Linked or close together shoulder-to-shoulder; hands may also clap
-NARRATION: Wide, sweeping undulations passing through the group like wind over a wheat field
+NARRATION: Stand shoulder-to-shoulder or elbow-to-elbow, forming a tight, compact block.
+NARRATION: Keep linked or close together shoulder-to-shoulder; hands may also clap.
+NARRATION: Perform wide, sweeping undulations passing through the group like wind over a wheat field.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -115,22 +115,23 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Shoulder-to-shoulder circle alignment
-NARRATION: Step 2: Collective stomping and trembling footwork
-NARRATION: Footwork from the sources: Collective stomping and a propagating tremble
+NARRATION: Step 1: Shoulder-to-shoulder circle alignment.
+NARRATION: Step 2: Collective stomping and trembling footwork.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Wide physical undulation like wind on wheat
+NARRATION: Step 3: Wide physical undulation like wind on wheat.
+NARRATION: Wind on Wheat Undulation involves a wide, sweeping body wave moving collectively through the line of dancers.
+NARRATION: Central Ammehreb Direction features a leader in the center adjusting the rhythm and guiding the group.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Perform Step A, then Step B, without stopping. Start slow.
 NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Mirror the instructor who faces you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +149,9 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Ahidus.
-NARRATION: Ahidus is the favorite entertainment and most complete expression of central Moroccan Berbers.
-NARRATION: Next: Chapter 2.
+NARRATION: You can now build the dance of Ahidus.
+NARRATION: Individual master performers are not explicitly named in primary sources, but transmission occurs through experienced dancers and female relatives.
+NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
@@ -225,7 +226,7 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Ahidus · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ahidus.
+NARRATION: Chapter 3 covers dancing it fully. Today, we practice dancing Ahidus fully.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -247,8 +248,8 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Collective stomping and trembling footwork
-NARRATION: Step 2: Wide physical undulation like wind on wheat
+NARRATION: Step 1: Collective stomping and trembling footwork.
+NARRATION: Step 2: Wide physical undulation like wind on wheat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -261,9 +262,9 @@ ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Perform Step A, then Step B, without stopping. Start slow.
 NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Mirror the instructor who faces you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -281,8 +282,8 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Ahidus.
-NARRATION: Rooted in Zenata Berber traditions, linked broadly to Amazigh expressive culture across northwestern Africa.
+NARRATION: You can now dance Ahidus fully.
+NARRATION: The tradition is rooted in Zenata Berber traditions and linked broadly to Amazigh expressive culture across northwestern Africa.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

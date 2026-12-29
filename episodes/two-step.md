@@ -1,6 +1,6 @@
 # Two-step — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the costume & setting section
 
@@ -131,9 +131,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: going outside instead of inside when leading turns
+NARRATION: Teachers of this dance warn against: going behind the partner instead of through where the partner is at
 NARRATION: Teachers of this dance warn against: stepping on partner's toes
-NARRATION: Teachers of this dance warn against: wobbling back and forth
-NARRATION: Teachers of this dance warn against: leaning down on partner's arm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -196,9 +196,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: going outside instead of inside when leading turns
+NARRATION: Teachers of this dance warn against: going behind the partner instead of through where the partner is at
 NARRATION: Teachers of this dance warn against: stepping on partner's toes
-NARRATION: Teachers of this dance warn against: wobbling back and forth
-NARRATION: Teachers of this dance warn against: leaning down on partner's arm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -261,9 +261,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: going outside instead of inside when leading turns
+NARRATION: Teachers of this dance warn against: going behind the partner instead of through where the partner is at
 NARRATION: Teachers of this dance warn against: stepping on partner's toes
-NARRATION: Teachers of this dance warn against: wobbling back and forth
-NARRATION: Teachers of this dance warn against: leaning down on partner's arm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -307,10 +307,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: quick-quick-slow-slow
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: quick quick slow slow; don't wobble back and forth; stay straight in your window
-Common mistakes the studied teachers name: stepping on partner's toes; wobbling back and forth; leaning down on partner's arm
+Cues: quick quick slow slow; raise your hand like checking your watch; step right at the leader's belt buckle; don't wobble back and forth; stay straight in your window
+Common mistakes the studied teachers name: going outside instead of inside when leading turns; going behind the partner instead of through where the partner is at; stepping on partner's toes; wobbling back and forth; leaning down on partner's arm
 
 Sources (6): https://en.wikipedia.org/wiki/Two-step_(dance_move); https://www.wikidata.org/wiki/Q627497; https://it.wikipedia.org/wiki/Two-step_(danza); https://archive.org/details/Dawncentury00Paul; https://archive.org/details/tripmoon00Bake; https://archive.org/details/CSM_00534

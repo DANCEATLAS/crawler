@@ -1385,9 +1385,84 @@
      "on": "2026-12-28"
     }
    ]
+  },
+  {
+   "id": "R93",
+   "what": "The retention schedule and legal destruction logs for biometric video frames captured inside private homes during practice.",
+   "why": "Without a hard purge rule, continuous camera feeds of domestic spaces stored by models create indefensible surveillance liability and violate privacy statutes.",
+   "fill": "A fixed 24-hour auto-deletion protocol measured by byte-count audits in the public repository.",
+   "count": "0 bytes retained past 24 hours",
+   "named_by": [
+    {
+     "chair": "privacy_officer",
+     "part": "ground",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "R94",
+   "what": "The encrypted consent ledger linking individual household members who share a room where the mentor operates.",
+   "why": "Bystanders, roommates, and visiting children captured on spatial audio and video have not agreed to be processed by the AI.",
+   "fill": "A local opt-in cryptographic token rule enforced before the camera stream initializes.",
+   "count": "100% of detected bystanders opted-in",
+   "named_by": [
+    {
+     "chair": "privacy_officer",
+     "part": "ground",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "R95",
+   "what": "A verifiable audit trail for biometric data deletion requests.",
+   "why": "Without proof of deletion, the mentor violates privacy laws, destroying trust and risking legal shutdown when users exercise their right to be forgotten.",
+   "fill": "A cryptographic proof-of-erasure protocol integrated into the repository that logs requests without storing the biometric data itself.",
+   "count": "1 system log",
+   "named_by": [
+    {
+     "chair": "privacy_officer",
+     "part": "ground",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "R96",
+   "what": "Standardized 'Privacy-by-Design' impact assessments for every dance routine.",
+   "why": "Some dances require filming intimate home spaces; without this, the mentor lacks a rule to flag privacy-intrusive routines before recommending them.",
+   "fill": "A classification schema measuring the 'spatial-intrusiveness' of a dance's required camera field-of-view.",
+   "count": "1888 classification flags",
+   "named_by": [
+    {
+     "chair": "privacy_officer",
+     "part": "ground",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "R97",
+   "what": "A technical 'kill-switch' protocol for the mentor's local microphone access.",
+   "why": "If the mentor's voice-agent fails, it may continue recording; without a hardware-level or OS-level override, the home becomes a surveillance hub.",
+   "fill": "A mandatory code block that enforces a 'no-listen' state when the dance session status is set to 'inactive'.",
+   "count": "1 watchdog state",
+   "named_by": [
+    {
+     "chair": "privacy_officer",
+     "part": "ground",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-29"
+    }
+   ]
   }
  ],
- "last_id": 92,
+ "last_id": 97,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -1544,6 +1619,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-28",
    "who": "International Intellectual Property Attorney specializing in Choreo-choreographic copyright."
+  },
+  {
+   "by": "privacy_officer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-29",
+   "who": "A cybersecurity architect focused on edge-computing and secure hardware-software boundaries."
   }
  ],
  "said_to_be_wrong": [
@@ -1570,9 +1651,15 @@
    "model": "gemini-3.5-flash-lite",
    "on": "2026-12-24",
    "says": "I6. The glasses cannot see the dancer. (Glasses with outward-facing depth sensors already see the user's lower body and feet through wide-angle stereo IR lenses.)"
+  },
+  {
+   "chair": "privacy_officer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-29",
+   "says": "G1 (The data is already neutral) is mistaken; data representing human movement and cultural expression is inherently biased by its collection source and framing."
   }
  ],
- "turn": 17,
+ "turn": 18,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -1590,6 +1677,7 @@
   "motion_engineer": 1,
   "voice_agent_engineer": 1,
   "childrens_safety_regulator": 1,
-  "rights_lawyer": 1
+  "rights_lawyer": 1,
+  "privacy_officer": 1
  }
 }

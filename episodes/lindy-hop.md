@@ -1,8 +1,8 @@
 # Lindy Hop — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -136,9 +136,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: not focusing on the standing leg
+NARRATION: Teachers of this dance warn against: over-focusing on the kicking leg
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: rock-step triple-step step-step triple-step.
@@ -205,9 +206,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: not focusing on the standing leg
+NARRATION: Teachers of this dance warn against: over-focusing on the kicking leg
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: rock-step triple-step step-step triple-step.
@@ -273,9 +275,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: not focusing on the standing leg
+NARRATION: Teachers of this dance warn against: over-focusing on the kicking leg
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: rock-step triple-step step-step triple-step.
@@ -317,9 +320,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: rock-step triple-step step-step triple-step
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: rock step; triple step; pop out; circle; charleston time
+Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: rock step; triple step; pop out; circle; charleston time; focus on that standing leg; don't even think about the kicking leg
+Common mistakes the studied teachers name: not focusing on the standing leg; over-focusing on the kicking leg
 
 Sources (6): https://en.wikipedia.org/wiki/Lindy_Hop; https://www.wikidata.org/wiki/Q1134329; https://es.wikipedia.org/wiki/Lindy_hop; https://fr.wikipedia.org/wiki/Lindy_hop; https://pt.wikipedia.org/wiki/Lindy_Hop; https://de.wikipedia.org/wiki/Lindy_Hop

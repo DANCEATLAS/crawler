@@ -75,6 +75,13 @@
     "channel": "City of Surrey",
     "level": "general",
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "5gKRVTub3ng",
+    "title": "How To Literally Tear Up the Floor Dancing the Red River Jig",
+    "channel": "CBC Arts",
+    "level": "general",
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -455,6 +462,101 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "oTwc_Gqbg14",
+   "url": "https://www.youtube.com/watch?v=oTwc_Gqbg14",
+   "title": "Learn the Red River Jig for Competition with Courtney Anaquod",
+   "channel": "Bang Up Productions",
+   "analysed_on": "2026-12-29",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title and introduction to the video"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "context",
+     "note": "Courtney introduces herself and explains the purpose of the video"
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "Learning the basic steps of the Red River Jig"
+    },
+    {
+     "t": "3:22",
+     "seconds": 202,
+     "segment": "slow_practice",
+     "note": "Practicing the steps at a slightly faster pace and slow motion"
+    },
+    {
+     "t": "6:22",
+     "seconds": 382,
+     "segment": "breakdown",
+     "note": "Introduction to the changes or fancy steps, starting with the double toe tap"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Jig Step",
+     "counts": "1-2-3",
+     "description": "Start by lifting the heel up on one, followed by two taps with the opposite foot while hopping."
+    },
+    {
+     "name": "Double Toe Tap",
+     "counts": "1-2-3",
+     "description": "Kick out the foot, bring it back, and perform a double toe tap."
+    }
+   ],
+   "cues": [
+    "heel up, 2, 3",
+    "kick it out, bring it back"
+   ],
+   "images": [
+    "grandfather clock"
+   ],
+   "teacher_style": "Courtney Anaquod teaches in a friendly, encouraging manner, demonstrating each step clearly from different angles. She breaks down the counts and transitions while adding encouraging remarks about the workout aspect of the dance.",
+   "distinctive_method": "Breaking down traditional jigging steps by isolating the heel lift and toe tap counts before adding tempo variations.",
+   "what_works": [
+    "Clear verbal counting synchronized with foot movements",
+    "Demonstrations from multiple angles showing footwork up close"
+   ],
+   "what_hinders": [
+    "Some explanations of weight distribution are brief"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "A dancer performing traditional steps on a wooden deck outdoors.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact foot placement details due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 150,
+     "topic": "teaching",
+     "observation": "Close-up of feet demonstrating the heel lift and weight shift.",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "exact muscular engagement in the lower leg",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -512,6 +614,6 @@
   "polished": false,
   "file": "episodes/red-river-jig.json"
  },
- "fingerprint": "a6c803dd2454bf32",
- "updated": "2026-12-28"
+ "fingerprint": "b3a8873d1a9d7c02",
+ "updated": "2026-12-29"
 }

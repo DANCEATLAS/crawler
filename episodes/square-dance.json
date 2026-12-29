@@ -2,7 +2,7 @@
  "slug": "square-dance",
  "name": "Square dance",
  "pack_version": "e2",
- "built_at": "2026-12-28T20:54:09Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-12-21T20:50:14Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -312,16 +312,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: if you see the boys, they're going to be moving and you're going to want to move too, and that other boy will never get past you if you move to the side"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -454,16 +453,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: if you see the boys, they're going to be moving and you're going to want to move too, and that other boy will never get past you if you move to the side"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -596,16 +594,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: if you see the boys, they're going to be moving and you're going to want to move too, and that other boy will never get past you if you move to the side"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -794,24 +791,34 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "the teacher uses rhythmic, rhyming calls that align with the",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, overhead",
-   "tempo progression: full"
+   "tempo progression: slow → full"
   ],
   "cues": [
    "circle to the left",
    "do a right and left thru",
    "do a left allemande",
    "do a right hand star",
-   "forward and back"
+   "forward and back",
+   "ladies chain",
+   "ladies center and men sashay",
+   "promenade",
+   "weave the ring"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "if you see the boys, they're going to be moving and you're going to want to move too, and that other boy will never get past you if you move to the side"
+  ],
   "segment_order": [
-   "breakdown"
+   "intro",
+   "slow_practice",
+   "breakdown",
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": [
    {
@@ -843,6 +850,26 @@
     "name": "Four girls chain",
     "counts": "not specified",
     "description": "The girls move across the square to the opposite boy, who performs a courtesy turn."
+   },
+   {
+    "name": "Ladies Chain",
+    "counts": "4",
+    "description": "All four girls step to the middle, touch right hands, and turn the star to their partner."
+   },
+   {
+    "name": "Ladies Center and Men Sashay",
+    "counts": "4",
+    "description": "Girls step to the middle and men dance sideways to the left."
+   },
+   {
+    "name": "Promenade",
+    "counts": "4",
+    "description": "Partners hold right hands and walk forward."
+   },
+   {
+    "name": "Weave the Ring",
+    "counts": "4",
+    "description": "Dancers pass right and left shoulders without holding hands."
    }
   ]
  },
@@ -850,8 +877,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Square_dance",
@@ -866,6 +892,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5a0b53f508b1fe7a9011d398838d935db0098acecf9da460546c91cebc3cd8fd",
+ "input_fingerprint": "ec2ad39bec2c18b986a4879da189e9ca472717d42fb51ca3399207e23ecddb04",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "ballroom-dance",
  "name": "Ballroom dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-29T18:27:19Z",
  "researched_at": "2026-11-30T23:18:18Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -321,6 +321,8 @@
      "duration_s": 60,
      "narration": [
       "Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.",
+      "Teachers of this dance warn against: not changing weight on counts 3 and 6",
+      "Teachers of this dance warn against: rushing back into closed hold",
       "Teachers of this dance warn against: not changing body weight on the together steps"
      ],
      "on_screen": [
@@ -466,6 +468,8 @@
      "duration_s": 60,
      "narration": [
       "Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.",
+      "Teachers of this dance warn against: not changing weight on counts 3 and 6",
+      "Teachers of this dance warn against: rushing back into closed hold",
       "Teachers of this dance warn against: not changing body weight on the together steps"
      ],
      "on_screen": [
@@ -610,6 +614,8 @@
      "duration_s": 60,
      "narration": [
       "Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.",
+      "Teachers of this dance warn against: not changing weight on counts 3 and 6",
+      "Teachers of this dance warn against: rushing back into closed hold",
       "Teachers of this dance warn against: not changing body weight on the together steps"
      ],
      "on_screen": [
@@ -834,12 +840,12 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3 / slow-quick-quick / 1-to-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
+   "views used by most teachers: front, mirror, back",
    "tempo progression: slow → full",
    "repetitions per step: about 3"
   ],
@@ -847,16 +853,24 @@
    "walk walk walk walk",
    "forward side together",
    "1 2 3",
+   "1-2-3",
+   "4-5-6",
+   "slow-quick-quick",
+   "side-together-side",
+   "forward-side-together",
    "change body weight",
    "left leg forward",
    "triple step"
   ],
   "common_mistakes": [
+   "not changing weight on counts 3 and 6",
+   "rushing back into closed hold",
    "not changing body weight on the together steps"
   ],
   "segment_order": [
    "intro",
-   "breakdown"
+   "breakdown",
+   "context"
   ],
   "steps_as_taught": [
    {
@@ -878,6 +892,21 @@
     "name": "Rock Step",
     "counts": "1-2",
     "description": "Rock weight back and recover"
+   },
+   {
+    "name": "Box Step",
+    "counts": "1-2-3, 4-5-6",
+    "description": "A basic step pattern involving forward, side, and together movements."
+   },
+   {
+    "name": "Turning Box",
+    "counts": "1-2-3, 4-5-6",
+    "description": "A variation of the box step that incorporates a turn."
+   },
+   {
+    "name": "Slow Underarm Turn",
+    "counts": "1-2-3, 4-5-6",
+    "description": "A turn where the leader guides the follower under their arm."
    },
    {
     "name": "Box Step",
@@ -914,6 +943,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e2062c3721534fd51b19a83dc5ccb02c2c525e6280993cd04363879dd643c51e",
+ "input_fingerprint": "2b0c68046672c9844956f5a01e74b4d32755210232c82fe72154c2357b35aa1c",
  "hero_checked": "pass"
 }

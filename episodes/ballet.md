@@ -1,6 +1,6 @@
 # Ballet — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check
 
@@ -118,7 +118,7 @@ NEEDS: tempo
 NARRATION: Step 1: Dégagé
 NARRATION: Step 2: Rond de jambe
 NARRATION: Footwork from the sources: Based on five codified positions with external rotation (turnout) from the hips.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
@@ -187,7 +187,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Dégagé
 NARRATION: Step 2: Rond de jambe
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
@@ -259,7 +259,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rond de jambe
 NARRATION: Step 2: Grand jeté
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
@@ -327,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 8-7-6-5-4-3-2-1
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 8
-Cues: shoulders down; keep your chin lifted; squeeze your butts and guts; keep your eye line forward; grab some space; start with a nice tandu devant; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in
-Common mistakes the studied teachers name: elbows drooping; shoulders stressed; hula dancing with hips; pulling retire to the back of the knee instead of underneath; weight not centered during plié; rolling in (weight shifting forward)
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: shoulders down; keep your chin lifted; squeeze your butts and guts; keep your eye line forward; grab some space; start with a nice tandu devant; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in; push the floor away; ribs in; long in your waist
+Common mistakes the studied teachers name: elbows drooping; shoulders stressed; hula dancing with hips; pulling retire to the back of the knee instead of underneath; weight not centered during plié; rolling in (weight shifting forward); passive legs; losing balance
 
 Sources (10): https://en.wikipedia.org/wiki/Ballet; https://www.wikidata.org/wiki/Q41425; https://fr.wikipedia.org/wiki/Ballet; https://es.wikipedia.org/wiki/Ballet; https://pt.wikipedia.org/wiki/Balé; https://de.wikipedia.org/wiki/Ballett; https://ich.unesco.org/en/RL/00060; https://archive.org/details/gramaticadelale00bourgoog

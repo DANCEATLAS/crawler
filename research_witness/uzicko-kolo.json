@@ -1,0 +1,103 @@
+{
+ "slug": "uzicko-kolo",
+ "version": 4,
+ "fingerprint": "e09a969cc18708f1",
+ "asked_at": "2026-12-29T18:49:50Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Serbian_dances",
+   "kind": "encyclopedia",
+   "chars": 9646
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Danza_serba",
+   "kind": "encyclopedia",
+   "chars": 952
+  },
+  {
+   "url": "https://doi.org/10.26650/CONS2023-1245756",
+   "kind": "study",
+   "chars": 1196,
+   "index": "doaj",
+   "title": "The Vocal-Instrumental Dance Form Gara: Vital Manifestation of Dance Genre Kolo u Tri within the Wedding Ritual in Serbia"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Užičko kolo is one of the most widespread melodies, composed by Milija Spasojević in 1962.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serbian_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kolo is a collective dance where dancers hold hands in a circle or chain.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serbian_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is laterally symmetrical, repeating movements to the left that were performed to the right.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serbian_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance structure consists of 8 measures.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serbian_dances",
+   "said_too": [
+    {
+     "source": "https://doi.org/10.26650/CONS2023-1245756",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "Kolo u tri is a dance genre characterized by a lateral symmetric eight-measure dance pattern movement and its four-measure phrase in the dichotomous organization. The appearance of this genre is recognized through numerous names, melodies, and sometimes specific kinetic contents (the most famous are moravac, užičko kol"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music is characterized by a lively melody in a major scale.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serbian_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kolo is performed at various social gatherings and celebrations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serbian_dances",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

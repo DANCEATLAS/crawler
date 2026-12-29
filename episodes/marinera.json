@@ -2,7 +2,7 @@
  "slug": "marinera",
  "name": "Marinera",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-12-11T03:40:49Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -320,7 +320,9 @@
      "duration_s": 60,
      "narration": [
       "Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.",
-      "Teachers of this dance warn against: tirarnos hacia adelante"
+      "Teachers of this dance warn against: tirarnos hacia adelante",
+      "Teachers of this dance warn against: levantar el talón",
+      "Teachers of this dance warn against: mover las caderas"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -466,7 +468,9 @@
      "duration_s": 60,
      "narration": [
       "Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.",
-      "Teachers of this dance warn against: tirarnos hacia adelante"
+      "Teachers of this dance warn against: tirarnos hacia adelante",
+      "Teachers of this dance warn against: levantar el talón",
+      "Teachers of this dance warn against: mover las caderas"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -610,7 +614,9 @@
      "duration_s": 60,
      "narration": [
       "Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.",
-      "Teachers of this dance warn against: tirarnos hacia adelante"
+      "Teachers of this dance warn against: tirarnos hacia adelante",
+      "Teachers of this dance warn against: levantar el talón",
+      "Teachers of this dance warn against: mover las caderas"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -811,8 +817,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -822,16 +828,22 @@
   ],
   "cues": [
    "mantener una postura recta",
-   "no olviden de sonrer"
+   "no olviden de sonrer",
+   "arrastrar ligeramente el pie",
+   "sin mover las caderas",
+   "cierra y abre"
   ],
   "common_mistakes": [
-   "tirarnos hacia adelante"
+   "tirarnos hacia adelante",
+   "levantar el talón",
+   "mover las caderas"
   ],
   "segment_order": [
    "intro",
    "breakdown",
    "full_demo",
    "music_practice",
+   "follow_along",
    "recap"
   ],
   "steps_as_taught": [
@@ -855,6 +867,21 @@
     "name": "Los Brazos",
     "counts": "1-2-3",
     "description": "Coordinated arm and wrist movements that complement the footwork."
+   },
+   {
+    "name": "Paso 1",
+    "counts": "1-2-3",
+    "description": "A side-to-side step with a slight drag of the foot."
+   },
+   {
+    "name": "Paso 2",
+    "counts": "1-2",
+    "description": "A turn and counter-turn with a slight drag of the foot."
+   },
+   {
+    "name": "Paso 3",
+    "counts": "1-2",
+    "description": "A double step with the same foot."
    }
   ]
  },
@@ -875,6 +902,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7207cb63d220a8ea24d03da796e65264e5e77a701ab2807dbc90e1fcb8840d24",
+ "input_fingerprint": "a606d22a292b6af0c897c23bed799b4d6c77a588ab8c08e7296fb663392fad9c",
  "hero_checked": "pass"
 }

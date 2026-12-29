@@ -1,6 +1,6 @@
 # Hustle — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
@@ -121,7 +121,7 @@ NEEDS: tempo
 NARRATION: Step 1: Leader steps back on the left foot, followed by a forward replacement step on the right foot (&1 count)
 NARRATION: Step 2: Leader steps forward or sideways on the left foot (count 2)
 NARRATION: Footwork from the sources: Leader begins back-forward steps with the left foot (&1 or 1, 2), stepping without swinging or rocking due to high speed; follower executes natural opposite footwork; count patterns include '&1 2 3', '1, 2 & 3', '1&23', '12&3', or '123&'.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
@@ -144,6 +144,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.
 NARRATION: Teachers of this dance warn against: putting all weight on the rock step
+NARRATION: Teachers of this dance warn against: chicken wings
+NARRATION: Teachers of this dance warn against: helping the lead
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -189,7 +191,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rotate 180 degrees counterclockwise between counts 1 and 2 after the rock-step for a Left Turn
 NARRATION: Step 2: Execute the Wheel by maintaining a double hand-hold and pumping arms like a bellows while revolving 180 degrees clockwise
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
@@ -213,6 +215,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.
 NARRATION: Teachers of this dance warn against: putting all weight on the rock step
+NARRATION: Teachers of this dance warn against: chicken wings
+NARRATION: Teachers of this dance warn against: helping the lead
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -258,7 +262,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rotate 180 degrees counterclockwise between counts 1 and 2 after the rock-step for a Left Turn
 NARRATION: Step 2: Execute the Wheel by maintaining a double hand-hold and pumping arms like a bellows while revolving 180 degrees clockwise
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
@@ -283,6 +287,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.
 NARRATION: Teachers of this dance warn against: putting all weight on the rock step
+NARRATION: Teachers of this dance warn against: chicken wings
+NARRATION: Teachers of this dance warn against: helping the lead
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,10 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4 / and-1-and-2
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: 1 2 3 4; inside left turn; outside right turn; rock step on 1-2; palm to the sky; open the newspaper
-Common mistakes the studied teachers name: putting all weight on the rock step
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 2
+Cues: 1 2 3 4; inside left turn; outside right turn; rock step on 1-2; palm to the sky; open the newspaper; rock step walk walk; read the paper; float with your follower; left hand leads
+Common mistakes the studied teachers name: putting all weight on the rock step; chicken wings; helping the lead
 
 Sources (3): https://en.wikipedia.org/wiki/Hustle_(dance); https://www.wikidata.org/wiki/Q2914794; https://es.wikipedia.org/wiki/Hustle_(baile)

@@ -1,0 +1,184 @@
+{
+ "slug": "twist-dance",
+ "version": 4,
+ "fingerprint": "e7b7d7c45c2b9966",
+ "asked_at": "2026-12-29T18:49:39Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "kind": "encyclopedia",
+   "chars": 12439
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Twist_(baile)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Twist",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Twist",
+   "kind": "encyclopedia",
+   "chars": 5599
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Twist_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 4341
+  },
+  {
+   "url": "http://liar.ui.ac.ir/article_21340_79844aa30d2aae78da5cb7907dcf858d.pdf",
+   "kind": "study",
+   "chars": 2590,
+   "index": "doaj",
+   "title": "Structural and aesthetic analysis of Nafast-ol-Masdoor"
+  },
+  {
+   "url": "https://hal.science/hal-03981951v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "“Renewing the Discipline: William Forsythe’s Blake Works I”"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ762959",
+   "kind": "study",
+   "chars": 1347,
+   "index": "eric",
+   "title": "High School Organizes Takeoff on &quot;Dancing with the Stars&quot;"
+  },
+  {
+   "url": "https://doi.org/10.1017/aee.2025.10052",
+   "kind": "study",
+   "chars": 1358,
+   "index": "doaj",
+   "title": "What Were We Thinking? A Climate Fiction Beginning and Ending, Told Inside and Outside and Backward and Forward"
+  },
+  {
+   "url": "https://hal.science/hal-04005235v1",
+   "kind": "study",
+   "chars": 1998,
+   "index": "hal",
+   "title": "Slow. Désir et désillusion"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Twist developed from rock and roll and became a worldwide craze from 1959 to the early 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hank Ballard wrote 'The Twist' after seeing teenagers dancing in Tampa, Florida.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Twist",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tendo visto adolescentes em Tampa, Flórida fazendo a dança, Hank Ballard escreveu \"The Twist\""
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dick Clark recommended that Chubby Checker record a cover of the song.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Chubby Checker popularized the cigarette stub and towel analogies for the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Twist music maintains an even binary meter of about 160 BPM and features saxophone solos.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Twist",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The district captain of Bregenz issued an official municipal ban against the Twist in March 1962.",
+   "stands_on": "https://de.wikipedia.org/wiki/Twist_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A Guinness World Record was set in 2012 when 4,000 people danced the Twist with Chubby Checker in DeLand, Florida.",
+   "stands_on": "https://en.wikipedia.org/wiki/Twist_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Twist was a no-contact dance that required little space and could be done solo, in lines, or in crowds.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Twist",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Twist_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "el twist es un baile sin contacto que requiere poco espacio y se puede realizar en solitario, en fila o en una multitud caótica."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Twist_(baile)",
+   "quote": "El twist es un baile basado en el rock and roll muy popular a comienzos de la década de 1960",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Twist",
+   "quote": "Dick Clark, tendo notado a dança se tornando popular entre os adolescentes, recomendou à Cameo Records que Chubby Checker, um artista considerado \"mais saudável\", regravasse a canção",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Twist_(baile)",
+   "quote": "Este movimiento se define con la fórmula: “Simula limpiarte las nalgas con una toalla de baño mientras aplastas un cigarrillo con el pie”.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 6,
+  "eric": 5
+ }
+}

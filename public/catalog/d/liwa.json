@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "liwa",
  "name": "Liwa",
- "state": "not_published",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "liwa-gulf",
  "countries": [
   "AE"
  ],
@@ -12,12 +11,18 @@
   "slug": "liwa",
   "name": "Liwa",
   "country": "UAE/Gulf",
+  "country_code": "AE",
+  "flag_emoji": "🇦🇪",
   "region": "coast",
+  "family": "folk-circle",
   "era": "via E. Africa",
   "tagline": "East-African-rooted Gulf drum dance",
   "profile": "East-African-rooted Gulf drum dance — Liwa (UAE/Gulf, coast). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
-   "Liwa"
+   "Liwa",
+   "laywah",
+   "al-laywah",
+   "leiwah"
   ],
   "related": [
    "raqs-sharqi",
@@ -25,6 +30,12 @@
    "dabke",
    "sufi-whirling"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liwa_(music)",
+   "https://www.wikidata.org/wiki/Q5684704"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Liwa_(music)",
+  "wikidata_qid": "Q5684704",
   "unesco": false,
   "hero_video_youtube_id": "_wp5tt--4lQ",
   "video_stack": [
@@ -60,10 +71,13 @@
   "image_significance": "East-African-rooted Gulf drum dance. A representative image shows a line or row formation, often with canes, swords or flowing veils — coast, UAE/Gulf.",
   "tier": "content_ready",
   "_is_sacred": false,
-  "research_gate": "review",
-  "qc_score": 7.3,
-  "last_researched_at": "2026-11-01T17:34:23Z",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-29T17:38:17Z",
   "pipeline_version": "v3.3",
+  "profile_long": "Liwa represents a enduring cultural nexus between the Swahili Coast of East Africa and the communities of the Persian Gulf. Brought to Eastern Arabia through centuries of maritime trade between ports like Mombasa, Zanzibar, and Gulf coastal settlements, the performance tradition has been maintained by Afro-Arab communities, the Sheedi, and Baloch populations along the Makran Coast.\n\nThe performance unfolds over approximately 25 minutes, beginning with an extended solo on the mizmar—a double-reed instrument made of African hardwood—that establishes a plaintive melody in an Eastern tonic scale. As the initial slow movement transitions after roughly six minutes, three main backing drums enter the soundscape alongside singers and dancers. The dancers arrange themselves in a large circular formation around the drummers, while a moving line paces rhythmically within the inner perimeter, accompanied by responsive handclapping and spirit-filled banter among young participants.\n\nDespite its geographical setting in the Arab Gulf and Iran, the vocal lyrics of Liwa remain sung in Swahili, preserving linguistic and ritual memory across generations. The suite builds progressively from its slow melodic opening to a high-energy climax of drum rhythms and accelerating movement, frequently performed during festive occasions such as Eid celebrations.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
    "verdict": "pass",
@@ -77,19 +91,131 @@
    "sufi-whirling"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Liwa originated through centuries of trade and migration connecting the Swahili Coast—specifically Zanzibar and Tanzania—with the Persian Gulf and Eastern Arabia. The dance is preserved within Afro-descended communities, including the Sheedi community, as well as Baloch populations along the Makran Coast and Karachi.",
+   "how_it_is_danced": "Participants form a large circle surrounding one or several drum players in the centre. A line of dancers rhythmically paces inside the perimeter of the circle while the outer ring claps and dances in place. The movement starts slowly following an initial six-minute instrument solo, gradually accelerating into a fast circular procession over a 25-minute duration. Both men and women may participate.",
+   "music_and_instruments": "The central melodic element is the mizmar (also called surnai), a double-reed oboe-like instrument made of African hardwood, often imported from Mombasa or Dar Es Salaam. The rhythm is driven by three traditional backing drums—the shindo, jabwah, and jasser—alongside a fourth drum known as the Peeper, which provides a dominant solo line. Singing is performed in the Swahili language.",
+   "costume_and_setting": "Specific traditional costume garments are not described in sources. The dance is performed in open outdoor gathering areas or community spaces during major celebrations.",
+   "occasions_and_meaning": "Liwa is performed during festive social occasions, particularly Eid celebrations, as well as in ceremonial contexts associated with possession rites in regional traditions.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Variants of Liwa are practiced across Eastern Arabia (including the UAE, Kuwait, Oman, and Bahrain), southern Iran, and the Makran Coast of Pakistan.",
+   "lineage": "Liwa belongs to the Khaleeji folk music and dance family, carrying direct heritage from Swahili Coast ritual and musical traditions."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "Accelerating rhythmic pulse led by backing drums and a lead Peeper drum",
+   "formation": "Large outer circle with drummers at the center and an inner pacing line",
+   "level_notes": "Beginners join the outer circle, matching handclaps and basic pacing before moving into the inner line."
+  },
+  "claims": [
+   {
+    "text": "Liwa is a Khaleeji traditional dance of African origin performed in Eastern Arabia.",
+    "source": "https://en.wikipedia.org/wiki/Liwa_(music)"
+   },
+   {
+    "text": "The dance begins with a mizmar solo lasting about six minutes.",
+    "source": "https://en.wikipedia.org/wiki/Liwa_(music)"
+   },
+   {
+    "text": "The full performance takes around 25 minutes as the pace increases.",
+    "source": "https://en.wikipedia.org/wiki/Liwa_(music)"
+   },
+   {
+    "text": "The backing drums include the shindo, jabwah, jasser, and Peeper.",
+    "source": "https://en.wikipedia.org/wiki/Liwa_(music)"
+   },
+   {
+    "text": "Singing during the dance is always performed in Swahili.",
+    "source": "https://en.wikipedia.org/wiki/Liwa_(music)"
+   },
+   {
+    "text": "Liwa is performed by the Sheedi community and Baloch of the Makran Coast.",
+    "source": "https://en.wikipedia.org/wiki/Liwa_(music)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork step counts and posture mechanics are not described in sources.",
+   "Traditional attire/costumes are not detailed in sources.",
+   "Specific named performers or historical groups are not listed in sources."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Accelerating rhythmic cycle building over 25 minutes",
+   "instruments": [
+    "mizmar",
+    "surnai",
+    "shindo",
+    "jabwah",
+    "jasser",
+    "Peeper drum"
+   ],
+   "vocal_style": "Group singing in Swahili",
+   "musical_form": "Six-minute slow mizmar solo introduction followed by entrance of drums, singers, and gradual tempo acceleration",
+   "mood_keywords": [
+    "haunting",
+    "plaintive",
+    "spirited",
+    "energetic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A sharp, oboe-like mizmar plays a haunting melody over a multi-drum percussion layer of shindo, jabwah, jasser, and Peeper drums, accompanied by Swahili vocal chants and group handclapping."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Rhythmic pacing in a procession line around the inside of a stationary circle",
+   "arms_and_hands": "Group handclapping synchronized with the percussion ensemble",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Large outer circle with central drum core and an inner circular walking line",
+   "partnering": "None; group circular formation with line pacing",
+   "tempo_feel": "Slow opening leading into an accelerating high-tempo swirl",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Swahili Echoes of the Gulf",
+   "logline": "Across the Persian Gulf, drummers and dancers gather in a circle to pace, clap, and sing in Swahili to the haunting reed call of the mizmar.",
+   "beats": [
+    "A solo mizmar player steps into the center, playing a six-minute opening melody.",
+    "Drummers take up their positions with the shindo, jabwah, jasser, and Peeper drums.",
+    "Participants form a large circle and begin handclapping in rhythm.",
+    "A procession line forms inside the circle, pacing around the central drummers.",
+    "The tempo accelerates as dancers sing Swahili lyrics in a high-energy climax."
+   ],
+   "visual_motifs": [
+    "The wooden double-reed mizmar instrument",
+    "Concentric circular formations of dancers and drummers",
+    "Handclapping hands against the backdrop of Gulf celebrations"
+   ],
+   "music_cue": "A solitary, sharp mizmar solo tuning to an Eastern scale, building slowly into an intricate four-drum rhythm."
+  },
+  "connections": [
+   {
+    "name": "Fann At-Tanbura",
+    "relation": "variant",
+    "note": "Shares Afro-Gulf heritage and possession-rite historical connections."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-29T17:38:17Z",
+  "qc_score": 9.85
+ },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
-   {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -97,6 +223,10 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -113,9 +243,9 @@
   ],
   "via": {
    "posture": "performance",
-   "arms": "performance",
    "rhythm": "performance"
-  }
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -158,6 +288,15 @@
    }
   }
  ],
- "fingerprint": "4650ba28b2937582",
- "updated": "2026-12-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 11,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/liwa.json"
+ },
+ "fingerprint": "e565a734d45df239",
+ "updated": "2026-12-29"
 }

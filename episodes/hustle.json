@@ -2,7 +2,7 @@
  "slug": "hustle",
  "name": "Hustle",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-29T18:27:20Z",
  "researched_at": "2026-11-15T16:48:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -280,7 +280,7 @@
       "Footwork from the sources: Leader begins back-forward steps with the left foot (&1 or 1, 2), stepping without swinging or rocking due to high speed; follower executes natural opposite footwork; count patterns include '&1 2 3', '1, 2 & 3', '1&23', '12&3', or '123&'."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -323,7 +323,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.",
-      "Teachers of this dance warn against: putting all weight on the rock step"
+      "Teachers of this dance warn against: putting all weight on the rock step",
+      "Teachers of this dance warn against: chicken wings",
+      "Teachers of this dance warn against: helping the lead"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -423,7 +425,7 @@
       "Step 2: Execute the Wheel by maintaining a double hand-hold and pumping arms like a bellows while revolving 180 degrees clockwise"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -467,7 +469,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.",
-      "Teachers of this dance warn against: putting all weight on the rock step"
+      "Teachers of this dance warn against: putting all weight on the rock step",
+      "Teachers of this dance warn against: chicken wings",
+      "Teachers of this dance warn against: helping the lead"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -567,7 +571,7 @@
       "Step 2: Execute the Wheel by maintaining a double hand-hold and pumping arms like a bellows while revolving 180 degrees clockwise"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -612,7 +616,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.",
-      "Teachers of this dance warn against: putting all weight on the rock step"
+      "Teachers of this dance warn against: putting all weight on the rock step",
+      "Teachers of this dance warn against: chicken wings",
+      "Teachers of this dance warn against: helping the lead"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -770,13 +776,14 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4 / and-1-and-2",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, mirror",
+   "tempo progression: slow → full",
+   "repetitions per step: about 2"
   ],
   "cues": [
    "1 2 3 4",
@@ -784,16 +791,23 @@
    "outside right turn",
    "rock step on 1-2",
    "palm to the sky",
-   "open the newspaper"
+   "open the newspaper",
+   "rock step walk walk",
+   "read the paper",
+   "float with your follower",
+   "left hand leads"
   ],
   "common_mistakes": [
-   "putting all weight on the rock step"
+   "putting all weight on the rock step",
+   "chicken wings",
+   "helping the lead"
   ],
   "segment_order": [
    "intro",
-   "full_demo",
+   "context",
    "follow_along",
    "breakdown",
+   "full_demo",
    "music_practice",
    "recap"
   ],
@@ -837,6 +851,16 @@
     "name": "Basic Hustle",
     "counts": "1-2-3-4",
     "description": "Rock step followed by two walking steps"
+   },
+   {
+    "name": "Basic",
+    "counts": "1-2-3-4 / &1-2-3",
+    "description": "A rock step followed by two walks."
+   },
+   {
+    "name": "Rotating Basic",
+    "counts": "1-2-3-4 / &1-2-3",
+    "description": "A basic step that rotates the couple."
    }
   ]
  },
@@ -853,6 +877,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "9b42a521b35a954ecf76d0f4ec7c18f8fee239d4fa472205c292c3481250229d",
+ "input_fingerprint": "e51919e8788a7847c41193b26192f9d0b9d73cad57452da457e47ccdb8c5e552",
  "hero_checked": "pass"
 }

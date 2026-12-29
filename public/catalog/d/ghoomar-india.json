@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ghoomar-india",
  "name": "Ghoomar",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "ghoomar",
  "countries": [
@@ -37,6 +37,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ghoomar",
   "wikidata_qid": "Q5556922",
   "unesco": false,
+  "hero_video_youtube_id": "mmnBkix5ZJA",
+  "video_stack": [
+   {
+    "youtube_id": "mmnBkix5ZJA",
+    "role": "hero",
+    "title": "Rajputana Ghoomar… #barkatarora",
+    "channel": "Barkat Arora",
+    "hd": true
+   },
+   {
+    "youtube_id": "iL4trQDGBbc",
+    "role": "rendition",
+    "title": "miss elite Rajasthan performance | Filmy Ghoomar #dance #shorts #shortsdance #padmawatghoomar",
+    "channel": "Rajasthani Custom ★🚩",
+    "hd": true
+   },
+   {
+    "youtube_id": "g4Ne8JPjoaQ",
+    "role": "rendition",
+    "title": "her most controversial song #padmavati #deepikapadukone #viralvideo #trending ghoomar song",
+    "channel": "Deepika Lovers",
+    "hd": true
+   },
+   {
+    "youtube_id": "OXjyeKwXp3o",
+    "role": "rendition",
+    "title": "Season Five -- Ghoomar | Choreography by Swati Tiwari | Instagram: @bostonbollywood",
+    "channel": "Boston Bollywood",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -108,10 +139,13 @@
    "why": "same_dance",
    "with": "ghoomar"
   },
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-27T17:22:00Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-29T17:45:05Z",
+   "soft_fail": [
+    "not_vertical"
+   ]
   },
   "related_slugs": [
    "kalbelia",
@@ -290,25 +324,19 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Ghoomar): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/ghoomar-india.json"
  },
- "fingerprint": "31ed6cfe4871bebd",
- "updated": "2026-12-28"
+ "fingerprint": "6726320ffe973f26",
+ "updated": "2026-12-29"
 }

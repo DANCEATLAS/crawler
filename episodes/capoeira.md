@@ -1,6 +1,6 @@
 # Capoeira — episode pack
 
-*Status: draft · built 2026-12-28 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Ginga (fundamental rocking step)
 NARRATION: Aú (cartwheel)
-NARRATION: Count it: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, .
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, . The meter is 4/4.
+NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated, driven by the berimbau's 'toque'.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,14 +124,14 @@ NARRATION: Footwork from the sources: The ginga is a triangular footwork pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro,  · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Meia-lua de frente (half-moon kick)
 NARRATION: Step 4: Rasteira (sweep)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro,  · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,12 +143,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid turning your back to your partner or losing eye contact during the game.
+NARRATION: Teachers of this dance warn against: crossing your legs
 NARRATION: Teachers of this dance warn against: crossing legs behind while doing ginga
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, . The meter is 4/4.
+NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated, driven by the berimbau's 'toque'.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +192,7 @@ NARRATION: Step 1: Cocorinha (squatting defense)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro,  · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ginga: The fundamental rocking step that serves as the base for all other movements.
@@ -199,7 +200,7 @@ NARRATION: Meia-lua de compasso: A spinning kick performed with one or both hand
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro,  · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,12 +212,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid turning your back to your partner or losing eye contact during the game.
+NARRATION: Teachers of this dance warn against: crossing your legs
 NARRATION: Teachers of this dance warn against: crossing legs behind while doing ginga
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular (roda), with two players interacting in the center.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, . The meter is 4/4.
+NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated, driven by the berimbau's 'toque'.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -260,7 +262,7 @@ NARRATION: Step 2: Cocorinha (squatting defense)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro,  · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ginga: The fundamental rocking step that serves as the base for all other movements.
@@ -268,7 +270,7 @@ NARRATION: Meia-lua de compasso: A spinning kick performed with one or both hand
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro,  · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -280,12 +282,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid turning your back to your partner or losing eye contact during the game.
+NARRATION: Teachers of this dance warn against: crossing your legs
 NARRATION: Teachers of this dance warn against: crossing legs behind while doing ginga
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular (roda), with two players interacting in the center.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -324,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, 
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
+Counting: 1-2-3
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 10
-Cues: protect your face; keep your knees bent; elbow under the chin; check your position; shake it out; stand with your feet slightly wider; keep your back straight; stay relax and lose; arm up to protect; do not cross your legs behind; stand on the ball of the foot; full hand on the ground
-Common mistakes the studied teachers name: crossing legs behind while doing ginga
+Cues: protect your face; step back with your right foot; cover your face with your right arm; step parallel; keep your knees bent; elbow under the chin; check your position; shake it out; stand with your feet slightly wider; keep your back straight; stay relax and lose; arm up to protect
+Common mistakes the studied teachers name: crossing your legs; crossing legs behind while doing ginga
 
 Sources (8): https://en.wikipedia.org/wiki/Capoeira; https://www.wikidata.org/wiki/Q159452; https://pt.wikipedia.org/wiki/Capoeira; https://es.wikipedia.org/wiki/Capoeira; https://fr.wikipedia.org/wiki/Capoeira; https://de.wikipedia.org/wiki/Capoeira; https://ich.unesco.org/en/RL/00892; https://archive.org/details/ERIC_ED459116

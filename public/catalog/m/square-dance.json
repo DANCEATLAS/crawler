@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "square-dance",
  "name": "Square dance",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 10,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -48,7 +48,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher KTVN 2 News Nevada, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -61,7 +67,36 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Ladies Chain",
+     "counts": "4",
+     "teacher": "KTVN 2 News Nevada",
+     "lesson": "Diq_shKvsg0"
+    },
+    {
+     "step": "Ladies Center and Men Sashay",
+     "counts": "4",
+     "teacher": "KTVN 2 News Nevada",
+     "lesson": "Diq_shKvsg0"
+    },
+    {
+     "step": "Promenade",
+     "counts": "4",
+     "teacher": "KTVN 2 News Nevada",
+     "lesson": "Diq_shKvsg0"
+    },
+    {
+     "step": "Weave the Ring",
+     "counts": "4",
+     "teacher": "KTVN 2 News Nevada",
+     "lesson": "Diq_shKvsg0"
+    }
+   ],
+   "witnesses": [
+    "the teacher KTVN 2 News Nevada, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -135,6 +170,18 @@
     {
      "call": "Forward and back",
      "teachers": 1
+    },
+    {
+     "call": "Ladies chain",
+     "teachers": 1
+    },
+    {
+     "call": "Promenade",
+     "teachers": 1
+    },
+    {
+     "call": "Weave the ring",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -163,5 +210,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

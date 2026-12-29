@@ -129,7 +129,7 @@
    {
     "slug": "horo-bulgaria",
     "name": "Horo",
-    "ready": false,
+    "ready": true,
     "why": [
      "siblings: they grew from one root",
      "same region",
@@ -139,7 +139,7 @@
    {
     "slug": "bulgarian-folk-dance",
     "name": "Bulgarian Folk Dance",
-    "ready": false,
+    "ready": true,
     "why": [
      "listed as related on Kolo's page",
      "same region",
@@ -220,39 +220,59 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Closed circle",
+     "second": "moving in a circle"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Group linking",
+     "second": "Hand-in-hand hold"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright torso",
+     "second": "Upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hand holding",
+     "second": "hold hands"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Stepping and hopping on the supporting foot",
+     "second": "hopping/bouncing on the beat"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -276,11 +296,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "accordion",
+     "second": "accordion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -300,14 +324,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 3,
    "otherwise": 0,
    "read": 2,
-   "not_compared": 6,
+   "not_compared": 0,
    "one": 5
   }
  },
  "more": "d/kolo-serbia.json",
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

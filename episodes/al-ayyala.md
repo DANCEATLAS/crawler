@@ -1,6 +1,6 @@
 # Al-Ayyala — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
@@ -11,24 +11,24 @@
 ## Episode 1 · Meet Al-Ayyala · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Battle Lines of Bamboo and Drum
-NARRATION: This is Al-Ayyala. Bedouin desert tradition to present.
+NARRATION: This is the battle of bamboo and drum.
+NARRATION: This is Al-Ayyala, a Bedouin desert tradition.
 ON SCREEN: Hero video, first 10 seconds (6O5GQjvpsOk)
 ON SCREEN: Title card: Al-Ayyala · United Arab Emirates · Bedouin desert tradition to present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Al-Ayyala originated as a Bedouin war dance and victory celebration across the Arabian Peninsula, performed after successful tribal warfare or returning from seasonal pearl diving expeditions.
-NARRATION: Historically, the dance served as a public ritual of tribal unity and collective defense, staged whenever a tribe faced external threats or sought to affirm solidarity among its members.
+NARRATION: Al-Ayyala began as a Bedouin war dance and victory celebration across the Arabian Peninsula. Tribes performed it after successful warfare or upon returning from seasonal pearl diving expeditions.
+NARRATION: The dance served as a public ritual for tribal unity and defense. Tribes staged it to affirm solidarity when facing external threats.
 ON SCREEN: Map: United Arab Emirates · Middle East
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Al-Ayyala is regularly performed during national holidays, weddings, official state visits, cultural festivals, and major sporting events such as football matches across the UAE, Oman, and Qatar.
-NARRATION: The tradition is inclusive across social backgrounds and age groups, with younger children learning alongside elders.
-NARRATION: The role of lead performer is often an inherited position responsible for instructing younger members and maintaining synchronization during long performances.
-NARRATION: Today it is a living tradition.
+NARRATION: Al-Ayyala is performed during national holidays, weddings, state visits, cultural festivals, and major sporting events like football matches in the UAE, Oman, and Qatar.
+NARRATION: The tradition includes all social backgrounds and ages, with children learning alongside elders.
+NARRATION: A lead performer often inherits the role, instructing younger members and maintaining synchronization during long performances.
+NARRATION: Today, it remains a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -43,11 +43,11 @@ ON SCREEN: Formation: Two static or slowly advancing parallel rows of ~20 men fa
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The musical accompaniment relies on a distinct melodic structure comprising seven tones arranged in an irregular repeated pattern.
-NARRATION: The chanted poetry varies directly according to the nature of the event, drawing from traditional repertoires that glorify nomadic lifestyle, tribal solidarity, defense, and military victory.
-NARRATION: Listen for the large drums, small drums, tambourines, brass cymbals.
-NARRATION: The pulse is irregular repeated pattern.
-NARRATION: Resonant, deep drum rhythms punctuated by sharp brass cymbals and high flutes or bagpipe melodies, supporting unison male chant recitations in seven-tone cycles.
+NARRATION: The music follows a melodic structure of seven tones in an irregular repeated pattern.
+NARRATION: Chanted poetry changes based on the event, drawing from repertoires that glorify nomadic life, tribal solidarity, defense, and military victory.
+NARRATION: Listen for large drums, small drums, tambourines, and brass cymbals.
+NARRATION: The pulse is an irregular repeated pattern.
+NARRATION: Resonant, deep drum rhythms meet sharp brass cymbals and high flutes or bagpipes, supporting unison male chants in seven-tone cycles.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 7-tone melodic cycle driven by large and small drum pulses and cymbal clashing
@@ -55,35 +55,35 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Performers wear traditional garments appropriate to the region.
-NARRATION: Men typically wear a clean white dishdasha, anchoring their hands around one another's waists or holding their wooden sticks firmly at chest and head level.
-NARRATION: Women and girls who participate wear full-length traditional dresses, leaving their long hair unbound to allow maximum movement during the head-swaying hair toss.
+NARRATION: Performers wear traditional regional garments.
+NARRATION: Men wear clean white dishdashas, holding hands around partners' waists or gripping wooden sticks at chest and head level.
+NARRATION: Women and girls wear full-length traditional dresses, leaving their long hair unbound for the hair-tossing movement.
 ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: The Dubai Department of Tourism and Commerce Marketing established the Shaikh Hamdan bin Mohammed bin Rashid Al Maktoum Championship in 2002, incorporating a competitive Yowlah Championship.
-NARRATION: On 26 November 2010, Fujairah set a Guinness World Record for the largest yowlah performance, featuring 285 participants from three tribes performing in front of the Crown Prince of Fujairah.
-NARRATION: Several distinct regional styles and related forms exist under the broader banner of weapon dances in the Gulf.
-NARRATION: Al-Ayyala belongs to the broader family of Arabian Peninsula weapon and battle performance traditions.
+NARRATION: The Dubai Department of Tourism and Commerce Marketing created the Shaikh Hamdan bin Mohammed bin Rashid Al Maktoum Championship in 2002, which includes a Yowlah Championship.
+NARRATION: On 26 November 2010, Fujairah set a Guinness World Record for the largest yowlah performance, with 285 participants from three tribes performing for the Crown Prince.
+NARRATION: Several regional styles and related forms exist under the banner of Gulf weapon dances.
+NARRATION: Al-Ayyala is part of the broader family of Arabian Peninsula weapon and battle traditions.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Al-Ayyala is variant of Ardah: Considered a related Arabian Peninsula weapon and sword performance.
-NARRATION: Al-Ayyala is variant of Al-Razfah: A closely related performance form using poetry and stick movements.
-NARRATION: Al-Ayyala is variant of Al-Harbiyya: A variant where chanted poetry directly regulates dancer movement without heavy drums.
-NARRATION: Al-Ayyala is variant of Al-Wahabbiyya: A rural and coastal variant featuring weapons and drum rhythms at a slower tempo.
+NARRATION: Al-Ayyala is a variant of Ardah, a related Arabian Peninsula weapon and sword performance.
+NARRATION: It is a variant of Al-Razfah, which uses poetry and stick movements.
+NARRATION: It is a variant of Al-Harbiyya, where chanted poetry regulates movement without heavy drums.
+NARRATION: It is a variant of Al-Wahabbiyya, a rural and coastal form using weapons and drum rhythms at a slower tempo.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand in line shoulder-to-shoulder, holding a thin bamboo stick vertically in one hand.
-NARRATION: Step hopping from foot to foot in place or with small forward-backward shifts.
-NARRATION: Count it: count the irregular repeated pattern bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
+NARRATION: Try one step. Stand shoulder-to-shoulder and hold a thin bamboo stick vertically.
+NARRATION: Hop from foot to foot in place or with small forward-backward shifts.
+NARRATION: Count the irregular repeated pattern out loud, then in pairs of bars.
+NARRATION: Chapter 1 begins here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
@@ -97,15 +97,15 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Al-Ayyala · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Al-Ayyala.
-NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 covers the first steps of Al-Ayyala.
+NARRATION: This is a beginner level, though the dance is intermediate overall.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, heroic stance in white dishdasha, holding stick or placing hands around partner's waist
-NARRATION: One hand holding a bamboo stick elevated and nodding up and down; secondary performers spin, throw, and catch rifles or swords.
-NARRATION: Controlled torso posture for men; torso swaying and rapid head-turning for female hair-tossing (al-naash).
+NARRATION: Maintain an upright, heroic stance in a white dishdasha, holding a stick or linking arms with a partner.
+NARRATION: Hold one bamboo stick high, nodding it up and down. Secondary performers spin, throw, and catch rifles or swords.
+NARRATION: Men keep a controlled torso. Women sway and turn their heads rapidly for al-naash.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -119,17 +119,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand in line shoulder-to-shoulder, holding a thin bamboo stick vertically in one hand.
-NARRATION: Step 2: Step hopping from foot to foot in place or with small forward-backward shifts.
-NARRATION: Footwork from the sources: Hopping rhythmically from one foot to the other (saltellano da un piede all'altro); in Oman, swaying steps moving forward and back.
+NARRATION: Stand shoulder-to-shoulder and hold a thin bamboo stick vertically.
+NARRATION: Hop rhythmically from one foot to the other. In Oman, use swaying steps to move forward and back.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Tilt and nod the head synchronously up and down to the drum rhythm.
-NARRATION: Step 4: Raise and lower the bamboo stick in cadence with the head movement and chanted drum count.
+NARRATION: Tilt and nod your head in time with the drum rhythm.
+NARRATION: Raise and lower the bamboo stick in cadence with your head and the chanted count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars · repetitions: 3
@@ -143,21 +142,21 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians.
+NARRATION: Avoid out-of-sync head nodding and keep weapon props away from the musicians.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the irregular repeated pattern bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Count the irregular repeated pattern out loud, then in pairs of bars.
+NARRATION: Perform the full sequence twice at full tempo.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Al-Ayyala.
-NARRATION: Al-Ayyala is regularly performed during national holidays, weddings, official state visits, cultural festivals, and major sporting events such as football matches across the UAE, Oman, and Qatar.
-NARRATION: Next: Chapter 2.
+NARRATION: You have learned the first steps of Al-Ayyala.
+NARRATION: It is performed during holidays, weddings, state visits, festivals, and sporting events in the UAE, Oman, and Qatar.
+NARRATION: Next is Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
@@ -165,15 +164,15 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Al-Ayyala · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Al-Ayyala.
-NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 focuses on building the dance.
+NARRATION: This is an intermediate level.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, heroic stance in white dishdasha, holding stick or placing hands around partner's waist
-NARRATION: One hand holding a bamboo stick elevated and nodding up and down; secondary performers spin, throw, and catch rifles or swords.
-NARRATION: Controlled torso posture for men; torso swaying and rapid head-turning for female hair-tossing (al-naash).
+NARRATION: Maintain an upright, heroic stance in a white dishdasha, holding a stick or linking arms with a partner.
+NARRATION: Hold one bamboo stick high, nodding it up and down. Secondary performers spin, throw, and catch rifles or swords.
+NARRATION: Men keep a controlled torso. Women sway and turn their heads rapidly for al-naash.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -187,15 +186,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: For female performers in front: sway torso and flip long hair rhythmically from side to side (al-naash).
+NARRATION: For female performers, sway the torso and flip long hair rhythmically from side to side for al-naash.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Bamboo Stick Nodding: Synchronized up-and-down tilting of thin bamboo sticks matched exactly to head movements and drum beats.
-NARRATION: Al-Naash (Hair Tossing): Side-to-side rhythmic whipping of long hair by women standing at the front of the line.
+NARRATION: Synchronize your bamboo stick nodding with your head movements and drum beats.
+NARRATION: Perform al-naash by whipping your hair from side to side.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,21 +209,21 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians.
+NARRATION: Avoid out-of-sync head nodding and keep weapon props away from the musicians.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the irregular repeated pattern bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Two static or slowly advancing parallel rows of ~20 men facing each other across an open arena floor.
+NARRATION: Count the irregular repeated pattern out loud, then in pairs of bars.
+NARRATION: Perform the full sequence twice at full tempo. Form two parallel rows of about 20 men facing each other.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Al-Ayyala.
-NARRATION: The Dubai Department of Tourism and Commerce Marketing established the Shaikh Hamdan bin Mohammed bin Rashid Al Maktoum Championship in 2002, incorporating a competitive Yowlah Championship.
-NARRATION: Next: Chapter 3.
+NARRATION: You have learned how to build the dance.
+NARRATION: The Dubai Department of Tourism and Commerce Marketing established the Shaikh Hamdan bin Mohammed bin Rashid Al Maktoum Championship in 2002, which includes a Yowlah Championship.
+NARRATION: Next is Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
@@ -232,15 +231,15 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Al-Ayyala · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Al-Ayyala.
-NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 covers dancing it fully.
+NARRATION: This is an advanced level.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, heroic stance in white dishdasha, holding stick or placing hands around partner's waist
-NARRATION: One hand holding a bamboo stick elevated and nodding up and down; secondary performers spin, throw, and catch rifles or swords.
-NARRATION: Controlled torso posture for men; torso swaying and rapid head-turning for female hair-tossing (al-naash).
+NARRATION: Maintain an upright, heroic stance in a white dishdasha, holding a stick or linking arms with a partner.
+NARRATION: Hold one bamboo stick high, nodding it up and down. Secondary performers spin, throw, and catch rifles or swords.
+NARRATION: Men keep a controlled torso. Women sway and turn their heads rapidly for al-naash.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -254,16 +253,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Raise and lower the bamboo stick in cadence with the head movement and chanted drum count.
-NARRATION: Step 2: For female performers in front: sway torso and flip long hair rhythmically from side to side (al-naash).
+NARRATION: Raise and lower the bamboo stick in cadence with your head and the drum count.
+NARRATION: Women sway the torso and flip long hair rhythmically from side to side for al-naash.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Camel Head Sway: Forward-and-backward rock step in Omani tradition simulating the gait of a moving camel.
-NARRATION: Weapon Twirling: Solo performance in the center aisle involving throwing and catching dummy or real rifles and swords.
+NARRATION: Perform the camel head sway, a forward-and-backward rock step simulating a camel's gait.
+NARRATION: Perform weapon twirling in the center aisle, throwing and catching rifles or swords.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,21 +277,21 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians.
+NARRATION: Avoid out-of-sync head nodding and keep weapon props away from the musicians.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the irregular repeated pattern bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Two static or slowly advancing parallel rows of ~20 men facing each other across an open arena floor.
+NARRATION: Count the irregular repeated pattern out loud, then in pairs of bars.
+NARRATION: Perform the full sequence twice at full tempo. Form two parallel rows of about 20 men facing each other.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Al-Ayyala.
-NARRATION: Al-Ayyala belongs to the broader family of Arabian Peninsula weapon and battle performance traditions.
-NARRATION: You know the dance. Go and dance it with people.
+NARRATION: You have learned to dance it fully.
+NARRATION: Al-Ayyala belongs to the broader family of Arabian Peninsula weapon and battle traditions.
+NARRATION: You know the dance. Go and dance it with others.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)

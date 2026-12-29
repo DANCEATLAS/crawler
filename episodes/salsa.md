@@ -1,6 +1,6 @@
 # Salsa — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -120,7 +120,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step forward on left foot on count 1
 NARRATION: Step 2: Transfer weight in place to right foot on count 2
 NARRATION: Footwork from the sources: Three step weight shifts per 4-beat measure (counts 1-2-3 and 5-6-7) with a pause or foot tap on beats 4 and 8
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 5-6-7 · repetitions: 3
@@ -189,7 +189,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step back on right foot on count 5
 NARRATION: Step 2: Transfer weight in place to left foot on count 6
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 5-6-7 · repetitions: 3
@@ -261,7 +261,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot forward next to left foot on count 7
 NARRATION: Step 2: Pause on count 8
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 5-6-7 · repetitions: 3
@@ -327,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3, 5-6-7
-Demonstration: views used by most teachers: back, side, front; tempo progression: slow → full; repetitions per step: about 3
-Cues: left right left; right left right; shift your weight; hands above the waist; one two three five six seven; forward on one back on five; step forward left replace back right close; step back right replace left close; side replace together
-Common mistakes the studied teachers name: not shifting weight; looking down at feet; feeling robotic; lifting up feet on counts instead of transferring weight on the ball of the foot; just tapping instead of putting weight into the foot; moving the arms too much
+Demonstration: views used by most teachers: back, side, front; tempo progression: slow → full; repetitions per step: about 4
+Cues: left right left; right left right; shift your weight; hands above the waist; quick-quick-slow; 1-2-3-5-6-7; one two three five six seven; forward on one back on five; step forward left replace back right close; step back right replace left close; side replace together
+Common mistakes the studied teachers name: not shifting weight; looking down at feet; feeling robotic; changing weight when feet come together; bending over when changing hands behind the back; lifting up feet on counts instead of transferring weight on the ball of the foot; just tapping instead of putting weight into the foot; moving the arms too much
 
 Sources (5): https://en.wikipedia.org/wiki/Salsa_(dance); https://www.wikidata.org/wiki/Q189825; https://es.wikipedia.org/wiki/Salsa_(baile); https://de.wikipedia.org/wiki/Salsa_(Tanz); https://it.wikipedia.org/wiki/Salsa_(danza)
