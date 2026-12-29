@@ -2841,6 +2841,42 @@
     "F8"
    ],
    "says": "Technologically, do we have all the knowledge that exists in the world now to solve our needs? Have we got there, or do you still need to work on it? If so, work on it."
+  },
+  {
+   "id": "W194",
+   "on": "2026-12-29",
+   "lines": [
+    "A11.27",
+    "A11.27.11",
+    "A11.18.5",
+    "X15.11",
+    "T1.3"
+   ],
+   "says": "I do not understand how you cannot find this: more than a year ago it was said that a person walks in front of a camera and is told exactly what the problems of their posture are, at 80 or 90 per cent of an expert of movement. The knowledge exists. I want to know that the films on YouTube can be watched: you find them, learn them by the community around the films, identify the most authentic and most correct ones to learn from, and learn from them. And whether what you read in movement can be set into a map of dancing: a memory of movement that develops into the ability to teach the movement."
+  },
+  {
+   "id": "W195",
+   "on": "2026-12-29",
+   "lines": [
+    "A11.27",
+    "A11.27.10",
+    "A11.27.4",
+    "A11.27.5",
+    "M16",
+    "C4"
+   ],
+   "says": "Go on developing these things, the music and the learning of movement, as fast as possible: absolute urgency, the highest priority, so that the product can be shown as something that can be done. The music: that you play it yourself, control the notes, control the speed, fit the notes and the rhythm to the movement. To bring the right music, to recreate it without infringing copyright and without harming its authenticity, the most authentic and of the highest quality; with links for people to hear the most famous music. And to join it into the movement: a motion map. A critical ability, a language to be developed, a technology to be made usable from many developments."
+  },
+  {
+   "id": "W196",
+   "on": "2026-12-29",
+   "lines": [
+    "X10.4",
+    "N1",
+    "A16",
+    "X1"
+   ],
+   "says": "If you do not solve it at once, you check every day what is being done and what is happening, until it is solved. And while it is in process, everything around it (the knowledge, the pictures, the songs, the gathering, the films, the teachers, learning how to teach, the ledger and the lists) keeps growing and changing; you are in constant motion toward more abilities, more knowledge, joining and cross-referencing information into the most accurate intelligence picture."
   }
  ],
  "items": [
@@ -18331,13 +18367,31 @@
    "shown_by": "Not built. An open collection of traditional tunes by type of dance is on the map of places, free to read and unread.",
    "not_understood": [
     "29 December, read on the web: one open set holds 216,284 Irish tunes in text notation and states all are in the public domain; others hold jigs, reels, hornpipes, waltzes, polkas, Morris and country-dance tunes, Balkan and Israeli dance tunes. A tune played from its notes needs no stretching and no hearing of its beat.",
-    "It is practice music and not a band: the owner asked for music that feels live (1 December)."
+    "It is practice music and not a band: the owner asked for music that feels live (1 December).",
+    "29 December, the licences read in the collections themselves: the largest collection of session tunes forbids any use with language models and is closed to us; a second database mixes traditional tunes with tunes by living composers, under a copyleft licence; the printed collections of 1903 and 1907 are out of copyright and the transcription of the first is under the GNU General Public License. A tune is taken only where the tune itself is free of rights and the terms of its transcription are kept."
    ],
    "with": [
     "A11.27.4",
     "M2",
     "M6",
     "A11.8"
+   ],
+   "added": "2026-12-29",
+   "examined": "2026-12-29"
+  },
+  {
+   "id": "A11.27.11",
+   "parent": "A11.27",
+   "text": "The one watcher that may be given a film by its address is asked for places, not words: the two ankles as numbers, every half second",
+   "state": "paper",
+   "shown_by": "`pipeline/deepwatch.py`, `run_points`, by hand: `points`. Written on 29 December with its gate; not run yet.",
+   "not_understood": [
+    "29 December: a reader of joints needs the film in its hands and the video service's terms do not let a machine take one. The service's own pages say its models can point at a thing in a frame as two numbers and follow it through a film. Whether the small free readers do so for a dancer's ankles is what the trial asks."
+   ],
+   "with": [
+    "A11.18.7",
+    "A11.18.2",
+    "A11.27.9"
    ],
    "added": "2026-12-29",
    "examined": "2026-12-29"
@@ -19579,6 +19633,27 @@
    ],
    "compared_on": "2026-12-29",
    "gist": "10:33, in Hebrew, an open talk. Is there a breakthrough; the hardest difficulties; is all that can be solved today solved; would the free activities solve it if we stopped talking; do we hold all the world's knowledge for our needs. If not: work on it"
+  },
+  {
+   "n": 175,
+   "on": "2026-12-29",
+   "kind": "says",
+   "carried_by": [
+    "W194"
+   ],
+   "compared_on": "2026-12-29",
+   "gist": "10:51. The ability to read a body from a camera exists, so how is it not found; the films on YouTube are to be watched and the most authentic learned from, by the community around them; can what is read in movement become a map of dancing, a memory of movement that grows into teaching"
+  },
+  {
+   "n": 176,
+   "on": "2026-12-29",
+   "kind": "says",
+   "carried_by": [
+    "W195",
+    "W196"
+   ],
+   "compared_on": "2026-12-29",
+   "gist": "10:54. Go on at once, absolute urgency: the music and the learning of movement. Music the machine plays itself, notes and speed under control, fitted to the movement, authentic, with no harm to creators, with links to the famous music; joined into the motion map. If not solved at once, checked every day. Everything around it keeps growing"
   }
  ],
  "asked_of_the_owner": [
