@@ -10604,6 +10604,15 @@
    "added": "2026-12-13"
   },
   {
+   "id": "N.stage.tunes",
+   "parent": "N1",
+   "bound": {
+    "kind": "stage",
+    "ref": "tunes"
+   },
+   "added": "2026-12-29"
+  },
+  {
    "id": "N.stage.tempo",
    "parent": "N1",
    "bound": {
@@ -18272,7 +18281,8 @@
    "shown_by": "Joined to no dance. 743 free recordings are held and none has been heard for its speed or its beats.",
    "not_understood": [
     "Read 27 December: every current browser corrects the pitch by default when the speed of playback changes, so the slowing itself needs nothing built. How a recording sounds at half speed: not heard.",
-    "29 December, read on the web: an open tracker gives the beats and the first beat of each bar of a recording, runs without a graphics card and is under the MIT licence. Hearing the 756 recordings can give the beat that is the one as well as the speed. Not tried on uneven metres."
+    "29 December, read on the web: an open tracker gives the beats and the first beat of each bar of a recording, runs without a graphics card and is under the MIT licence. Hearing the 756 recordings can give the beat that is the one as well as the speed. Not tried on uneven metres.",
+    "29 December: music joined for the first time, as notes and not as sound: tunes of four kinds for dances of Ireland (A11.27.10). No recording is joined, and none has been heard."
    ],
    "with": [
     "M9",
@@ -18363,12 +18373,13 @@
    "id": "A11.27.10",
    "parent": "A11.27",
    "text": "Music from notes: a tune free of rights, played by the machine at any speed, every beat and bar known from the notation",
-   "state": "nothing",
-   "shown_by": "Not built. An open collection of traditional tunes by type of dance is on the map of places, free to read and unread.",
+   "state": "paper",
+   "shown_by": "`pipeline/tunes.py` and `pipeline/notation.py`, written 29 December, in the night's order after the free recordings. Tried by a session on the real files: of the 1,080 dance tunes of the book of 1903, 1,075 are written out and every bar adds up in 1,011 (392 double jigs, 58 slip jigs, 345 reels, 216 hornpipes); joined to 13 dances of Ireland by the kind of tune each dance's own research names. Not yet run by the night's machine.",
    "not_understood": [
-    "29 December, read on the web: one open set holds 216,284 Irish tunes in text notation and states all are in the public domain; others hold jigs, reels, hornpipes, waltzes, polkas, Morris and country-dance tunes, Balkan and Israeli dance tunes. A tune played from its notes needs no stretching and no hearing of its beat.",
-    "It is practice music and not a band: the owner asked for music that feels live (1 December).",
-    "29 December, the licences read in the collections themselves: the largest collection of session tunes forbids any use with language models and is closed to us; a second database mixes traditional tunes with tunes by living composers, under a copyleft licence; the printed collections of 1903 and 1907 are out of copyright and the transcription of the first is under the GNU General Public License. A tune is taken only where the tune itself is free of rights and the terms of its transcription are kept."
+    "29 December, the terms read on the project's own pages: the book is out of copyright; the writing-out is its contributors' under the GNU General Public License; due credit is asked, and the whole collection is not mirrored without asking. So no note is copied: numbers about each tune, who wrote it out, and where its notes stand.",
+    "A second, independent reader of the notation counted the same sounded notes in 133 of 136 tunes of a sample; the 3 differ where a grace note stands inside a group of three.",
+    "Not known: which of the tunes a dance's own teachers play; how fast; how a count sits on the bars; how it sounds. Nobody has heard one played. It is practice music and not a band: the owner asked for music that feels live (1 December).",
+    "Closed or not taken: the largest collection of session tunes forbids any use with language models; a second database mixes traditional tunes with tunes by living composers; two older printed collections (1778, 1883) stand as notes in the same open library with no terms stated in their files."
    ],
    "with": [
     "A11.27.4",
@@ -18383,10 +18394,12 @@
    "id": "A11.27.11",
    "parent": "A11.27",
    "text": "The one watcher that may be given a film by its address is asked for places, not words: the two ankles as numbers, every half second",
-   "state": "paper",
-   "shown_by": "`pipeline/deepwatch.py`, `run_points`, by hand: `points`. Written on 29 December with its gate; not run yet.",
+   "state": "nothing",
+   "shown_by": "Tried 29 December, run 173 (`pipeline_state/points_trial.json`): 6 parts of lessons, the two lighter free watchers. In 8 of 11 readings no ankle ever moves: one reader gave one place for each ankle at every moment in all 5 of its readings. Both ankles within 30 of a thousand at 87 of 173 moments; where either saw an ankle move, the two named the same ankle at 0 of 7. The gate is not passed.",
    "not_understood": [
-    "29 December: a reader of joints needs the film in its hands and the video service's terms do not let a machine take one. The service's own pages say its models can point at a thing in a frame as two numbers and follow it through a film. Whether the small free readers do so for a dancer's ankles is what the trial asks."
+    "29 December: a reader of joints needs the film in its hands and the video service's terms do not let a machine take one. The wall is the door, not the eye: the ability to read a body from a camera exists where the reader holds the film.",
+    "The gate as first written could be passed by two still pictures (the register, J67); mended the same day.",
+    "Not tried when this was written: the two heavier free watchers; the service's model made for pointing, which the guard of spending does not list. One light reader gave moving places in one part (23 of 32 pairs) with no second reader beside it."
    ],
    "with": [
     "A11.18.7",
@@ -18481,6 +18494,15 @@
    "bound": {
     "kind": "hole",
     "ref": "J66"
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "N.hole.J67",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J67"
    },
    "added": "2026-12-29"
   },
