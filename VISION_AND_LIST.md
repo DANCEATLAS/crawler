@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 332 | 26 | 96 | 210 |
+| **L0.2** The widest knowledge | partial | 335 | 26 | 96 | 213 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 27 | 82 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -111,7 +111,7 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 56, worse: 4, new: 86, gone: 0
+better: 56, worse: 4, new: 90, gone: 0
 - better: **F.watch.movement_and_music_together** from nothing to partial (2026-12-29)
 - better: **F.watch.music_that_follows_the_dancer** from nothing to partial (2026-12-29)
 - better: **F.watch.joints_from_one_camera** from nothing to partial (2026-12-29)
@@ -134,7 +134,7 @@ better: 56, worse: 4, new: 86, gone: 0
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
   - and 16 more: `CHECKLIST.md` has each
 - Candidates of the red team waiting for a judgement: 59.
-- Lines never gone over by a session: 815.
+- Lines never gone over by a session: 816.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
@@ -142,7 +142,7 @@ better: 56, worse: 4, new: 86, gone: 0
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
   - **Q8** May the repository be connected to the assistant's own platform, so that the assistant can change the machine when his browser is closed, and later be given regular work without him? (put to him on 2026-12-19, no answer)
 
-## Every line kept by hand (631), by domain
+## Every line kept by hand (634), by domain
 
 `[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. A line longer than 140 characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called. Lines of which nothing exists or nothing is known, standing the same way, are given together too, each by its first words: read the domain in `CHECKLIST.md`, in full, before working in it.
 
@@ -582,7 +582,7 @@ better: 56, worse: 4, new: 86, gone: 0
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 …
 
-### A. The library (101 lines: 3 work, 44 in part, 54 do not)
+### A. The library (104 lines: 3 work, 44 in part, 57 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -623,7 +623,8 @@ better: 56, worse: 4, new: 86, gone: 0
   - [ ] **A11.26** An article whose title shares no word with the dance's name is read by two readers: about it, wider, or about something else
   - [~] **A11.27** The motion map married to the music: the whole body and the music on one clock, slowed and sped to the person (the owner: the MVP)
     - [~] **A11.27.1** One clock: the map in counts, the music in beats, and a count tied to a beat (which beat is the one)
-    - [ ] **A11.27.2** The whole body in the map: hands …; **A11.27.3** Two dancers and a group in the …; **A11.27.4** Music that may be played in a …; **A11.27.5** Music of our own for a dance …; **A11.27.6** The person's own rhythm heard or …; **A11.27.7** How a move is done, not only …; **A11.27.8** One form for the map that any … (7 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+    - [ ] **A11.27.2** The whole body in the map: hands …; **A11.27.3** Two dancers and a group in the …; **A11.27.4** Music that may be played in a …; **A11.27.5** Music of our own for a dance …; **A11.27.6** The person's own rhythm heard or …; **A11.27.7** How a move is done, not only …; **A11.27.8** One form for the map that any …; **A11.27.9** The feet of the map from words …; **A11.27.10** Music from notes: a tune free of … (9 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+    - [ ] **A11.27.11** The one watcher that may be given a film by its address is asked for places, not words: the two ankles as numbers, every half second
 - [~] **A12** Packages built to the end by hand: three of five
 - [~] **A13** One dance, one page
 - [~] **A14** The list of what spreads
@@ -656,13 +657,13 @@ better: 56, worse: 4, new: 86, gone: 0
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (742), by kind
+## The lines the machine counts (743), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 147 lines: 0 work, 144 in part, 3 do not
 - `hole`: 129 lines: 0 work, 0 in part, 129 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
-- `ledger`: 92 lines: 0 work, 0 in part, 92 do not
+- `ledger`: 93 lines: 0 work, 0 in part, 93 do not
 - `stage`: 49 lines: 33 work, 12 in part, 4 do not
 - `need`: 44 lines: 0 work, 15 in part, 29 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
@@ -672,4 +673,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 19 lines: 0 work, 12 in part, 7 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 76986 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 77240 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
