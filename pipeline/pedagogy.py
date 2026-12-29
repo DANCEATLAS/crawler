@@ -426,6 +426,25 @@ def pick_step_targets(budget, only=None):
     return out
 
 
+def shelf_candidates(only=None):
+    """Films found on the shelves of the teachers the library holds (pipeline/shelves.py), as (dance, film id, row). Taken only once
+    the shelves are part of the night: until then they are a trial, and a trial's candidates are read by name before a night watches
+    them (29 December 2026). A dance whose lessons are not looked for gets none, whatever stood in the file."""
+    from .run import DAILY
+    if "shelves" not in DAILY:
+        return []
+    from .shelves import the_search, LEVEL_FIRST
+    crawler = the_search()
+    looked_for = {d.get("slug") for d in (jload("dance_list.json", []) or []) if isinstance(d, dict) and crawler.lessons_looked_for(d)}
+    out = []
+    for yid, w in sorted(((load_state("shelves.json", {}) or {}).get("waiting") or {}).items()):
+        for slug in w.get("slugs") or []:
+            if slug in looked_for and not (only and slug not in only):
+                out.append((slug, yid, LEVEL_FIRST.get(w.get("level"), 1),
+                            {"youtube_id": yid, "title": w.get("title"), "channel": w.get("channel"), "level": w.get("level"), "found_on": "the teacher's shelf"}))
+    return out
+
+
 def pick_targets(budget, only=None):
     tut = jload("tutorial_results.json", {}) or {}
     qidx = load_state("qc_index.json", {}) or {}
@@ -441,19 +460,26 @@ def pick_targets(budget, only=None):
         except Exception:
             return True
     line = (load_state("active_ready.json", {}) or {}).get("profiles") or {}
+    def place(slug):
+        pub = (qidx.get(slug) or {}).get("publish_gate") == "publish"
+        movie = bool((ridx.get(slug) or {}).get("movie_ready"))
+        short = len((line.get(slug) or {}).get("missing") or []) or 99   # how far the page is from active-ready (99 = not measured)
+        return (0 if pub else 1), short, (0 if movie else 1)
     cands = []
     for slug, v in tut.items():
         if only and slug not in only:
             continue
-        pub = (qidx.get(slug) or {}).get("publish_gate") == "publish"
-        movie = bool((ridx.get(slug) or {}).get("movie_ready"))
-        short = len((line.get(slug) or {}).get("missing") or []) or 99   # how far the page is from active-ready (99 = not measured)
         for i, l in enumerate((v.get("lessons") or [])[:4]):
             yid = l.get("youtube_id")
             if not yid or (yid in done and not retry_ok(done[yid])):
                 continue
             # published dances first, then the pages closest to active-ready, the lesson viewers liked most, one video per dance per day
-            cands.append(((0 if pub else 1), short, (0 if movie else 1), i, -(float(l.get("ratio") or 0)), slug, yid, l))
+            cands.append(place(slug) + (i, -(float(l.get("ratio") or 0)), slug, yid, l))
+    # after the search's own finds for a dance: the films found on the shelves of the teachers the library holds, a lesson for beginners first
+    taken = {c[6] for c in cands}
+    for slug, yid, level, l in shelf_candidates(only):
+        if yid not in taken and not (yid in done and not retry_ok(done[yid])):
+            cands.append(place(slug) + (4, float(level), slug, yid, l))
     cands.sort(key=lambda c: c[:5])
     out, seen = [], set()
     for c in cands:

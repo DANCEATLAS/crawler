@@ -1,0 +1,211 @@
+"""The shelf of a teacher: read through the video service's own interface, a film is a candidate by its own title, and nothing is kept longer than the service lets a copy be."""
+import json
+import os
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from . import run as R, shelves as S
+
+
+class Rep:
+    def __init__(self, name=None):
+        self.counters, self.notes = {}, []
+
+    def inc(self, k, n=1):
+        self.counters[k] = self.counters.get(k, 0) + n
+
+    def note(self, s):
+        self.notes.append(s)
+
+    def finish(self):
+        return {"counters": self.counters, "notes": self.notes}
+
+
+DANCES = [{"slug": "odzemek", "name": "Odzemek", "country": "Slovakia", "aliases": ["Odzemok"]},
+          {"slug": "verbunk", "name": "Verbunk", "country": "Czech Republic", "aliases": []},
+          {"slug": "karicka", "name": "Karicka", "country": "Slovakia", "aliases": []},
+          {"slug": "held-back", "name": "Heldback", "country": "Slovakia", "aliases": [], "ruled": "held"}]
+SHELF = [("f-new", "Odzemok tutorial: the basic step"), ("f-held", "Odzemek lesson for beginners"), ("f-show", "Odzemek at the festival"),
+         ("f-other", "Verbunk: how to dance it, step by step"), ("f-list", "Learn Odzemok, Verbunk and Karicka: tutorial"), ("f-long", "Verbunk tutorial, the whole course"),
+         ("f-song", "Verbunk lesson (Official Video)"), ("f-closed", "Heldback tutorial"), ("f-mail", "Karicka tutorial - book at teacher@example.org")]
+FACTS = {"f-long": 7200}
+
+
+def world(root):
+    P = lambda *a: os.path.join(root, *a)
+    os.makedirs(P("pedagogy", "videos"))
+    os.makedirs(P("pipeline_state"))
+    json.dump(DANCES, open(P("dance_list.json"), "w"))
+    json.dump({"odzemek": {"lessons": []}}, open(P("tutorial_results.json"), "w"))
+    json.dump({"youtube_id": "f-held", "slug": "odzemek", "status": "ok"}, open(P("pedagogy", "videos", "f-held.json"), "w"))
+    json.dump({"youtube_id": "f-not", "slug": "karicka", "status": "not_a_lesson"}, open(P("pedagogy", "videos", "f-not.json"), "w"))
+    return P
+
+
+def service(asked, pages=None, fail_at=None, gone=()):
+    def ask(path, params):
+        asked.append((path, dict(params)))
+        if fail_at and len(asked) >= fail_at:
+            raise OSError("quotaExceeded")
+        if path == "videos":
+            return {"items": [{"id": i, "snippet": {"channelId": "UC-teacher", "channelTitle": "A teacher of the hills", "title": dict(SHELF).get(i, ""), "categoryId": "26"},
+                               "contentDetails": {"duration": "PT%dS" % FACTS.get(i, 300)}, "status": {"embeddable": True, "privacyStatus": "public"}}
+                              for i in params["id"].split(",") if i != "f-not" and i not in gone]}
+        if path == "channels":
+            return {"items": [{"contentDetails": {"relatedPlaylists": {"uploads": "UU-teacher"}}}]}
+        if path == "playlistItems":
+            rows = (pages or {None: (SHELF, None)})[params.get("pageToken")]
+            return {"items": [{"snippet": {"title": t}, "contentDetails": {"videoId": i, "videoPublishedAt": "2026-12-01T00:00:00Z"}} for i, t in rows[0]], "nextPageToken": rows[1]}
+        raise AssertionError(path)
+    return ask
+
+
+class TheShelf(unittest.TestCase):
+    def test_a_film_is_a_candidate_by_its_own_title_and_the_rest_of_the_shelf_is_left(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(S, "Report", Rep), patch.object(S, "today", return_value="2026-12-29"):
+            P, asked = world(root), []
+            got = S.run(root, ask=service(asked), trial=True)
+            st = json.load(open(P(S.STATE), encoding="utf-8"))
+            self.assertEqual([p for p, _ in asked], ["videos", "channels", "playlistItems", "videos"])         # whose shelf, where it is, the shelf itself, the candidates' own facts: four units
+            self.assertTrue(all("statistics" not in q.get("part", "") for _, q in asked))                        # what people pressed under a film is not asked for
+            self.assertEqual(sorted(st["waiting"]), ["f-mail", "f-new", "f-other"])
+            self.assertEqual((st["waiting"]["f-new"]["slugs"], st["waiting"]["f-other"]["slugs"], st["waiting"]["f-new"]["seconds"], st["waiting"]["f-new"]["level"]), (["odzemek"], ["verbunk"], 300, "general"))
+            self.assertNotIn("@", json.dumps(st))                                                                # a title is kept without an address for mail
+            c = got["counters"]
+            self.assertEqual((c["films_looked_at"], c["titles_that_name_a_dance_and_a_lesson"], c["titles_that_name_a_list_of_dances"], c["already_watched_or_found_by_the_search"]), (9, 7, 1, 1))     # seven titles name a dance and a lesson; the festival film and the dance held back do not
+            self.assertEqual((c["left_out_too_short_or_too_long"], c["left_out_a_song_or_a_film"], c["new_candidates"]), (1, 1, 3))
+            self.assertEqual((st["counts"]["teachers"], st["counts"]["dances_they_are_for"], st["counts"]["of_them_dances_with_no_lesson_held"], st["channels"]["UC-teacher"]["to_the_end"]), (1, 3, 2, True))
+            kept = json.dumps({k: st[k] for k in ("channel_of", "channels", "waiting", "counts")})
+            for word in ("likes", "views", "comment"):                                                           # nothing is kept or counted from likes, views or comments
+                self.assertNotIn(word, kept)
+
+    def test_a_dance_whose_lessons_are_not_looked_for_is_named_by_no_title(self):
+        names = S.names_of(DANCES, {})
+        self.assertNotIn("held-back", names)
+        self.assertEqual(S.dances_named("Heldback tutorial", names), [])
+        self.assertEqual(S.dances_named("Odzemok tutorial", names), ["odzemek"])
+        self.assertEqual(S.dances_named("Odzemok at the festival", names), [])                                   # no word of a lesson in the title
+        self.assertEqual(S.level_of("Verbunk for beginners"), "beginner")
+
+    def test_a_shared_name_and_a_common_word_do_not_name_a_dance_by_themselves(self):
+        # Measured on the library's own 1,157 watched lessons on 29 December 2026: by the lesson search's rule alone 239 titles named more
+        # than two dances ("Learn 7 Rumba Steps" named four rumbas and "stepping"), and "step" named a dance in 68 titles.
+        dances = [{"slug": "rumba", "name": "Rumba", "aliases": []}, {"slug": "cuban-rumba", "name": "Cuban rumba", "aliases": ["Rumba"]},
+                  {"slug": "catalan-rumba", "name": "Catalan rumba", "aliases": ["Rumba"]}, {"slug": "stepping", "name": "Stepping", "aliases": ["Step"]}]
+        names = S.names_of(dances, {})
+        primary = {d["slug"]: d["name"].lower() for d in dances}
+        self.assertEqual(S.dances_named("Learn 7 Rumba moves, tutorial", names, primary), ["rumba"])                 # the dance whose own name it is
+        self.assertEqual(S.dances_named("Cuban Rumba tutorial", names, primary), ["cuban-rumba"])                    # the longer name wins over the name inside it
+        two = {k: v for k, v in names.items() if k != "rumba"}
+        self.assertEqual(S.dances_named("Rumba tutorial", two, primary), [])                                         # one name, two dances, neither its own: none
+        self.assertEqual(S.dances_named("Rumba tutorial", two, primary, here={"catalan-rumba"}), ["catalan-rumba"])   # the one this teacher is held for
+        held = [("d%d" % i, "Lesson %d: the basic step, tutorial" % i) for i in range(S.COMMON)]
+        common = S.common_names(held, names)
+        self.assertEqual(common, {"step"})                                                                           # counted from the lessons held, not listed by hand
+        self.assertEqual(S.dances_named("Basic step tutorial", names, primary, common=common), [])
+        self.assertEqual(S.dances_named("Basic step tutorial", names, primary, here={"stepping"}, common=common), ["stepping"])
+
+    def test_a_long_shelf_is_read_over_several_nights_and_what_the_service_gave_is_asked_again_or_dropped(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(S, "Report", Rep):
+            P, asked = world(root), []
+            pages = {None: (SHELF[:3], "p2"), "p2": (SHELF[3:6], "p3"), "p3": (SHELF[6:], None)}
+            def night(day, **kw):
+                del asked[:]
+                with patch.object(S, "today", return_value=day):
+                    return S.run(root, ask=service(asked, pages, **kw), trial=True), json.load(open(P(S.STATE), encoding="utf-8"))
+            _, st = night("2026-12-29")                                                                          # a trial reads two pages
+            c = st["channels"]["UC-teacher"]
+            self.assertEqual((c["next"], c["to_the_end"], c["films_looked_at"], sorted(st["waiting"])), ("p3", False, 6, ["f-new", "f-other"]))
+            _, st = night("2026-12-30")
+            c = st["channels"]["UC-teacher"]
+            self.assertEqual((c["to_the_end"], c["films_looked_at"], c["whole_on"], "next" in c, sorted(st["waiting"])), (True, 9, "2026-12-30", False, ["f-mail", "f-new", "f-other"]))
+            night("2026-12-31")
+            self.assertEqual(asked, [])                                                                          # read to its end a day ago and nothing stale: nothing is asked
+            got, st = night("2027-01-19")                                                                        # three weeks on: the facts of the two that waited longest are asked again
+            self.assertEqual([(p, q["id"]) for p, q in asked], [("videos", "f-new,f-other")])
+            self.assertEqual((got["counters"]["candidates_asked_again"], st["waiting"]["f-new"]["seen_on"], st["waiting"]["f-mail"]["seen_on"]), (2, "2027-01-19", "2026-12-30"))
+            got, st = night("2027-01-28", gone=("f-mail",))                                                      # four weeks on: every channel's address, the top of the shelf, and a film that is gone leaves
+            self.assertEqual([p for p, _ in asked], ["videos", "channels", "playlistItems", "videos"])
+            self.assertEqual((sorted(st["waiting"]), got["counters"]["candidates_gone_or_changed_when_asked_again"], st["channels_asked_on"]), (["f-new", "f-other"], 1, "2027-01-28"))
+            got, st = night("2027-03-01", fail_at=1)                                                             # the service does not answer for weeks: what could not be asked again is dropped
+            self.assertEqual((st["waiting"], got["counters"]["candidates_dropped_after_four_weeks"]), ({}, 2))
+            self.assertTrue(any("stopped early" in n for n in got["notes"]))
+            _, st = night("2027-03-25")                                                                          # twelve weeks after it was read whole, the shelf is read whole again, its address asked first
+            self.assertEqual((st["channels"]["UC-teacher"]["films_looked_at"], st["channels"]["UC-teacher"]["to_the_end"]), (6, False))
+            self.assertEqual([p for p, _ in asked][:4], ["videos", "channels", "playlistItems", "playlistItems"])
+
+    def test_a_shelf_that_is_not_there_does_not_stop_the_others_and_a_dance_keeps_only_its_share(self):
+        class Gone(Exception):
+            code = 404
+        with tempfile.TemporaryDirectory() as root, patch.object(S, "Report", Rep), patch.object(S, "today", return_value="2026-12-29"):
+            P, asked = world(root), []
+            inner = service(asked)
+            def ask(path, params):
+                if path == "playlistItems":
+                    asked.append((path, dict(params)))
+                    raise Gone()
+                return inner(path, params)
+            got = S.run(root, ask=ask, trial=True)
+            st = json.load(open(P(S.STATE)))
+            self.assertEqual((got["counters"]["shelves_that_are_not_there"], got["counters"]["shelves_read"], st["channels"]["UC-teacher"]["to_the_end"]), (1, 1, True))
+            self.assertFalse(any("stopped early" in n for n in got["notes"]))
+        waiting = {"a%02d" % i: {"slugs": ["odzemek"], "channel_id": "UC-one", "level": "general"} for i in range(12)}
+        waiting.update({"b1": {"slugs": ["odzemek"], "channel_id": "UC-two", "level": "advanced"}, "b2": {"slugs": ["odzemek"], "channel_id": "UC-two", "level": "beginner"},
+                        "c1": {"slugs": ["odzemek", "verbunk"], "channel_id": "UC-one", "level": "general"}})
+        over = S.share(waiting)
+        kept = sorted(set(waiting) - over)
+        self.assertEqual(len([y for y in kept if "odzemek" in waiting[y]["slugs"] and y != "c1"]), S.WAITING_A_DANCE)
+        self.assertIn("b1", kept)                                                                                # the second teacher's films are kept though the first has twelve
+        self.assertIn("b2", kept)
+        self.assertIn("c1", kept)                                                                                # over one dance's share, kept for the other dance it names
+
+    def test_a_film_the_study_has_watched_leaves_the_waiting_and_a_service_that_stops_is_said(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(S, "Report", Rep), patch.object(S, "today", return_value="2026-12-29"):
+            P, asked = world(root), []
+            S.run(root, ask=service(asked), trial=True)
+            json.dump({"youtube_id": "f-new", "slug": "odzemek", "status": "ok"}, open(P("pedagogy", "videos", "f-new.json"), "w"))
+            got = S.run(root, ask=service(asked), trial=True)
+            self.assertNotIn("f-new", json.load(open(P(S.STATE)))["waiting"])
+            self.assertEqual(got["counters"]["candidates_watched_since"], 1)
+        with tempfile.TemporaryDirectory() as root, patch.object(S, "Report", Rep), patch.object(S, "today", return_value="2026-12-29"):
+            P, asked = world(root), []
+            got = S.run(root, ask=service(asked, fail_at=3), trial=True)
+            self.assertTrue(any("stopped early" in n and "OSError" in n for n in got["notes"]))                  # the kind of failure is said, never an address with a key in it
+            self.assertFalse(json.load(open(P(S.STATE)))["channels"]["UC-teacher"].get("read_on"))              # a shelf that was not read is not marked read
+
+    def test_the_watcher_takes_the_shelves_candidates_only_once_the_shelves_are_part_of_the_night(self):
+        from . import pedagogy as PED
+        before = os.getcwd()
+        with tempfile.TemporaryDirectory() as root:
+            P = world(root)
+            json.dump({"odzemek": {"lessons": [{"youtube_id": "s-found", "title": "Odzemek lesson", "ratio": 0.5}]}}, open(P("tutorial_results.json"), "w"))
+            json.dump({"rules": 1, "waiting": {"f-adv": {"slugs": ["verbunk"], "title": "Verbunk advanced tutorial", "channel": "A teacher", "level": "advanced"},
+                                              "f-beg": {"slugs": ["verbunk"], "title": "Verbunk for beginners", "channel": "A teacher", "level": "beginner"},
+                                              "f-two": {"slugs": ["odzemek", "karicka"], "title": "Odzemek and Karicka tutorial", "channel": "A teacher", "level": "general"},
+                                              "f-not": {"slugs": ["karicka"], "title": "Karicka tutorial", "channel": "A teacher", "level": "general"},
+                                              "f-closed": {"slugs": ["held-back"], "title": "Heldback tutorial", "channel": "A teacher", "level": "general"}}},
+                      open(P("pipeline_state", "shelves.json"), "w"))
+            os.chdir(root)
+            try:
+                self.assertEqual(PED.shelf_candidates(), [])                                                     # a trial's candidates are not watched
+                self.assertEqual([(s, y) for s, y, _ in PED.pick_targets(100)], [("odzemek", "s-found")])
+                with patch.object(R, "DAILY", list(R.DAILY) + ["shelves"]):
+                    got = PED.pick_targets(100)
+            finally:
+                os.chdir(before)
+            # one film a dance a night: the search's own find before the shelf's; a lesson for beginners before an advanced one;
+            # a film the study already answered (f-not) and a dance whose lessons are not looked for (held-back) are left
+            self.assertEqual(sorted((s, y) for s, y, _ in got), [("karicka", "f-two"), ("odzemek", "s-found"), ("verbunk", "f-beg")])
+            row = next(l for s, y, l in got if y == "f-beg")
+            self.assertEqual((row["title"], row["channel"], row.get("ratio")), ("Verbunk for beginners", "A teacher", None))   # no figure of the viewers comes with it
+
+    def test_it_is_run_by_hand_until_its_first_run_is_read(self):
+        self.assertIn("shelves", R.BY_HAND)
+        self.assertNotIn("shelves", R.DAILY)
+        src = open(S.__file__, encoding="utf-8").read()
+        self.assertNotIn("comment" + "Threads", src)                                                             # no comment is asked for
+
+
+if __name__ == "__main__":
+    unittest.main()
