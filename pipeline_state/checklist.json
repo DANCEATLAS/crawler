@@ -9897,12 +9897,13 @@
    "state": "partial",
    "added": "2026-12-29",
    "examined": "2026-12-29",
-   "shown_by": "`pipeline/shelves.py` (rules 2), by hand until a run of the rule as it stands is read; `pipeline/test_shelves.py`, nine tests. Run 177, 29 December, against the service: 103 units, 25 of 865 shelves, 2,415 titles, 97 candidates for 48 dances, 10 of them dances with no lesson held; read by name, six named a dance by an accident of letters and the rule was mended the same day.",
+   "shown_by": "`pipeline/shelves.py` (rules 2), in the night's order after `films` since 29 December; `pipeline/test_shelves.py`, nine tests. Two runs by hand against the service, both read by name: run 177 (97 candidates; six named a dance by an accident of letters; the rule mended) and run 178 (102 units, 25 of 865 shelves, 2,415 titles, 94 candidates for 44 dances, 6 of them dances with no lesson held; the six accidents gone).",
    "not_understood": [
     "29 December: the watcher may watch 100 lessons a night and was given about 20; of 1,765 lessons the search holds, 4 waited. The finding was short, not the watching: a search costs a hundred units and finds what the service ranks first.",
     "A title cannot tell whether a film teaches its dance: of the 548 films the watcher found to be no lesson of their dance, the title rule would still name 453. The watcher's verdict is the measure; of the 1,705 films the search found and the watcher judged, 1,157 teach their dance.",
-    "Not known: what share of the shelves' candidates the watcher finds to teach; no candidate has been watched yet.",
-    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet; the library's own doubles (one dance under two entries) send a film to either."
+    "Not known: what share of the shelves' candidates the watcher finds to teach; no candidate has been watched yet. About nine of the 94 of run 178 carry a dance's name as a word (a song called Salsa, a workout, American country beside the English country dance): left to the watcher.",
+    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet; the library's own doubles (one dance under two entries) send a film to either.",
+    "No night has run the shelves yet (first: the night of 29 December): whether the day's units of the service suffice for 300 shelves after the search and the night's other questions is not known."
    ]
   },
   {
@@ -10776,6 +10777,15 @@
     "ref": "films"
    },
    "added": "2026-12-13"
+  },
+  {
+   "id": "N.stage.shelves",
+   "parent": "N1",
+   "bound": {
+    "kind": "stage",
+    "ref": "shelves"
+   },
+   "added": "2026-12-29"
   },
   {
    "id": "N.stage.moves",
