@@ -64,11 +64,11 @@
     "state": "partial",
     "rests_on": 337,
     "work": 26,
-    "partly": 98,
-    "do_not": 213,
+    "partly": 99,
+    "do_not": 212,
     "by_hand": 182,
-    "by_hand_that_do_not_work": 114,
-    "questions": 303,
+    "by_hand_that_do_not_work": 113,
+    "questions": 304,
     "weakest": [
      "V3",
      "M1.m1",
@@ -456,16 +456,16 @@
    "nightly": 98,
    "proven": 0,
    "kept": 27,
-   "partial": 487,
+   "partial": 488,
    "unknown": 117,
    "nothing": 369,
-   "paper": 101,
+   "paper": 100,
    "gap": 206
   },
   "work": 125,
-  "partly": 487,
-  "do_not_work": 793,
-  "questions_nobody_has_answered": 892,
+  "partly": 488,
+  "do_not_work": 792,
+  "questions_nobody_has_answered": 893,
   "questions_asked_by_the_machine": 116,
   "never_gone_over_by_a_session": 821,
   "gone_over_more_than_30_days_ago": 0,
@@ -517,7 +517,7 @@
    "lines_a_reading_bears_on": 30
   },
   "moved_in_the_last_7_days": {
-   "better": 59,
+   "better": 60,
    "worse": 5,
    "new": 97,
    "gone": 0
@@ -1649,10 +1649,10 @@
      "id": "A",
      "name": "The library",
      "lines": 130,
-     "do_not_work": 64,
+     "do_not_work": 63,
      "fed_by_the_night": 17,
-     "rose_in_30_days": 14,
-     "share_that_does_not_work": 0.49
+     "rose_in_30_days": 15,
+     "share_that_does_not_work": 0.48
     },
     {
      "id": "O",
@@ -2231,10 +2231,10 @@
    "lines": 130,
    "by_hand": 107,
    "work": 17,
-   "partly": 49,
-   "do_not": 64,
-   "questions": 162,
-   "share_that_does_not_work": 0.49,
+   "partly": 50,
+   "do_not": 63,
+   "questions": 163,
+   "share_that_does_not_work": 0.48,
    "not_reached_from_the_launch": 0
   },
   {
@@ -10643,6 +10643,13 @@
  "what_moved": [
   {
    "day": "2026-12-29",
+   "id": "A7.2",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-29",
    "id": "N.open.64",
    "how": "new",
    "to": "gap",
@@ -12033,13 +12040,6 @@
    "how": "worse",
    "from": "partial",
    "to": "nothing"
-  },
-  {
-   "day": "2026-12-21",
-   "id": "C7.1",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
   }
  ],
  "forecasts": [
@@ -23949,11 +23949,12 @@
    "parent": "A7",
    "domain": "A",
    "text": "A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own title",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
     "29 December: the watcher may watch 100 lessons a night and was given about 20; of 1,765 lessons the search holds, 4 waited. The finding was short, not the watching: a search costs a hundred units and finds what the service ranks first.",
-    "Not known until the watcher has judged them: how many candidates teach the dance their title names. Of the 1,705 films the search found and the watcher judged, 1,157 teach their dance.",
-    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet."
+    "A title cannot tell whether a film teaches its dance: of the 548 films the watcher found to be no lesson of their dance, the title rule would still name 453. The watcher's verdict is the measure; of the 1,705 films the search found and the watcher judged, 1,157 teach their dance.",
+    "Not known: what share of the shelves' candidates the watcher finds to teach; no candidate has been watched yet.",
+    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet; the library's own doubles (one dance under two entries) send a film to either."
    ],
    "added": "2026-12-29",
    "examined": "2026-12-29"

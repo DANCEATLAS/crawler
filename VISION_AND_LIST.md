@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 337 | 26 | 98 | 213 |
+| **L0.2** The widest knowledge | partial | 337 | 26 | 99 | 212 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 27 | 82 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -111,7 +111,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 59, worse: 5, new: 97, gone: 0
+better: 60, worse: 5, new: 97, gone: 0
+- better: **A7.2** from paper to partial (2026-12-29)
 - better: **A11.27.11** from nothing to partial (2026-12-29)
 - better: **A11.27.10** from paper to partial (2026-12-29)
 - worse: **A11.27.11** from paper to nothing (2026-12-29)
@@ -121,8 +122,7 @@ better: 59, worse: 5, new: 97, gone: 0
 - better: **F.watch.joints_from_one_camera** from nothing to partial (2026-12-29)
 - better: **F.watch.eyes_for_movement** from nothing to partial (2026-12-29)
 - better: **X.chair.rights_lawyer** from nothing to partial (2026-12-28)
-- better: **N.stage.feet** from unknown to nightly (2026-12-27)
-- and 54 more: `CHECKLIST.md` has each
+- and 55 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -583,7 +583,7 @@ better: 59, worse: 5, new: 97, gone: 0
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 …
 
-### A. The library (105 lines: 3 work, 46 in part, 56 do not)
+### A. The library (105 lines: 3 work, 47 in part, 55 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -656,7 +656,7 @@ better: 59, worse: 5, new: 97, gone: 0
 - [~] **A6** The names of each dance in every language
 - [~] **A7** Lessons found in every language a dance is taught in, and by who the lesson is for
   - [ ] **A7.1** The language each lesson is taught in is counted every night: of 910 lessons whose reader named a language, 554 are taught in English, 110 …
-  - [ ] **A7.2** A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own …
+  - [~] **A7.2** A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own …
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
@@ -676,4 +676,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 19 lines: 0 work, 12 in part, 7 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 77601 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 77591 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

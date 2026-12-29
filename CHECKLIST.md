@@ -40,7 +40,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | Part of the product | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
 | **L0.1** The best teacher | 271 lines | 48 | 211 | 12 | 79 | T2.3, T2.2, T3.8, T3.7, T3.6, T3.4, T6, T6.m2, T6.m1, T12, T12.m2, T12.m1, T11, T14 |
-| **L0.2** The widest knowledge | 337 lines | 213 | 98 | 26 | 303 | V3, M1.m1, X1.13.9, X1.13.8, X1.13.8.m1, X1.13.7, X1.13.6, X1.13.5, X1.13.5.m1, X1.13.4, X1.13.3, X1.13.2, X1.12, X1.11 |
+| **L0.2** The widest knowledge | 337 lines | 212 | 99 | 26 | 304 | V3, M1.m1, X1.13.9, X1.13.8, X1.13.8.m1, X1.13.7, X1.13.6, X1.13.5, X1.13.5.m1, X1.13.4, X1.13.3, X1.13.2, X1.12, X1.11 |
 | **L0.3** Its behaviour fitted to each person | 113 lines | 82 | 27 | 4 | 64 | P2, P2.6, P2.5, P2.5.1, P2.4, P2.3, P2.1, P4, P4.5, P4.3, P4.2, P4.1, P4.1.1, P8 |
 | **L0.4** People want to keep using it | 63 lines | 53 | 8 | 2 | 43 | R1, R1.m1, R1.3, R1.2, R1.1, R5, R5.4, R5.2, R5.1, R6, K1, R4, R7.1, R8 |
 
@@ -141,7 +141,7 @@ The night feeds 390 lines (counted by the machine and standing at least in part)
 | **N** The machine | 194 | 64% | 55 | 15 |
 | **D** Devices and platforms | 19 | 63% | 2 | 2 |
 | **M** The music school | 95 | 58% | 33 | 1 |
-| **A** The library | 130 | 49% | 17 | 14 |
+| **A** The library | 130 | 48% | 17 | 15 |
 | **O** Money and organisation | 54 | 28% | 2 | 4 |
 | **T** The mentor: how dancing is taught | 266 | 17% | 203 | 56 |
 
@@ -200,9 +200,9 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 ## The picture on 2026-12-29
 
 - **1405 lines**: 636 written by hand, 748 counted by the machine, 21 proposed by the machine and confirmed by a second model. The list grew by 12 since 2026-12-28.
-- **793 do not work, 487 work in part, 125 work.** By state: nightly 98, kept 27, partial 487, unknown 117, nothing 369, paper 101, gap 206.
-- **892 questions nobody has answered** are written on the lines by sessions; 116 more were asked by the machine.
-- **The list works on itself:** 20 nights so far, the last on 2026-12-28; 71 lines gone over, 13 documents read, 35 of the red team's candidates judged; its checker failed the control 3 times. In the last seven days 59 lines moved up, 5 fell back, 97 are new, 0 are gone.
+- **792 do not work, 488 work in part, 125 work.** By state: nightly 98, kept 27, partial 488, unknown 117, nothing 369, paper 100, gap 206.
+- **893 questions nobody has answered** are written on the lines by sessions; 116 more were asked by the machine.
+- **The list works on itself:** 20 nights so far, the last on 2026-12-28; 71 lines gone over, 13 documents read, 35 of the red team's candidates judged; its checker failed the control 3 times. In the last seven days 60 lines moved up, 5 fell back, 97 are new, 0 are gone.
 - **Ties: 1234 declared. 12 hold, with what made them hold. 38 do not fit. 1184 are open.** In 409 of the open ones a line is ahead of the line it needs. 84 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
 - **821 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 415 are still one line; 96 say nothing of what is not understood.
@@ -230,7 +230,7 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 | **N** The machine | 194 | 23 | 124 (64%) | 28 | 42 | 39 | 0 |
 | **D** Devices and platforms | 19 | 14 | 12 (63%) | 4 | 3 | 13 | 0 |
 | **M** The music school | 95 | 30 | 55 (58%) | 37 | 3 | 15 | 0 |
-| **A** The library | 130 | 107 | 64 (49%) | 49 | 17 | 162 | 0 |
+| **A** The library | 130 | 107 | 63 (48%) | 50 | 17 | 163 | 0 |
 | **O** Money and organisation | 54 | 50 | 15 (28%) | 14 | 25 | 43 | 0 |
 | **T** The mentor: how dancing is taught | 266 | 44 | 44 (17%) | 210 | 12 | 77 | 0 |
 
@@ -706,6 +706,7 @@ Every other tie is open: 1184 of them. A tie is not taken to hold because both o
 
 ## What moved (the newest first)
 
+- 2026-12-29 · **A7.2** moved up: paper → partial. A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own title
 - 2026-12-29 · **N.open.64** is new (by what the machine counts). Open work 64: A way into the films, a finder that feeds the watcher, and music of our own: what stands on 29 December and the order decided
 - 2026-12-29 · **A11.27.11** moved up: nothing → partial. The one watcher that may be given a film by its address is asked for places, not words: the two ankles as numbers, every half second
 - 2026-12-29 · **N.stage.points** is new (by what the machine counts). The night's stage: points
@@ -765,7 +766,6 @@ Every other tie is open: 1184 of them. A tie is not taken to hold because both o
 - 2026-12-27 · **N.hole.J65** is new (by what the machine counts). A file stood on after what it was made from had changed or gone.
 - 2026-12-27 · **N1.11** is new (by a session). A file goes with what it was made from: a translation with its master, an active profile with its entry
 - 2026-12-27 · **O14.26** moved up: paper → nightly. The description of a film or a picture keeps no telephone number that a word leads to or a country's code begins
-- 2026-12-27 · **A11.25** moved up: paper → nightly. A profile written from the article of a person or a work is not published, and is written again with that page refused
 
 ## What the watch read outside (60 readings of studies; the newest first)
 
@@ -3208,7 +3208,7 @@ Where the technology, the market, the science and the law are going; forecasts t
 
 ### A. The library
 
-Every dance of the world: listed, researched, published, ready. *130 lines: 64 do not work, 49 in part, 17 work; 162 questions.*
+Every dance of the world: listed, researched, published, ready. *130 lines: 63 do not work, 50 in part, 17 work; 163 questions.*
 
 - [ ] **A0** What developing a dance means: the road it travels and the seven fronts that never close — *paper*
   - [~] **F.board.never_ends** What never ends: seven fronts, each with a meter — *partial*; the board: level 2; written 7 December at the head of the register; five of the seven meters run every night, two are not built
@@ -3543,10 +3543,11 @@ Every dance of the world: listed, researched, published, ready. *130 lines: 64 d
     - ? A dance is searched in English and in at most two languages of its country, and only when its encyclopedia article exists in that language (the article's title is the name searched). A lesson of a Greek dance taught in German, or of salsa taught in Japanese, is asked for by nothing.
     - ? The language is one model's word and is checked by nothing.
     - with: X15.6, A11.4, A11.1
-  - [ ] **A7.2** A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own title — *paper*
+  - [~] **A7.2** A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own title — *partial*
     - ? 29 December: the watcher may watch 100 lessons a night and was given about 20; of 1,765 lessons the search holds, 4 waited. The finding was short, not the watching: a search costs a hundred units and finds what the service ranks first.
-    - ? Not known until the watcher has judged them: how many candidates teach the dance their title names. Of the 1,705 films the search found and the watcher judged, 1,157 teach their dance.
-    - ? Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet.
+    - ? A title cannot tell whether a film teaches its dance: of the 548 films the watcher found to be no lesson of their dance, the title rule would still name 453. The watcher's verdict is the measure; of the 1,705 films the search found and the watcher judged, 1,157 teach their dance.
+    - ? Not known: what share of the shelves' candidates the watcher finds to teach; no candidate has been watched yet.
+    - ? Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet; the library's own doubles (one dance under two entries) send a film to either.
   - [x] **T.board.lesson_search** Lessons searched in the dance's own languages — *nightly*; the board: level 3; no fact written
   - [x] **W.board.tutorials** Dances with a lesson found — *nightly*; the board: level 3; 312
   - [ ] **A.hole.I13** Lessons were never searched by who they are for. — *gap*; a named gap of the register (VULNERABILITIES.md, I13)

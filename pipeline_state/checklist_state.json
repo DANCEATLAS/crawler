@@ -196,7 +196,7 @@
    "lines": 1405,
    "by_hand": 636,
    "by_the_machine": 21,
-   "questions": 892,
+   "questions": 893,
    "questions_by_the_machine": 116,
    "ties": 1234,
    "hold": 12,
@@ -816,7 +816,7 @@
   "A6": "partial",
   "A7": "partial",
   "A7.1": "paper",
-  "A7.2": "paper",
+  "A7.2": "partial",
   "A9": "partial",
   "A10": "partial",
   "A11": "paper",
@@ -1613,13 +1613,6 @@
   "M1.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-14",
-   "id": "L1.1.5",
-   "how": "new",
-   "to": "unknown",
-   "by": "a session"
-  },
   {
    "day": "2026-12-14",
    "id": "L1.1.6",
@@ -5803,6 +5796,13 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-29",
+   "id": "A7.2",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
   }
  ]
 }
