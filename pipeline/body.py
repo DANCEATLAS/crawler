@@ -183,15 +183,26 @@ def in_turn(doc, parts):
 
 
 def held_by(doc, readers, question):
-    """The newest reading of each part of a lesson by these two readers, with the question as it now stands: what the nights add up to."""
+    """The fullest reading of each part of a lesson by these two readers, with the question as it now stands, the newer of two as full: what the nights
+    add up to. (30 December, run 190: a second reading of five seconds of a part must not put aside the reading of twenty-two that was held.)"""
     rows = {}
     for t in (doc or {}).get("trials") or []:
         if t.get("the_question_was") != question:
             continue
         for w in t.get("windows") or []:
             if w.get("compare") and all(((w.get("readings") or {}).get(m) or {}).get("frames") for m in readers):
-                rows[part_of(w)] = w
-    return list(rows.values())
+                n = w["compare"].get("moments_both_read") or 0
+                if part_of(w) not in rows or n >= rows[part_of(w)][0]:
+                    rows[part_of(w)] = (n, w)
+    return [w for _, w in rows.values()]
+
+
+def standing(doc):
+    """What is held of the whole body from the two readers of the newest trial read by two, over every part they hold. -> (readers, the count) or None"""
+    read = [t for t in (doc or {}).get("trials") or [] if t.get("windows_read_by_two")]
+    readers = (read[-1].get("readers") or []) if read else []
+    rows = held_by(doc, readers, read[-1].get("the_question_was")) if len(readers) == 2 else []
+    return (readers, over(rows, readers)) if rows else None
 
 
 def over(rows, readers):
@@ -205,17 +216,27 @@ def over(rows, readers):
 
 
 def told_in_the_points_file(root, doc):
-    """The newest whole-body trial read by two readers, written once into the file of the trial of points as its newest trial. The two ankles are two of
-    the thirteen points, so it is that trial read from the whole body; and that file is where the daily reading looks for what was measured. The frames
-    stay in this trial's own file. -> what was written, or nothing"""
-    trials = (doc or {}).get("trials") or []
-    i = max((k for k, t in enumerate(trials) if t.get("windows_read_by_two")), default=None)
-    if i is None:
-        return None
+    """Every whole-body trial read by two readers, written once into the file of the trial of points, in the order they were held. The two ankles are
+    two of the thirteen points, so each is that trial read from the whole body; and that file is where the daily reading looks for what was measured.
+    The frames stay in this trial's own file. -> how many were written"""
     points = jload(os.path.join(root, D.POINTS_FILE), {}) or {}
-    if any(isinstance(t, dict) and (t.get("the_whole_body") or {}).get("trial") == i for t in points.get("trials") or []):
-        return None
-    t = trials[i]
+    held = points.setdefault("trials", [])
+    def which(e):
+        v = (e.get("the_whole_body") or {}).get("trial") if isinstance(e, dict) else None
+        return v if isinstance(v, int) and not isinstance(v, bool) else -1
+    wrote = 0
+    for i, t in enumerate((doc or {}).get("trials") or []):
+        if not t.get("windows_read_by_two") or any(which(e) == i for e in held):
+            continue
+        later = [k for k, e in enumerate(held) if which(e) > i]
+        held.insert(later[0] if later else len(held), _told(i, t))
+        wrote += 1
+    if wrote:
+        jsave(os.path.join(root, D.POINTS_FILE), points)
+    return wrote
+
+
+def _told(i, t):
     entry = {"on": t.get("on"), "readers": t.get("readers"), "the_readers_are": WHOLE_BODY, "asked_by": t.get("asked_by"), "one_second_a_question": True,
              "which_person": t.get("which_person"), "the_question_was": "the whole body, question %s" % t.get("the_question_was"),
              "windows": [{"slug": w.get("slug"), "youtube_id": w.get("youtube_id"), "start_s": w.get("start_s"), "end_s": w.get("end_s"),
@@ -227,8 +248,6 @@ def told_in_the_points_file(root, doc):
                                 "over_the_parts_these_two_readers_hold": t.get("over_the_parts_these_two_readers_hold")}}
     if t.get("stopped"):
         entry["stopped"] = t["stopped"]
-    points.setdefault("trials", []).append(entry)
-    jsave(os.path.join(root, D.POINTS_FILE), points)
     return entry
 
 
@@ -295,12 +314,19 @@ def _run(rep, day, root, llm, windows, pointing, asked_by):
     if len(readers) < 2:
         rep.note("the trial of the whole body was not read: of %d lighter watchers and %d models made for pointing, %d answered one of the first two seconds; %d parts"
                  % (len(lighter), len(pointer), len(readers), len(todo)))
-        told = told_in_the_points_file(root, doc)           # a trial an earlier hand held, not yet told where the daily reading looks
+        told = told_in_the_points_file(root, doc)           # trials an earlier hand held, not yet told where the daily reading looks
         if told:
-            rep.inc("body_trials_told_in_the_points_file")
-            rep.note("the trial of the whole body held from %s (asked by %s; %s moments read by both, the gate %s) was written as the newest trial of the file of the trial of points"
-                     % (told["on"], told["asked_by"], (told["the_whole_body"]["between_two_readers"] or {}).get("moments_both_read"),
-                        "passed" if told["the_whole_body"]["the_gate_is_passed"] else "not passed"))
+            rep.inc("body_trials_told_in_the_points_file", told)
+        still = standing(doc)                               # a night that reads nothing says what is held, so that its record can be read by itself
+        if still:
+            total = still[1]["between_two_readers"]
+            rep.note("what is held of the whole body from %s: %d parts, %d moments read by both; of %d places both gave, %d lie within %d of a thousand of each other and "
+                     "%d within %d (in the middle across the picture %s, in height %s); %d of 13 points pass by themselves; where an ankle moved, both name the same ankle "
+                     "at %s of %s pairs of moments; the gate over them is %s"
+                     % (" and ".join(still[0]), still[1]["parts"], total["moments_both_read"], total["places_given_by_both"], total["within_near"], D.NEAR,
+                        total["within_nearish"], D.NEARISH, total["apart_across_the_picture_in_the_middle"], total["apart_in_height_in_the_middle"],
+                        len(total["points_that_pass"]), still[1]["the_ankles_by_the_picture"]["same_where_an_ankle_moved"],
+                        still[1]["the_ankles_by_the_picture"]["of_them_an_ankle_moved"], "passed" if still[1]["the_gate_is_passed"] else "not passed"))
         return
     test = {"on": day, "readers": readers, "made_for_pointing": sorted(m for m in readers if m in made_for_pointing), "asked_by": asked_by,
             "one_second_a_question": True, "which_person": D.WHICH_PERSON, "the_question_was": BODY_QUESTION, "frames_a_second": D.POINTS_FPS, "windows": []}
@@ -364,8 +390,9 @@ def _run(rep, day, root, llm, windows, pointing, asked_by):
     doc.setdefault("trials", []).append(test)
     test["over_the_parts_these_two_readers_hold"] = pooled = over(held_by(doc, readers, BODY_QUESTION), readers) if read_by_two else None
     jsave(os.path.join(root, BODY_FILE), doc)
-    if told_in_the_points_file(root, doc):
-        rep.inc("body_trials_told_in_the_points_file")
+    told = told_in_the_points_file(root, doc)
+    if told:
+        rep.inc("body_trials_told_in_the_points_file", told)
     for k in ("moments_both_read", "places_given_by_both", "within_near", "within_nearish", "frames_that_fit_better_with_the_sides_changed_over"):
         rep.inc("body_" + k, total[k])
     rep.inc("body_points_that_pass", len(total["points_that_pass"]))
