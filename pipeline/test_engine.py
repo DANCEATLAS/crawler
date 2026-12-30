@@ -40,6 +40,22 @@ class FreeLaneTests(unittest.TestCase):
         with patch.object(spending, "_ALLOWANCE", allowance), patch.dict("os.environ", {"GEMINI_API_KEY": "fixture", "OPENAI_API_KEY": "fixture"}):
             return common.LLM()
 
+    def test_the_model_made_for_pointing_is_asked_only_by_name_and_only_when_the_policy_lists_its_family(self):
+        # 30 December 2026: the provider's price list gives its model made for pointing a free lane. It answers the trial of points and nothing else.
+        listed = {"models": LISTED["models"] + [{"name": "models/gemini-robotics-er-1.6-preview", "supportedGenerationMethods": ["generateContent"]}]}
+        self.assertEqual((spending.family_of("gemini-robotics-er-1.6-preview"), spending.family_of("gemini-robotics-2-preview"), spending.family_of("gemini-robotics-er-latest")), ("robotics-er", None, None))
+        closed = self.llm(spending.ModelAllowance(free_policy()))                                   # a policy that does not list the family: nobody can ask it
+        with patch.object(common, "get_json", return_value=listed):
+            self.assertEqual((closed.pointing_models(), closed._order(prefer="pointing")), ([], []))
+        self.assertFalse(spending.ModelAllowance(free_policy()).allows("gemini", "gemini-robotics-er-1.6-preview"))
+        opened = self.llm(spending.ModelAllowance(free_policy(free_tier_families={"gemini": ["flash-lite", "flash", "robotics-er"]})))
+        with patch.object(common, "get_json", return_value=listed):
+            self.assertEqual(opened.pointing_models(), ["gemini-robotics-er-1.6-preview"])
+            self.assertEqual(opened._order(prefer="pointing"), [("gemini", "gemini-robotics-er-1.6-preview")])
+            for strong in (True, False):                                                            # no ordinary question reaches it, the writer's or the judge's
+                self.assertNotIn("gemini-robotics-er-1.6-preview", opened.gemini_models(strong))
+                self.assertNotIn("gemini-robotics-er-1.6-preview", [m for _, m in opened._order(strong, True)])
+
     def test_writer_gets_flash_first_judges_start_on_flash_lite(self):
         llm = self.llm(spending.ModelAllowance(free_policy()))
         self.assertEqual(llm.openai_key, "")
