@@ -25,6 +25,8 @@ VIDEOS_DIR = os.path.join(PEDAGOGY_DIR, "videos")
 PATTERNS = os.path.join(PEDAGOGY_DIR, "teaching_patterns.json")
 PLAYBOOK = "ULTIMATE_TEACHER.md"
 RETRY_DAYS = 30
+REST_SECONDS = 300     # a rest of the watching when three films in a row got no answer from any watcher: the provider's busy spells last minutes
+RESTS = 4              # such rests in one night; after them the stage stops as it always did
 PERF_DIR = os.path.join(PEDAGOGY_DIR, "performances")   # what each dance looks and sounds like, observed in its hero video
 PERF_SECONDS = 300
 PERF_TEXT = ("setting", "dancers", "formation_and_space", "posture", "footwork", "arms_and_hands", "hips_and_torso", "partnering",
@@ -748,14 +750,33 @@ def run(budget=6, only=None, performances=None, steps=None, checks=None):
     about = lambda slug: identity.card(cat.get(slug) or {}, jload(os.path.join("research_results", slug + ".json"), {}) or {})
     deadline = time.time() + 60 * int(os.environ.get("PEDAGOGY_MAX_MINUTES", "60"))   # lessons and performances share it
     misses = 0   # three unreadable videos in a row mean the model or the day's video quota is gone: stop, do not burn attempts
-    for slug, yid, lesson in targets:
+    # 30 December 2026, read from the first night the shelves fed the watcher: 52 films to watch, and at 18:20 the provider was overloaded for
+    # some minutes; three films in a row got no answer, the stage stopped with 11 unwatched and 76 of its 90 minutes unspent, and the three
+    # were written down as failed readings, which kept them from the next two nights and took them off the shelves' waiting list. A question
+    # nobody answered says nothing about the film: nothing is written, the film is asked once more at the end of the night's list, and three
+    # in a row are a rest, not the end, while the stage's time lasts.
+    rest_seconds = 0 if os.environ.get("DA_SELFTEST") else REST_SECONDS
+    queue, rests = [(slug, yid, lesson, False) for slug, yid, lesson in targets], 0
+    while queue:
+        slug, yid, lesson, again = queue.pop(0)
         name = (cat.get(slug) or {}).get("name") or slug.replace("-", " ")
-        if time.time() > deadline or misses >= 3:
+        if time.time() > deadline:
             rep.inc("stopped_early"); break
+        if misses >= 3:
+            if rests >= RESTS or time.time() + rest_seconds > deadline:
+                rep.inc("stopped_early"); break
+            rests += 1; rep.inc("rests_while_no_watcher_answered")
+            time.sleep(rest_seconds); misses = 0
         try:
             if llm.dry:
                 rep.inc("dry_run"); continue
+            unserved = getattr(llm, "unserved", 0)
             rec = analyse(slug, yid, lesson, name, llm, about=about(slug))
+            if rec["status"] == "failed" and getattr(llm, "unserved", 0) > unserved:
+                rep.inc("video_no_watcher_answered"); misses += 1
+                if not again:
+                    queue.append((slug, yid, lesson, True))
+                continue
             rep.inc("video_" + keep_or_save(os.path.join(VIDEOS_DIR, yid + ".json"), rec))
             misses = misses + 1 if rec["status"] == "failed" else 0
             log(f"PEDAGOGY {slug} {yid}: {rec['status']}" + (f" counting={rec['extraction'].get('counting_scheme')} steps={len(rec['extraction'].get('steps_taught') or [])}" if rec.get("status") == "ok" else ""))

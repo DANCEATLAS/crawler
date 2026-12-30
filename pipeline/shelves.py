@@ -199,12 +199,15 @@ def why_not(m):
 
 def lessons_held(root="."):
     """{film id: slug} for every lesson the study watched and found to teach its dance; every film id the study has an answer for;
-    and the titles of the lessons held, each with its dance."""
+    and the titles of the lessons held, each with its dance. An answer is a verdict: the film teaches its dance, or it is no lesson
+    of it. A watching that failed is no answer (30 December 2026: on the first night three films the provider could not serve were
+    written as failed, counted here as watched, and left the waiting list for good)."""
     ok, seen, titles = {}, set(), []
     for path in sorted(glob.glob(os.path.join(root, "pedagogy", "videos", "*.json"))):
         rec = jload(path, {}) or {}
         yid = rec.get("youtube_id") or os.path.basename(path)[:-5]
-        seen.add(yid)
+        if rec.get("status") in ("ok", "not_a_lesson"):
+            seen.add(yid)
         if rec.get("status") == "ok" and rec.get("slug"):
             ok[yid] = rec["slug"]
             titles.append((rec["slug"], str(rec.get("title") or "")))

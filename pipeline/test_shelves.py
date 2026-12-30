@@ -199,6 +199,10 @@ class TheShelf(unittest.TestCase):
             got = S.run(root, ask=service(asked), trial=True)
             self.assertNotIn("f-new", json.load(open(P(S.STATE)))["waiting"])
             self.assertEqual(got["counters"]["candidates_watched_since"], 1)
+            json.dump({"youtube_id": "f-other", "slug": "verbunk", "status": "failed"}, open(P("pedagogy", "videos", "f-other.json"), "w"))
+            got = S.run(root, ask=service(asked), trial=True)                                                    # a watching that failed is no answer: the film waits on
+            self.assertIn("f-other", json.load(open(P(S.STATE)))["waiting"])
+            self.assertIsNone(got["counters"].get("candidates_watched_since"))
         with tempfile.TemporaryDirectory() as root, patch.object(S, "Report", Rep), patch.object(S, "today", return_value="2026-12-29"):
             P, asked = world(root), []
             got = S.run(root, ask=service(asked, fail_at=3), trial=True)
@@ -234,6 +238,40 @@ class TheShelf(unittest.TestCase):
             self.assertEqual(sorted((s, y) for s, y, _ in got), [("karicka", "f-two"), ("odzemek", "s-found"), ("verbunk", "f-beg")])
             row = next(l for s, y, l in got if y == "f-beg")
             self.assertEqual((row["title"], row["channel"], row.get("ratio")), ("Verbunk for beginners", "A teacher", None))   # no figure of the viewers comes with it
+
+    def test_a_film_no_watcher_answered_about_is_not_written_down_and_three_in_a_row_are_a_rest(self):
+        # The first night the shelves fed the watcher (29 December 2026): the provider was overloaded for some minutes, three films in a row got no
+        # answer, the stage stopped with 11 unwatched, and the three were recorded as failed readings.
+        from unittest.mock import Mock
+        from . import pedagogy as PED
+        before = os.getcwd()
+        with tempfile.TemporaryDirectory() as root:
+            os.chdir(root)
+            try:
+                os.makedirs("pipeline_state")
+                films = ["a", "b", "c", "d", "e"]
+                served = {"a": "ok", "b": None, "c": None, "d": None, "e": "not_a_lesson"}       # b, c, d: no watcher answers the first time
+                llm, asked = Mock(dry=False, gemini_key="k", unserved=0), []
+
+                def analyse(slug, yid, lesson, name, llm_, about=""):
+                    asked.append(yid)
+                    status = served[yid] if asked.count(yid) == 1 else "ok"                         # asked again at the end of the list, the provider answers
+                    if status is None:
+                        llm.unserved += 1
+                    return {"youtube_id": yid, "slug": slug, "status": status or "failed", "analysed_at": "2026-12-30T00:00:00Z", "extraction": {}}
+
+                with patch.object(PED, "LLM", return_value=llm), patch.object(PED, "pick_targets", return_value=[("d-" + y, y, {"title": y}) for y in films]), \
+                        patch.object(PED, "analyse", side_effect=analyse), patch.object(PED, "pick_step_targets", return_value=[]), \
+                        patch.object(PED, "pick_performances", return_value=[]), patch.object(PED, "redecide", return_value=0), \
+                        patch.object(PED.identity, "run_block"), patch.object(PED, "aggregate", return_value={}), patch.object(PED.time, "sleep") as slept:
+                    got = PED.run(budget=5)
+                c = got["counters"]
+                self.assertEqual(asked, ["a", "b", "c", "d", "e", "b", "c", "d"])                    # after three in a row the watching rests and goes on; the three are asked once more
+                self.assertEqual((c["video_no_watcher_answered"], c["rests_while_no_watcher_answered"], c.get("stopped_early"), slept.call_count), (3, 1, None, 1))
+                self.assertEqual(sorted(os.listdir(os.path.join("pedagogy", "videos"))), ["a.json", "b.json", "c.json", "d.json", "e.json"])
+                self.assertEqual(json.load(open(os.path.join("pedagogy", "videos", "b.json")))["status"], "ok")     # nothing was written of the unanswered asking
+            finally:
+                os.chdir(before)
 
     def test_the_shelves_are_read_every_night_after_the_nights_other_questions_to_the_service(self):
         self.assertIn("shelves", R.DAILY)                                                                        # since 29 December 2026, after runs 177 and 178 were read by name
