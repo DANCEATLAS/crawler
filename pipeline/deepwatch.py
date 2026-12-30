@@ -790,7 +790,8 @@ def run_sounding(root=".", llm=None, pace=None, windows=None):
 
 MOMENT_SYSTEM = (
     "You are shown ONE SECOND of a dance lesson in which one person, the teacher, shows a step. Look at two frames of it: the FIRST frame, and the frame HALF A "
-    "SECOND after it. For each of the two frames give the place in the picture of the teacher's two ankles. \"a\" is the ankle that is further to the LEFT of the "
+    "SECOND after it. For each of the two frames give the place in the picture of the teacher's two ankles. An ankle is the joint itself, where the leg meets the "
+    "foot: not the toes, not the heel, not the sole of the shoe and not the floor under it. \"a\" is the ankle that is further to the LEFT of the "
     "picture in that frame and \"b\" the ankle further to the right: this needs no thought about which is the dancer's own left foot. A place is [y, x], each a "
     "whole number from 0 to 1000: y from the top of the picture, x from its left edge. Where an ankle is outside the picture, hidden, or cannot be made out, write "
     "null for it and do not guess. Where several people are in the picture, take ONE of them and the same one in both frames: the person standing furthest to "
@@ -805,6 +806,12 @@ WHICH_PERSON = "where several people are in the picture: the one furthest to the
 # gave a still picture any more, and in three of the four parts two people show the step side by side; a reader went from one to the other between seconds,
 # and the two readers took different people (in the one part both read, the places lie within 31 of a thousand at 7 moments and 140 to 239 apart at the
 # other 19). So the question names the person by the picture, as it names the ankles: nothing to judge, the same answer for every reader.
+# The second (run 183) had one reader: the model made for pointing answered one second with the last of its twenty free questions of the day, took a
+# reader's place and gave nothing more. Read by name beside the first: the same lighter watcher asked twice put the ankles within 30 of a thousand at 68
+# of 118 moments, and in the part where naming the person held (one change of person in 48 moments, where there had been about twelve) at 33 of 36; across
+# from a heavier watcher's reading the place across the picture agrees and the height differs by twenty to forty, which is the distance from an ankle to
+# the floor. So the third question says what an ankle is, and the model made for pointing is a reader here only when asked for by word.
+MOMENT_QUESTION = 3      # which wording of the question a trial was asked with: 1 the teacher, 2 the person named by the picture, 3 the ankle said to be the joint
 
 
 def moment(llm, yid, second, only, pointing=False):
@@ -819,18 +826,20 @@ def moment(llm, yid, second, only, pointing=False):
     return (jd if isinstance(jd, dict) else None), llm.last_model
 
 
-def run_moments(root=".", llm=None, windows=None):
+def run_moments(root=".", llm=None, windows=None, pointing=False):
     """30 December 2026, by hand (`points`, the word `moments`). Asked for the ankles at every half second of a part of a lesson in one question, the lighter
     watchers and the model made for pointing gave still pictures: one place written again and again. Here the question is as small as it can be made: one
     second of the film, two frames, four places. Two readers of different models are asked every second of the trial's own parts, the model made for
     pointing and a lighter watcher, and what they give is assembled into the readings the trial already knows how to count, and set against the gate that
-    was written before any reading. Nothing here enters a profile or an inner film."""
+    was written before any reading. Nothing here enters a profile or an inner film.
+    `pointing` (the word `pointing` beside `moments`): the model made for pointing is one of the two readers. Its free lane is twenty questions a day, a
+    third of one trial, so without the word the two readers are lighter watchers of different models."""
     rep, day = Report("points"), today()
     if llm is None:
         from .common import LLM
         llm = LLM()
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
-    pointer, lighter = llm.pointing_models()[:1], list(llm.askable(video=True, avoid=writers))
+    pointer, lighter = (llm.pointing_models()[:1] if pointing else []), list(llm.askable(video=True, avoid=writers))
     trial = jload(os.path.join(root, FILE), {}) or {}
     todo = [w for w in (trial.get("windows") or []) if isinstance(w, dict) and w.get("youtube_id")][:MOMENT_WINDOWS if windows is None else windows]
     doc = jload(os.path.join(root, POINTS_FILE), {}) or {}
@@ -858,7 +867,7 @@ def run_moments(root=".", llm=None, windows=None):
                  % (len(pointer), len(lighter), len(readers), len(todo)))
         return rep.finish()
     test = {"on": day, "readers": [m for m, _ in readers], "the_readers_are": BY_MOMENTS, "asked_by": "a session, by hand", "one_second_a_question": True,
-            "which_person": WHICH_PERSON, "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}
+            "which_person": WHICH_PERSON, "the_question_was": MOMENT_QUESTION, "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}
     silent, gone = {m: 0 for m, _ in readers}, set()
     for w in todo:
         if len(gone) == len(readers):
