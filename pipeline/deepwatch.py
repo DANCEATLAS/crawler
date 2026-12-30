@@ -884,7 +884,9 @@ def _moments(rep, day, root, llm, windows, pointing, asked_by):
 def _moments_read(rep, day, root, llm, windows, pointing, asked_by):
     pre = "by_moments_" if asked_by == BY_THE_NIGHT else ""
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
-    pointer, lighter = (llm.pointing_models()[:1] if hasattr(llm, "pointing_models") else []), list(llm.askable(video=True, avoid=writers))
+    # the night keeps the pointing model's twenty questions a day for the trial of the whole body after this one: here it is a reader by hand only
+    pointer = llm.pointing_models()[:1] if hasattr(llm, "pointing_models") and (pointing or asked_by != BY_THE_NIGHT) else []
+    lighter = list(llm.askable(video=True, avoid=writers))
     trial = jload(os.path.join(root, FILE), {}) or {}
     todo = [w for w in (trial.get("windows") or []) if isinstance(w, dict) and w.get("youtube_id")][:MOMENT_WINDOWS if windows is None else windows]
     doc = jload(os.path.join(root, POINTS_FILE), {}) or {}
@@ -1004,8 +1006,9 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightl
         if nightly:
             # 30 December 2026: the trial by moments takes the night's turn too. A session can ask it only while the owner's browser is open, and in the
             # morning hours the watchers' free day is nearly spent; the night begins nine hours after that day begins again. It asks the lighter watchers
-            # only, sixty questions of each, after the heavier watchers have been asked their few: so the trial by moments is the newest in the file,
-            # which is the one the daily reading tells the owner about.
+            # only, sixty questions of each, after the heavier watchers have been asked their few. The same afternoon the trial of the whole body
+            # (pipeline/body.py) took the turn after it, with the model made for pointing as one reader: it is the newest in the file, which is the one
+            # the daily reading tells the owner about.
             if llm is None:
                 from .common import LLM
                 llm = LLM()
@@ -1015,6 +1018,8 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightl
                 rep.note("the night's own trial of points is not due: a whole trial of the heavier watchers is held, or the night's purse of %d readings is spent; it asks again %d days after" % (NIGHTLY_SPEND, FEET_EVERY))
             if moments_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
                 _moments(rep, day, root, llm, None, False, BY_THE_NIGHT)
+            from . import body
+            body.night(rep, day, root, llm)
             return rep.finish()
         return _points(rep, day, root, llm, pace, windows, strong, nightly)
     finally:
