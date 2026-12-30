@@ -2,7 +2,7 @@
  "slug": "sevillanas",
  "name": "Sevillanas",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-05T19:19:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -189,7 +189,7 @@
     "duration_s": 60,
     "narration": [
      "Before we go, one step. paseíllo",
-     "Count it: 1-2-3-4-5.",
+     "Count it: 1-2-3-4-5-6.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -253,7 +253,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4-5. The meter is 3/4 or 6/8.",
+      "Count: 1-2-3-4-5-6. The meter is 3/4 or 6/8.",
       "Rhythm pattern: three-beat compás with one strong beat and two soft beats.",
       "Clap it first, then step it in place."
      ],
@@ -279,7 +279,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
+     "counts": "1-2-3-4-5-6",
      "repetitions": 3
     },
     {
@@ -291,7 +291,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
+     "counts": "1-2-3-4-5-6",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -332,7 +332,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4-5.",
+      "Count-in: 1-2-3-4-5-6.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -396,7 +396,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4-5. The meter is 3/4 or 6/8.",
+      "Count: 1-2-3-4-5-6. The meter is 3/4 or 6/8.",
       "Rhythm pattern: three-beat compás with one strong beat and two soft beats.",
       "Clap it first, then step it in place."
      ],
@@ -421,7 +421,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
+     "counts": "1-2-3-4-5-6",
      "repetitions": 3
     },
     {
@@ -436,7 +436,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
+     "counts": "1-2-3-4-5-6",
      "repetitions": 3
     },
     {
@@ -474,7 +474,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4-5.",
+      "Count-in: 1-2-3-4-5-6.",
       "Full tempo, the whole sequence, twice. Formation: facing pairs executing structured mirror movements and spatial crossings"
      ],
      "on_screen": [
@@ -538,7 +538,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4-5. The meter is 3/4 or 6/8.",
+      "Count: 1-2-3-4-5-6. The meter is 3/4 or 6/8.",
       "Rhythm pattern: three-beat compás with one strong beat and two soft beats.",
       "Clap it first, then step it in place."
      ],
@@ -563,7 +563,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
+     "counts": "1-2-3-4-5-6",
      "repetitions": 3
     },
     {
@@ -578,7 +578,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
+     "counts": "1-2-3-4-5-6",
      "repetitions": 3
     },
     {
@@ -616,7 +616,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4-5.",
+      "Count-in: 1-2-3-4-5-6.",
       "Full tempo, the whole sequence, twice. Formation: facing pairs executing structured mirror movements and spatial crossings"
      ],
      "on_screen": [
@@ -812,9 +812,9 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "4 tutorial(s) of this dance studied",
-  "videos_studied": 4,
-  "counting": "1-2-3-4-5",
+  "source": "5 tutorial(s) of this dance studied",
+  "videos_studied": 5,
+  "counting": "1-2-3-4-5-6",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, mirror, side",
@@ -828,17 +828,19 @@
    "un dos tres cuatro cinco seis",
    "cruce izquierdo derecho arriba",
    "ol",
+   "right left tap",
+   "step come around",
    "arriba puntita abajo",
    "golpe",
    "cambio",
-   "punta",
-   "detrs",
-   "abro"
+   "punta"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
+   "context",
    "breakdown",
+   "slow_practice",
    "follow_along",
    "music_practice",
    "full_demo",
@@ -871,6 +873,11 @@
     "description": "Crossing step with left and right foot ending in a pose."
    },
    {
+    "name": "Paseíllo",
+    "counts": "1-2-3-4-5-6",
+    "description": "Basic connecting step starting on count four with right, left, tap, step, come around"
+   },
+   {
     "name": "Pasada",
     "counts": "1-2-3",
     "description": "Step forward with left foot, step forward with right foot, lift left foot with toe pointed, step forward with left, right, left foot; Hands on hips, turn 180 degrees",
@@ -890,11 +897,6 @@
     "name": "La Primera",
     "counts": "1-2-3-4-5-6",
     "description": "First sevillana movement sequence."
-   },
-   {
-    "name": "La Segunda",
-    "counts": "1-2-3-4-5-6",
-    "description": "Second sevillana movement sequence."
    }
   ]
  },
@@ -917,6 +919,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "cdd6d2b6576eb7211a947a43fcee3625bf3a38c9f68f0cb4737233c1c90c24df",
+ "input_fingerprint": "8923023013b03b3b361f4d07aa09f6997e64e181d59e10b11ee5c91eb4181829",
  "hero_checked": "pass"
 }

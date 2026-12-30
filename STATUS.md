@@ -1,12 +1,12 @@
 # Dancing Atlas pipeline status
-_Generated 2026-12-29T19:11:38Z · pipeline v3.3_
+_Generated 2026-12-30T19:20:32Z · pipeline v3.3_
 
 ## The starting line
-- **Active-ready profiles: 260** · one item short: 204 · two short: 179 · published: 1606 · in the atlas: 1888. See ACTIVE_READY.md.
-- Writing engine: on. Last research run wrote 12 profiles (2026-12-29).
+- **Active-ready profiles: 272** · one item short: 203 · two short: 176 · published: 1606 · in the atlas: 1888. See ACTIVE_READY.md.
+- Writing engine: on. Last research run wrote 10 profiles (2026-12-30).
 
 ## Teaching research (for the Best Dance Friend)
-- Teachers ranked by learners' words: 999 · method studied: 507 lessons of 452 teachers · research notes with checked quotes: 142 of 147 topics and 97 papers · practices with two or more kinds of evidence: 39. See BDF_TEACHING_SYSTEM.md.
+- Teachers ranked by learners' words: 997 · method studied: 517 lessons of 459 teachers · research notes with checked quotes: 142 of 147 topics and 97 papers · practices with two or more kinds of evidence: 39. See BDF_TEACHING_SYSTEM.md.
 
 ## Catalogue (Supabase)
 - Dances: **2203** · with hero video: **1631** · content_ready: 0 · publish gate: 0 · sacred: 0 · UNESCO refs: 41
@@ -22,12 +22,12 @@ _Generated 2026-12-29T19:11:38Z · pipeline v3.3_
 ## Discovery → research → QC
 - Candidates: {'researched': 1497, 'duplicate_of': 55, 'no_sources': 39, 'screened_out': 238}
 - Research index: {'researched': 2678, 'no_sources': 128, 'llm_failed': 1}
-- Legacy presentation fields complete (not interactive readiness): 873 of 2678 researched
-- What classes still lack most (count of researched pages missing it): footwork_with_counts 2583, recordings 2332, images 1885, tempo_or_meter 1602, lesson_ladder 1558, posture 1367, footage 1291, arms_and_hands 1198
+- Legacy presentation fields complete (not interactive readiness): 872 of 2678 researched
+- What classes still lack most (count of researched pages missing it): footwork_with_counts 2584, recordings 2332, images 1885, tempo_or_meter 1602, lesson_ladder 1558, posture 1368, footage 1291, arms_and_hands 1199
 - QC gates: {'reject': 608, 'publish': 1617, 'review': 460}
 - Active Profile dossiers: 2071; ready for activation: 0; runtime active: 0. See ACTIVE_PROFILE_REPORT.md.
 - Editor notes open: 0 · pages with editor-added sources: 6
-- Presentation assets: episode packs 1614 (3 complete, 22 polished) · translations 12 across 12 languages · teaching playbook from 1188 lessons (`ULTIMATE_TEACHER.md`, `MOVIE_PHASE.md`)
+- Presentation assets: episode packs 1614 (3 complete, 26 polished) · translations 12 across 12 languages · teaching playbook from 1261 lessons (`ULTIMATE_TEACHER.md`, `MOVIE_PHASE.md`)
 
 ## Closest to legacy presentation completeness (for the weekly editor pass: find the missing items, add sources to pipeline_state/sources_extra.json)
 
@@ -50,10 +50,10 @@ _Generated 2026-12-29T19:11:38Z · pipeline v3.3_
 - Tradition status (schema 5 records): {'living': 2322, 'unknown': 117, 'historical': 136, 'revived': 57} · pages with reference footage links: 1336
 
 ## Last runs
-- **audit** 2026-12-29T17:28:01Z · {"retired_or_merged_total": 137}
-- **discover** 2026-12-29T17:33:12Z · {"harvested": 3662, "already_known": 2408, "dup_qid": 129, "dup_name": 123, "not_dance_like": 9, "queued_new": 0}
-- **research** 2026-12-29T17:42:14Z · {"places_given_to_listed_dances": 40, "written_again_with_a_page_refused": 10, "kept_existing": 10, "researched_researched": 12, "researched_no_sources": 4, "llm_calls": 5, "llm_failures": 3, "llm_requests": 2, "llm_unanswered": 0}
-- **qc** 2026-12-29T17:44:38Z · {"restriction_open": 1, "gate_publish": 2, "llm_calls": 5, "llm_failures": 0, "llm_requests": 4, "llm_unanswered": 0}
-- **hero_qc** 2026-12-29T17:45:11Z · {"new_video_requeued": 3, "gone_film_requeued": 0, "videos_fetched": 7, "verdict_pass": 2, "verdict_fail": 1, "evicted_for_recrawl": 1, "llm_calls": 7, "llm_failures": 0, "llm_requests": 6, "llm_unanswered": 0}
-- **build** 2026-12-29T17:46:02Z · {"cleaned_rows_tutorial_results": 0, "cleaned_rows_hero_results": 0, "cleaned_rows_viral_results": 0, "cleaned_rows_pedagogy": 0, "cleaned_rows_research_results": 0, "retired_by_audit": 122, "written_from_a_page_about_something_else": 58, "pages_a_rule_cannot_judge_waiting_for_a_reading": 219, "new_rejected_hidden": 506, "new_publish": 996, "existing_research_rejected": 102, "existing_reject": 102, "existing_publish": 610, "new_review_hidden": 336, "existing_review": 114, "published_gate_closed_for_a_page_about_something_else": 58, "country_corrected": 36, "region_corrected": 24, "deep_profile_compositions_not_shown": 1172, "deep_profile_section_names_corrected": 8, "deep_profile_teaching_withheld": 433, "ritual_and_sacred_read_as_open": 100, "deep_profile_steps_not_shown": 400, "teaching_held_own": 417, "teaching_held_unread": 17, "teaching_held_family": 8, "teaching_held_same_dance": 35, "patterns_of_withheld_dances_taken_out": 0}
-- **sync** 2026-12-29T19:11:34Z · {"patched": 2}
+- **audit** 2026-12-30T17:13:17Z · {"retired_or_merged_total": 137}
+- **discover** 2026-12-30T17:15:12Z · {"harvested": 3662, "already_known": 2408, "dup_qid": 129, "dup_name": 123, "not_dance_like": 9, "queued_new": 0}
+- **research** 2026-12-30T17:25:33Z · {"places_given_to_listed_dances": 40, "written_again_with_a_page_refused": 10, "kept_existing": 10, "researched_researched": 10, "llm_calls": 5, "llm_failures": 3, "llm_requests": 2, "llm_unanswered": 0}
+- **qc** 2026-12-30T17:25:49Z · {"gate_publish": 2, "llm_calls": 3, "llm_failures": 0, "llm_requests": 2, "llm_unanswered": 0}
+- **hero_qc** 2026-12-30T17:26:04Z · {"new_video_requeued": 1, "gone_film_requeued": 0, "videos_fetched": 2, "verdict_fail": 1, "evicted_for_recrawl": 1, "llm_calls": 3, "llm_failures": 0, "llm_requests": 2, "llm_unanswered": 0}
+- **build** 2026-12-30T17:26:54Z · {"cleaned_rows_tutorial_results": 0, "cleaned_rows_hero_results": 0, "cleaned_rows_viral_results": 0, "cleaned_rows_pedagogy": 0, "cleaned_rows_research_results": 0, "retired_by_audit": 122, "written_from_a_page_about_something_else": 58, "pages_a_rule_cannot_judge_waiting_for_a_reading": 219, "new_rejected_hidden": 506, "new_publish": 996, "existing_research_rejected": 102, "existing_reject": 102, "existing_publish": 610, "new_review_hidden": 336, "existing_review": 114, "published_gate_closed_for_a_page_about_something_else": 58, "country_corrected": 36, "region_corrected": 24, "deep_profile_compositions_not_shown": 1172, "deep_profile_section_names_corrected": 8, "deep_profile_teaching_withheld": 433, "ritual_and_sacred_read_as_open": 100, "deep_profile_steps_not_shown": 401, "teaching_held_own": 417, "teaching_held_unread": 17, "teaching_held_family": 8, "teaching_held_same_dance": 35, "patterns_of_withheld_dances_taken_out": 0}
+- **sync** 2026-12-30T19:20:28Z · {"patched": 2}

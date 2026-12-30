@@ -1,0 +1,115 @@
+{
+ "youtube_id": "a6G3XN29cb4",
+ "slug": "bon-odori-japan",
+ "dance": "Bon Odori",
+ "title": "みんなで楽しく！定番盆踊り『江州音頭』をおうちで踊ろう｜Beginner Friendly Bon Odori Goshu Ondo",
+ "channel": "ごん乃屋omusubi",
+ "viewer_ratio": null,
+ "analysed_at": "2026-12-30T18:17:03Z",
+ "url": "https://www.youtube.com/watch?v=a6G3XN29cb4",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates the Bon Odori dance wearing a traditional yukata. Text overlays provide step-by-step instructions corresponding to the movements.",
+  "language": "Japanese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:04",
+    "segment": "intro",
+    "note": "Title screen for Goshu Ondo with text saying 'Let's practice slowly first'"
+   },
+   {
+    "t": "0:08",
+    "segment": "breakdown",
+    "note": "Slow demonstration with on-screen text instructions describing each movement"
+   },
+   {
+    "t": "1:03",
+    "segment": "follow_along",
+    "note": "Full tempo practice with background illustration of a festival stall"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "櫓向いてポンっ！",
+   "右手・右足",
+   "左手かざす",
+   "進行方向",
+   "右足少し後ろに引いて",
+   "左手をひいて揃えて",
+   "両手は下から前に",
+   "左足、右足揃えて櫓向いて～ポンっ！"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Goshu Ondo basic step",
+    "counts": "",
+    "description": "Facing the scaffold, stepping back with the right foot, bringing left foot to match, and raising hands in sequence."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "On-screen text guides give clear textual descriptions for every movement.",
+    "Slow practice phase allows learners to catch up with the timing."
+   ],
+   "what_hinders": [
+    "No spoken voice instruction; relies entirely on written text and visual demonstration."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "まずはゆっくり練習しましょ"
+   },
+   {
+    "t": "0:57",
+    "text": "さあそろそろいきますよ～"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 9,
+    "end_s": 20,
+    "topic": "teaching",
+    "observation": "Split view showing front and back angles of the teacher in yukata with descriptive text callouts on screen",
+    "viewpoint": "front and back, mirrored",
+    "cannot_infer": "exact foot weight distribution due to static kimono hem",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 104,
+    "end_s": 113,
+    "topic": "movement",
+    "observation": "Teacher performing full tempo routine against festival background",
+    "viewpoint": "side, not mirrored",
+    "cannot_infer": "ground friction and exact floor contact",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using side-by-side front and back perspective views with synchronized text overlays detailing posture and footwork during the slow breakdown."
+ },
+ "attempts": 1
+}

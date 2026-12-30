@@ -1,0 +1,132 @@
+{
+ "youtube_id": "cZCl-3exge0",
+ "slug": "armenian-dance",
+ "dance": "Armenian dance",
+ "title": "Sepastia Bar Armenian Traditional Folk Dance Tutorial",
+ "channel": "Arax Fresno",
+ "viewer_ratio": null,
+ "analysed_at": "2026-12-30T18:38:34Z",
+ "url": "https://www.youtube.com/watch?v=cZCl-3exge0",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor introduces the dance and group context outdoors with an engaging and welcoming tone. She then demonstrates the footwork clearly from behind while giving descriptive verbal instructions.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title screen with Arax Dancers of Fresno, California."
+   },
+   {
+    "t": "0:30",
+    "segment": "context",
+    "note": "The teacher introduces herself, her dancers, and the location (Soghomon Tehlirian monument in Masis Ararat Cemetery), and names the dance as Sepastia Bar."
+   },
+   {
+    "t": "1:21",
+    "segment": "breakdown",
+    "note": "Back view demonstration and step-by-step breakdown of footwork without music."
+   },
+   {
+    "t": "2:16",
+    "segment": "music_practice",
+    "note": "The group dances holding hands outdoors with music playing."
+   }
+  ],
+  "counting_scheme": "descriptive verbal cues instead of numbers",
+  "cues": [
+   "Step right, kick back heel",
+   "In front left",
+   "Step right back, in front",
+   "Step hop, step together step"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Sepastia Bar Step",
+    "counts": "descriptive",
+    "description": "Step right, kick back heel, step in front left, step back, and hop together."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear back-view perspective for footwork imitation",
+    "Step-by-step spoken cues matching the foot movements"
+   ],
+   "what_hinders": [
+    "Lack of formal counts makes timing reliance dependent purely on listening to the verbal breakdown or music"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:31",
+    "text": "Hi, we're the Arax Dancers of Fresno, California."
+   },
+   {
+    "t": "0:53",
+    "text": "Today we're going to be doing the dance called the Sepastia Bar."
+   },
+   {
+    "t": "1:07",
+    "text": "I'm Zar Der Mugrdechian, and dancing with me I have Ariana Garabedian"
+   },
+   {
+    "t": "1:18",
+    "text": "Have a great time learning this dance."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 30,
+    "end_s": 120,
+    "topic": "teaching",
+    "observation": "Three instructors standing outdoors in front of a monument talking to the camera.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 121,
+    "end_s": 215,
+    "topic": "movement",
+    "observation": "Dancers demonstrating footwork from behind while feet and legs are visible.",
+    "viewpoint": "back, unmirrored",
+    "cannot_infer": "upper body posture and exact weight distribution details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 216,
+    "end_s": 260,
+    "topic": "movement",
+    "observation": "Group holding hands in a line dancing together outdoors with music.",
+    "viewpoint": "front/side, unmirrored",
+    "cannot_infer": "precise foot placement due to distance",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching the dance in front of a significant cultural memorial site in traditional attire/black clothing with full group participation."
+ },
+ "attempts": 1
+}

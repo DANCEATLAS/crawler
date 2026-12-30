@@ -1,8 +1,8 @@
 # Ukrainian dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -135,9 +135,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: sitting all the way down too quickly
+NARRATION: Teachers of this dance warn against: not warming up knees properly
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-and.
@@ -203,9 +204,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: sitting all the way down too quickly
+NARRATION: Teachers of this dance warn against: not warming up knees properly
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-and.
@@ -270,9 +272,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: sitting all the way down too quickly
+NARRATION: Teachers of this dance warn against: not warming up knees properly
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-and.
@@ -312,9 +315,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-and-2-and
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: find a wall and lean against it; straighten your right leg; squishing; prepare your right leg for the ront; open your arms to the first position
+Cues: find a wall and lean against it; straighten your right leg; squishing; prepare your right leg for the ront; open your arms to the first position; lean forward; side battements; jump and fold; be cautious
+Common mistakes the studied teachers name: sitting all the way down too quickly; not warming up knees properly
 
 Sources (7): https://en.wikipedia.org/wiki/Ukrainian_dance; https://www.wikidata.org/wiki/Q7878536; https://es.wikipedia.org/wiki/Danza_ucraniana; https://fr.wikipedia.org/wiki/Danse_en_Ukraine; https://archive.org/details/GAT_2012022901; https://archive.org/details/SGE_1977060101; https://archive.org/details/SGE_1977051801

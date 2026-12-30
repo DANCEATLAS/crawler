@@ -2,7 +2,7 @@
  "slug": "urban-kiz",
  "name": "Urban Kiz",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-21T20:44:05Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -742,13 +742,13 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back",
-   "tempo progression: full"
+   "tempo progression: slow → full"
   ],
   "cues": [
    "keep the connection with the foot",
@@ -757,16 +757,24 @@
    "you opening your partner",
    "you block your partner",
    "search the contact",
-   "push for doing the pivot"
+   "push for doing the pivot",
+   "straight up",
+   "go in",
+   "keep your partner"
   ],
   "common_mistakes": [
    "hanging around the neck like a koala bear",
    "pushing too much and losing balance",
-   "making the slide too big"
+   "making the slide too big",
+   "stuck arm when stepping out for a salida",
+   "stepping under shoulders instead of under hips",
+   "lifting partner's leg instead of foot connection and straight up",
+   "not finishing salida and keeping partner on the side"
   ],
   "segment_order": [
    "intro",
-   "breakdown"
+   "breakdown",
+   "recap"
   ],
   "steps_as_taught": [
    {
@@ -788,6 +796,11 @@
     "name": "Urban Kiz Trick Sequence",
     "counts": "1-8",
     "description": "A partnered trick incorporating opening, blocking, contact search, and pivot rotation."
+   },
+   {
+    "name": "salida",
+    "counts": "poum-pa-la-poum",
+    "description": "Stepping out and back in with partner in closed position"
    }
   ]
  },
@@ -807,6 +820,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8d83e1b390f7b945cfb2abca8a82c5b9c7f34a12c15e2eae7295069dcd961085",
+ "input_fingerprint": "68cc12e9809d728818756c005ec31ecfe7819929a111dcaa0c5731704da4f6cf",
  "hero_checked": "pass"
 }

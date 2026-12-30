@@ -2,7 +2,7 @@
  "slug": "tecktonik",
  "version": 4,
  "fingerprint": "4179e62061bcb1b0",
- "asked_at": "2026-12-29T18:42:05Z",
+ "asked_at": "2026-12-30T19:05:17Z",
  "human_verified": false,
  "read_against": [
   {
@@ -34,18 +34,92 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Tecktonik, also known as Electro Dance or Milky Way, is a style of street dance typically performed to electro house music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electro_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The style emerged in the 2000s in the southern suburbs of Paris, France, particularly at the Metropolis nightclub.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electro_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Tecktonik",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Initialement, « Tecktonik » désignait un type de soirées organisées au début des années 2000 par le Métropolis, une discothèque située à Rungis, en banlieue parisienne."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Electro dance emphasizes arm movements, drawing from glowsticking techniques such as freehand patterns, the figure eight, and the concept of a leading hand.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electro_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2002, Cyril Blanc and Alexandre Barouzdin organized 'Tecktonik Killer' parties under their project 'Tecktonik Events' to promote two music styles popular in Belgium and the Netherlands: hardstyle and jumpstyle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electro_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term 'Tecktonik' is a registered trademark originating in Paris, which has created legal restrictions on the commercial use of the name.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electro_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "At partir de 2025-2026, la tecktonik connaît un regain d'intérêt sur TikTok, où les hashtags #tecktonik et #electrodance cumulent plusieurs millions de vues.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tecktonik",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La mode s'éteint totalement au début de 2009.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tecktonik",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 4,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Tecktonik",
+   "quote": "En 2002, Alexandre Barouzdin, Cyril Blanc organisent les soirées Tecktonik Killer dans le cadre de leur projet Tecktonik Events dont le but était de promouvoir en France deux styles musicaux issus de Belgique et des Pays-Bas : le hardstyle ",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Tecktonik",
+   "quote": "Face aux succès de ces soirées, Alexandre Barouzdin et déposent les marques « Tecktonik » et « TCK » à l'INPI puis à l'international en 2007 afin d'empêcher les autres clubs de promouvoir leurs soirées en utilisant ces termes.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

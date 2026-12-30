@@ -32,11 +32,99 @@
    "said_otherwise": 0,
    "said_to_anyone": 1,
    "on": "2026-12-29"
+  },
+  {
+   "start": 600,
+   "end": 1044,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 6,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any specific instructions for learners who are sitting or have mobility aids.",
+   "made_for": "Seniors, beginners",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-30"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "10:57",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher encourages the learners to give themselves a pat on the back for completing the exercise.",
+   "cue": "Give yourself a pat on the back",
+   "case": "These learners have just finished a physical effort.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "10:59",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher reminds the learners to drink water, which is a necessary safety measure for them.",
+   "cue": "Take a sip of water",
+   "case": "These learners are seniors who may be easily dehydrated.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "15:55",
+   "who": "",
+   "kind": "when_it_is_hard",
+   "says": "The teacher offers the wall as a support for the calf stretch, which is a safer and more stable way to perform the movement.",
+   "cue": "You can also do this against the wall",
+   "case": "These learners may have balance issues.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "16:16",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher acknowledges the learner's comment about needing a fan, validating their physical experience of the workout.",
+   "cue": "I need a fan",
+   "case": "These learners may feel hot easily during exercise.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "16:19",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher emphasizes the importance of drinking water to cool down, which is a safety precaution for them.",
+   "cue": "Drink that water",
+   "case": "These learners are seniors who need to manage their body temperature and hydration.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "16:54",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher reminds the learners to breathe to help their heart rate and muscles recover, which is a safety measure for them.",
+   "cue": "Make sure that you're breathing",
+   "case": "These learners may have cardiovascular limitations.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  }
+ ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1044,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Seniors, beginners"

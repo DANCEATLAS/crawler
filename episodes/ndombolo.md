@@ -1,6 +1,6 @@
 # Ndombolo — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -115,7 +115,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Pelvic oscillations
 NARRATION: Step 2: Rapid leg maneuvers
 NARRATION: Footwork from the sources: rapid leg maneuvers, 180-degree body rotations
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -138,8 +138,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: obscene or overly provocative pelvic movements that drew government bans
 NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
+NARRATION: Teachers of this dance warn against: stepping behind the foot instead of crossing across
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
-NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -183,7 +183,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Snake undulating movements
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -207,8 +207,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: obscene or overly provocative pelvic movements that drew government bans
 NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
+NARRATION: Teachers of this dance warn against: stepping behind the foot instead of crossing across
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
-NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -253,7 +253,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: 180-degree body rotations
 NARRATION: Step 2: Snake undulating movements
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -277,8 +277,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: obscene or overly provocative pelvic movements that drew government bans
 NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
+NARRATION: Teachers of this dance warn against: stepping behind the foot instead of crossing across
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
-NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -322,10 +322,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: keep your legs bent; engage your glutes; hit each point; bend and lean forward; same leg same arm; we never stay up; forwards left backwards right; bend your knees; place your hands on your hips
-Common mistakes the studied teachers name: dancing with straight legs, which makes it difficult to move the waist; moving legs incorrectly during hip rotation instead of keeping the lower body stable; confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: keep your legs bent; engage your glutes; hit each point; step and cross with your left foot; use your hips as much as you can; imagine you are a macho man; bend and lean forward; same leg same arm; we never stay up; forwards left backwards right; bend your knees; place your hands on your hips
+Common mistakes the studied teachers name: dancing with straight legs, which makes it difficult to move the waist; stepping behind the foot instead of crossing across; moving legs incorrectly during hip rotation instead of keeping the lower body stable; confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 
 Sources (4): https://en.wikipedia.org/wiki/Ndombolo; https://www.wikidata.org/wiki/Q3337494; https://fr.wikipedia.org/wiki/Ndombolo; https://es.wikipedia.org/wiki/Ndombolo

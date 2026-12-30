@@ -1,6 +1,6 @@
 # Tarraxinha — episode pack
 
-*Status: draft · built 2026-12-26 · judge 8.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 8.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the occasions & meaning section; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out
 
@@ -93,7 +93,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count: left-right.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -101,16 +101,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: left-right · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: left-right · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -122,13 +122,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: not using weight transfer
-NARRATION: Teachers of this dance warn against: changing height during the sit movement
+NARRATION: Teachers of this dance warn against: moving upper body instead of just legs during slow motion
+NARRATION: Teachers of this dance warn against: leaning to the side or back and forth instead of staying above spine
+NARRATION: Teachers of this dance warn against: putting weight on partner by holding arms too high
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: left-right.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -155,7 +156,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count: left-right.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -163,16 +164,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: left-right · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: left-right · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -184,13 +185,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: not using weight transfer
-NARRATION: Teachers of this dance warn against: changing height during the sit movement
+NARRATION: Teachers of this dance warn against: moving upper body instead of just legs during slow motion
+NARRATION: Teachers of this dance warn against: leaning to the side or back and forth instead of staying above spine
+NARRATION: Teachers of this dance warn against: putting weight on partner by holding arms too high
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: left-right.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -218,7 +220,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count: left-right.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -226,16 +228,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: left-right · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: left-right · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -247,13 +249,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: not using weight transfer
-NARRATION: Teachers of this dance warn against: changing height during the sit movement
+NARRATION: Teachers of this dance warn against: moving upper body instead of just legs during slow motion
+NARRATION: Teachers of this dance warn against: leaning to the side or back and forth instead of staying above spine
+NARRATION: Teachers of this dance warn against: putting weight on partner by holding arms too high
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: left-right.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -290,10 +293,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3 / 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 2
-Cues: out in out half circle back close; one two tap accent with left shoulder; one and two and three; contract the pelvis it will pull you forward
-Common mistakes the studied teachers name: not using weight transfer; changing height during the sit movement
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: left-right
+Demonstration: views used by most teachers: side, back, front; tempo progression: slow → full; repetitions per step: about 4
+Cues: left right; pause; connection; left open close; right open close; out in out half circle back close; one two tap accent with left shoulder; one and two and three; contract the pelvis it will pull you forward
+Common mistakes the studied teachers name: moving upper body instead of just legs during slow motion; leaning to the side or back and forth instead of staying above spine; putting weight on partner by holding arms too high; making hip movement too big and disturbing partner; not using weight transfer; changing height during the sit movement
 
 Sources (2): https://en.wikipedia.org/wiki/Tarraxinha; https://www.wikidata.org/wiki/Q110241185

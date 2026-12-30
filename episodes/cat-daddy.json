@@ -2,7 +2,7 @@
  "slug": "cat-daddy",
  "name": "Cat Daddy",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-30T18:49:44Z",
  "researched_at": "2026-12-05T18:46:52Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -266,7 +266,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -311,7 +311,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid stiff posture or static arm positions."
+      "Avoid stiff posture or static arm positions.",
+      "Teachers of this dance warn against: not shifting weight properly during the arm gestures",
+      "Teachers of this dance warn against: lacking 'swag' or personal style in the movement"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -407,7 +409,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -453,7 +455,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid stiff posture or static arm positions."
+      "Avoid stiff posture or static arm positions.",
+      "Teachers of this dance warn against: not shifting weight properly during the arm gestures",
+      "Teachers of this dance warn against: lacking 'swag' or personal style in the movement"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -549,7 +553,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -595,7 +599,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid stiff posture or static arm positions."
+      "Avoid stiff posture or static arm positions.",
+      "Teachers of this dance warn against: not shifting weight properly during the arm gestures",
+      "Teachers of this dance warn against: lacking 'swag' or personal style in the movement"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -749,30 +755,58 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: full"
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "just roll it",
    "like you in a wheelchair",
-   "roll the wheel"
+   "roll the wheel",
+   "right hand",
+   "left hand",
+   "drop drop",
+   "shift your weight",
+   "have a little swag with it"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "not shifting weight properly during the arm gestures",
+   "lacking 'swag' or personal style in the movement"
+  ],
   "segment_order": [
    "intro",
    "context",
-   "breakdown"
+   "slow_practice",
+   "breakdown",
+   "music_practice",
+   "follow_along",
+   "recap"
   ],
   "steps_as_taught": [
    {
     "name": "Cat Daddy",
     "counts": "5-6-7-8",
     "description": "Roll arms as if pushing a wheelchair while shifting weight and moving hips."
+   },
+   {
+    "name": "Weight Shift and Arm Pull",
+    "counts": "1, 2",
+    "description": "Shift weight to one side while pulling the opposite arm across the body as if buckling a seatbelt."
+   },
+   {
+    "name": "Wheelchair Roll",
+    "counts": "3, 4",
+    "description": "Simulate rolling the wheels of a wheelchair with both hands in a circular motion."
+   },
+   {
+    "name": "Double Drop",
+    "counts": "and-1, and-2",
+    "description": "A rhythmic bouncing or dropping motion in the legs, often accompanied by a chest pump."
    }
   ]
  },
@@ -790,6 +824,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "19225b52975d1a8360d80eb6dc5efd65c625b2e4bcd25b09929984bce8fb5e0c",
+ "input_fingerprint": "e7b22bf03fc40896a3395f30dabf4cb094ccf6809cd8dd916bb93b7042f779a3",
  "hero_checked": "pass"
 }

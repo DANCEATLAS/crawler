@@ -2,7 +2,7 @@
  "slug": "locking",
  "name": "Locking",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-13T01:44:44Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -778,8 +778,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -795,20 +795,28 @@
    "flex your muscles",
    "muscle lock",
    "point to the sky",
-   "lock your arms"
+   "lock your arms",
+   "up and out",
+   "in and down",
+   "locked and loaded",
+   "strong and sharp"
   ],
   "common_mistakes": [
    "doing the arm movements differently or weirdly",
    "not flexing muscles enough",
-   "the teacher mentions that the student might try to move both legs, but only one is needed"
+   "the teacher mentions that the student might try to move both legs, but only one is needed",
+   "lifting the arm straight up without the 'half t' trajectory",
+   "shooting the arm straight out from the chest",
+   "hyperextending or 'locking out' the elbow joint too hard"
   ],
   "segment_order": [
    "intro",
    "context",
    "breakdown",
    "layering",
-   "full_demo",
    "mistakes",
+   "full_demo",
+   "slow_practice",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -841,6 +849,16 @@
     "name": "Uncle Sam",
     "counts": "5",
     "description": "Left arm goes down, right hand comes to the left shoulder, and point to the sky."
+   },
+   {
+    "name": "Point",
+    "counts": "1",
+    "description": "A sharp arm extension where the index finger points in a specific direction, following an 'up and out' trajectory."
+   },
+   {
+    "name": "Half T Pattern",
+    "counts": "4",
+    "description": "A preparatory movement where the arm moves up to the chest, out to the side, in to the chest, and down to the side."
    }
   ]
  },
@@ -862,6 +880,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "da24c5c924ceed1ae5fac77757f0132d189b21fd9aeef27a16648d5aa0041d53",
+ "input_fingerprint": "517465b19523085a99f95060f80c751678c3b578b2b4b69c224a84f6ee70844c",
  "hero_checked": null
 }

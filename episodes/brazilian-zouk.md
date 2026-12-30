@@ -1,6 +1,6 @@
 # Brazilian Zouk — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed)
 
@@ -323,10 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: let it go; open lunge; simple turn; illusion; slow quick quick; impulse control ground
-Common mistakes the studied teachers name: lifting the arm up too high during the illusion; dropping the hand instead of keeping connection; leading the follower forward instead of sideways; using your heels instead of tiptoes on quick steps
+Cues: let it go; open lunge; simple turn; illusion; left leg without weight; always on uneven numbers; quick quick slow; step step; slow quick quick; impulse control ground
+Common mistakes the studied teachers name: lifting the arm up too high during the illusion; dropping the hand instead of keeping connection; leading the follower forward instead of sideways; tapping instead of stepping; using your heels instead of tiptoes on quick steps
 
 Sources (3): https://en.wikipedia.org/wiki/Brazilian_Zouk; https://www.wikidata.org/wiki/Q2735506; https://pt.wikipedia.org/wiki/Zouk_brasileiro

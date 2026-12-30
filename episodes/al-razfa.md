@@ -1,6 +1,6 @@
 # Al-Razfa — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.6 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -11,23 +11,24 @@
 ## Episode 1 · Meet Al-Razfa · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Rhythms of Victory: Al-Razfa
-NARRATION: This is Al-Razfa. Traditional.
+NARRATION: The Rhythms of Victory: Al-Razfa.
+NARRATION: This is traditional Al-Razfa.
 ON SCREEN: Hero video, first 10 seconds (PeeqKQl39_g)
 ON SCREEN: Title card: Al-Razfa · United Arab Emirates and Oman · Traditional
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Originally performed as a communal celebration of victory, Al-Razfa is now widely popular as a form of entertainment.
-NARRATION: It was historically performed after a victory in a tribal war or after returning from a successful pearl diving.
+NARRATION: Al-Razfa began as a communal celebration of victory.
+NARRATION: It is now a popular form of entertainment.
+NARRATION: Historically, it followed tribal war victories or successful pearl diving trips.
 ON SCREEN: Map: United Arab Emirates and Oman · Middle East
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Originally performed as a communal celebration of victory, Al-Razfa is now widely popular as a form of entertainment.
-NARRATION: It serves as a means of transferring knowledge, skills, and values from one generation to another.
-NARRATION: Today it is a living tradition.
+NARRATION: Al-Razfa celebrates victory.
+NARRATION: It passes knowledge, skills, and values to the next generation.
+NARRATION: Today, it remains a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -41,9 +42,10 @@ ON SCREEN: Formation: Two facing lines with dancers filling the space between.
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Led by the main singer, the two rows create a dual chorus, singing chants in an antiphonal manner to the accompaniment of drums and other instruments.
-NARRATION: Many chants are verses of traditional Nabati poetry.
-NARRATION: Listen for the Drums, Other instruments.
+NARRATION: A main singer leads the two rows in an antiphonal chant.
+NARRATION: Drums and other instruments provide the accompaniment.
+NARRATION: Many chants feature verses of traditional Nabati poetry.
+NARRATION: Listen for the drums and other instruments.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -51,20 +53,21 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Performed during social occasions, such as weddings and national festivals.
+NARRATION: Performers dance during weddings and national festivals.
 NARRATION: Girls wear traditional dresses.
 ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Al-Razfa is a traditional performing art of the United Arab Emirates and Oman, and is related to the Yowlah/Al-Ayyala tradition.
+NARRATION: Al-Razfa is a traditional performing art from the United Arab Emirates and Oman.
+NARRATION: It relates to the Yowlah and Al-Ayyala traditions.
 ON SCREEN: Names on screen as they are spoken
 MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Al-Razfa is variant of Yowlah: Al-Razfa is considered a variation of the Yowlah tradition.
+NARRATION: Al-Razfa is a variation of the Yowlah tradition.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
@@ -77,7 +80,7 @@ NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the antiphonal chants and rifle-spinning heritage of the UAE and Oman.
-NARRATION: Sources: 4 references are listed with the profile.
+NARRATION: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
@@ -90,7 +93,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Holding wooden replica rifles.
+NARRATION: Hold your wooden replica rifle.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -134,7 +137,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Al-Razfa.
+NARRATION: You have learned the first steps of Al-Razfa.
 NARRATION: Originally performed as a communal celebration of victory, Al-Razfa is now widely popular as a form of entertainment.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -150,7 +153,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Holding wooden replica rifles.
+NARRATION: Hold your wooden replica rifle.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -169,8 +172,8 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Rifle manipulation: Choreographed movements while holding wooden replica rifles.
-NARRATION: Hair swinging: Young girls swing their hair in time to the music.
+NARRATION: Rifle manipulation: perform choreographed movements with the wooden replica rifle.
+NARRATION: Hair swinging: young girls swing their hair in time to the music.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -196,7 +199,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Al-Razfa.
+NARRATION: You have learned the building blocks of Al-Razfa.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -211,7 +214,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Holding wooden replica rifles.
+NARRATION: Hold your wooden replica rifle.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -230,8 +233,8 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Rifle manipulation: Choreographed movements while holding wooden replica rifles.
-NARRATION: Hair swinging: Young girls swing their hair in time to the music.
+NARRATION: Rifle manipulation: perform choreographed movements with the wooden replica rifle.
+NARRATION: Hair swinging: young girls swing their hair in time to the music.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -257,9 +260,9 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Al-Razfa.
+NARRATION: You have learned to dance Al-Razfa fully.
 NARRATION: Al-Razfa is a traditional performing art of the United Arab Emirates and Oman, and is related to the Yowlah/Al-Ayyala tradition.
-NARRATION: You know the dance. Go and dance it with people.
+NARRATION: You know the dance. Go and dance it with others.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)

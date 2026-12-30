@@ -1,8 +1,8 @@
 # Gambyong — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -129,9 +129,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: the teacher clarifies the pronunciation of 'debeg' versus 'gebug'
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -195,9 +195,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: the teacher clarifies the pronunciation of 'debeg' versus 'gebug'
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -260,9 +260,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: the teacher clarifies the pronunciation of 'debeg' versus 'gebug'
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -302,9 +302,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: jalan dulu; srisik; kebyok; kebyak; trap jamang; hoyok; magak; sindhet; ogek bahu
+Cues: jalan dulu; srisik; kebyok; kebyak; trap jamang; hoyok; magak; sindhet; ogek bahu; debeg; gejug; kipat trisik
+Common mistakes the studied teachers name: the teacher clarifies the pronunciation of 'debeg' versus 'gebug'
 
 Sources (2): https://en.wikipedia.org/wiki/Gambyong; https://www.wikidata.org/wiki/Q16739175

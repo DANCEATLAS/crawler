@@ -1,6 +1,6 @@
 # Urban Kiz — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -319,10 +319,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7
-Demonstration: views used by most teachers: front, back; tempo progression: full
-Cues: keep the connection with the foot; transfer the weight; lead with upper body; you opening your partner; you block your partner; search the contact; push for doing the pivot
-Common mistakes the studied teachers name: hanging around the neck like a koala bear; pushing too much and losing balance; making the slide too big
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: keep the connection with the foot; transfer the weight; lead with upper body; you opening your partner; you block your partner; search the contact; push for doing the pivot; straight up; go in; keep your partner
+Common mistakes the studied teachers name: hanging around the neck like a koala bear; pushing too much and losing balance; making the slide too big; stuck arm when stepping out for a salida; stepping under shoulders instead of under hips; lifting partner's leg instead of foot connection and straight up; not finishing salida and keeping partner on the side
 
 Sources (2): https://en.wikipedia.org/wiki/Urban_Kiz; https://www.wikidata.org/wiki/Q30674423

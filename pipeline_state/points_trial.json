@@ -10389,6 +10389,204 @@
      "start_s": 55,
      "end_s": 79,
      "seconds_answered": {
+      "gemini-robotics-er-2-preview": 22,
+      "gemini-3.5-flash-lite": 24
+     },
+     "compare": {
+      "moments_both_gave": 44,
+      "within_near": 10,
+      "within_nearish": 30,
+      "apart": [
+       4,
+       7,
+       10,
+       12,
+       21,
+       21,
+       22,
+       24,
+       25,
+       28,
+       34,
+       35,
+       35,
+       35,
+       37,
+       37,
+       41,
+       44,
+       46,
+       46,
+       48,
+       49,
+       50,
+       50,
+       54,
+       55,
+       59,
+       59,
+       59,
+       60,
+       63,
+       68,
+       68,
+       77,
+       83,
+       85,
+       86,
+       88,
+       99,
+       108,
+       111,
+       111,
+       178,
+       181
+      ],
+      "pairs_of_moments_compared": 43,
+      "same_moving_ankle": 27,
+      "of_them_an_ankle_moved": 20,
+      "same_where_an_ankle_moved": 4,
+      "leaps": 0
+     }
+    },
+    {
+     "slug": "bachata",
+     "youtube_id": "oj-S6T4oZeU",
+     "start_s": 11,
+     "end_s": 23,
+     "seconds_answered": {
+      "gemini-robotics-er-2-preview": 0,
+      "gemini-3.5-flash-lite": 2
+     },
+     "compare": null
+    }
+   ],
+   "windows_read_by_two": 1,
+   "between_two_readers": {
+    "moments_both_gave": 44,
+    "within_near": 10,
+    "within_nearish": 30,
+    "pairs_of_moments_compared": 43,
+    "same_moving_ankle": 27,
+    "of_them_an_ankle_moved": 20,
+    "same_where_an_ankle_moved": 4,
+    "leaps": 0,
+    "apart_in_the_middle": 50
+   },
+   "the_gate_is_passed": false,
+   "the_whole_body": {
+    "trial": 0,
+    "the_frames_are_in": "pipeline_state/body_trial.json",
+    "the_gate": "two readers of different models, asked one second of film a question: over at least 100 moments read by both, at least 10 of the thirteen points are each put within 30 of a thousand of the picture of each other at nine of ten of the moments at which both gave the point; and of each reader's frames no more than one in 20 is a body no body makes",
+    "between_two_readers": {
+     "moments_both_read": 44,
+     "frames_that_fit_better_with_the_sides_changed_over": 20,
+     "points": {
+      "head": {
+       "both": 44,
+       "near": 21,
+       "nearish": 38
+      },
+      "l_shoulder": {
+       "both": 44,
+       "near": 27,
+       "nearish": 42
+      },
+      "r_shoulder": {
+       "both": 44,
+       "near": 24,
+       "nearish": 42
+      },
+      "l_elbow": {
+       "both": 44,
+       "near": 9,
+       "nearish": 33
+      },
+      "r_elbow": {
+       "both": 44,
+       "near": 19,
+       "nearish": 36
+      },
+      "l_wrist": {
+       "both": 44,
+       "near": 17,
+       "nearish": 29
+      },
+      "r_wrist": {
+       "both": 43,
+       "near": 24,
+       "nearish": 30
+      },
+      "l_hip": {
+       "both": 44,
+       "near": 31,
+       "nearish": 39
+      },
+      "r_hip": {
+       "both": 44,
+       "near": 31,
+       "nearish": 38
+      },
+      "l_knee": {
+       "both": 44,
+       "near": 25,
+       "nearish": 39
+      },
+      "r_knee": {
+       "both": 44,
+       "near": 25,
+       "nearish": 36
+      },
+      "l_ankle": {
+       "both": 44,
+       "near": 14,
+       "nearish": 32
+      },
+      "r_ankle": {
+       "both": 44,
+       "near": 15,
+       "nearish": 36
+      }
+     },
+     "places_given_by_both": 571,
+     "within_near": 289,
+     "within_nearish": 471,
+     "apart_in_the_middle": 30,
+     "points_that_pass": []
+    },
+    "frames_no_body_makes": {
+     "gemini-robotics-er-2-preview": {
+      "of": 44,
+      "no_body": 0
+     },
+     "gemini-3.5-flash-lite": {
+      "of": 52,
+      "no_body": 0
+     }
+    },
+    "the_gate_is_passed": false,
+    "over_the_parts_these_two_readers_hold": null
+   },
+   "stopped": "gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
+  },
+  {
+   "on": "2026-12-30",
+   "readers": [
+    "gemini-robotics-er-2-preview",
+    "gemini-3.5-flash-lite"
+   ],
+   "the_readers_are": "one second a question, thirteen points of one body: two readers of different models",
+   "asked_by": "a session, by hand",
+   "one_second_a_question": true,
+   "which_person": "where several people are in the picture: the one furthest to the left whose feet can be seen",
+   "the_question_was": "the whole body, question 1",
+   "windows": [
+    {
+     "slug": "salsa",
+     "youtube_id": "C4MAFLeWY7c",
+     "start_s": 55,
+     "end_s": 79,
+     "seconds_answered": {
       "gemini-robotics-er-2-preview": 5,
       "gemini-3.5-flash-lite": 9
      },
@@ -10628,6 +10826,615 @@
     }
    },
    "stopped": "gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
+  },
+  {
+   "on": "2026-12-30",
+   "readers": [
+    "gemini-3.8-flash",
+    "gemini-3.7-flash"
+   ],
+   "the_readers_are": "the heavier free watchers",
+   "asked_by": "the night itself",
+   "frames_a_second": 2,
+   "a_moment_every_seconds": 0.5,
+   "windows": [
+    {
+     "slug": "salsa",
+     "youtube_id": "C4MAFLeWY7c",
+     "start_s": 55,
+     "end_s": 79,
+     "moments_asked": 49,
+     "readings": {},
+     "compare": null
+    }
+   ],
+   "windows_read_by_two": 0,
+   "between_two_readers": {
+    "moments_both_gave": 0,
+    "within_near": 0,
+    "within_nearish": 0,
+    "pairs_of_moments_compared": 0,
+    "same_moving_ankle": 0,
+    "of_them_an_ankle_moved": 0,
+    "same_where_an_ankle_moved": 0,
+    "leaps": 0,
+    "apart_in_the_middle": null
+   },
+   "the_gate_is_passed": false,
+   "readings": 0,
+   "readings_in_which_no_ankle_ever_moves": 0,
+   "stopped": "no watcher answered 2 questions in a row"
+  },
+  {
+   "on": "2026-12-30",
+   "readers": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ],
+   "the_readers_are": "one second a question: two readers of different models",
+   "asked_by": "the night itself",
+   "one_second_a_question": true,
+   "which_person": "where several people are in the picture: the one furthest to the left whose feet can be seen",
+   "the_question_was": 3,
+   "frames_a_second": 2,
+   "a_moment_every_seconds": 0.5,
+   "windows": [
+    {
+     "slug": "salsa",
+     "youtube_id": "C4MAFLeWY7c",
+     "start_s": 55,
+     "end_s": 79,
+     "moments_asked": 48,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "feet_seen": "yes",
+       "samples": [
+        {
+         "t": 0.0,
+         "a": [
+          858,
+          442
+         ],
+         "b": [
+          883,
+          482
+         ]
+        },
+        {
+         "t": 0.5,
+         "a": [
+          887,
+          439
+         ],
+         "b": [
+          900,
+          487
+         ]
+        },
+        {
+         "t": 1.0,
+         "a": [
+          896,
+          359
+         ],
+         "b": [
+          900,
+          461
+         ]
+        },
+        {
+         "t": 1.5,
+         "a": [
+          889,
+          362
+         ],
+         "b": [
+          895,
+          452
+         ]
+        },
+        {
+         "t": 2.0,
+         "a": [
+          852,
+          363
+         ],
+         "b": [
+          850,
+          401
+         ]
+        },
+        {
+         "t": 2.5,
+         "a": [
+          846,
+          365
+         ],
+         "b": [
+          850,
+          406
+         ]
+        },
+        {
+         "t": 3.0,
+         "a": [
+          816,
+          369
+         ],
+         "b": [
+          811,
+          412
+         ]
+        },
+        {
+         "t": 3.5,
+         "a": [
+          814,
+          370
+         ],
+         "b": [
+          811,
+          412
+         ]
+        },
+        {
+         "t": 4.0,
+         "a": [
+          835,
+          376
+         ],
+         "b": [
+          835,
+          401
+         ]
+        },
+        {
+         "t": 4.5,
+         "a": [
+          835,
+          376
+         ],
+         "b": [
+          835,
+          396
+         ]
+        },
+        {
+         "t": 7.0,
+         "a": [
+          816,
+          372
+         ],
+         "b": [
+          834,
+          401
+         ]
+        },
+        {
+         "t": 7.5,
+         "a": [
+          818,
+          375
+         ],
+         "b": [
+          836,
+          400
+         ]
+        },
+        {
+         "t": 8.0,
+         "a": [
+          841,
+          380
+         ],
+         "b": [
+          780,
+          415
+         ]
+        },
+        {
+         "t": 8.5,
+         "a": [
+          827,
+          397
+         ],
+         "b": [
+          773,
+          418
+         ]
+        },
+        {
+         "t": 9.0,
+         "a": [
+          791,
+          381
+         ],
+         "b": [
+          816,
+          403
+         ]
+        },
+        {
+         "t": 9.5,
+         "a": [
+          795,
+          381
+         ],
+         "b": [
+          816,
+          403
+         ]
+        },
+        {
+         "t": 10.0,
+         "a": [
+          811,
+          372
+         ],
+         "b": [
+          834,
+          401
+         ]
+        },
+        {
+         "t": 10.5,
+         "a": [
+          812,
+          381
+         ],
+         "b": [
+          839,
+          396
+         ]
+        }
+       ]
+      },
+      "gemini-3.1-flash-lite": {
+       "feet_seen": "yes",
+       "samples": [
+        {
+         "t": 0.0,
+         "a": [
+          875,
+          425
+         ],
+         "b": [
+          875,
+          485
+         ]
+        },
+        {
+         "t": 0.5,
+         "a": [
+          875,
+          425
+         ],
+         "b": [
+          875,
+          485
+         ]
+        },
+        {
+         "t": 1.0,
+         "a": [
+          898,
+          342
+         ],
+         "b": [
+          898,
+          455
+         ]
+        },
+        {
+         "t": 1.5,
+         "a": [
+          898,
+          342
+         ],
+         "b": [
+          898,
+          455
+         ]
+        },
+        {
+         "t": 2.0,
+         "a": [
+          856,
+          345
+         ],
+         "b": [
+          856,
+          385
+         ]
+        },
+        {
+         "t": 2.5,
+         "a": [
+          856,
+          345
+         ],
+         "b": [
+          856,
+          385
+         ]
+        },
+        {
+         "t": 3.0,
+         "a": [
+          845,
+          365
+         ],
+         "b": [
+          845,
+          405
+         ]
+        },
+        {
+         "t": 3.5,
+         "a": [
+          845,
+          365
+         ],
+         "b": [
+          845,
+          405
+         ]
+        },
+        {
+         "t": 4.0,
+         "a": [
+          845,
+          375
+         ],
+         "b": [
+          845,
+          415
+         ]
+        },
+        {
+         "t": 4.5,
+         "a": [
+          845,
+          375
+         ],
+         "b": [
+          845,
+          415
+         ]
+        },
+        {
+         "t": 5.0,
+         "a": [
+          835,
+          365
+         ],
+         "b": [
+          845,
+          405
+         ]
+        },
+        {
+         "t": 5.5,
+         "a": [
+          835,
+          365
+         ],
+         "b": [
+          845,
+          405
+         ]
+        },
+        {
+         "t": 6.0,
+         "a": [
+          835,
+          365
+         ],
+         "b": [
+          845,
+          405
+         ]
+        },
+        {
+         "t": 6.5,
+         "a": [
+          835,
+          365
+         ],
+         "b": [
+          845,
+          405
+         ]
+        },
+        {
+         "t": 7.0,
+         "a": [
+          845,
+          365
+         ],
+         "b": [
+          845,
+          405
+         ]
+        },
+        {
+         "t": 7.5,
+         "a": [
+          845,
+          365
+         ],
+         "b": [
+          845,
+          405
+         ]
+        },
+        {
+         "t": 8.0,
+         "a": [
+          845,
+          375
+         ],
+         "b": [
+          855,
+          415
+         ]
+        },
+        {
+         "t": 8.5,
+         "a": [
+          845,
+          375
+         ],
+         "b": [
+          855,
+          415
+         ]
+        }
+       ]
+      }
+     },
+     "seconds_answered": {
+      "gemini-3.5-flash-lite": 9,
+      "gemini-3.1-flash-lite": 9
+     },
+     "compare": {
+      "moments_both_gave": 14,
+      "within_near": 10,
+      "within_nearish": 12,
+      "apart": [
+       17,
+       17,
+       18,
+       21,
+       22,
+       22,
+       24,
+       25,
+       29,
+       30,
+       35,
+       35,
+       75,
+       82
+      ],
+      "pairs_of_moments_compared": 12,
+      "same_moving_ankle": 8,
+      "of_them_an_ankle_moved": 6,
+      "same_where_an_ankle_moved": 2,
+      "leaps": 0
+     },
+     "beside_an_earlier_reading": {
+      "gemini-3.5-flash-lite": {
+       "by": "gemini-3.7-flash",
+       "on": "2026-12-29",
+       "compare": {
+        "moments_both_gave": 18,
+        "within_near": 5,
+        "within_nearish": 15,
+        "apart": [
+         14,
+         19,
+         20,
+         20,
+         27,
+         31,
+         32,
+         32,
+         34,
+         36,
+         48,
+         48,
+         50,
+         52,
+         54,
+         60,
+         65,
+         67
+        ],
+        "pairs_of_moments_compared": 16,
+        "same_moving_ankle": 8,
+        "of_them_an_ankle_moved": 9,
+        "same_where_an_ankle_moved": 1,
+        "leaps": 0
+       }
+      },
+      "gemini-3.1-flash-lite": {
+       "by": "gemini-3.7-flash",
+       "on": "2026-12-29",
+       "compare": {
+        "moments_both_gave": 18,
+        "within_near": 13,
+        "within_nearish": 18,
+        "apart": [
+         15,
+         15,
+         17,
+         17,
+         17,
+         18,
+         19,
+         21,
+         21,
+         21,
+         23,
+         24,
+         26,
+         33,
+         33,
+         38,
+         44,
+         58
+        ],
+        "pairs_of_moments_compared": 17,
+        "same_moving_ankle": 12,
+        "of_them_an_ankle_moved": 5,
+        "same_where_an_ankle_moved": 0,
+        "leaps": 0
+       }
+      }
+     }
+    }
+   ],
+   "windows_read_by_two": 1,
+   "between_two_readers": {
+    "moments_both_gave": 14,
+    "within_near": 10,
+    "within_nearish": 12,
+    "pairs_of_moments_compared": 12,
+    "same_moving_ankle": 8,
+    "of_them_an_ankle_moved": 6,
+    "same_where_an_ankle_moved": 2,
+    "leaps": 0,
+    "apart_in_the_middle": 25
+   },
+   "the_gate_is_passed": false,
+   "readings": 2,
+   "readings_in_which_no_ankle_ever_moves": 0,
+   "each_reader_beside_earlier_readings": {
+    "gemini-3.5-flash-lite": {
+     "moments_both_gave": 18,
+     "within_near": 5,
+     "within_nearish": 15,
+     "pairs_of_moments_compared": 16,
+     "same_moving_ankle": 8,
+     "of_them_an_ankle_moved": 9,
+     "same_where_an_ankle_moved": 1,
+     "leaps": 0,
+     "apart_in_the_middle": 36
+    },
+    "gemini-3.1-flash-lite": {
+     "moments_both_gave": 18,
+     "within_near": 13,
+     "within_nearish": 18,
+     "pairs_of_moments_compared": 17,
+     "same_moving_ankle": 12,
+     "of_them_an_ankle_moved": 5,
+     "same_where_an_ankle_moved": 0,
+     "leaps": 0,
+     "apart_in_the_middle": 21
+    }
+   },
+   "stopped": "gave nothing for 4 seconds in a row and was not asked again: gemini-3.1-flash-lite, gemini-3.5-flash-lite"
   }
  ],
  "earlier_gates": [

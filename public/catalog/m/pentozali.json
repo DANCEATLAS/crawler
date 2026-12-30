@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 9,
+  "held": 1,
+  "one_witness": 8,
   "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
@@ -51,7 +51,7 @@
     "the teacher ProfitisElias, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "missing"
@@ -60,8 +60,32 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Step 1",
+     "counts": "1",
+     "teacher": "How to Dance Greek | Zeibekiko & Hasapiko Lessons",
+     "lesson": "GJvuIM8Kfy4"
+    },
+    {
+     "step": "Step 2",
+     "counts": "2",
+     "teacher": "How to Dance Greek | Zeibekiko & Hasapiko Lessons",
+     "lesson": "GJvuIM8Kfy4"
+    },
+    {
+     "step": "Step 3",
+     "counts": "3",
+     "teacher": "How to Dance Greek | Zeibekiko & Hasapiko Lessons",
+     "lesson": "GJvuIM8Kfy4"
+    },
+    {
+     "step": "Step 4",
+     "counts": "4",
+     "teacher": "How to Dance Greek | Zeibekiko & Hasapiko Lessons",
+     "lesson": "GJvuIM8Kfy4"
+    },
     {
      "step": "basic step",
      "counts": "1-2-3",
@@ -73,33 +97,10 @@
      "counts": "1-2-3",
      "teacher": "ProfitisElias",
      "lesson": "SUNQ1aWYKkI"
-    },
-    {
-     "step": "pause",
-     "counts": "1-2-3",
-     "teacher": "ProfitisElias",
-     "lesson": "SUNQ1aWYKkI"
-    },
-    {
-     "step": "stamp",
-     "counts": "1-2-3",
-     "teacher": "ProfitisElias",
-     "lesson": "SUNQ1aWYKkI"
-    },
-    {
-     "step": "double stamp",
-     "counts": "1-2-3",
-     "teacher": "ProfitisElias",
-     "lesson": "SUNQ1aWYKkI"
-    },
-    {
-     "step": "curl",
-     "counts": "1-2-3",
-     "teacher": "ProfitisElias",
-     "lesson": "SUNQ1aWYKkI"
     }
    ],
    "witnesses": [
+    "the teacher How to Dance Greek | Zeibekiko & Hasapiko Lessons, in a filmed lesson",
     "the teacher ProfitisElias, in a filmed lesson"
    ]
   },
@@ -176,6 +177,10 @@
      "teachers": 1
     },
     {
+     "call": "Left foot back",
+     "teachers": 1
+    },
+    {
      "call": "one big stamp",
      "teachers": 1
     }
@@ -206,5 +211,5 @@
   "the_tradition_is_named": "Greece, Crete",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-30"
 }

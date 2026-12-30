@@ -1,6 +1,6 @@
 # Mek Mulung — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -306,7 +306,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8 and 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: duduk timpuh; angkat sembah; sembah kanan dan kiri; sisir; anak rambut; ekor pipit; penyudah; puteri mabuk kanan dan pusing; puteri mabuk kiri dan pusing; lenggang si puteri; sedayung kanan; sedayung kiri

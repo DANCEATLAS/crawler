@@ -2,7 +2,7 @@
  "slug": "barn-dance",
  "name": "Barn dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-30T18:49:44Z",
  "researched_at": "2026-11-24T00:06:57Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -770,15 +770,18 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front",
-   "tempo progression: full"
+   "tempo progression: slow → full"
   ],
   "cues": [
+   "step together step touch",
+   "turn the lady out",
+   "step on the outside kick the in",
    "right together right touch",
    "left together left touch",
    "spin out",
@@ -789,9 +792,25 @@
    "intro",
    "context",
    "breakdown",
-   "full_demo"
+   "full_demo",
+   "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Basic step",
+    "counts": "1-2-3-4",
+    "description": "Step together, step touch."
+   },
+   {
+    "name": "Turn",
+    "counts": "1-2-3-4",
+    "description": "Turn the lady out and back."
+   },
+   {
+    "name": "Step-kick",
+    "counts": "1-2-3-4",
+    "description": "Step on the outside, kick the inside."
+   },
    {
     "name": "Side touch together",
     "counts": "1-2-3-4",
@@ -831,6 +850,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "cc0aa04a2a870c84f6a057d0f114e2151d8280e3fe126465d46dda15190f4ed0",
+ "input_fingerprint": "fd934924cfbbec2c464d1453c7b3291d044198f676b4d073dbcf2eff23c7eb46",
  "hero_checked": "pass"
 }

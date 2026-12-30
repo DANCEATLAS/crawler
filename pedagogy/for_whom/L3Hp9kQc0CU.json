@@ -32,11 +32,88 @@
    "said_otherwise": 0,
    "said_to_anyone": 6,
    "on": "2026-12-29"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 5,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any seated modifications or safety warnings about joint pain.",
+   "made_for": "Seniors, Beginner Exercisers",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-30"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "14:45",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher tells the learners to grab water and breathe, encouraging them as they continue their walk.",
+   "cue": "grab water and breathe",
+   "case": "These learners need reminders to drink water and breathe during their workout.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "15:25",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher praises the learners for their good work.",
+   "cue": "Good work",
+   "case": "These learners appreciate positive encouragement after completing a set of exercises.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "17:15",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher laughs together with the learners when a movement feels funny or playful.",
+   "cue": "",
+   "case": "These learners may smile or laugh when dance steps feel unfamiliar.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "18:52",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher asks how the learners feel and compares the workout to a girl band.",
+   "cue": "How that feel?",
+   "case": "These learners are asked about their experience and comfort level after a tiring sequence.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "19:37",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher invites the learners to choose the easy version or the grape-vine variation.",
+   "cue": "You choose the way you want to do it",
+   "case": "These learners are given options to choose between an easier step or a more advanced variation.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  }
+ ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Seniors, Beginner Exercisers"

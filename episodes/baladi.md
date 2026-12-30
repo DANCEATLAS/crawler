@@ -1,6 +1,6 @@
 # Baladi — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Establish a grounded stance with knees slightly soft and weight distributed through the whole foot
 NARRATION: Execute internal hip drops and lifts while keeping the upper body relatively still
-NARRATION: Count it: 1-2-3-4 with doom-doom tech doom tech.
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 with doom-doom tech doom tech. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: D-D---T-D---T--- (Masmoudi Sogheir).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,14 +124,14 @@ NARRATION: Footwork from the sources: Minimal travel; steps are small and keep t
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform small, rhythmic steps that stay close to the center of gravity
 NARRATION: Step 4: Incorporate 'shimmies' (vibrations) of the hips while maintaining the heavy, relaxed feeling
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,11 +143,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic
+NARRATION: Teachers of this dance warn against: the teacher notes that the tricky part of the hip circle is needing to face the front
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 with doom-doom tech doom tech.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 with doom-doom tech doom tech. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: D-D---T-D---T--- (Masmoudi Sogheir).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,7 +191,7 @@ NARRATION: Step 1: Respond to the 'Dum' and 'Tek' beats of the Masmoudi Sogheir 
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Baladi Hip Drop: A heavy, downward accent of the hip that emphasizes the connection to the floor
@@ -198,7 +199,7 @@ NARRATION: Tet: Quick, staccato movements performed to the fast off-beat accents
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,11 +211,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic
+NARRATION: Teachers of this dance warn against: the teacher notes that the tricky part of the hip circle is needing to face the front
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 with doom-doom tech doom tech.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance in a small, confined space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -244,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 with doom-doom tech doom tech. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: D-D---T-D---T--- (Masmoudi Sogheir).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,7 +260,7 @@ NARRATION: Step 2: Respond to the 'Dum' and 'Tek' beats of the Masmoudi Sogheir 
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Baladi Hip Drop: A heavy, downward accent of the hip that emphasizes the connection to the floor
@@ -266,7 +268,7 @@ NARRATION: Tet: Quick, staccato movements performed to the fast off-beat accents
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,11 +280,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic
+NARRATION: Teachers of this dance warn against: the teacher notes that the tricky part of the hip circle is needing to face the front
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 with doom-doom tech doom tech.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance in a small, confined space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -321,9 +324,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4 with doom-doom tech doom tech
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: doom-doom tech doom tech; one and three; doom-doom; go down; hip twist and heel tap; dip down on the right hip; hip drop kick
+Cues: step out; figure eight; step in; hip hit; shimmy up; doom-doom tech doom tech; one and three; doom-doom; go down; hip twist and heel tap; dip down on the right hip; hip drop kick
+Common mistakes the studied teachers name: the teacher notes that the tricky part of the hip circle is needing to face the front
 
 Sources (4): https://en.wikipedia.org/wiki/Baladi; https://www.wikidata.org/wiki/Q804596; https://de.wikipedia.org/wiki/Baladi; https://it.wikipedia.org/wiki/Baladi

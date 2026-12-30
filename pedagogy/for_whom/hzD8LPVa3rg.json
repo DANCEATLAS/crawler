@@ -31,6 +31,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-29"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any specific safety instructions regarding pain or strain, nor does it offer modifications for specific physical conditions.",
+   "made_for": "Terceira Idade",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "invented",
+    "said to anyone",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-30"
   }
  ],
  "moves": [
@@ -88,10 +109,43 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "12:25",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher pauses the dance to encourage the learners to drink water, emphasizing that they should do so frequently.",
+   "cue": "tem que beber água toda hora",
+   "case": "These learners are older and need to stay hydrated.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:29",
+   "who": "",
+   "kind": "when_it_is_hard",
+   "says": "The teacher asks the learners if they can handle one more repetition, then asks if they can do two or three more, allowing them to decide how much they can do.",
+   "cue": "Vocês aguentam mais um?",
+   "case": "These learners may have different levels of physical endurance.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "16:49",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher tells the learners that they should perform the exercises according to their own limits.",
+   "cue": "cada um aí na sua casa vai fazer a aula no seu",
+   "case": "These learners may have different physical limitations.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Terceira Idade"

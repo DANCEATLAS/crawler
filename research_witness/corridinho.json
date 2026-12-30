@@ -2,7 +2,7 @@
  "slug": "corridinho",
  "version": 4,
  "fingerprint": "b3115d522459e9a4",
- "asked_at": "2026-12-29T18:58:34Z",
+ "asked_at": "2026-12-30T19:07:44Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,20 +24,86 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The corridinho originates from the Algarve region of Portugal and gained popularity in the 1800s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance name comes from the word 'correr', meaning to run.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Early instruments included small flutes and harmonicas before the accordion dominated.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Corridinho influenced foreign traditional dances like Baila, Branyo, and Joget.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features three parts: o corrido, o rodado, and a escovinha.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "When the music intensifies, dancers stamp their feet firmly on the ground and halt circular movement.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Corridinho",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Corridinho",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Lorsque la musique a un rythme plus élevé, les danseurs frappent plus fort du pied en arrêtant le mouvement circulaire, pour le reprendre ensuite."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is currently performed in Portugal by folk groups known as ranchos folclóricos.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 7,
   "names_nothing": 0,
   "from_its_own_source": 5,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Corridinho",
+   "quote": "Le corridinho est une danse traditionnelle portugaise originaire de la région de l'Algarve, signifiant « petite course ».",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

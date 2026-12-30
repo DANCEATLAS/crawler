@@ -1,6 +1,6 @@
 # Bambuco — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
 
@@ -318,7 +318,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 4-count / descriptive timing
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Cues: comenzamos con el pie izquierdo; haciendo un pequeo crculo; 1 2 3 posicion cero; derecho izquierdo; paso uno

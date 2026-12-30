@@ -2,7 +2,7 @@
  "slug": "gambyong",
  "name": "Gambyong",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-06T19:22:43Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -313,16 +313,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: the teacher clarifies the pronunciation of 'debeg' versus 'gebug'"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -457,16 +456,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: the teacher clarifies the pronunciation of 'debeg' versus 'gebug'"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -600,16 +598,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: the teacher clarifies the pronunciation of 'debeg' versus 'gebug'"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -812,8 +809,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -829,14 +826,21 @@
    "hoyok",
    "magak",
    "sindhet",
-   "ogek bahu"
+   "ogek bahu",
+   "debeg",
+   "gejug",
+   "kipat trisik"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "the teacher clarifies the pronunciation of 'debeg' versus 'gebug'"
+  ],
   "segment_order": [
    "intro",
    "context",
    "breakdown",
+   "follow_along",
    "full_demo",
+   "recap",
    "slow_practice"
   ],
   "steps_as_taught": [
@@ -859,6 +863,26 @@
     "t": "6:12"
    },
    {
+    "name": "debeg",
+    "counts": "1-2",
+    "description": "A basic foot movement involving a slight tap or step."
+   },
+   {
+    "name": "gejug",
+    "counts": "3-4",
+    "description": "A foot movement where one foot is placed behind the other."
+   },
+   {
+    "name": "kipat trisik",
+    "counts": "5-6",
+    "description": "A quick, rhythmic movement of the sampur (scarf)."
+   },
+   {
+    "name": "kebyak sampur",
+    "counts": "7-8",
+    "description": "A graceful movement of the sampur (scarf)."
+   },
+   {
     "name": "Kipat Srisig Kanan - Hadap Kiri",
     "counts": "1-8",
     "description": "Foot movement with scarf flick and body orientation facing left."
@@ -872,26 +896,6 @@
     "name": "Ulap-Ulap tangan Kanan",
     "counts": "1-8",
     "description": "Forehead shielding hand gesture with the right hand."
-   },
-   {
-    "name": "Gejug Kaki Kanan - Penthangan tangan kiri",
-    "counts": "1-8",
-    "description": "Right foot stamp with left arm extended out."
-   },
-   {
-    "name": "Kolong Sampur",
-    "counts": "1-8",
-    "description": "Passing under the sampur scarf."
-   },
-   {
-    "name": "Panggel",
-    "counts": "1-8",
-    "description": "Traditional transitional pose with hands brought near the torso."
-   },
-   {
-    "name": "Kawilan",
-    "counts": "1-8",
-    "description": "Flowing arm and hand gesture sequence."
    }
   ]
  },
@@ -900,8 +904,7 @@
   "meter",
   "a verified recording to listen to",
   "two or more connections",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Gambyong",
@@ -910,6 +913,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "41e719e3d23aae598f7590ff271a76b81180daa3dcd5be8b57939c5e2c1fd009",
+ "input_fingerprint": "d1827a7bb9fab667bf83c90f42225d34d2ba23a89b0aad1d9e54c0145980c2b5",
  "hero_checked": "pass"
 }

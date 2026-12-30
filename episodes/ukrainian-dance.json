@@ -2,7 +2,7 @@
  "slug": "ukrainian-dance",
  "name": "Ukrainian dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-03T12:31:11Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -311,16 +311,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: sitting all the way down too quickly",
+      "Teachers of this dance warn against: not warming up knees properly"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -456,16 +456,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: sitting all the way down too quickly",
+      "Teachers of this dance warn against: not warming up knees properly"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -600,16 +600,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: sitting all the way down too quickly",
+      "Teachers of this dance warn against: not warming up knees properly"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -817,8 +817,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-and-2-and",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -830,9 +830,16 @@
    "straighten your right leg",
    "squishing",
    "prepare your right leg for the ront",
-   "open your arms to the first position"
+   "open your arms to the first position",
+   "lean forward",
+   "side battements",
+   "jump and fold",
+   "be cautious"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "sitting all the way down too quickly",
+   "not warming up knees properly"
+  ],
   "segment_order": [
    "intro",
    "warmup",
@@ -877,6 +884,21 @@
     "name": "Small Tynok - Arms",
     "counts": "1-2-3-4",
     "description": ""
+   },
+   {
+    "name": "The Povzunets",
+    "counts": "",
+    "description": "Kozak squat dance move requiring high control and endurance"
+   },
+   {
+    "name": "Mlyn",
+    "counts": "",
+    "description": "Spinning low to the ground on a supporting leg with the other leg extended"
+   },
+   {
+    "name": "Roznijshka",
+    "counts": "",
+    "description": "Deep jump fold and split jump rooted in Cossack hopak"
    }
   ]
  },
@@ -885,8 +907,7 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "the hero video's vision check",
-  "what to avoid / common mistakes"
+  "the hero video's vision check"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Ukrainian_dance",
@@ -900,6 +921,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0f7f428eedf9aca5ffc2fb29674b47e10dd9c1f63f86f17ba784d31b216c11bb",
+ "input_fingerprint": "6f1aeb02f869a29fa2b75f341130720c8c318bb3236863859897a48e4f1e38fe",
  "hero_checked": null
 }

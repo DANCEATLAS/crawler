@@ -1,6 +1,6 @@
 # Breaking (B-boying) — episode pack
 
-*Status: draft · built 2026-12-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -330,10 +330,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: step-hook-step-back
 Demonstration: views used by most teachers: front; tempo progression: slow; repetitions per step: about 5
-Cues: step; hook; back
+Cues: step; hook; back; 5-6-7-8; hold your horses
 Common mistakes the studied teachers name: dropping to the side of the foot; dropping the heel; dragging the feet
 
 Sources (6): https://en.wikipedia.org/wiki/Breakdancing; https://www.wikidata.org/wiki/Q169737; https://es.wikipedia.org/wiki/Breakdance; https://fr.wikipedia.org/wiki/Breakdance; https://pt.wikipedia.org/wiki/Breakdance; https://de.wikipedia.org/wiki/Breakdance

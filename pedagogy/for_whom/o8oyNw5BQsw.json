@@ -35,10 +35,30 @@
    "limits": "This stretch of the video shows continuous low-impact walking and stepping routines without any spoken pauses or instructional breakdowns tailored to particular body needs.",
    "made_for": "Beginner",
    "on": "2026-12-29"
+  },
+  {
+   "start": 1200,
+   "end": 1777,
+   "status": "the checker failed the control: said elsewhere",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch shows standard fitness step cues without specific beginner-tailored instructions.",
+   "made_for": "Beginners / Weight Loss",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "invented",
+    "said elsewhere"
+   ],
+   "on": "2026-12-30"
   }
  ],
  "moves": [],
- "tries": {},
+ "tries": {
+  "1200": 1
+ },
  "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],

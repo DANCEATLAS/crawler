@@ -1,6 +1,6 @@
 # Viennese Waltz — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -319,7 +319,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3, 2-2-3 (three counts a bar)
+Demonstration: views used by most teachers: front; tempo progression: full
 
 Sources (5): https://en.wikipedia.org/wiki/Viennese_waltz; https://www.wikidata.org/wiki/Q878948; https://de.wikipedia.org/wiki/Wiener_Walzer; https://es.wikipedia.org/wiki/Vals_vienés; https://fr.wikipedia.org/wiki/Valse_viennoise

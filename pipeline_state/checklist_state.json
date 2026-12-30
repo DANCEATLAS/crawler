@@ -205,14 +205,14 @@
    "day": "2026-12-29"
   },
   {
-   "lines": 1412,
+   "lines": 1414,
    "by_hand": 638,
-   "by_the_machine": 24,
+   "by_the_machine": 26,
    "questions": 919,
-   "questions_by_the_machine": 122,
-   "ties": 1244,
+   "questions_by_the_machine": 128,
+   "ties": 1248,
    "hold": 12,
-   "do_not_fit": 39,
+   "do_not_fit": 40,
    "the_owner_said": 206,
    "day": "2026-12-30"
   }
@@ -1277,7 +1277,7 @@
   "X.chair.childrens_safety_regulator": "partial",
   "X.chair.rights_lawyer": "partial",
   "X.chair.privacy_officer": "partial",
-  "X.chair.grant_officer": "nothing",
+  "X.chair.grant_officer": "partial",
   "X.chair.learning_scientist": "nothing",
   "X.chair.game_designer": "nothing",
   "X.chair.bride_in_six_weeks": "nothing",
@@ -1629,30 +1629,11 @@
   "M1.m1": "unknown",
   "K6.m1": "unknown",
   "P11.m1": "unknown",
-  "B1.m1": "unknown"
+  "B1.m1": "unknown",
+  "R12.m1": "unknown",
+  "A11.16.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-14",
-   "id": "L1.12.8.4",
-   "how": "new",
-   "to": "partial",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "L1.12.8.5",
-   "how": "new",
-   "to": "paper",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "W10.m1",
-   "how": "changed",
-   "from": "unknown",
-   "to": "nothing"
-  },
   {
    "day": "2026-12-14",
    "id": "W11.m1",
@@ -5822,6 +5803,27 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-30",
+   "id": "X.chair.grant_officer",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-30",
+   "id": "R12.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-30",
+   "id": "A11.16.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

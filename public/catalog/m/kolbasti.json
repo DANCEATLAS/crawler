@@ -46,12 +46,12 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to two, four or eight",
+   "value": "teachers count it aloud to three or six",
    "witnesses": [
-    "the teacher Folklor Kültür ve Sanat, in a filmed lesson"
+    "the teacher kodomo kids, in a filmed lesson"
    ],
-   "count": 2,
-   "say_otherwise": 0
+   "count": 3,
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "missing"
@@ -91,11 +91,18 @@
      "counts": "1-2-3-4",
      "teacher": "Coach Jan Green",
      "lesson": "ZUudSbf69gQ"
+    },
+    {
+     "step": "Basic step",
+     "counts": "1-2-3",
+     "teacher": "kodomo kids",
+     "lesson": "tFlOFVLTmrY"
     }
    ],
    "witnesses": [
     "the teacher Coach Jan Green, in a filmed lesson",
-    "the teacher Folklor Kültür ve Sanat, in a filmed lesson"
+    "the teacher Folklor Kültür ve Sanat, in a filmed lesson",
+    "the teacher kodomo kids, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -154,7 +161,19 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "cross it over",
+     "teachers": 1
+    },
+    {
      "call": "Keep it moving",
+     "teachers": 1
+    },
+    {
+     "call": "step back",
      "teachers": 1
     },
     {
@@ -197,5 +216,5 @@
   "the_tradition_is_named": "Turkey, Trabzon",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-13"
+ "updated": "2026-12-30"
 }

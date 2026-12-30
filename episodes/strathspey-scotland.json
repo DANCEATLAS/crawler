@@ -2,7 +2,7 @@
  "slug": "strathspey-scotland",
  "name": "Strathspey",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-16T20:30:19Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -744,8 +744,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "step-close-step-hop",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -758,7 +758,11 @@
    "side behind side in front",
    "keep the foot turned out",
    "keep the arm stretched",
-   "step close step through"
+   "step close step through",
+   "spring",
+   "side behind toe out",
+   "rock 2 3 4",
+   "partial full"
   ],
   "common_mistakes": [
    "arm drooping while moving to the side",
@@ -769,7 +773,8 @@
    "full_demo",
    "breakdown",
    "slow_practice",
-   "music_practice"
+   "music_practice",
+   "layering"
   ],
   "steps_as_taught": [
    {
@@ -791,6 +796,16 @@
     "name": "Strathspey Setting Step",
     "counts": "4/4",
     "description": "Step, close, step, lift with hop in third position"
+   },
+   {
+    "name": "Rocking step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Springing onto working foot with the other foot coming up behind on the toe."
+   },
+   {
+    "name": "Setting step with extension and shake",
+    "counts": "1-2-3-4",
+    "description": "Side, behind, toe, and out with a partial to full extension shake."
    }
   ]
  },
@@ -811,6 +826,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "749965cb121a5cc2006f6610c62f38c61bfb12a7030a72f07ccc85a7da3d4556",
+ "input_fingerprint": "048013a2939b64fcc772889b8917559ecd1558e2528c19fd3e9c5138ab200d59",
  "hero_checked": "pass"
 }

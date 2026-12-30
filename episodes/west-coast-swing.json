@@ -2,7 +2,7 @@
  "slug": "west-coast-swing",
  "name": "West Coast Swing",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-11-30T23:35:13Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -313,6 +313,7 @@
      "narration": [
       "Excessive pushing or pulling in the arms; colliding with other couples by leaving the slot.",
       "Teachers of this dance warn against: <learning the sugar push first>",
+      "Teachers of this dance warn against: leaders stepping out of the way on the wrong side of the slot during a left side pass",
       "Teachers of this dance warn against: learning the sugar push as the only basic step"
      ],
      "on_screen": [
@@ -456,6 +457,7 @@
      "narration": [
       "Excessive pushing or pulling in the arms; colliding with other couples by leaving the slot.",
       "Teachers of this dance warn against: <learning the sugar push first>",
+      "Teachers of this dance warn against: leaders stepping out of the way on the wrong side of the slot during a left side pass",
       "Teachers of this dance warn against: learning the sugar push as the only basic step"
      ],
      "on_screen": [
@@ -598,6 +600,7 @@
      "narration": [
       "Excessive pushing or pulling in the arms; colliding with other couples by leaving the slot.",
       "Teachers of this dance warn against: <learning the sugar push first>",
+      "Teachers of this dance warn against: leaders stepping out of the way on the wrong side of the slot during a left side pass",
       "Teachers of this dance warn against: learning the sugar push as the only basic step"
      ],
      "on_screen": [
@@ -805,18 +808,20 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-and-4-5-6",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
+   "views used by most teachers: front, side, overhead",
    "tempo progression: slow → full"
   ],
   "cues": [
    "anchor in place",
    "cross",
    "anchor and stretch",
+   "walk walk triple step triple step",
+   "inside turn",
    "come towards me",
    "get out of the way",
    "she comes towards me",
@@ -824,6 +829,7 @@
   ],
   "common_mistakes": [
    "<learning the sugar push first>",
+   "leaders stepping out of the way on the wrong side of the slot during a left side pass",
    "learning the sugar push as the only basic step"
   ],
   "segment_order": [
@@ -831,7 +837,9 @@
    "context",
    "full_demo",
    "breakdown",
+   "music_practice",
    "slow_practice",
+   "mistakes",
    "recap",
    "follow_along"
   ],
@@ -850,6 +858,11 @@
     "name": "<rolling pass>",
     "counts": "<1-2-3-and-4-5-6>",
     "description": "<side pass with a turn>"
+   },
+   {
+    "name": "Left Side Pass / Rolling Pass",
+    "counts": "1, 2, 3&4, 5&6",
+    "description": "The follower walks forward along the slot, turns inside past the leader's left shoulder, and anchors while the leader steps off the track to their right."
    },
    {
     "name": "Left Side Pass",
@@ -895,6 +908,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9997f156403051c7d4edac1a574b1b70c2c2ce6344dd9de12dbf66c5aac803fa",
+ "input_fingerprint": "be0603ffa5ca145d64ac3785ea314f7a0cafb19a6bfa58675d8998c889b9535c",
  "hero_checked": null
 }

@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "son-jarocho",
  "name": "Son Jarocho",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -52,7 +52,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher AllAroundThisWorld, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -65,7 +71,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Basic Three-Count Zapateado",
+     "counts": "1-2-3",
+     "teacher": "AllAroundThisWorld",
+     "lesson": "fZcT8fCoOR0"
+    },
+    {
+     "step": "Paseo / Descanso",
+     "counts": "1-2-3",
+     "teacher": "AllAroundThisWorld",
+     "lesson": "fZcT8fCoOR0"
+    },
+    {
+     "step": "Cepillado",
+     "counts": "1-2-3",
+     "teacher": "AllAroundThisWorld",
+     "lesson": "fZcT8fCoOR0"
+    }
+   ],
+   "witnesses": [
+    "the teacher AllAroundThisWorld, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -137,7 +166,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "bend our knees",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -161,5 +203,5 @@
   "the_tradition_is_named": "Mexico, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-30"
 }

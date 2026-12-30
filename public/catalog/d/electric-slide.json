@@ -341,6 +341,120 @@
  },
  "lessons": [
   {
+   "youtube_id": "5jfNWIpT5OE",
+   "url": "https://www.youtube.com/watch?v=5jfNWIpT5OE",
+   "title": "Rock Along Stroll for Beginners - Demonstration & Instruction. Also known as the Electric Slide",
+   "channel": "York Vintage Dance Group",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the York Vintage Dance Group."
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "full_demo",
+     "note": "Full demonstration of the dance from the front."
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "breakdown",
+     "note": "Step-by-step instruction starting with grapevines and turns from the back view."
+    },
+    {
+     "t": "5:44",
+     "seconds": 344,
+     "segment": "music_practice",
+     "note": "Dancing along to live guitar music at a slow tempo then a faster tempo."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Grapevine right",
+     "counts": "1-2-3-4",
+     "description": "Step right, cross left behind, step right, tap left."
+    },
+    {
+     "name": "Grapevine left",
+     "counts": "1-2-3-4",
+     "description": "Step left, cross right behind, step left, tap right."
+    },
+    {
+     "name": "Walk back",
+     "counts": "1-2-3-4",
+     "description": "Walk back right, left, right, and tap left."
+    },
+    {
+     "name": "Forward and back taps",
+     "counts": "1-2-3-4",
+     "description": "Step forward tap, step back tap."
+    },
+    {
+     "name": "Turn and scuff",
+     "counts": "1-2-3-4",
+     "description": "Turn with three steps and scuff or step into the next grapevine."
+    }
+   ],
+   "cues": [
+    "Right, left, right, tap",
+    "Left, right, left, tap",
+    "Walk back, two, three, tap",
+    "Forward tap, back tap",
+    "Right, left, right, scuff"
+   ],
+   "common_mistakes": [
+    "Landing with a flat foot instead of a tap when touching."
+   ],
+   "teacher_style": "The teacher is friendly, encouraging, and methodical, demonstrating steps clearly from the front and back while explaining foot placements in detail. She breaks down the choreography section by section, encourages self-paced practice, and pairs the steps with live musical accompaniment.",
+   "distinctive_method": "Using a live acoustic guitar accompaniment inside a studio decorated in a vintage style to practice the line dance steps.",
+   "what_works": [
+    "Breaking down the routine into manageable sections",
+    "Turning around to demonstrate from the back so students can mirror easily",
+    "Providing practice with live music at different speeds"
+   ],
+   "evidence": [
+    {
+     "start_s": 23,
+     "end_s": 37,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the full dance sequence facing the front.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 142,
+     "end_s": 157,
+     "topic": "teaching",
+     "observation": "Teacher turns around to show the grapevine step from the back view.",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "subtle foot articulation",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 232,
+     "end_s": 242,
+     "topic": "teaching",
+     "observation": "Teacher explains the difference between a tap and a flat foot while demonstrating.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact foot pressure",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "Y-1sHRgy22Q",
    "url": "https://www.youtube.com/watch?v=Y-1sHRgy22Q",
    "title": "BEGINNER LINE DANCE  - ELECTRIC SLIDE - TUTORIAL!",
@@ -632,6 +746,6 @@
   "polished": false,
   "file": "episodes/electric-slide.json"
  },
- "fingerprint": "39055eba60ae7e62",
- "updated": "2026-12-26"
+ "fingerprint": "a56b43756b906334",
+ "updated": "2026-12-30"
 }

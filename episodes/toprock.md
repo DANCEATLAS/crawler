@@ -1,6 +1,6 @@
 # Toprock — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
@@ -305,9 +305,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-and-2-and-3-and-4-and
 Demonstration: views used by most teachers: front, side, overhead; tempo progression: slow → full
-Cues: good job; one and two and three and four and; ready go
+Cues: good job; one and two and three and four and; ready go; out 1 in 2; 1-and-2-and; eat the food throw it away
 
 Sources (5): https://en.wikipedia.org/wiki/Toprock; https://www.wikidata.org/wiki/Q3993542; https://fr.wikipedia.org/wiki/Toprock; https://pt.wikipedia.org/wiki/Toprock; https://it.wikipedia.org/wiki/Toprock

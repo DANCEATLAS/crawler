@@ -2,7 +2,7 @@
  "slug": "passinho-do-jamal",
  "name": "Passinho do Jamal",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-16T05:24:44Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -321,6 +321,7 @@
      "narration": [
       "Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step",
       "Teachers of this dance warn against: moving same arm and leg instead of opposite",
+      "Teachers of this dance warn against: moving the opposite arm naturally as when running or walking instead of same-side arm and leg",
       "Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos"
      ],
      "on_screen": [
@@ -468,6 +469,7 @@
      "narration": [
       "Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step",
       "Teachers of this dance warn against: moving same arm and leg instead of opposite",
+      "Teachers of this dance warn against: moving the opposite arm naturally as when running or walking instead of same-side arm and leg",
       "Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos"
      ],
      "on_screen": [
@@ -613,6 +615,7 @@
      "narration": [
       "Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step",
       "Teachers of this dance warn against: moving same arm and leg instead of opposite",
+      "Teachers of this dance warn against: moving the opposite arm naturally as when running or walking instead of same-side arm and leg",
       "Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos"
      ],
      "on_screen": [
@@ -754,8 +757,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "pisa-pisa-pisa-marcha",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -767,20 +770,28 @@
    "marcha soldado cabea de papel",
    "pisa e marcha",
    "subiu perna direita",
+   "mesmo lado",
+   "mata barata",
+   "marcha",
+   "1 2 3",
+   "p chapado",
    "pisa",
    "marca",
    "troca"
   ],
   "common_mistakes": [
    "moving same arm and leg instead of opposite",
+   "moving the opposite arm naturally as when running or walking instead of same-side arm and leg",
    "andar com braço esquerdo e perna esquerda separados em vez de juntos"
   ],
   "segment_order": [
    "intro",
    "breakdown",
+   "slow_practice",
    "layering",
    "music_practice",
-   "context"
+   "context",
+   "recap"
   ],
   "steps_as_taught": [
    {
@@ -792,6 +803,21 @@
     "name": "Pisada",
     "counts": "unspecified",
     "description": "Stepping with alternating feet"
+   },
+   {
+    "name": "Mata Barata",
+    "counts": "1-2-3",
+    "description": "Tapping feet alternately without full weight transfer"
+   },
+   {
+    "name": "Marcha",
+    "counts": "1-2-3",
+    "description": "Marching steps with full weight transfer alternate feet"
+   },
+   {
+    "name": "Passinho do Jamal Complete",
+    "counts": "1-2-3, 1-2-3",
+    "description": "Three mata barata taps combined with three marcha steps with same-side arm coordination"
    },
    {
     "name": "Passinho do Jamal",
@@ -815,6 +841,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d59fb8ba06e353d89cd91312207a6f94a9a6dcdc23ad985f214afb6b7a9d0443",
+ "input_fingerprint": "36496cfff28958bc89ab5e293f97dc6901b1e4fc9e2a0864cfa77d6eb799314d",
  "hero_checked": "pass"
 }

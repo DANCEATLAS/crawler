@@ -1,0 +1,125 @@
+{
+ "youtube_id": "V15sPwJbNOU",
+ "slug": "brazilian-zouk",
+ "dance": "Brazilian Zouk",
+ "title": "Online Zouk School (Beginners) - Basic Step / Brazilian Zouk",
+ "channel": "Tiago Movimentus",
+ "viewer_ratio": null,
+ "analysed_at": "2026-12-30T18:28:01Z",
+ "url": "https://www.youtube.com/watch?v=V15sPwJbNOU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teachers explain the musicality and timing concepts clearly before demonstrating. They break down the basic steps step by step while facing away from the camera so viewers can follow along.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction to the basic step and tempo concepts"
+   },
+   {
+    "t": "0:36",
+    "segment": "breakdown",
+    "note": "Explanation of half tempo and double tempo"
+   },
+   {
+    "t": "1:12",
+    "segment": "breakdown",
+    "note": "Explanation of slow-quick-quick pattern and counting on uneven numbers"
+   },
+   {
+    "t": "4:00",
+    "segment": "follow_along",
+    "note": "Practicing basic steps facing the back with the teachers"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8 and slow-quick-quick",
+  "cues": [
+   "left leg without weight",
+   "always on uneven numbers",
+   "quick quick slow",
+   "step step"
+  ],
+  "metaphors": [
+   "like a march",
+   "like a run"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "tapping instead of stepping"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Step",
+    "counts": "slow quick quick",
+    "description": "One slow step followed by two quick steps in place or traveling"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "clear verbal explanation of counts and music structure",
+    "teachers demonstrate facing away from the camera for easy mirroring"
+   ],
+   "what_hinders": [
+    "long introductory talk before physical practice"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:10",
+    "text": "We're going to call this tempo. It's when we step on every beat in the song."
+   },
+   {
+    "t": "1:39",
+    "text": "We're going to have the slow always on the uneven numbers."
+   },
+   {
+    "t": "4:06",
+    "text": "We're going to start with the left leg stepping on half tempo."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 145,
+    "end_s": 155,
+    "topic": "movement",
+    "observation": "Instructor demonstrates stepping slowly on uneven beats while facing backward",
+    "viewpoint": "back",
+    "cannot_infer": "exact weight distribution between feet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 412,
+    "end_s": 422,
+    "topic": "teaching",
+    "observation": "Both instructors face away from the camera demonstrating half tempo steps in place",
+    "viewpoint": "back",
+    "cannot_infer": "subtle foot articulation",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down musicality into BPM, half tempo, and double tempo before teaching the physical step pattern."
+ },
+ "attempts": 1
+}

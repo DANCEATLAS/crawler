@@ -1,6 +1,6 @@
 # Dab — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand with feet shoulder-width apart.
 NARRATION: Bend one arm at the elbow, bringing the forearm across the face.
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead u. The meter is 4/4.
 NARRATION: Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,14 +123,14 @@ NARRATION: Footwork from the sources: Stationary or a simple step-touch.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tuck the head sharply into the crook of that elbow.
 NARRATION: Step 4: Extend the other arm straight out behind or to the side, parallel to the first arm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead u. The meter is 4/4.
 NARRATION: Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -189,7 +189,7 @@ NARRATION: Step 1: Hold the pose for a beat to emphasize the 'drop'.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Double Dab: Performing the dab gesture twice in rapid succession, often switching arms.
@@ -197,7 +197,7 @@ NARRATION: Infinite Dab: A continuous, rhythmic repetition of the dab gesture (p
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,7 +213,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in place (solo).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -243,7 +243,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead u. The meter is 4/4.
 NARRATION: Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -257,7 +257,7 @@ NARRATION: Step 2: Hold the pose for a beat to emphasize the 'drop'.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Double Dab: Performing the dab gesture twice in rapid succession, often switching arms.
@@ -265,7 +265,7 @@ NARRATION: Infinite Dab: A continuous, rhythmic repetition of the dab gesture (p
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,7 +281,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in place (solo).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -320,9 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
+Counting: the teacher does not use a formal counting scheme, instead u
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: dab; loose legs; stretch; there you go; switch arms; put your arms out; bend this arm in; look at my dab; imagine you are sneezing
+Cues: dab; loose legs; stretch; there you go; switch arms; put your arms out; bend this arm in; look at my dab; imagine you are sneezing; step touch; tap; lean back
 
 Sources (6): https://en.wikipedia.org/wiki/Dab_(dance); https://www.wikidata.org/wiki/Q23308964; https://es.wikipedia.org/wiki/Dab_(baile); https://fr.wikipedia.org/wiki/Dab; https://de.wikipedia.org/wiki/Dab_(Tanzfigur); https://it.wikipedia.org/wiki/Dab_(danza)

@@ -1,0 +1,139 @@
+{
+ "slug": "carnavalito",
+ "version": 4,
+ "fingerprint": "cd67d50d6f413715",
+ "asked_at": "2026-12-30T18:56:01Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Carnavalito",
+   "kind": "encyclopedia",
+   "chars": 1293
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Carnavalito",
+   "kind": "encyclopedia",
+   "chars": 5613
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Carnavalito",
+   "kind": "encyclopedia",
+   "chars": 1339
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Carnavalito",
+   "kind": "encyclopedia",
+   "chars": 1537
+  },
+  {
+   "url": "https://hal.science/hal-05869462v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Histoire d'une résistance andine à travers les armes de la musique dans le Nord-Ouest argentin », MATÉRIALITÉ EN ACTION. LA POLITIQUE À TRAVERS LES OBJETS AUX AMÉRIQUES DE L’ÂGE DES RÉVOLUTIONS, journ"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Carnavalito is a traditional indigenous dance from the Argentinian Altiplano and puna regions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Carnavalito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in groups or with multiple partners who perform choreographed steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Carnavalito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A woman or a man holding a handkerchief is responsible for directing the choreography.",
+   "stands_on": "https://en.wikipedia.org/wiki/Carnavalito",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Carnavalito",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Una donna o un uomo con un fazzoletto in mano si incarica di dirigere le danze."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The carnavalito is a musical genre and folk dance of pre-Hispanic origin.",
+   "stands_on": "https://es.wikipedia.org/wiki/Carnavalito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the eastern Bolivian departments, the carnavalito is a mestizo rhythm that consolidated after 1952.",
+   "stands_on": "https://es.wikipedia.org/wiki/Carnavalito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The carnavalito is a traditional South American dance existing since before the Spanish colonization.",
+   "stands_on": "https://it.wikipedia.org/wiki/Carnavalito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The carnavalito is a collective dance that is joyful in nature.",
+   "stands_on": "https://en.wikipedia.org/wiki/Carnavalito",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Carnavalito",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Appartiene al gruppo delle danze collettive; è divertente e deve essere eseguito allegramente e innocentemente, come un gioco tra i partecipanti."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Carnavalito",
+   "quote": "È una danza realizzata da varie coppie che ballano insieme al tempo della musica.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Carnavalito",
+   "quote": "Carnavalito es el nombre de una antigua danza que practican pueblos indígenas del Altiplano.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

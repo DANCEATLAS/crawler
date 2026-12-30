@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "formation-dance",
  "name": "Formation dance",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 5,
-  "missing": 24
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,7 +45,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher John Sweeney, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -58,7 +64,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Spin right and set",
+     "counts": "8",
+     "teacher": "John Sweeney",
+     "lesson": "Zuas_3MVcv4"
+    },
+    {
+     "step": "Dosido",
+     "counts": "8",
+     "teacher": "John Sweeney",
+     "lesson": "Zuas_3MVcv4"
+    },
+    {
+     "step": "Three ladies chain",
+     "counts": "16",
+     "teacher": "John Sweeney",
+     "lesson": "Zuas_3MVcv4"
+    }
+   ],
+   "witnesses": [
+    "the teacher John Sweeney, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -113,7 +142,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Dosido",
+     "teachers": 1
+    },
+    {
+     "call": "Semi-barner",
+     "teachers": 1
+    },
+    {
+     "call": "Set your partner",
+     "teachers": 1
+    },
+    {
+     "call": "Three ladies chain",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -137,5 +187,5 @@
   "the_tradition_is_named": "United Kingdom (origin), Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-30"
 }

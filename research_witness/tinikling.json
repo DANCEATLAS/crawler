@@ -2,7 +2,7 @@
  "slug": "tinikling",
  "version": 4,
  "fingerprint": "3e03afa2f7917cc3",
- "asked_at": "2026-12-29T18:47:32Z",
+ "asked_at": "2026-12-30T19:05:21Z",
  "human_verified": false,
  "read_against": [
   {
@@ -36,20 +36,140 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The dance imitates the movement of the tikling bird dodging bamboo traps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tinikling",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Este imita el movimiento de los pájaros tikling cuando andan entre el césped, corren sobre las ramas de los árboles o esquivan las trampas de bambú puestas por los agricultores de arroz."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Ele imita o movimento dos pássaros enquanto eles andam entre os talos de grama, correm sobre galhos de árvores ou desviam de armadilhas de bambu colocadas por produtores de arroz."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The bamboo poles are struck in a triple metre pattern.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tinikling",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Alle Tanzschritte bestehen aus den Kombinationen von lediglich drei grundlegenden Vierviertel-Schritten."
+    }
+   ]
+  },
+  {
+   "text": "Dancers traditionally perform the dance without footwear.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tinikling",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los bailarines no llevan calzado para la actuación."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Os dançarinos não usam calçados durante a apresentação."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance originated in Palo, Leyte, in the Visayas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tinikling",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A dança teve origem em Palo, Leyte, na ilha nas Visayas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is traditionally accompanied by rondalla music.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Tinikling",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tradicionalmente, se baila con la música de una rondalla, un tipo de serenata tocada por un conjunto de instrumentos de cuerda que se originó en España en la Edad Media."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tinikling is considered the national dance of the Philippines.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tinikling",
+   "said_too": [
+    {
+     "source": "https://eric.ed.gov/?id=EJ979032",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "Tinikling (the Philippine national dance)"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves five specific step sequences.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tinikling",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El tinikling tiene cinco pasos: durante los primeros cuatro pasos, los bailarines bailan cada uno a un lado de las cañas de bambú; y durante el último paso, empiezan desde el mismo lado."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 12,
   "names_nothing": 0,
   "from_its_own_source": 2,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 11,
+  "same": 8,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Tinikling",
+   "quote": "El baile se originó en Leyte, una de las islas Visayas, en el centro de Filipinas.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

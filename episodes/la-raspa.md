@@ -1,6 +1,6 @@
 # La Raspa — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Jump and extend the right heel forward while leaning slightly back.
 NARRATION: Jump and switch, extending the left heel forward.
-NARRATION: Count it: 1-2-3-4-5-6-7-8 / y se acabó.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 / y se acabó. The meter is 6/8.
+NARRATION: Count: 1-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,17 +120,17 @@ NEEDS: tempo
 NARRATION: Step 1: Jump and extend the right heel forward while leaning slightly back.
 NARRATION: Step 2: Jump and switch, extending the left heel forward.
 NARRATION: Footwork from the sources: Alternating heel-forward jumps (bleking steps) in a 'quick-quick-slow' or '1-2-3' rhythm.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Jump and switch back to the right heel.
 NARRATION: Step 4: Pause or clap on the final beat of the sequence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,11 +142,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Leaning too far forward, which disrupts the 'scraping' aesthetic and balance.
+NARRATION: Teachers of this dance warn against: bumping into partner's feet
+NARRATION: Teachers of this dance warn against: stepping on partner's toes
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 / y se acabó.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 / y se acabó. The meter is 6/8.
+NARRATION: Count: 1-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -186,17 +188,17 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Link elbows with a partner and skip in a circle during the chorus.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Scraping Step: A rhythmic jump-kick where the heel touches the floor in front of the body.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,11 +210,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Leaning too far forward, which disrupts the 'scraping' aesthetic and balance.
+NARRATION: Teachers of this dance warn against: bumping into partner's feet
+NARRATION: Teachers of this dance warn against: stepping on partner's toes
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 / y se acabó.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in pairs or a communal circle; requires enough space for elbow-link spinning.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -242,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 / y se acabó. The meter is 6/8.
+NARRATION: Count: 1-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -253,17 +257,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pause or clap on the final beat of the sequence.
 NARRATION: Step 2: Link elbows with a partner and skip in a circle during the chorus.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Scraping Step: A rhythmic jump-kick where the heel touches the floor in front of the body.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -275,11 +279,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Leaning too far forward, which disrupts the 'scraping' aesthetic and balance.
+NARRATION: Teachers of this dance warn against: bumping into partner's feet
+NARRATION: Teachers of this dance warn against: stepping on partner's toes
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 / y se acabó.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in pairs or a communal circle; requires enough space for elbow-link spinning.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -316,9 +322,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7-8 / y se acabó
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: derecho izquierdo derecho dos palmadas; para adelante y para atrs; y se acab
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: right left right; left right left; derecho izquierdo derecho dos palmadas; para adelante y para atrs; y se acab
+Common mistakes the studied teachers name: bumping into partner's feet; stepping on partner's toes
 
 Sources (3): https://en.wikipedia.org/wiki/La_Raspa; https://www.wikidata.org/wiki/Q6464763; https://de.wikipedia.org/wiki/Raspa

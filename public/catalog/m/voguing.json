@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "voguing",
  "name": "Vogue",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 3,
@@ -67,6 +67,24 @@
   "where_the_steps_land": {
    "state": "held",
    "value": [
+    {
+     "step": "arm roll and figure eight",
+     "counts": "5-6-7-8",
+     "teacher": "Gravity Jacobs",
+     "lesson": "ZKW0kyulRjQ"
+    },
+    {
+     "step": "catwalk",
+     "counts": "1-2-3-4",
+     "teacher": "Gravity Jacobs",
+     "lesson": "ZKW0kyulRjQ"
+    },
+    {
+     "step": "cross-and-open arms",
+     "counts": "1-2-3-4",
+     "teacher": "Gravity Jacobs",
+     "lesson": "ZKW0kyulRjQ"
+    },
     {
      "step": "Hand Performance",
      "counts": "1 to 8",
@@ -168,11 +186,31 @@
      "teachers": 1
     },
     {
+     "call": "figure eight",
+     "teachers": 1
+    },
+    {
+     "call": "hit",
+     "teachers": 1
+    },
+    {
+     "call": "kick",
+     "teachers": 1
+    },
+    {
      "call": "Lower your head",
      "teachers": 1
     },
     {
      "call": "Relax your hands",
+     "teachers": 1
+    },
+    {
+     "call": "roll",
+     "teachers": 1
+    },
+    {
+     "call": "tap",
      "teachers": 1
     }
    ],
@@ -217,5 +255,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-30"
 }

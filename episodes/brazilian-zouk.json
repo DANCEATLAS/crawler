@@ -2,7 +2,7 @@
  "slug": "brazilian-zouk",
  "name": "Brazilian Zouk",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-30T18:49:44Z",
  "researched_at": "2026-12-11T03:35:11Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -754,8 +754,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -767,6 +767,10 @@
    "open lunge",
    "simple turn",
    "illusion",
+   "left leg without weight",
+   "always on uneven numbers",
+   "quick quick slow",
+   "step step",
    "slow quick quick",
    "impulse control ground"
   ],
@@ -774,6 +778,7 @@
    "lifting the arm up too high during the illusion",
    "dropping the hand instead of keeping connection",
    "leading the follower forward instead of sideways",
+   "tapping instead of stepping",
    "using your heels instead of tiptoes on quick steps"
   ],
   "segment_order": [
@@ -781,8 +786,8 @@
    "full_demo",
    "count_in",
    "breakdown",
-   "follow_along",
    "recap",
+   "follow_along",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -800,6 +805,11 @@
     "name": "Illusion",
     "counts": "1-2-3-5",
     "description": "Off-axis body isolation and lunge movement."
+   },
+   {
+    "name": "Basic Step",
+    "counts": "slow quick quick",
+    "description": "One slow step followed by two quick steps in place or traveling"
    },
    {
     "name": "basic step back and forth",
@@ -823,6 +833,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1283d7abb0d669e7c3379554a53f3b2222c9325cee474ce20cff11b03b4b1048",
+ "input_fingerprint": "a58e48a056f7d9369948af377b860c8f1ff72645459a4e8155b675eb87f87552",
  "hero_checked": "pass"
 }

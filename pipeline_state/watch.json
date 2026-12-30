@@ -93,7 +93,12 @@
     "https://arxiv.org/abs/2612.35593",
     "https://arxiv.org/abs/2612.03541",
     "https://arxiv.org/abs/2612.03513",
-    "https://arxiv.org/abs/2611.37484"
+    "https://arxiv.org/abs/2611.37484",
+    "https://arxiv.org/abs/2611.34159",
+    "https://arxiv.org/abs/2611.30388",
+    "https://arxiv.org/abs/2611.16933",
+    "https://arxiv.org/abs/2611.16473",
+    "https://arxiv.org/abs/2611.14774"
    ],
    "machines_that_befriend": [
     "https://europepmc.org/article/MED/43211180",
@@ -154,7 +159,7 @@
    "teaching_with_devices": "2026-12-23",
    "makers_of_music": "2026-12-24",
    "children_and_devices": "2026-12-29",
-   "natural_behaviour_with_a_person": "2026-12-26",
+   "natural_behaviour_with_a_person": "2026-12-30",
    "machines_that_befriend": "2026-12-27",
    "what_dancing_does": "2026-12-28",
    "eyes_for_movement": "2026-12-29",
@@ -168,7 +173,7 @@
    "teaching_with_devices": 10,
    "makers_of_music": 10,
    "children_and_devices": 15,
-   "natural_behaviour_with_a_person": 10,
+   "natural_behaviour_with_a_person": 15,
    "machines_that_befriend": 10,
    "what_dancing_does": 10,
    "eyes_for_movement": 5,
@@ -182,7 +187,7 @@
    "teaching_with_devices": 5,
    "makers_of_music": 6,
    "children_and_devices": 8,
-   "natural_behaviour_with_a_person": 4,
+   "natural_behaviour_with_a_person": 7,
    "machines_that_befriend": 9,
    "what_dancing_does": 7,
    "eyes_for_movement": 3,
@@ -1198,6 +1203,54 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-30",
+    "subject": "natural_behaviour_with_a_person",
+    "title": "Interacting with Alexa: A Longitudinal Case Study of Voice Assistant Use in Down Syndrome",
+    "published": "2026-11-25",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2611.34159",
+    "says": "Alexa became progressively embedded in daily routines over nine months, showing stable interaction patterns, reduced retry behavior, and increased communicative engagement, alongside limitations in non-normative speech and conversational continuity.",
+    "touches": "L0.4",
+    "how": "supports",
+    "why": "Shows long-term everyday integration and continued use of a voice assistant in a real domestic environment.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-30",
+    "subject": "natural_behaviour_with_a_person",
+    "title": "BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars",
+    "published": "2026-11-23",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2611.30388",
+    "says": "A backend-agnostic streaming embodiment layer driven solely by audio handles full-duplex conversational avatars with an FGD of 0.342, preferred in 82% of forced-choice judgments over tightly coupled models.",
+    "touches": "L1.1",
+    "how": "supports",
+    "why": "Demonstrates real-time responsive talk and body embodiment for conversational avatars at the required speed.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-30",
+    "subject": "natural_behaviour_with_a_person",
+    "title": "An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue",
+    "published": "2026-11-10",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2611.14774",
+    "says": "A frozen multimodal LLM adapted with 97M parameters into a word-level full-duplex system matches large-scale speech models in backchannels, low false-interruption rate, and task accuracy.",
+    "touches": "L1.1",
+    "how": "supports",
+    "why": "Provides an efficient method for word-level full-duplex dialogue capable of responding at the speed of talk.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -1569,8 +1622,23 @@
     ],
     "how": "read",
     "kept": 3
+   },
+   {
+    "day": "2026-12-30",
+    "subject": "natural_behaviour_with_a_person",
+    "from_the_second_index": 25,
+    "in_the_index": 30,
+    "given_newest_first": true,
+    "new": 5,
+    "readings": 3,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 3
    }
   ],
-  "turn": 17
+  "turn": 18
  }
 }

@@ -2,7 +2,7 @@
  "slug": "gato",
  "name": "Gato",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-24T18:08:47Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -186,7 +186,7 @@
     "narration": [
      "Before we go, one step. {'movement': 'Vuelta entera (full turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
      "{'movement': 'Giro (turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
-     "Count it: .",
+     "Count it: 1-2-3-4-5-6-7-8.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -248,7 +248,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -275,7 +275,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -290,7 +290,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -328,7 +328,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -390,7 +390,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -416,7 +416,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -434,7 +434,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -472,7 +472,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice. Formation: loose couple dance (pareja suelta) describing a playful courtship game with turns and traverses"
      ],
      "on_screen": [
@@ -533,7 +533,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -559,7 +559,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -575,7 +575,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -613,7 +613,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice. Formation: loose couple dance (pareja suelta) describing a playful courtship game with turns and traverses"
      ],
      "on_screen": [
@@ -749,12 +749,48 @@
   ]
  },
  "teaching_formula": {
-  "basis": "family",
-  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
-  "counting": "",
-  "counting_basis": "missing",
+  "basis": "this dance",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, mirror",
+   "tempo progression: full"
+  ],
+  "cues": [
+   "zapateo",
+   "zarandeo",
+   "giro"
+  ],
   "common_mistakes": [],
-  "steps_as_taught": []
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Vuelta entera",
+    "counts": "1 to 8",
+    "description": "Full turn around the partner"
+   },
+   {
+    "name": "Giro",
+    "counts": "1 to 4",
+    "description": "Turning movement"
+   },
+   {
+    "name": "Zapateo",
+    "counts": "1 to 8",
+    "description": "Male footwork stamping section"
+   },
+   {
+    "name": "Zarandeo",
+    "counts": "1 to 8",
+    "description": "Female swaying movement with skirt"
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -776,6 +812,6 @@
  "claims_verified": 8,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "20f99e1efede97aa60050af4b70bf3ccf3135e8e2c8ea4dbdc8a7f8db7a62d5e",
+ "input_fingerprint": "fcef7adcfd04acecce79ce717ed80ba197fcbefefc8b00bc4bb6c19131369f3b",
  "hero_checked": "pass"
 }

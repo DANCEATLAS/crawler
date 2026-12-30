@@ -511,6 +511,137 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "luCBSHvo-Zk",
+   "url": "https://www.youtube.com/watch?v=luCBSHvo-Zk",
+   "title": "Danser la bachata tango en ligne, apprendre à danser bachatango en ligne avec Philippe Marie Line",
+   "channel": "Philippe Marie Line Danse",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "fr",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "intro",
+     "note": "Title and credits card"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "full_demo",
+     "note": "Demonstration of the bachatango line dance from behind"
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "context",
+     "note": "Introduction and explanation of bachatango concept"
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the first part counting 1 to 8"
+    },
+    {
+     "t": "2:39",
+     "seconds": 159,
+     "segment": "breakdown",
+     "note": "Detailed close-up on footwork for walking in two beats"
+    },
+    {
+     "t": "3:22",
+     "seconds": 202,
+     "segment": "breakdown",
+     "note": "Integration of the full choreography from behind"
+    },
+    {
+     "t": "4:31",
+     "seconds": 271,
+     "segment": "breakdown",
+     "note": "Side profile view explaining step details"
+    },
+    {
+     "t": "5:41",
+     "seconds": 341,
+     "segment": "other",
+     "note": "Explanation of posture and arm placement"
+    },
+    {
+     "t": "6:07",
+     "seconds": 367,
+     "segment": "full_demo",
+     "note": "Full choreography danced from behind"
+    },
+    {
+     "t": "7:28",
+     "seconds": 448,
+     "segment": "other",
+     "note": "Final demo with music playing"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pas de bachata",
+     "counts": "1-2-3-4 5-6-7-8",
+     "description": "Side steps with pointed touch on 4 and 8"
+    },
+    {
+     "name": "Marche en deux temps",
+     "counts": "1-2 3-4",
+     "description": "Walking steps crossing in front with two counts per step"
+    },
+    {
+     "name": "Pas chassé",
+     "counts": "1-2-3-4 5-6-7-8",
+     "description": "Chassé steps forward and backward with pointed touch"
+    }
+   ],
+   "cues": [
+    "pointé",
+    "croisé",
+    "pas chassé"
+   ],
+   "images": [
+    "comme si vous teniez une cavalière dans les mains"
+   ],
+   "teacher_style": "The instructor demonstrates the line dance solo while speaking clearly to the camera, frequently turning around to show steps from the back. He breaks down the choreography section by section, counting out loud and explaining weight shifts.",
+   "distinctive_method": "Adapting a partner dance (bachatango) into a solo line dance format while keeping tango styling cues.",
+   "what_works": [
+    "Clear counting and demonstration from the back angle",
+    "Periodic change of viewpoint to front and side profiles"
+   ],
+   "what_hinders": [
+    "No partner shown for a partner-originating dance style"
+   ],
+   "evidence": [
+    {
+     "start_s": 123,
+     "end_s": 143,
+     "topic": "movement",
+     "observation": "Instructor demonstrates footwork facing away from camera, pointing on counts 4 and 8",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "weight transfer specifics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 246,
+     "end_s": 265,
+     "topic": "movement",
+     "observation": "Close-up footwork showing cross-steps on the floor",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "upper body posture",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -588,6 +719,6 @@
   "polished": false,
   "file": "episodes/bachatango.json"
  },
- "fingerprint": "eeeee204e60819b7",
- "updated": "2026-12-27"
+ "fingerprint": "529ea2a154010247",
+ "updated": "2026-12-30"
 }

@@ -494,6 +494,135 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "tFlOFVLTmrY",
+   "url": "https://www.youtube.com/watch?v=tFlOFVLTmrY",
+   "title": "EASY Turkish Dance for Kids | Kolbasti Dance of Turkey",
+   "channel": "kodomo kids",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "intro",
+     "note": "The teacher introduces the Kolbastı dance."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the footwork."
+    },
+    {
+     "t": "1:59",
+     "seconds": 119,
+     "segment": "layering",
+     "note": "The teacher adds arm movements to the footwork."
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "other",
+     "note": "The teacher introduces double-time speed."
+    },
+    {
+     "t": "4:07",
+     "seconds": 247,
+     "segment": "music_practice",
+     "note": "The teacher practices the full routine at both slow and fast speeds."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3",
+     "description": "Pick up one foot, cross it over the other, hop, step back, and step to the side."
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "cross it over",
+    "step back",
+    "step to the side"
+   ],
+   "images": [
+    "double time where it goes twice as fast"
+   ],
+   "teacher_style": "The teacher uses a friendly, encouraging tone, frequently checking in with the viewer. She breaks down the dance into small, manageable segments, repeating them to ensure clarity.",
+   "distinctive_method": "The teacher uses a 'double time' approach, where she teaches the steps at a slow pace and then speeds them up to the full tempo.",
+   "what_works": [
+    "The teacher breaks the dance into small, manageable segments.",
+    "The teacher uses clear, simple verbal cues.",
+    "The teacher demonstrates the dance at both slow and fast speeds."
+   ],
+   "what_hinders": [
+    "The video lacks a clear, slow-motion breakdown of the arm movements."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher introduces the dance and herself.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 33,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The teacher performs the full dance.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 55,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher breaks down the footwork.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 199,
+     "end_s": 225,
+     "topic": "movement",
+     "observation": "The teacher adds arm movements to the footwork.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 307,
+     "end_s": 320,
+     "topic": "movement",
+     "observation": "The teacher introduces double-time speed.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 407,
+     "end_s": 430,
+     "topic": "movement",
+     "observation": "The teacher practices the full routine at both slow and fast speeds.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -566,6 +695,6 @@
   "polished": false,
   "file": "episodes/kolbasti.json"
  },
- "fingerprint": "be3f166058941f6b",
- "updated": "2026-12-26"
+ "fingerprint": "2fc44cd67b8d2bb1",
+ "updated": "2026-12-30"
 }

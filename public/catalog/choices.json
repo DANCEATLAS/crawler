@@ -5,11 +5,11 @@
  "how_to_read": "axes: one question each. options: the choices under it. Every count is of the dances on the starting line (ready_dances) unless its name says otherwise. to_show: up to three dances with a moment of a lesson; a dance two kinds of witness stand behind comes first, then one whose moment is the dance danced. dances: the ready dances under the choice, in the same order. A part of the world has its places under 'then'.",
  "what_a_demonstration_is_today": {
   "says": "A moment of a teacher's lesson, opened at its second on the film's own platform; the name of a recording, which opens as a search on a music service; pictures the library may show. The mentor has no body that moves and no voice that sings: nothing here is the mentor's own.",
-  "ready_dances": 260,
-  "with_a_moment_of_a_lesson": 259,
-  "of_them_the_dance_danced": 107,
-  "with_a_song_named": 97,
-  "with_three_pictures": 113,
+  "ready_dances": 272,
+  "with_a_moment_of_a_lesson": 271,
+  "of_them_the_dance_danced": 114,
+  "with_a_song_named": 100,
+  "with_three_pictures": 119,
   "a_recording_the_mentor_may_play_itself": 0,
   "a_figure_that_dances_the_step": "not made",
   "dress_and_place_that_change_with_the_dance": "not made",
@@ -98,9 +98,9 @@
     "Central Asia",
     "Oceania"
    ],
-   "ready_dances": 260,
-   "with_the_dance_danced": 107,
-   "with_a_song_named": 97
+   "ready_dances": 272,
+   "with_the_dance_danced": 114,
+   "with_a_song_named": 100
   },
   {
    "his_words": "which kind of movement: movement from the hip",
@@ -108,9 +108,9 @@
    "choices": [
     "hips"
    ],
-   "ready_dances": 32,
-   "with_the_dance_danced": 11,
-   "with_a_song_named": 15
+   "ready_dances": 34,
+   "with_the_dance_danced": 12,
+   "with_a_song_named": 16
   },
   {
    "his_words": "music of love",
@@ -118,9 +118,9 @@
    "choices": [
     "sensual_and_romantic"
    ],
-   "ready_dances": 27,
-   "with_the_dance_danced": 12,
-   "with_a_song_named": 16
+   "ready_dances": 29,
+   "with_the_dance_danced": 13,
+   "with_a_song_named": 17
   },
   {
    "his_words": "music of heroism",
@@ -128,9 +128,9 @@
    "choices": [
     "powerful"
    ],
-   "ready_dances": 25,
-   "with_the_dance_danced": 9,
-   "with_a_song_named": 10
+   "ready_dances": 27,
+   "with_the_dance_danced": 10,
+   "with_a_song_named": 11
   }
  ],
  "no_place": {
@@ -147,8 +147,8 @@
   "choices_with_a_song_named": 49,
   "choices_with_nothing_to_show": 11,
   "places": 165,
-  "places_with_a_ready_dance": 67,
-  "ready_dances": 260,
+  "places_with_a_ready_dance": 68,
+  "ready_dances": 272,
   "ready_dances_with_no_place": 0,
   "subjects_of_study_it_waits_for": 5,
   "of_them_read": 5
@@ -879,11 +879,11 @@
      "choice": "Europe",
      "says": "Europe",
      "dances_that_may_be_taught": 372,
-     "ready_dances": 77,
-     "with_a_moment_of_a_lesson": 77,
-     "with_the_dance_danced": 29,
-     "with_a_song_named": 27,
-     "with_three_pictures": 32,
+     "ready_dances": 81,
+     "with_a_moment_of_a_lesson": 81,
+     "with_the_dance_danced": 32,
+     "with_a_song_named": 28,
+     "with_three_pictures": 34,
      "to_show": [
       {
        "dance": "polka",
@@ -906,6 +906,26 @@
        "three_pictures": true
       },
       {
+       "dance": "rumba-flamenca",
+       "name": "rumba flamenca",
+       "country": "Spain",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=9yErBeNqkrQ&t=0s",
+        "youtube_id": "9yErBeNqkrQ",
+        "start": 0,
+        "end": 40,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher performs a short rumba flamenca sequence."
+       },
+       "song": {
+        "title": "Rio Ancho",
+        "artist": "Paco de Lucía"
+       },
+       "three_pictures": true
+      },
+      {
        "dance": "hornpipe-britain",
        "name": "Hornpipe",
        "country": "United Kingdom, Ireland",
@@ -924,30 +944,11 @@
         "artist": "George Frideric Handel"
        },
        "three_pictures": true
-      },
-      {
-       "dance": "maypole-dance",
-       "name": "Maypole dance",
-       "country": "United Kingdom",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=6TLhLGGulgA&t=5s",
-        "youtube_id": "6TLhLGGulgA",
-        "start": 5,
-        "end": 31,
-        "seconds": 26,
-        "the_lesson_study_says": "A group of children performs the Maypole dance."
-       },
-       "song": {
-        "title": "Songs of the Country (medley): Come Lasses and Lads / Come All You Jolly Ploughboys / This Is My Poor Old Horse / Robin Spraggon's Auld Grey Mare",
-        "artist": "The Massed Bands of the Household Division & The Bach Choir"
-       },
-       "three_pictures": true
       }
      ],
      "dances": [
       "polka",
+      "rumba-flamenca",
       "hornpipe-britain",
       "maypole-dance",
       "an-dro",
@@ -961,6 +962,7 @@
       "macarena-dance",
       "schuhplattler",
       "clog-dance",
+      "hopak",
       "bulgarian-folk-dance",
       "ceroc",
       "kolo-dance",
@@ -972,6 +974,7 @@
       "courante",
       "schottische-bohemia",
       "treble-reel",
+      "sevillanas",
       "solea",
       "welsh-stepdance",
       "yablochko",
@@ -983,20 +986,66 @@
       "hand-jive",
       "gavotte",
       "lezginka",
-      "passacaglia",
-      "pavane",
-      "quickstep-england",
-      "romantic-ballet"
+      "passacaglia"
      ],
      "places": 38,
      "places_with_a_ready_dance": 19,
      "then": [
       {
+       "choice": "ES",
+       "says": "Spain",
+       "dances_that_may_be_taught": 36,
+       "ready_dances": 15,
+       "with_a_moment_of_a_lesson": 15,
+       "with_the_dance_danced": 6,
+       "with_a_song_named": 10,
+       "with_three_pictures": 5,
+       "to_show": [
+        {
+         "dance": "rumba-flamenca",
+         "name": "rumba flamenca",
+         "country": "Spain",
+         "moment": {
+          "what": "demo",
+          "the_dance_danced": true,
+          "url": "https://www.youtube.com/watch?v=9yErBeNqkrQ&t=0s",
+          "youtube_id": "9yErBeNqkrQ",
+          "start": 0,
+          "end": 40,
+          "seconds": 40,
+          "the_lesson_study_says": "The teacher performs a short rumba flamenca sequence."
+         },
+         "song": {
+          "title": "Rio Ancho",
+          "artist": "Paco de Lucía"
+         },
+         "three_pictures": true
+        }
+       ],
+       "dances": [
+        "rumba-flamenca",
+        "bulerias",
+        "fandango",
+        "macarena-dance",
+        "sevillanas",
+        "solea",
+        "flamenco",
+        "paso-doble",
+        "muneira",
+        "passacaglia",
+        "zapateado-spain",
+        "fandango-spain",
+        "sardana",
+        "jota-aragonesa",
+        "jota-spain"
+       ]
+      },
+      {
        "choice": "GB",
        "says": "United Kingdom",
        "dances_that_may_be_taught": 63,
-       "ready_dances": 14,
-       "with_a_moment_of_a_lesson": 14,
+       "ready_dances": 15,
+       "with_a_moment_of_a_lesson": 15,
        "with_the_dance_danced": 7,
        "with_a_song_named": 6,
        "with_three_pictures": 8,
@@ -1036,54 +1085,8 @@
         "ballroom-dance",
         "regency-dance",
         "highland-dance",
-        "sequence-dance"
-       ]
-      },
-      {
-       "choice": "ES",
-       "says": "Spain",
-       "dances_that_may_be_taught": 36,
-       "ready_dances": 13,
-       "with_a_moment_of_a_lesson": 13,
-       "with_the_dance_danced": 4,
-       "with_a_song_named": 9,
-       "with_three_pictures": 4,
-       "to_show": [
-        {
-         "dance": "bulerias",
-         "name": "Bulerias",
-         "country": "Spain",
-         "moment": {
-          "what": "demo",
-          "the_dance_danced": true,
-          "url": "https://www.youtube.com/watch?v=QkIjEOpNWzg&t=86s",
-          "youtube_id": "QkIjEOpNWzg",
-          "start": 86,
-          "end": 126,
-          "seconds": 40,
-          "the_lesson_study_says": "The teacher performs the complete sequence."
-         },
-         "song": {
-          "title": "Gitana te quiero",
-          "artist": "Camarón de la Isla"
-         },
-         "three_pictures": false
-        }
-       ],
-       "dances": [
-        "bulerias",
-        "fandango",
-        "macarena-dance",
-        "solea",
-        "flamenco",
-        "paso-doble",
-        "muneira",
-        "passacaglia",
-        "zapateado-spain",
-        "fandango-spain",
-        "sardana",
-        "jota-aragonesa",
-        "jota-spain"
+        "sequence-dance",
+        "formation-dance"
        ]
       },
       {
@@ -1318,6 +1321,40 @@
        ]
       },
       {
+       "choice": "UA",
+       "says": "Ukraine",
+       "dances_that_may_be_taught": 14,
+       "ready_dances": 3,
+       "with_a_moment_of_a_lesson": 3,
+       "with_the_dance_danced": 1,
+       "with_a_song_named": 0,
+       "with_three_pictures": 3,
+       "to_show": [
+        {
+         "dance": "hopak",
+         "name": "Hopak",
+         "country": "Ukraine",
+         "moment": {
+          "what": "demo",
+          "the_dance_danced": true,
+          "url": "https://www.youtube.com/watch?v=rQ2OmTJrbHY&t=19s",
+          "youtube_id": "rQ2OmTJrbHY",
+          "start": 19,
+          "end": 59,
+          "seconds": 40,
+          "the_lesson_study_says": "Dance demonstration"
+         },
+         "song": null,
+         "three_pictures": true
+        }
+       ],
+       "dances": [
+        "hopak",
+        "qaytarma",
+        "vesnianky"
+       ]
+      },
+      {
        "choice": "AT",
        "says": "Austria",
        "dances_that_may_be_taught": 5,
@@ -1483,39 +1520,6 @@
        "dances": [
         "kolo-dance",
         "kolo-serbia"
-       ]
-      },
-      {
-       "choice": "UA",
-       "says": "Ukraine",
-       "dances_that_may_be_taught": 14,
-       "ready_dances": 2,
-       "with_a_moment_of_a_lesson": 2,
-       "with_the_dance_danced": 0,
-       "with_a_song_named": 0,
-       "with_three_pictures": 2,
-       "to_show": [
-        {
-         "dance": "qaytarma",
-         "name": "Qaytarma",
-         "country": "Ukraine",
-         "moment": {
-          "what": "slow",
-          "the_dance_danced": false,
-          "url": "https://www.youtube.com/watch?v=BStsAenCbgE&t=339s",
-          "youtube_id": "BStsAenCbgE",
-          "start": 339,
-          "end": 367,
-          "seconds": 28,
-          "the_lesson_study_says": "Speeding up the motalka step practice"
-         },
-         "song": null,
-         "three_pictures": true
-        }
-       ],
-       "dances": [
-        "qaytarma",
-        "vesnianky"
        ]
       },
       {
@@ -1708,12 +1712,32 @@
      "choice": "Caribbean",
      "says": "Caribbean",
      "dances_that_may_be_taught": 68,
-     "ready_dances": 20,
-     "with_a_moment_of_a_lesson": 20,
-     "with_the_dance_danced": 9,
-     "with_a_song_named": 16,
-     "with_three_pictures": 5,
+     "ready_dances": 22,
+     "with_a_moment_of_a_lesson": 22,
+     "with_the_dance_danced": 10,
+     "with_a_song_named": 17,
+     "with_three_pictures": 6,
      "to_show": [
+      {
+       "dance": "zouk-french-antilles",
+       "name": "Zouk",
+       "country": "Guadeloupe",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk&t=5s",
+        "youtube_id": "rc2gBnq_hnk",
+        "start": 5,
+        "end": 45,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher and his partner demonstrate ten basic Zouk steps."
+       },
+       "song": {
+        "title": "Zouk la sé sèl médikaman nou ni",
+        "artist": "Kassav’"
+       },
+       "three_pictures": true
+      },
       {
        "dance": "rueda-de-casino",
        "name": "Rueda de Casino",
@@ -1753,29 +1777,10 @@
         "artist": "Juan Luis Guerra"
        },
        "three_pictures": false
-      },
-      {
-       "dance": "soca",
-       "name": "Soca",
-       "country": "Trinidad and Tobago",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=UJ9OUu35igU&t=0s",
-        "youtube_id": "UJ9OUu35igU",
-        "start": 0,
-        "end": 6,
-        "seconds": 6,
-        "the_lesson_study_says": "Group dancing together to music"
-       },
-       "song": {
-        "title": "Indrani",
-        "artist": "Lord Shorty"
-       },
-       "three_pictures": false
       }
      ],
      "dances": [
+      "zouk-french-antilles",
       "rueda-de-casino",
       "bachata",
       "soca",
@@ -1795,10 +1800,11 @@
       "biguine-martinique",
       "guaracha",
       "cuban-rumba",
-      "pachanga"
+      "pachanga",
+      "sandungueo"
      ],
      "places": 12,
-     "places_with_a_ready_dance": 6,
+     "places_with_a_ready_dance": 7,
      "then": [
       {
        "choice": "CU",
@@ -1884,6 +1890,42 @@
        ]
       },
       {
+       "choice": "GP",
+       "says": "Guadeloupe",
+       "dances_that_may_be_taught": 9,
+       "ready_dances": 2,
+       "with_a_moment_of_a_lesson": 2,
+       "with_the_dance_danced": 2,
+       "with_a_song_named": 1,
+       "with_three_pictures": 1,
+       "to_show": [
+        {
+         "dance": "zouk-french-antilles",
+         "name": "Zouk",
+         "country": "Guadeloupe",
+         "moment": {
+          "what": "demo",
+          "the_dance_danced": true,
+          "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk&t=5s",
+          "youtube_id": "rc2gBnq_hnk",
+          "start": 5,
+          "end": 45,
+          "seconds": 40,
+          "the_lesson_study_says": "The teacher and his partner demonstrate ten basic Zouk steps."
+         },
+         "song": {
+          "title": "Zouk la sé sèl médikaman nou ni",
+          "artist": "Kassav’"
+         },
+         "three_pictures": true
+        }
+       ],
+       "dances": [
+        "zouk-french-antilles",
+        "gwoka"
+       ]
+      },
+      {
        "choice": "JM",
        "says": "Jamaica",
        "dances_that_may_be_taught": 7,
@@ -1920,38 +1962,6 @@
        ]
       },
       {
-       "choice": "GP",
-       "says": "Guadeloupe",
-       "dances_that_may_be_taught": 9,
-       "ready_dances": 1,
-       "with_a_moment_of_a_lesson": 1,
-       "with_the_dance_danced": 1,
-       "with_a_song_named": 0,
-       "with_three_pictures": 0,
-       "to_show": [
-        {
-         "dance": "gwoka",
-         "name": "Gwoka",
-         "country": "Guadeloupe",
-         "moment": {
-          "what": "demo",
-          "the_dance_danced": true,
-          "url": "https://www.youtube.com/watch?v=VcUR76prNVk&t=47s",
-          "youtube_id": "VcUR76prNVk",
-          "start": 47,
-          "end": 87,
-          "seconds": 40,
-          "the_lesson_study_says": "Full demonstration of the dance by instructors with live drummers"
-         },
-         "song": null,
-         "three_pictures": false
-        }
-       ],
-       "dances": [
-        "gwoka"
-       ]
-      },
-      {
        "choice": "MQ",
        "says": "Martinique/Trinidad",
        "dances_that_may_be_taught": 4,
@@ -1984,6 +1994,38 @@
        ],
        "dances": [
         "biguine-martinique"
+       ]
+      },
+      {
+       "choice": "PR",
+       "says": "Puerto Rico",
+       "dances_that_may_be_taught": 10,
+       "ready_dances": 1,
+       "with_a_moment_of_a_lesson": 1,
+       "with_the_dance_danced": 0,
+       "with_a_song_named": 0,
+       "with_three_pictures": 0,
+       "to_show": [
+        {
+         "dance": "sandungueo",
+         "name": "Sandungueo",
+         "country": "Puerto Rico",
+         "moment": {
+          "what": "breakdown",
+          "the_dance_danced": false,
+          "url": "https://www.youtube.com/watch?v=H7D3TUEcRkU&t=20s",
+          "youtube_id": "H7D3TUEcRkU",
+          "start": 20,
+          "end": 52,
+          "seconds": 32,
+          "the_lesson_study_says": "The teacher breaks down the first step, focusing on hip movement from side to side."
+         },
+         "song": null,
+         "three_pictures": false
+        }
+       ],
+       "dances": [
+        "sandungueo"
        ]
       },
       {
@@ -2027,7 +2069,6 @@
       "Dominica",
       "Grenada",
       "Haiti",
-      "Puerto Rico",
       "The Bahamas"
      ]
     },
@@ -2035,11 +2076,11 @@
      "choice": "North America",
      "says": "North America",
      "dances_that_may_be_taught": 176,
-     "ready_dances": 48,
-     "with_a_moment_of_a_lesson": 48,
-     "with_the_dance_danced": 19,
-     "with_a_song_named": 27,
-     "with_three_pictures": 23,
+     "ready_dances": 51,
+     "with_a_moment_of_a_lesson": 51,
+     "with_the_dance_danced": 20,
+     "with_a_song_named": 28,
+     "with_three_pictures": 25,
      "to_show": [
       {
        "dance": "cupid-shuffle",
@@ -2107,6 +2148,7 @@
       "go-go-dancing",
       "line-dance",
       "madison",
+      "voguing",
       "breaking-usa",
       "hustle",
       "rhumba",
@@ -2116,8 +2158,8 @@
       "tap-dance",
       "harlem-shake",
       "big-apple",
-      "zydeco",
       "gloving",
+      "zydeco",
       "texas-tommy-dance",
       "blues-dancing",
       "stepping",
@@ -2141,8 +2183,7 @@
       "quebradita",
       "tap-dance-usa",
       "cotton-eyed-joe",
-      "acro-dance",
-      "chilena-mexico"
+      "acro-dance"
      ],
      "places": 4,
      "places_with_a_ready_dance": 2,
@@ -2151,11 +2192,11 @@
        "choice": "US",
        "says": "United States and Canada",
        "dances_that_may_be_taught": 160,
-       "ready_dances": 41,
-       "with_a_moment_of_a_lesson": 41,
-       "with_the_dance_danced": 19,
-       "with_a_song_named": 22,
-       "with_three_pictures": 20,
+       "ready_dances": 43,
+       "with_a_moment_of_a_lesson": 43,
+       "with_the_dance_danced": 20,
+       "with_a_song_named": 23,
+       "with_three_pictures": 21,
        "to_show": [
         {
          "dance": "cupid-shuffle",
@@ -2183,6 +2224,7 @@
         "go-go-dancing",
         "line-dance",
         "madison",
+        "voguing",
         "breaking-usa",
         "hustle",
         "rhumba",
@@ -2192,8 +2234,8 @@
         "tap-dance",
         "harlem-shake",
         "big-apple",
-        "zydeco",
         "gloving",
+        "zydeco",
         "texas-tommy-dance",
         "blues-dancing",
         "stepping",
@@ -2213,23 +2255,22 @@
         "tap-dance-usa",
         "cotton-eyed-joe",
         "acro-dance",
+        "square-dance",
         "tribal-fusion-belly-dance",
         "clogging",
-        "square-dance",
         "jazz-dance",
-        "blues-dance",
-        "contra-dance"
+        "cat-daddy"
        ]
       },
       {
        "choice": "MX",
        "says": "Mexico",
        "dances_that_may_be_taught": 12,
-       "ready_dances": 7,
-       "with_a_moment_of_a_lesson": 7,
+       "ready_dances": 8,
+       "with_a_moment_of_a_lesson": 8,
        "with_the_dance_danced": 0,
        "with_a_song_named": 5,
-       "with_three_pictures": 3,
+       "with_three_pictures": 4,
        "to_show": [
         {
          "dance": "fandango-jarocho-mexico",
@@ -2259,6 +2300,7 @@
         "la-bamba",
         "quebradita",
         "chilena-mexico",
+        "son-jarocho",
         "chiapanecas"
        ]
       }
@@ -2295,8 +2337,8 @@
      "choice": "South America",
      "says": "South America",
      "dances_that_may_be_taught": 97,
-     "ready_dances": 43,
-     "with_a_moment_of_a_lesson": 43,
+     "ready_dances": 44,
+     "with_a_moment_of_a_lesson": 44,
      "with_the_dance_danced": 19,
      "with_a_song_named": 14,
      "with_three_pictures": 14,
@@ -2572,6 +2614,40 @@
        ]
       },
       {
+       "choice": "BO",
+       "says": "Peru",
+       "dances_that_may_be_taught": 8,
+       "ready_dances": 3,
+       "with_a_moment_of_a_lesson": 3,
+       "with_the_dance_danced": 1,
+       "with_a_song_named": 0,
+       "with_three_pictures": 0,
+       "to_show": [
+        {
+         "dance": "kullawada",
+         "name": "Kullawada",
+         "country": "Bolivia",
+         "moment": {
+          "what": "demo",
+          "the_dance_danced": true,
+          "url": "https://www.youtube.com/watch?v=x7A04D1Zbc8&t=338s",
+          "youtube_id": "x7A04D1Zbc8",
+          "start": 338,
+          "end": 378,
+          "seconds": 40,
+          "the_lesson_study_says": "Full demonstration with music and full body"
+         },
+         "song": null,
+         "three_pictures": false
+        }
+       ],
+       "dances": [
+        "kullawada",
+        "carnavalito",
+        "tobas"
+       ]
+      },
+      {
        "choice": "EC",
        "says": "Ecuador",
        "dances_that_may_be_taught": 3,
@@ -2602,39 +2678,6 @@
        "dances": [
         "bomba-del-chota",
         "sanjuanito"
-       ]
-      },
-      {
-       "choice": "BO",
-       "says": "Peru",
-       "dances_that_may_be_taught": 8,
-       "ready_dances": 2,
-       "with_a_moment_of_a_lesson": 2,
-       "with_the_dance_danced": 1,
-       "with_a_song_named": 0,
-       "with_three_pictures": 0,
-       "to_show": [
-        {
-         "dance": "kullawada",
-         "name": "Kullawada",
-         "country": "Bolivia",
-         "moment": {
-          "what": "demo",
-          "the_dance_danced": true,
-          "url": "https://www.youtube.com/watch?v=x7A04D1Zbc8&t=338s",
-          "youtube_id": "x7A04D1Zbc8",
-          "start": 338,
-          "end": 378,
-          "seconds": 40,
-          "the_lesson_study_says": "Full demonstration with music and full body"
-         },
-         "song": null,
-         "three_pictures": false
-        }
-       ],
-       "dances": [
-        "kullawada",
-        "tobas"
        ]
       },
       {
@@ -3110,12 +3153,29 @@
      "choice": "Southeast Asia",
      "says": "Southeast Asia",
      "dances_that_may_be_taught": 74,
-     "ready_dances": 15,
-     "with_a_moment_of_a_lesson": 15,
-     "with_the_dance_danced": 7,
+     "ready_dances": 16,
+     "with_a_moment_of_a_lesson": 16,
+     "with_the_dance_danced": 8,
      "with_a_song_named": 0,
-     "with_three_pictures": 13,
+     "with_three_pictures": 14,
      "to_show": [
+      {
+       "dance": "gambyong",
+       "name": "Gambyong",
+       "country": "Indonesia",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=9yGJ7g7-ByI&t=95s",
+        "youtube_id": "9yGJ7g7-ByI",
+        "start": 95,
+        "end": 135,
+        "seconds": 40,
+        "the_lesson_study_says": "Full demonstration of Tari Gambyong Pareanom accompanied by traditional gamelan music."
+       },
+       "song": null,
+       "three_pictures": true
+      },
       {
        "dance": "janger",
        "name": "Janger",
@@ -3149,26 +3209,10 @@
        },
        "song": null,
        "three_pictures": true
-      },
-      {
-       "dance": "randai-minangkabau",
-       "name": "Randai",
-       "country": "Indonesia",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=ipDtO9pvqiE&t=112s",
-        "youtube_id": "ipDtO9pvqiE",
-        "start": 112,
-        "end": 152,
-        "seconds": 40,
-        "the_lesson_study_says": "Performance showcase of contemporary Randai tradition"
-       },
-       "song": null,
-       "three_pictures": true
       }
      ],
      "dances": [
+      "gambyong",
       "janger",
       "lam-vong-laos",
       "randai-minangkabau",
@@ -3177,11 +3221,11 @@
       "khon-thailand",
       "sisingaan",
       "traditional-vietnamese-dance",
+      "saman-aceh-indonesia",
       "topeng-cirebon-java",
       "cendrawasih",
-      "lilin-dance",
-      "saman-aceh-indonesia",
       "condong",
+      "lilin-dance",
       "apsara-dance",
       "dikir-barat"
      ],
@@ -3192,41 +3236,42 @@
        "choice": "ID",
        "says": "Indonesia",
        "dances_that_may_be_taught": 40,
-       "ready_dances": 10,
-       "with_a_moment_of_a_lesson": 10,
-       "with_the_dance_danced": 5,
+       "ready_dances": 11,
+       "with_a_moment_of_a_lesson": 11,
+       "with_the_dance_danced": 6,
        "with_a_song_named": 0,
-       "with_three_pictures": 10,
+       "with_three_pictures": 11,
        "to_show": [
         {
-         "dance": "janger",
-         "name": "Janger",
+         "dance": "gambyong",
+         "name": "Gambyong",
          "country": "Indonesia",
          "moment": {
           "what": "demo",
           "the_dance_danced": true,
-          "url": "https://www.youtube.com/watch?v=ttkP2gW6DHg&t=50s",
-          "youtube_id": "ttkP2gW6DHg",
-          "start": 50,
-          "end": 90,
+          "url": "https://www.youtube.com/watch?v=9yGJ7g7-ByI&t=95s",
+          "youtube_id": "9yGJ7g7-ByI",
+          "start": 95,
+          "end": 135,
           "seconds": 40,
-          "the_lesson_study_says": "The two dancers perform the Janger routine to music."
+          "the_lesson_study_says": "Full demonstration of Tari Gambyong Pareanom accompanied by traditional gamelan music."
          },
          "song": null,
          "three_pictures": true
         }
        ],
        "dances": [
+        "gambyong",
         "janger",
         "randai-minangkabau",
         "yapong-dance",
         "tandok-dance",
         "sisingaan",
+        "saman-aceh-indonesia",
         "topeng-cirebon-java",
         "cendrawasih",
-        "lilin-dance",
-        "saman-aceh-indonesia",
-        "condong"
+        "condong",
+        "lilin-dance"
        ]
       },
       {
@@ -3423,9 +3468,9 @@
      "choice": "Oceania",
      "says": "Oceania",
      "dances_that_may_be_taught": 30,
-     "ready_dances": 7,
-     "with_a_moment_of_a_lesson": 7,
-     "with_the_dance_danced": 2,
+     "ready_dances": 8,
+     "with_a_moment_of_a_lesson": 8,
+     "with_the_dance_danced": 3,
      "with_a_song_named": 2,
      "with_three_pictures": 3,
      "to_show": [
@@ -3467,29 +3512,27 @@
        "three_pictures": true
       },
       {
-       "dance": "nutbush",
-       "name": "Nutbush",
+       "dance": "bush-dance",
+       "name": "Bush dance",
        "country": "Australia",
        "moment": {
-        "what": "breakdown",
-        "the_dance_danced": false,
-        "url": "https://www.youtube.com/watch?v=-ZE59UXHeTU&t=141s",
-        "youtube_id": "-ZE59UXHeTU",
-        "start": 141,
-        "end": 181,
-        "seconds": 40,
-        "the_lesson_study_says": "Step-by-step verbal breakdown of side taps, back taps, knee raises, and kicks"
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=wn1LnTcGXDU&t=27s",
+        "youtube_id": "wn1LnTcGXDU",
+        "start": 27,
+        "end": 54,
+        "seconds": 27,
+        "the_lesson_study_says": "Full demonstration of the bush dance sequence."
        },
-       "song": {
-        "title": "Nutbush City Limits",
-        "artist": "Ike & Tina Turner"
-       },
+       "song": null,
        "three_pictures": false
       }
      ],
      "dances": [
       "haka",
       "soke",
+      "bush-dance",
       "nutbush",
       "fa-ataupati",
       "ori-tahiti",
@@ -3499,6 +3542,39 @@
      "places": 15,
      "places_with_a_ready_dance": 5,
      "then": [
+      {
+       "choice": "AU",
+       "says": "Australia",
+       "dances_that_may_be_taught": 4,
+       "ready_dances": 2,
+       "with_a_moment_of_a_lesson": 2,
+       "with_the_dance_danced": 1,
+       "with_a_song_named": 1,
+       "with_three_pictures": 0,
+       "to_show": [
+        {
+         "dance": "bush-dance",
+         "name": "Bush dance",
+         "country": "Australia",
+         "moment": {
+          "what": "demo",
+          "the_dance_danced": true,
+          "url": "https://www.youtube.com/watch?v=wn1LnTcGXDU&t=27s",
+          "youtube_id": "wn1LnTcGXDU",
+          "start": 27,
+          "end": 54,
+          "seconds": 27,
+          "the_lesson_study_says": "Full demonstration of the bush dance sequence."
+         },
+         "song": null,
+         "three_pictures": false
+        }
+       ],
+       "dances": [
+        "bush-dance",
+        "nutbush"
+       ]
+      },
       {
        "choice": "PF",
        "says": "French Polynesia",
@@ -3563,41 +3639,6 @@
        "dances": [
         "soke",
         "ula"
-       ]
-      },
-      {
-       "choice": "AU",
-       "says": "Australia",
-       "dances_that_may_be_taught": 4,
-       "ready_dances": 1,
-       "with_a_moment_of_a_lesson": 1,
-       "with_the_dance_danced": 0,
-       "with_a_song_named": 1,
-       "with_three_pictures": 0,
-       "to_show": [
-        {
-         "dance": "nutbush",
-         "name": "Nutbush",
-         "country": "Australia",
-         "moment": {
-          "what": "breakdown",
-          "the_dance_danced": false,
-          "url": "https://www.youtube.com/watch?v=-ZE59UXHeTU&t=141s",
-          "youtube_id": "-ZE59UXHeTU",
-          "start": 141,
-          "end": 181,
-          "seconds": 40,
-          "the_lesson_study_says": "Step-by-step verbal breakdown of side taps, back taps, knee raises, and kicks"
-         },
-         "song": {
-          "title": "Nutbush City Limits",
-          "artist": "Ike & Tina Turner"
-         },
-         "three_pictures": false
-        }
-       ],
-       "dances": [
-        "nutbush"
        ]
       },
       {
@@ -3692,12 +3733,29 @@
      "choice": "classical-court",
      "says": "Classical & court",
      "dances_that_may_be_taught": 69,
-     "ready_dances": 14,
-     "with_a_moment_of_a_lesson": 13,
-     "with_the_dance_danced": 3,
+     "ready_dances": 15,
+     "with_a_moment_of_a_lesson": 14,
+     "with_the_dance_danced": 4,
      "with_a_song_named": 3,
-     "with_three_pictures": 8,
+     "with_three_pictures": 9,
      "to_show": [
+      {
+       "dance": "gambyong",
+       "name": "Gambyong",
+       "country": "Indonesia",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=9yGJ7g7-ByI&t=95s",
+        "youtube_id": "9yGJ7g7-ByI",
+        "start": 95,
+        "end": 135,
+        "seconds": 40,
+        "the_lesson_study_says": "Full demonstration of Tari Gambyong Pareanom accompanied by traditional gamelan music."
+       },
+       "song": null,
+       "three_pictures": true
+      },
       {
        "dance": "yakshagana",
        "name": "Yakshagana",
@@ -3731,26 +3789,10 @@
        },
        "song": null,
        "three_pictures": true
-      },
-      {
-       "dance": "khon-thailand",
-       "name": "Khon",
-       "country": "Thailand",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=tsZvMOYtaXs&t=190s",
-        "youtube_id": "tsZvMOYtaXs",
-        "start": 190,
-        "end": 215,
-        "seconds": 25,
-        "the_lesson_study_says": "The teacher demonstrates the 'Ten Sao' posture."
-       },
-       "song": null,
-       "three_pictures": true
       }
      ],
      "dances": [
+      "gambyong",
       "yakshagana",
       "dunhuang-dance",
       "khon-thailand",
@@ -3771,11 +3813,11 @@
      "choice": "folk-circle",
      "says": "Folk & circle",
      "dances_that_may_be_taught": 682,
-     "ready_dances": 133,
-     "with_a_moment_of_a_lesson": 133,
-     "with_the_dance_danced": 49,
+     "ready_dances": 137,
+     "with_a_moment_of_a_lesson": 137,
+     "with_the_dance_danced": 52,
      "with_a_song_named": 36,
-     "with_three_pictures": 64,
+     "with_three_pictures": 66,
      "to_show": [
       {
        "dance": "cumbia",
@@ -3856,6 +3898,7 @@
       "kochari",
       "schuhplattler",
       "clog-dance",
+      "hopak",
       "bulgarian-folk-dance",
       "janger",
       "kolo-dance",
@@ -3873,24 +3916,43 @@
       "zeibekiko",
       "kalamatianos",
       "khaleegy",
+      "kizomba-angola",
       "marinera-nortena",
       "treble-reel",
       "zamacueca",
-      "biyelgee",
-      "chamame",
-      "gato-artform"
+      "biyelgee"
      ]
     },
     {
      "choice": "latin-caribbean",
      "says": "Latin & Caribbean",
      "dances_that_may_be_taught": 29,
-     "ready_dances": 15,
-     "with_a_moment_of_a_lesson": 15,
-     "with_the_dance_danced": 7,
-     "with_a_song_named": 12,
-     "with_three_pictures": 4,
+     "ready_dances": 16,
+     "with_a_moment_of_a_lesson": 16,
+     "with_the_dance_danced": 8,
+     "with_a_song_named": 13,
+     "with_three_pictures": 5,
      "to_show": [
+      {
+       "dance": "zouk-french-antilles",
+       "name": "Zouk",
+       "country": "Guadeloupe",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk&t=5s",
+        "youtube_id": "rc2gBnq_hnk",
+        "start": 5,
+        "end": 45,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher and his partner demonstrate ten basic Zouk steps."
+       },
+       "song": {
+        "title": "Zouk la sé sèl médikaman nou ni",
+        "artist": "Kassav’"
+       },
+       "three_pictures": true
+      },
       {
        "dance": "rueda-de-casino",
        "name": "Rueda de Casino",
@@ -3930,29 +3992,10 @@
         "artist": "Juan Luis Guerra"
        },
        "three_pictures": false
-      },
-      {
-       "dance": "bolero",
-       "name": "Bolero",
-       "country": "Cuba",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=tr9SzPEmg5Y&t=215s",
-        "youtube_id": "tr9SzPEmg5Y",
-        "start": 215,
-        "end": 255,
-        "seconds": 40,
-        "the_lesson_study_says": "The teachers perform the full combination of steps."
-       },
-       "song": {
-        "title": "Besame Mucho",
-        "artist": "Consuelo Velázquez"
-       },
-       "three_pictures": false
       }
      ],
      "dances": [
+      "zouk-french-antilles",
       "rueda-de-casino",
       "bachata",
       "bolero",
@@ -4046,10 +4089,10 @@
       "big-apple",
       "casino-cuban",
       "charme",
+      "gwoka",
       "mapale",
       "zydeco",
       "bomba-del-chota",
-      "gwoka",
       "texas-tommy-dance",
       "blues-dancing",
       "samba",
@@ -4075,11 +4118,11 @@
      "choice": "street-urban",
      "says": "Street & urban",
      "dances_that_may_be_taught": 116,
-     "ready_dances": 26,
-     "with_a_moment_of_a_lesson": 26,
-     "with_the_dance_danced": 16,
-     "with_a_song_named": 20,
-     "with_three_pictures": 9,
+     "ready_dances": 29,
+     "with_a_moment_of_a_lesson": 29,
+     "with_the_dance_danced": 17,
+     "with_a_song_named": 21,
+     "with_three_pictures": 10,
      "to_show": [
       {
        "dance": "cupid-shuffle",
@@ -4146,6 +4189,7 @@
       "cupid-shuffle",
       "pantsula",
       "go-go-dancing",
+      "voguing",
       "breaking-usa",
       "hustle",
       "kuduro-angola",
@@ -4168,15 +4212,17 @@
       "turfing",
       "azonto-ghana",
       "mbalax",
-      "quebradita"
+      "quebradita",
+      "cat-daddy",
+      "sandungueo"
      ]
     },
     {
      "choice": "ballroom-partner",
      "says": "Ballroom & partner",
      "dances_that_may_be_taught": 65,
-     "ready_dances": 24,
-     "with_a_moment_of_a_lesson": 24,
+     "ready_dances": 25,
+     "with_a_moment_of_a_lesson": 25,
      "with_the_dance_danced": 11,
      "with_a_song_named": 11,
      "with_three_pictures": 9,
@@ -4266,7 +4312,8 @@
       "waltz",
       "hand-dancing",
       "schottische",
-      "varsovienne"
+      "varsovienne",
+      "formation-dance"
      ]
     },
     {
@@ -4363,13 +4410,13 @@
     {
      "choice": "young_children",
      "says": "a teacher made a lesson of it for children",
-     "dances_that_may_be_taught": 9,
-     "ready_dances": 2,
+     "dances_that_may_be_taught": 13,
+     "ready_dances": 4,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 2,
-     "with_the_dance_danced": 1,
+     "with_a_moment_of_a_lesson": 4,
+     "with_the_dance_danced": 2,
      "with_a_song_named": 0,
-     "with_three_pictures": 2,
+     "with_three_pictures": 4,
      "to_show": [
       {
        "dance": "schuhplattler",
@@ -4389,18 +4436,35 @@
        "three_pictures": true
       },
       {
-       "dance": "vesnianky",
-       "name": "Vesnianky",
+       "dance": "hopak",
+       "name": "Hopak",
        "country": "Ukraine",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=rQ2OmTJrbHY&t=19s",
+        "youtube_id": "rQ2OmTJrbHY",
+        "start": 19,
+        "end": 59,
+        "seconds": 40,
+        "the_lesson_study_says": "Dance demonstration"
+       },
+       "song": null,
+       "three_pictures": true
+      },
+      {
+       "dance": "son-jarocho",
+       "name": "Son Jarocho",
+       "country": "Mexico",
        "moment": {
         "what": "slow",
         "the_dance_danced": false,
-        "url": "https://www.youtube.com/watch?v=O4wgduA9cSM&t=12s",
-        "youtube_id": "O4wgduA9cSM",
-        "start": 12,
-        "end": 45,
-        "seconds": 33,
-        "the_lesson_study_says": "The students practice the steps at a slower tempo with the teacher's guidance."
+        "url": "https://www.youtube.com/watch?v=fZcT8fCoOR0&t=219s",
+        "youtube_id": "fZcT8fCoOR0",
+        "start": 219,
+        "end": 259,
+        "seconds": 40,
+        "the_lesson_study_says": "Practices the basic step turned around from the back view at a slow tempo."
        },
        "song": null,
        "three_pictures": true
@@ -4408,6 +4472,8 @@
      ],
      "dances": [
       "schuhplattler",
+      "hopak",
+      "son-jarocho",
       "vesnianky"
      ],
      "a_second_witness": "none can exist yet"
@@ -4460,12 +4526,12 @@
      "choice": "alone",
      "says": "it is danced alone",
      "dances_that_may_be_taught": 605,
-     "ready_dances": 119,
+     "ready_dances": 126,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 118,
-     "with_the_dance_danced": 52,
-     "with_a_song_named": 45,
-     "with_three_pictures": 50,
+     "with_a_moment_of_a_lesson": 125,
+     "with_the_dance_danced": 57,
+     "with_a_song_named": 48,
+     "with_three_pictures": 55,
      "to_show": [
       {
        "dance": "cupid-shuffle",
@@ -4488,6 +4554,26 @@
        "three_pictures": true
       },
       {
+       "dance": "zouk-french-antilles",
+       "name": "Zouk",
+       "country": "Guadeloupe",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk&t=5s",
+        "youtube_id": "rc2gBnq_hnk",
+        "start": 5,
+        "end": 45,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher and his partner demonstrate ten basic Zouk steps."
+       },
+       "song": {
+        "title": "Zouk la sé sèl médikaman nou ni",
+        "artist": "Kassav’"
+       },
+       "three_pictures": true
+      },
+      {
        "dance": "pantsula",
        "name": "Pantsula",
        "country": "South Africa",
@@ -4506,34 +4592,17 @@
         "artist": "Kendrick Lamar & SZA"
        },
        "three_pictures": true
-      },
-      {
-       "dance": "go-go-dancing",
-       "name": "go-go dancing",
-       "country": "United States",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=nbXqJ8-5ipo&t=94s",
-        "youtube_id": "nbXqJ8-5ipo",
-        "start": 94,
-        "end": 134,
-        "seconds": 40,
-        "the_lesson_study_says": "The teacher demonstrates all 10 moves in sequence."
-       },
-       "song": {
-        "title": "Little Miss Go-Go",
-        "artist": "Gary Lewis & the Playboys"
-       },
-       "three_pictures": true
       }
      ],
      "dances": [
       "cupid-shuffle",
+      "zouk-french-antilles",
       "pantsula",
+      "rumba-flamenca",
       "go-go-dancing",
       "line-dance",
       "madison",
+      "voguing",
       "haka",
       "hornpipe-britain",
       "maypole-dance",
@@ -4551,7 +4620,9 @@
       "gujo-odori",
       "jhumar-pakistan",
       "clog-dance",
+      "gambyong",
       "harlem-shake",
+      "hopak",
       "randai-minangkabau",
       "yapong-dance",
       "klompendansen",
@@ -4563,24 +4634,19 @@
       "zeybek",
       "zeibekiko",
       "charme",
-      "kalamatianos",
-      "mapale",
-      "courante",
-      "gloving",
-      "gwoka",
-      "khaleegy"
+      "gloving"
      ]
     },
     {
      "choice": "with_a_partner",
      "says": "it is danced by two",
      "dances_that_may_be_taught": 359,
-     "ready_dances": 109,
-     "of_them_held_by_two_kinds_of_witness": 11,
-     "with_a_moment_of_a_lesson": 109,
-     "with_the_dance_danced": 38,
-     "with_a_song_named": 51,
-     "with_three_pictures": 38,
+     "ready_dances": 115,
+     "of_them_held_by_two_kinds_of_witness": 13,
+     "with_a_moment_of_a_lesson": 115,
+     "with_the_dance_danced": 41,
+     "with_a_song_named": 52,
+     "with_three_pictures": 40,
      "to_show": [
       {
        "dance": "hustle",
@@ -4649,14 +4715,17 @@
       "viennese-waltz",
       "virginia-reel",
       "argentine-tango",
+      "bush-dance",
       "queer-tango",
       "lambada",
       "waltz",
       "contra-dance",
       "landler",
       "schottische",
+      "formation-dance",
       "cumbia",
       "polka",
+      "zouk-french-antilles",
       "rueda-de-casino",
       "forro",
       "maypole-dance",
@@ -4678,24 +4747,21 @@
       "marinera",
       "zydeco",
       "courante",
+      "kizomba-angola",
       "marinera-nortena",
-      "schottische-bohemia",
-      "texas-tommy-dance",
-      "zamacueca",
-      "blues-dancing",
-      "chamame"
+      "schottische-bohemia"
      ]
     },
     {
      "choice": "in_a_group",
      "says": "it is danced in a circle, a line or a set",
      "dances_that_may_be_taught": 742,
-     "ready_dances": 177,
+     "ready_dances": 187,
      "of_them_held_by_two_kinds_of_witness": 5,
-     "with_a_moment_of_a_lesson": 177,
-     "with_the_dance_danced": 71,
-     "with_a_song_named": 63,
-     "with_three_pictures": 86,
+     "with_a_moment_of_a_lesson": 187,
+     "with_the_dance_danced": 76,
+     "with_a_song_named": 65,
+     "with_three_pictures": 90,
      "to_show": [
       {
        "dance": "line-dance",
@@ -4762,11 +4828,13 @@
       "cotton-eyed-joe",
       "jazz-dance",
       "cumbia",
-      "polka",
       "cupid-shuffle",
+      "polka",
+      "zouk-french-antilles",
       "pantsula",
       "rueda-de-casino",
       "madison",
+      "voguing",
       "haka",
       "breaking-usa",
       "maypole-dance",
@@ -4788,14 +4856,12 @@
       "clog-dance",
       "cueca",
       "currulao",
+      "hopak",
       "yakshagana",
       "bulgarian-folk-dance",
       "ceroc",
       "janger",
-      "kolo-dance",
-      "lam-vong-laos",
-      "randai-minangkabau",
-      "soke"
+      "kolo-dance"
      ]
     },
     {
@@ -4916,11 +4982,11 @@
     {
      "choice": "travels_across_the_floor",
      "says": "it travels: it needs a floor to cross",
-     "dances_that_may_be_taught": 215,
-     "ready_dances": 75,
+     "dances_that_may_be_taught": 217,
+     "ready_dances": 76,
      "of_them_held_by_two_kinds_of_witness": 11,
-     "with_a_moment_of_a_lesson": 75,
-     "with_the_dance_danced": 36,
+     "with_a_moment_of_a_lesson": 76,
+     "with_the_dance_danced": 37,
      "with_a_song_named": 32,
      "with_three_pictures": 37,
      "to_show": [
@@ -4945,23 +5011,6 @@
        "three_pictures": false
       },
       {
-       "dance": "schottische-bohemia",
-       "name": "Schottische",
-       "country": "Czechia",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=JHWQUEEEcLQ&t=195s",
-        "youtube_id": "JHWQUEEEcLQ",
-        "start": 195,
-        "end": 235,
-        "seconds": 40,
-        "the_lesson_study_says": "The teacher and her partner demonstrate the full dance."
-       },
-       "song": null,
-       "three_pictures": false
-      },
-      {
        "dance": "kizomba-angola",
        "name": "Kizomba",
        "country": "Angola",
@@ -4977,12 +5026,29 @@
        },
        "song": null,
        "three_pictures": false
+      },
+      {
+       "dance": "schottische-bohemia",
+       "name": "Schottische",
+       "country": "Czechia",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=JHWQUEEEcLQ&t=195s",
+        "youtube_id": "JHWQUEEEcLQ",
+        "start": 195,
+        "end": 235,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher and her partner demonstrate the full dance."
+       },
+       "song": null,
+       "three_pictures": false
       }
      ],
      "dances": [
       "gay-gordons",
-      "schottische-bohemia",
       "kizomba-angola",
+      "schottische-bohemia",
       "paso-doble",
       "quickstep-england",
       "castle-walk",
@@ -4992,8 +5058,8 @@
       "sequence-dance",
       "mazurka",
       "cumbia",
-      "polka",
       "cupid-shuffle",
+      "polka",
       "pantsula",
       "forro",
       "line-dance",
@@ -5032,14 +5098,34 @@
     {
      "choice": "feet_stay_on_the_ground",
      "says": "the feet stay on the ground",
-     "dances_that_may_be_taught": 98,
-     "ready_dances": 34,
+     "dances_that_may_be_taught": 97,
+     "ready_dances": 36,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 34,
-     "with_the_dance_danced": 14,
-     "with_a_song_named": 21,
-     "with_three_pictures": 13,
+     "with_a_moment_of_a_lesson": 36,
+     "with_the_dance_danced": 15,
+     "with_a_song_named": 22,
+     "with_three_pictures": 15,
      "to_show": [
+      {
+       "dance": "zouk-french-antilles",
+       "name": "Zouk",
+       "country": "Guadeloupe",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk&t=5s",
+        "youtube_id": "rc2gBnq_hnk",
+        "start": 5,
+        "end": 45,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher and his partner demonstrate ten basic Zouk steps."
+       },
+       "song": {
+        "title": "Zouk la sé sèl médikaman nou ni",
+        "artist": "Kassav’"
+       },
+       "three_pictures": true
+      },
       {
        "dance": "forro",
        "name": "Forro",
@@ -5079,29 +5165,10 @@
         "artist": "The Massed Bands of the Household Division & The Bach Choir"
        },
        "three_pictures": true
-      },
-      {
-       "dance": "bachata",
-       "name": "Bachata",
-       "country": "Dominican Republic",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=oj-S6T4oZeU&t=11s",
-        "youtube_id": "oj-S6T4oZeU",
-        "start": 11,
-        "end": 51,
-        "seconds": 40,
-        "the_lesson_study_says": "The teachers perform 25 beginner bachata moves in a continuous sequence."
-       },
-       "song": {
-        "title": "Bachata rosa",
-        "artist": "Juan Luis Guerra"
-       },
-       "three_pictures": false
       }
      ],
      "dances": [
+      "zouk-french-antilles",
       "forro",
       "maypole-dance",
       "bachata",
@@ -5111,11 +5178,11 @@
       "an-dro",
       "sean-nos-dance",
       "khaleegy",
+      "kizomba-angola",
       "marinera-nortena",
       "treble-reel",
       "zamacueca",
       "blues-dancing",
-      "kizomba-angola",
       "merengue",
       "salsa",
       "cumbia-colombia",
@@ -5131,6 +5198,7 @@
       "nutbush",
       "minuet-france",
       "samba-de-roda-brazil",
+      "son-jarocho",
       "fa-ataupati",
       "jazz-dance",
       "pachanga",
@@ -5142,13 +5210,13 @@
     {
      "choice": "jumps_and_leaps",
      "says": "it jumps, hops or leaps",
-     "dances_that_may_be_taught": 310,
-     "ready_dances": 101,
+     "dances_that_may_be_taught": 311,
+     "ready_dances": 104,
      "of_them_held_by_two_kinds_of_witness": 12,
-     "with_a_moment_of_a_lesson": 101,
-     "with_the_dance_danced": 42,
+     "with_a_moment_of_a_lesson": 104,
+     "with_the_dance_danced": 43,
      "with_a_song_named": 32,
-     "with_three_pictures": 49,
+     "with_three_pictures": 50,
      "to_show": [
       {
        "dance": "clog-dance",
@@ -5231,6 +5299,7 @@
       "kochari",
       "schuhplattler",
       "currulao",
+      "hopak",
       "ceroc",
       "janger",
       "soke",
@@ -5241,17 +5310,16 @@
       "orunyege-ntogoro",
       "big-apple",
       "kalamatianos",
-      "zydeco",
-      "courante"
+      "zydeco"
      ]
     },
     {
      "choice": "bounces",
      "says": "it bounces",
      "dances_that_may_be_taught": 80,
-     "ready_dances": 25,
+     "ready_dances": 26,
      "of_them_held_by_two_kinds_of_witness": 1,
-     "with_a_moment_of_a_lesson": 25,
+     "with_a_moment_of_a_lesson": 26,
      "with_the_dance_danced": 9,
      "with_a_song_named": 10,
      "with_three_pictures": 11,
@@ -5337,8 +5405,9 @@
       "cotton-eyed-joe",
       "hora-romania",
       "regency-dance",
-      "halay",
       "saman-aceh-indonesia",
+      "halay",
+      "cat-daddy",
       "kachashi",
       "pachanga",
       "jig",
@@ -5348,13 +5417,13 @@
     {
      "choice": "turns_and_spins",
      "says": "it turns and spins",
-     "dances_that_may_be_taught": 196,
-     "ready_dances": 73,
+     "dances_that_may_be_taught": 201,
+     "ready_dances": 75,
      "of_them_held_by_two_kinds_of_witness": 18,
-     "with_a_moment_of_a_lesson": 72,
-     "with_the_dance_danced": 35,
-     "with_a_song_named": 34,
-     "with_three_pictures": 30,
+     "with_a_moment_of_a_lesson": 74,
+     "with_the_dance_danced": 36,
+     "with_a_song_named": 35,
+     "with_three_pictures": 31,
      "to_show": [
       {
        "dance": "cupid-shuffle",
@@ -5429,14 +5498,15 @@
       "winterguard",
       "merengue",
       "salsa",
-      "lambada",
       "merengue-dance",
+      "lambada",
       "castle-walk",
       "ballroom-dance",
       "waltz",
       "syrtos",
       "landler",
       "polka",
+      "zouk-french-antilles",
       "rueda-de-casino",
       "forro",
       "breaking-usa",
@@ -5456,20 +5526,19 @@
       "horos",
       "big-apple",
       "casino-cuban",
-      "schottische-bohemia",
-      "zamacueca"
+      "kizomba-angola"
      ]
     },
     {
      "choice": "hips",
      "says": "the hips lead",
-     "dances_that_may_be_taught": 98,
-     "ready_dances": 32,
+     "dances_that_may_be_taught": 99,
+     "ready_dances": 34,
      "of_them_held_by_two_kinds_of_witness": 3,
-     "with_a_moment_of_a_lesson": 32,
-     "with_the_dance_danced": 11,
-     "with_a_song_named": 15,
-     "with_three_pictures": 8,
+     "with_a_moment_of_a_lesson": 34,
+     "with_the_dance_danced": 12,
+     "with_a_song_named": 16,
+     "with_three_pictures": 9,
      "to_show": [
       {
        "dance": "batuque",
@@ -5533,6 +5602,7 @@
       "batuque",
       "sega",
       "ori-tahiti",
+      "zouk-french-antilles",
       "go-go-dancing",
       "bachata",
       "soca",
@@ -5541,13 +5611,13 @@
       "orunyege-ntogoro",
       "gwoka",
       "khaleegy",
+      "kizomba-angola",
       "texas-tommy-dance",
       "blues-dancing",
-      "kizomba-angola",
       "merengue",
       "bachata-dance",
-      "samba-ballroom-dance",
       "merengue-dance",
+      "samba-ballroom-dance",
       "hand-jive",
       "funana",
       "azonto-ghana",
@@ -5561,16 +5631,17 @@
       "festejo",
       "blues-dance",
       "tamure",
-      "jota-spain"
+      "jota-spain",
+      "sandungueo"
      ]
     },
     {
      "choice": "shoulders_and_chest",
      "says": "the shoulders and the chest lead",
      "dances_that_may_be_taught": 110,
-     "ready_dances": 28,
+     "ready_dances": 29,
      "of_them_held_by_two_kinds_of_witness": 1,
-     "with_a_moment_of_a_lesson": 28,
+     "with_a_moment_of_a_lesson": 29,
      "with_the_dance_danced": 14,
      "with_a_song_named": 10,
      "with_three_pictures": 13,
@@ -5660,6 +5731,7 @@
       "raqs-baladi-egypt",
       "azerbaijani-folk-dance",
       "jazz-dance",
+      "cat-daddy",
       "soran-bushi",
       "tamure"
      ]
@@ -5667,13 +5739,13 @@
     {
      "choice": "arms_and_hands",
      "says": "the arms and the hands lead",
-     "dances_that_may_be_taught": 310,
-     "ready_dances": 93,
-     "of_them_held_by_two_kinds_of_witness": 20,
-     "with_a_moment_of_a_lesson": 93,
-     "with_the_dance_danced": 40,
-     "with_a_song_named": 32,
-     "with_three_pictures": 39,
+     "dances_that_may_be_taught": 315,
+     "ready_dances": 99,
+     "of_them_held_by_two_kinds_of_witness": 21,
+     "with_a_moment_of_a_lesson": 99,
+     "with_the_dance_danced": 44,
+     "with_a_song_named": 33,
+     "with_three_pictures": 41,
      "to_show": [
       {
        "dance": "virginia-reel",
@@ -5745,16 +5817,18 @@
       "mbalax",
       "kalbelia-india",
       "qaytarma",
+      "square-dance",
       "traditional-vietnamese-dance",
       "yarkhushta",
       "oyilattam",
-      "square-dance",
       "saman-aceh-indonesia",
       "vesnianky",
+      "cat-daddy",
       "kachashi",
       "dikir-barat",
       "landler",
       "go-go-dancing",
+      "voguing",
       "haka",
       "hornpipe-britain",
       "breaking-usa",
@@ -5768,24 +5842,22 @@
       "gay-gordons",
       "schuhplattler",
       "capoeira",
+      "gambyong",
       "bulgarian-folk-dance",
       "janger",
-      "matki-dance",
-      "dunhuang-dance",
-      "orunyege-ntogoro",
-      "big-apple"
+      "matki-dance"
      ]
     },
     {
      "choice": "fast_feet",
      "says": "the feet do the work: heels, toes, stamps",
-     "dances_that_may_be_taught": 243,
-     "ready_dances": 98,
-     "of_them_held_by_two_kinds_of_witness": 19,
-     "with_a_moment_of_a_lesson": 98,
-     "with_the_dance_danced": 41,
-     "with_a_song_named": 42,
-     "with_three_pictures": 44,
+     "dances_that_may_be_taught": 245,
+     "ready_dances": 102,
+     "of_them_held_by_two_kinds_of_witness": 20,
+     "with_a_moment_of_a_lesson": 102,
+     "with_the_dance_danced": 44,
+     "with_a_song_named": 43,
+     "with_three_pictures": 47,
      "to_show": [
       {
        "dance": "cupid-shuffle",
@@ -5856,6 +5928,7 @@
       "marinera-nortena",
       "treble-reel",
       "gato-artform",
+      "bush-dance",
       "salsa",
       "samba",
       "charleston-stroll",
@@ -5871,6 +5944,7 @@
       "pantsula",
       "rueda-de-casino",
       "madison",
+      "voguing",
       "breaking-usa",
       "maypole-dance",
       "bachata",
@@ -5885,10 +5959,8 @@
       "clog-dance",
       "cueca",
       "currulao",
-      "kolo-dance",
-      "lam-vong-laos",
-      "sean-nos-dance",
-      "tandok-dance"
+      "hopak",
+      "kolo-dance"
      ]
     },
     {
@@ -5976,9 +6048,9 @@
       "zeibekiko",
       "marinera",
       "khaleegy",
+      "kizomba-angola",
       "blues-dancing",
       "chamame",
-      "kizomba-angola",
       "solea",
       "seungmu",
       "winterguard",
@@ -6009,12 +6081,12 @@
      "choice": "vigorous",
      "says": "it is fast or vigorous",
      "dances_that_may_be_taught": 352,
-     "ready_dances": 99,
+     "ready_dances": 104,
      "of_them_held_by_two_kinds_of_witness": 3,
-     "with_a_moment_of_a_lesson": 99,
-     "with_the_dance_danced": 37,
-     "with_a_song_named": 48,
-     "with_three_pictures": 39,
+     "with_a_moment_of_a_lesson": 104,
+     "with_the_dance_danced": 40,
+     "with_a_song_named": 49,
+     "with_three_pictures": 42,
      "to_show": [
       {
        "dance": "jumpstyle",
@@ -6084,6 +6156,7 @@
       "cumbia",
       "forro",
       "go-go-dancing",
+      "voguing",
       "haka",
       "hornpipe-britain",
       "soca",
@@ -6101,6 +6174,7 @@
       "kochari",
       "clog-dance",
       "currulao",
+      "hopak",
       "kolo-dance",
       "sogdian-whirl-dance",
       "khon-thailand",
@@ -6114,10 +6188,8 @@
       "zamacueca",
       "gato-artform",
       "luddi",
-      "wotagei",
-      "yablochko",
-      "samba",
-      "swing"
+      "sevillanas",
+      "wotagei"
      ]
     }
    ]
@@ -6130,13 +6202,13 @@
     {
      "choice": "easy_to_begin",
      "says": "a beginner can start it",
-     "dances_that_may_be_taught": 767,
-     "ready_dances": 247,
-     "of_them_held_by_two_kinds_of_witness": 63,
-     "with_a_moment_of_a_lesson": 246,
-     "with_the_dance_danced": 99,
-     "with_a_song_named": 92,
-     "with_three_pictures": 110,
+     "dances_that_may_be_taught": 771,
+     "ready_dances": 259,
+     "of_them_held_by_two_kinds_of_witness": 67,
+     "with_a_moment_of_a_lesson": 258,
+     "with_the_dance_danced": 106,
+     "with_a_song_named": 95,
+     "with_three_pictures": 116,
      "to_show": [
       {
        "dance": "cumbia",
@@ -6179,22 +6251,22 @@
        "three_pictures": true
       },
       {
-       "dance": "go-go-dancing",
-       "name": "go-go dancing",
-       "country": "United States",
+       "dance": "rumba-flamenca",
+       "name": "rumba flamenca",
+       "country": "Spain",
        "moment": {
         "what": "demo",
         "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=nbXqJ8-5ipo&t=94s",
-        "youtube_id": "nbXqJ8-5ipo",
-        "start": 94,
-        "end": 134,
+        "url": "https://www.youtube.com/watch?v=9yErBeNqkrQ&t=0s",
+        "youtube_id": "9yErBeNqkrQ",
+        "start": 0,
+        "end": 40,
         "seconds": 40,
-        "the_lesson_study_says": "The teacher demonstrates all 10 moves in sequence."
+        "the_lesson_study_says": "The teacher performs a short rumba flamenca sequence."
        },
        "song": {
-        "title": "Little Miss Go-Go",
-        "artist": "Gary Lewis & the Playboys"
+        "title": "Rio Ancho",
+        "artist": "Paco de Lucía"
        },
        "three_pictures": true
       }
@@ -6202,6 +6274,7 @@
      "dances": [
       "cumbia",
       "cupid-shuffle",
+      "rumba-flamenca",
       "go-go-dancing",
       "line-dance",
       "madison",
@@ -6230,6 +6303,7 @@
       "blues-dancing",
       "kummi-tamil-nadu",
       "luddi",
+      "bush-dance",
       "rebolation",
       "wotagei",
       "merengue",
@@ -6237,21 +6311,19 @@
       "merengue-dance",
       "hand-jive",
       "hully-gully",
-      "mexican-cumbia",
-      "shim-sham",
-      "cha-cha-cha"
+      "mexican-cumbia"
      ]
     },
     {
      "choice": "for_the_experienced",
      "says": "it asks for experience",
      "dances_that_may_be_taught": 211,
-     "ready_dances": 58,
+     "ready_dances": 60,
      "of_them_held_by_two_kinds_of_witness": 1,
-     "with_a_moment_of_a_lesson": 57,
-     "with_the_dance_danced": 28,
-     "with_a_song_named": 17,
-     "with_three_pictures": 25,
+     "with_a_moment_of_a_lesson": 59,
+     "with_the_dance_danced": 30,
+     "with_a_song_named": 18,
+     "with_three_pictures": 27,
      "to_show": [
       {
        "dance": "capoeira",
@@ -6291,22 +6363,22 @@
        "three_pictures": true
       },
       {
-       "dance": "breaking-usa",
-       "name": "Breaking (B-boying)",
+       "dance": "voguing",
+       "name": "Vogue",
        "country": "United States",
        "moment": {
         "what": "demo",
         "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=izg50nID8as&t=91s",
-        "youtube_id": "izg50nID8as",
-        "start": 91,
-        "end": 116,
-        "seconds": 25,
-        "the_lesson_study_says": "Teacher demonstrates the full move."
+        "url": "https://www.youtube.com/watch?v=pFB7otywSTc&t=223s",
+        "youtube_id": "pFB7otywSTc",
+        "start": 223,
+        "end": 249,
+        "seconds": 26,
+        "the_lesson_study_says": "The teacher demonstrates a full eight-count of a basic catwalk."
        },
        "song": {
-        "title": "Apache",
-        "artist": "Incredible Bongo Band"
+        "title": "Vogue",
+        "artist": "Madonna"
        },
        "three_pictures": true
       }
@@ -6314,12 +6386,14 @@
      "dances": [
       "capoeira",
       "rueda-de-casino",
+      "voguing",
       "breaking-usa",
       "soca",
       "kuduro-angola",
       "viennese-waltz",
       "bulerias",
       "mambo-dance",
+      "hopak",
       "yakshagana",
       "matki-dance",
       "sogdian-whirl-dance",
@@ -6349,21 +6423,19 @@
       "guaracha",
       "romantic-ballet",
       "zapateado-spain",
-      "quebradita",
-      "circassian-dance",
-      "irish-dance"
+      "quebradita"
      ]
     },
     {
      "choice": "competitive",
      "says": "it is danced in competition",
      "dances_that_may_be_taught": 217,
-     "ready_dances": 67,
+     "ready_dances": 70,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 67,
-     "with_the_dance_danced": 32,
-     "with_a_song_named": 27,
-     "with_three_pictures": 28,
+     "with_a_moment_of_a_lesson": 70,
+     "with_the_dance_danced": 34,
+     "with_a_song_named": 28,
+     "with_three_pictures": 30,
      "to_show": [
       {
        "dance": "pantsula",
@@ -6430,6 +6502,7 @@
       "pantsula",
       "line-dance",
       "madison",
+      "voguing",
       "hornpipe-britain",
       "breaking-usa",
       "soca",
@@ -6443,12 +6516,13 @@
       "tap-dance",
       "schuhplattler",
       "cueca",
+      "hopak",
       "ceroc",
       "sean-nos-dance",
       "orunyege-ntogoro",
+      "gloving",
       "marinera",
       "bomba-del-chota",
-      "gloving",
       "marinera-nortena",
       "treble-reel",
       "buchaechum-korea",
@@ -6464,9 +6538,7 @@
       "lindy-hop",
       "lindy-hop-usa",
       "hip-hop-dance",
-      "jonkonnu",
-      "bachata-dance",
-      "samba-ballroom-dance"
+      "jonkonnu"
      ]
     }
    ]
@@ -6480,12 +6552,12 @@
      "choice": "weddings",
      "says": "it is danced at weddings",
      "dances_that_may_be_taught": 202,
-     "ready_dances": 47,
+     "ready_dances": 48,
      "of_them_held_by_two_kinds_of_witness": 3,
-     "with_a_moment_of_a_lesson": 46,
-     "with_the_dance_danced": 17,
+     "with_a_moment_of_a_lesson": 47,
+     "with_the_dance_danced": 18,
      "with_a_song_named": 11,
-     "with_three_pictures": 25,
+     "with_three_pictures": 26,
      "to_show": [
       {
        "dance": "lam-vong-laos",
@@ -6547,6 +6619,7 @@
       "madison",
       "dancehall-jamaica",
       "viennese-waltz",
+      "gambyong",
       "kolo-dance",
       "randai-minangkabau",
       "horos",
@@ -6578,20 +6651,19 @@
       "halay",
       "lilin-dance",
       "vesnianky",
-      "saltarello",
-      "waltz"
+      "saltarello"
      ]
     },
     {
      "choice": "festivals_and_carnival",
      "says": "it is danced at festivals or carnival",
      "dances_that_may_be_taught": 422,
-     "ready_dances": 114,
+     "ready_dances": 119,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 114,
-     "with_the_dance_danced": 40,
-     "with_a_song_named": 40,
-     "with_three_pictures": 56,
+     "with_a_moment_of_a_lesson": 119,
+     "with_the_dance_danced": 43,
+     "with_a_song_named": 42,
+     "with_three_pictures": 59,
      "to_show": [
       {
        "dance": "cumbia",
@@ -6634,22 +6706,22 @@
        "three_pictures": true
       },
       {
-       "dance": "forro",
-       "name": "Forro",
-       "country": "Brazil",
+       "dance": "zouk-french-antilles",
+       "name": "Zouk",
+       "country": "Guadeloupe",
        "moment": {
         "what": "demo",
         "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=SGI8bkmTOyw&t=261s",
-        "youtube_id": "SGI8bkmTOyw",
-        "start": 261,
-        "end": 301,
+        "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk&t=5s",
+        "youtube_id": "rc2gBnq_hnk",
+        "start": 5,
+        "end": 45,
         "seconds": 40,
-        "the_lesson_study_says": "Dance routine 1 with side basic 1-1, 2-2, back basic, and front & back."
+        "the_lesson_study_says": "The teacher and his partner demonstrate ten basic Zouk steps."
        },
        "song": {
-        "title": "Asa branca",
-        "artist": "Luiz Gonzaga"
+        "title": "Zouk la sé sèl médikaman nou ni",
+        "artist": "Kassav’"
        },
        "three_pictures": true
       }
@@ -6657,6 +6729,8 @@
      "dances": [
       "cumbia",
       "polka",
+      "zouk-french-antilles",
+      "rumba-flamenca",
       "forro",
       "go-go-dancing",
       "maypole-dance",
@@ -6681,33 +6755,31 @@
       "sean-nos-dance",
       "horos",
       "zeybek",
+      "gwoka",
       "kalamatianos",
       "mapale",
       "marinera",
       "bomba-del-chota",
-      "gwoka",
       "marinera-nortena",
       "schottische-bohemia",
       "zamacueca",
       "buchaechum-korea",
       "horon",
       "kullawada",
-      "kummi-tamil-nadu",
-      "solea",
-      "queer-tango"
+      "kummi-tamil-nadu"
      ],
      "a_second_witness": "none can exist yet"
     },
     {
      "choice": "social_evenings",
      "says": "it is danced socially: parties, clubs, dance halls",
-     "dances_that_may_be_taught": 262,
-     "ready_dances": 70,
+     "dances_that_may_be_taught": 263,
+     "ready_dances": 74,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 69,
-     "with_the_dance_danced": 25,
-     "with_a_song_named": 42,
-     "with_three_pictures": 24,
+     "with_a_moment_of_a_lesson": 73,
+     "with_the_dance_danced": 28,
+     "with_a_song_named": 44,
+     "with_three_pictures": 26,
      "to_show": [
       {
        "dance": "cupid-shuffle",
@@ -6730,6 +6802,26 @@
        "three_pictures": true
       },
       {
+       "dance": "zouk-french-antilles",
+       "name": "Zouk",
+       "country": "Guadeloupe",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk&t=5s",
+        "youtube_id": "rc2gBnq_hnk",
+        "start": 5,
+        "end": 45,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher and his partner demonstrate ten basic Zouk steps."
+       },
+       "song": {
+        "title": "Zouk la sé sèl médikaman nou ni",
+        "artist": "Kassav’"
+       },
+       "three_pictures": true
+      },
+      {
        "dance": "rueda-de-casino",
        "name": "Rueda de Casino",
        "country": "Cuba",
@@ -6748,31 +6840,13 @@
         "artist": "Gloria Estefan"
        },
        "three_pictures": true
-      },
-      {
-       "dance": "go-go-dancing",
-       "name": "go-go dancing",
-       "country": "United States",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=nbXqJ8-5ipo&t=94s",
-        "youtube_id": "nbXqJ8-5ipo",
-        "start": 94,
-        "end": 134,
-        "seconds": 40,
-        "the_lesson_study_says": "The teacher demonstrates all 10 moves in sequence."
-       },
-       "song": {
-        "title": "Little Miss Go-Go",
-        "artist": "Gary Lewis & the Playboys"
-       },
-       "three_pictures": true
       }
      ],
      "dances": [
       "cupid-shuffle",
+      "zouk-french-antilles",
       "rueda-de-casino",
+      "rumba-flamenca",
       "go-go-dancing",
       "line-dance",
       "madison",
@@ -6793,9 +6867,10 @@
       "big-apple",
       "zydeco",
       "bomba-del-chota",
+      "kizomba-angola",
       "schottische-bohemia",
       "texas-tommy-dance",
-      "kizomba-angola",
+      "bush-dance",
       "tango",
       "swing",
       "son-cubano",
@@ -6807,23 +6882,20 @@
       "samba-ballroom-dance",
       "hand-jive",
       "hully-gully",
-      "mambo",
-      "mexican-cumbia",
-      "milonga",
-      "shim-sham"
+      "mambo"
      ],
      "a_second_witness": "none can exist yet"
     },
     {
      "choice": "ceremony_that_may_be_taught",
      "says": "it comes from a ceremony, and it may be taught",
-     "dances_that_may_be_taught": 239,
-     "ready_dances": 58,
+     "dances_that_may_be_taught": 240,
+     "ready_dances": 62,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 58,
-     "with_the_dance_danced": 17,
+     "with_a_moment_of_a_lesson": 62,
+     "with_the_dance_danced": 19,
      "with_a_song_named": 20,
-     "with_three_pictures": 39,
+     "with_three_pictures": 41,
      "to_show": [
       {
        "dance": "cumbia",
@@ -6891,6 +6963,7 @@
       "tranky-doo",
       "fandango",
       "capoeira",
+      "gambyong",
       "lam-vong-laos",
       "randai-minangkabau",
       "soke",
@@ -6904,6 +6977,7 @@
       "buchaechum-korea",
       "chamame",
       "horon",
+      "sevillanas",
       "salsa",
       "cumbia-colombia",
       "samba",
@@ -6924,9 +6998,7 @@
       "circassian-dance",
       "kalbelia-india",
       "greek-dance",
-      "hora-dance",
-      "regency-dance",
-      "samba-de-roda-brazil"
+      "hora-dance"
      ],
      "a_second_witness": "none can exist yet"
     },
@@ -7133,7 +7205,7 @@
     {
      "choice": "a_workout",
      "says": "it is danced as exercise",
-     "dances_that_may_be_taught": 31,
+     "dances_that_may_be_taught": 32,
      "ready_dances": 14,
      "of_them_held_by_two_kinds_of_witness": 0,
      "with_a_moment_of_a_lesson": 14,
@@ -7244,13 +7316,13 @@
     {
      "choice": "joyful",
      "says": "its music is joyful",
-     "dances_that_may_be_taught": 591,
-     "ready_dances": 151,
+     "dances_that_may_be_taught": 592,
+     "ready_dances": 157,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 151,
-     "with_the_dance_danced": 58,
-     "with_a_song_named": 64,
-     "with_three_pictures": 68,
+     "with_a_moment_of_a_lesson": 157,
+     "with_the_dance_danced": 62,
+     "with_a_song_named": 66,
+     "with_three_pictures": 71,
      "to_show": [
       {
        "dance": "cumbia",
@@ -7273,26 +7345,6 @@
        "three_pictures": true
       },
       {
-       "dance": "polka",
-       "name": "Polka",
-       "country": "United States",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=fzh4oZiO_sg&t=14s",
-        "youtube_id": "fzh4oZiO_sg",
-        "start": 14,
-        "end": 31,
-        "seconds": 17,
-        "the_lesson_study_says": "Demonstration of country polka dancing"
-       },
-       "song": {
-        "title": "Tritsch‐Tratsch‐Polka",
-        "artist": "Johann Strauss II"
-       },
-       "three_pictures": true
-      },
-      {
        "dance": "cupid-shuffle",
        "name": "Cupid Shuffle",
        "country": "United States",
@@ -7311,12 +7363,34 @@
         "artist": "Cupid"
        },
        "three_pictures": true
+      },
+      {
+       "dance": "polka",
+       "name": "Polka",
+       "country": "United States",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=fzh4oZiO_sg&t=14s",
+        "youtube_id": "fzh4oZiO_sg",
+        "start": 14,
+        "end": 31,
+        "seconds": 17,
+        "the_lesson_study_says": "Demonstration of country polka dancing"
+       },
+       "song": {
+        "title": "Tritsch‐Tratsch‐Polka",
+        "artist": "Johann Strauss II"
+       },
+       "three_pictures": true
       }
      ],
      "dances": [
       "cumbia",
-      "polka",
       "cupid-shuffle",
+      "polka",
+      "zouk-french-antilles",
+      "rumba-flamenca",
       "forro",
       "madison",
       "haka",
@@ -7351,16 +7425,14 @@
       "tandok-dance",
       "horos",
       "orunyege-ntogoro",
-      "sisingaan",
-      "casino-cuban",
-      "kalamatianos"
+      "sisingaan"
      ],
      "a_second_witness": "none can exist yet"
     },
     {
      "choice": "calm_and_meditative",
      "says": "its music is calm",
-     "dances_that_may_be_taught": 54,
+     "dances_that_may_be_taught": 53,
      "ready_dances": 14,
      "of_them_held_by_two_kinds_of_witness": 0,
      "with_a_moment_of_a_lesson": 14,
@@ -7444,13 +7516,13 @@
     {
      "choice": "sensual_and_romantic",
      "says": "its music is sensual or romantic",
-     "dances_that_may_be_taught": 90,
-     "ready_dances": 27,
+     "dances_that_may_be_taught": 91,
+     "ready_dances": 29,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 27,
-     "with_the_dance_danced": 12,
-     "with_a_song_named": 16,
-     "with_three_pictures": 11,
+     "with_a_moment_of_a_lesson": 29,
+     "with_the_dance_danced": 13,
+     "with_a_song_named": 17,
+     "with_three_pictures": 12,
      "to_show": [
       {
        "dance": "cumbia",
@@ -7473,6 +7545,26 @@
        "three_pictures": true
       },
       {
+       "dance": "zouk-french-antilles",
+       "name": "Zouk",
+       "country": "Guadeloupe",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk&t=5s",
+        "youtube_id": "rc2gBnq_hnk",
+        "start": 5,
+        "end": 45,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher and his partner demonstrate ten basic Zouk steps."
+       },
+       "song": {
+        "title": "Zouk la sé sèl médikaman nou ni",
+        "artist": "Kassav’"
+       },
+       "three_pictures": true
+      },
+      {
        "dance": "forro",
        "name": "Forro",
        "country": "Brazil",
@@ -7491,40 +7583,21 @@
         "artist": "Luiz Gonzaga"
        },
        "three_pictures": true
-      },
-      {
-       "dance": "bachata",
-       "name": "Bachata",
-       "country": "Dominican Republic",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=oj-S6T4oZeU&t=11s",
-        "youtube_id": "oj-S6T4oZeU",
-        "start": 11,
-        "end": 51,
-        "seconds": 40,
-        "the_lesson_study_says": "The teachers perform 25 beginner bachata moves in a continuous sequence."
-       },
-       "song": {
-        "title": "Bachata rosa",
-        "artist": "Juan Luis Guerra"
-       },
-       "three_pictures": false
       }
      ],
      "dances": [
       "cumbia",
+      "zouk-french-antilles",
       "forro",
       "bachata",
       "bolero",
       "rhumba",
       "cha-cha-cha-dance",
       "janger",
+      "kizomba-angola",
       "marinera-nortena",
       "blues-dancing",
       "gato-artform",
-      "kizomba-angola",
       "solea",
       "salsa",
       "cumbia-colombia",
@@ -7540,7 +7613,8 @@
       "kuchipudi-india",
       "bihu-dance-india",
       "tondero",
-      "blues-dance"
+      "blues-dance",
+      "sandungueo"
      ],
      "a_second_witness": "none can exist yet"
     },
@@ -7548,13 +7622,33 @@
      "choice": "powerful",
      "says": "its music is powerful",
      "dances_that_may_be_taught": 135,
-     "ready_dances": 25,
+     "ready_dances": 27,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 25,
-     "with_the_dance_danced": 9,
-     "with_a_song_named": 10,
-     "with_three_pictures": 15,
+     "with_a_moment_of_a_lesson": 27,
+     "with_the_dance_danced": 10,
+     "with_a_song_named": 11,
+     "with_three_pictures": 16,
      "to_show": [
+      {
+       "dance": "voguing",
+       "name": "Vogue",
+       "country": "United States",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=pFB7otywSTc&t=223s",
+        "youtube_id": "pFB7otywSTc",
+        "start": 223,
+        "end": 249,
+        "seconds": 26,
+        "the_lesson_study_says": "The teacher demonstrates a full eight-count of a basic catwalk."
+       },
+       "song": {
+        "title": "Vogue",
+        "artist": "Madonna"
+       },
+       "three_pictures": true
+      },
       {
        "dance": "haka",
        "name": "Haka",
@@ -7594,29 +7688,10 @@
         "artist": "Incredible Bongo Band"
        },
        "three_pictures": true
-      },
-      {
-       "dance": "kuduro-angola",
-       "name": "Kuduro",
-       "country": "Angola",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=KfMDxy5BWdg&t=8s",
-        "youtube_id": "KfMDxy5BWdg",
-        "start": 8,
-        "end": 29,
-        "seconds": 21,
-        "the_lesson_study_says": "Full demonstration of the dance trend alongside reference video on screen"
-       },
-       "song": {
-        "title": "Yah!",
-        "artist": "Buraka Som Sistema"
-       },
-       "three_pictures": false
       }
      ],
      "dances": [
+      "voguing",
       "haka",
       "breaking-usa",
       "kuduro-angola",
@@ -7641,6 +7716,7 @@
       "tsamiko",
       "maculele-brazil",
       "mazurka",
+      "sandungueo",
       "xaxado"
      ],
      "a_second_witness": "none can exist yet"
@@ -7648,7 +7724,7 @@
     {
      "choice": "melancholic",
      "says": "its music is melancholic",
-     "dances_that_may_be_taught": 46,
+     "dances_that_may_be_taught": 47,
      "ready_dances": 20,
      "of_them_held_by_two_kinds_of_witness": 0,
      "with_a_moment_of_a_lesson": 20,
@@ -7847,9 +7923,9 @@
      "choice": "made_famous_by_film_tv_or_viral",
      "says": "films, television or the internet made it famous",
      "dances_that_may_be_taught": 83,
-     "ready_dances": 25,
+     "ready_dances": 27,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 25,
+     "with_a_moment_of_a_lesson": 27,
      "with_the_dance_danced": 13,
      "with_a_song_named": 17,
      "with_three_pictures": 10,
@@ -7940,7 +8016,9 @@
       "mbalax",
       "tap-dance-usa",
       "jazz-dance",
-      "jota-aragonesa"
+      "cat-daddy",
+      "jota-aragonesa",
+      "formation-dance"
      ],
      "a_second_witness": "none can exist yet"
     },
@@ -7948,13 +8026,50 @@
      "choice": "danced_by_women",
      "says": "it is a dance of women",
      "dances_that_may_be_taught": 77,
-     "ready_dances": 14,
+     "ready_dances": 16,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 14,
-     "with_the_dance_danced": 6,
-     "with_a_song_named": 1,
-     "with_three_pictures": 8,
+     "with_a_moment_of_a_lesson": 16,
+     "with_the_dance_danced": 8,
+     "with_a_song_named": 2,
+     "with_three_pictures": 10,
      "to_show": [
+      {
+       "dance": "voguing",
+       "name": "Vogue",
+       "country": "United States",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=pFB7otywSTc&t=223s",
+        "youtube_id": "pFB7otywSTc",
+        "start": 223,
+        "end": 249,
+        "seconds": 26,
+        "the_lesson_study_says": "The teacher demonstrates a full eight-count of a basic catwalk."
+       },
+       "song": {
+        "title": "Vogue",
+        "artist": "Madonna"
+       },
+       "three_pictures": true
+      },
+      {
+       "dance": "hopak",
+       "name": "Hopak",
+       "country": "Ukraine",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=rQ2OmTJrbHY&t=19s",
+        "youtube_id": "rQ2OmTJrbHY",
+        "start": 19,
+        "end": 59,
+        "seconds": 40,
+        "the_lesson_study_says": "Dance demonstration"
+       },
+       "song": null,
+       "three_pictures": true
+      },
       {
        "dance": "janger",
        "name": "Janger",
@@ -7971,43 +8086,11 @@
        },
        "song": null,
        "three_pictures": true
-      },
-      {
-       "dance": "lam-vong-laos",
-       "name": "Lam Vong",
-       "country": "Laos",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=20EEFQVrurM&t=204s",
-        "youtube_id": "20EEFQVrurM",
-        "start": 204,
-        "end": 244,
-        "seconds": 40,
-        "the_lesson_study_says": "A group of dancers performs the dance to music."
-       },
-       "song": null,
-       "three_pictures": true
-      },
-      {
-       "dance": "tandok-dance",
-       "name": "Tandok dance",
-       "country": "Indonesia",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=SIGO_2_imp4&t=86s",
-        "youtube_id": "SIGO_2_imp4",
-        "start": 86,
-        "end": 126,
-        "seconds": 40,
-        "the_lesson_study_says": "The teacher performs the full dance routine."
-       },
-       "song": null,
-       "three_pictures": true
       }
      ],
      "dances": [
+      "voguing",
+      "hopak",
       "janger",
       "lam-vong-laos",
       "tandok-dance",
@@ -8029,13 +8112,33 @@
      "choice": "danced_by_men",
      "says": "it is a dance of men",
      "dances_that_may_be_taught": 122,
-     "ready_dances": 23,
+     "ready_dances": 25,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 23,
-     "with_the_dance_danced": 10,
-     "with_a_song_named": 3,
-     "with_three_pictures": 18,
+     "with_a_moment_of_a_lesson": 25,
+     "with_the_dance_danced": 12,
+     "with_a_song_named": 4,
+     "with_three_pictures": 20,
      "to_show": [
+      {
+       "dance": "voguing",
+       "name": "Vogue",
+       "country": "United States",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=pFB7otywSTc&t=223s",
+        "youtube_id": "pFB7otywSTc",
+        "start": 223,
+        "end": 249,
+        "seconds": 26,
+        "the_lesson_study_says": "The teacher demonstrates a full eight-count of a basic catwalk."
+       },
+       "song": {
+        "title": "Vogue",
+        "artist": "Madonna"
+       },
+       "three_pictures": true
+      },
       {
        "dance": "jhumar-pakistan",
        "name": "Jhumar",
@@ -8054,42 +8157,27 @@
        "three_pictures": true
       },
       {
-       "dance": "yakshagana",
-       "name": "Yakshagana",
-       "country": "India",
+       "dance": "hopak",
+       "name": "Hopak",
+       "country": "Ukraine",
        "moment": {
         "what": "demo",
         "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=zlkeud_n7ps&t=340s",
-        "youtube_id": "zlkeud_n7ps",
-        "start": 340,
-        "end": 380,
+        "url": "https://www.youtube.com/watch?v=rQ2OmTJrbHY&t=19s",
+        "youtube_id": "rQ2OmTJrbHY",
+        "start": 19,
+        "end": 59,
         "seconds": 40,
-        "the_lesson_study_says": "Practicing all four speeds together"
-       },
-       "song": null,
-       "three_pictures": true
-      },
-      {
-       "dance": "janger",
-       "name": "Janger",
-       "country": "Indonesia",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=ttkP2gW6DHg&t=50s",
-        "youtube_id": "ttkP2gW6DHg",
-        "start": 50,
-        "end": 90,
-        "seconds": 40,
-        "the_lesson_study_says": "The two dancers perform the Janger routine to music."
+        "the_lesson_study_says": "Dance demonstration"
        },
        "song": null,
        "three_pictures": true
       }
      ],
      "dances": [
+      "voguing",
       "jhumar-pakistan",
+      "hopak",
       "yakshagana",
       "janger",
       "kolo-dance",
@@ -8119,13 +8207,33 @@
      "choice": "modern",
      "says": "it was born after 1950",
      "dances_that_may_be_taught": 156,
-     "ready_dances": 37,
+     "ready_dances": 40,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 37,
-     "with_the_dance_danced": 19,
-     "with_a_song_named": 26,
-     "with_three_pictures": 12,
+     "with_a_moment_of_a_lesson": 40,
+     "with_the_dance_danced": 21,
+     "with_a_song_named": 28,
+     "with_three_pictures": 14,
      "to_show": [
+      {
+       "dance": "zouk-french-antilles",
+       "name": "Zouk",
+       "country": "Guadeloupe",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk&t=5s",
+        "youtube_id": "rc2gBnq_hnk",
+        "start": 5,
+        "end": 45,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher and his partner demonstrate ten basic Zouk steps."
+       },
+       "song": {
+        "title": "Zouk la sé sèl médikaman nou ni",
+        "artist": "Kassav’"
+       },
+       "three_pictures": true
+      },
       {
        "dance": "pantsula",
        "name": "Pantsula",
@@ -8165,33 +8273,15 @@
         "artist": "Gloria Estefan"
        },
        "three_pictures": true
-      },
-      {
-       "dance": "go-go-dancing",
-       "name": "go-go dancing",
-       "country": "United States",
-       "moment": {
-        "what": "demo",
-        "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=nbXqJ8-5ipo&t=94s",
-        "youtube_id": "nbXqJ8-5ipo",
-        "start": 94,
-        "end": 134,
-        "seconds": 40,
-        "the_lesson_study_says": "The teacher demonstrates all 10 moves in sequence."
-       },
-       "song": {
-        "title": "Little Miss Go-Go",
-        "artist": "Gary Lewis & the Playboys"
-       },
-       "three_pictures": true
       }
      ],
      "dances": [
+      "zouk-french-antilles",
       "pantsula",
       "rueda-de-casino",
       "go-go-dancing",
       "madison",
+      "voguing",
       "breaking-usa",
       "soca",
       "dancehall-jamaica",
@@ -8205,8 +8295,8 @@
       "casino-cuban",
       "charme",
       "marinera",
-      "buchaechum-korea",
       "kizomba-angola",
+      "buchaechum-korea",
       "salsa",
       "bhangra-india",
       "hip-hop-dance",
@@ -8223,6 +8313,7 @@
       "quebradita",
       "tribal-fusion-belly-dance",
       "cendrawasih",
+      "cat-daddy",
       "pachanga",
       "hand-dancing"
      ],
@@ -8256,5 +8347,5 @@
    ]
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

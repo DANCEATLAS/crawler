@@ -1,6 +1,6 @@
 # Jive — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
@@ -119,7 +119,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Rock step (back-replace)
 NARRATION: Step 2: Chassé to the left
 NARRATION: Footwork from the sources: Steps are placed on the ball and inside edge of the feet; constant weight shifting.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
@@ -186,7 +186,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Underarm turns
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
@@ -255,7 +255,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Kicks and flicks
 NARRATION: Step 2: Underarm turns
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
@@ -323,10 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-a-4-5-6
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: rock step; side step; repeat many times; let 'em hear you outside
+Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 2
+Cues: rock step; side step; repeat many times; let 'em hear you outside; 1 2 triple-step triple-step
 Common mistakes the studied teachers name: slouching and lacking posture; not timing the quarter beat correctly
 
 Sources (7): https://en.wikipedia.org/wiki/Jive_(dance); https://www.wikidata.org/wiki/Q17237; https://es.wikipedia.org/wiki/Jive; https://fr.wikipedia.org/wiki/Jive; https://pt.wikipedia.org/wiki/Jive; https://de.wikipedia.org/wiki/Jive; https://archive.org/details/smash-hits-1980-10-16

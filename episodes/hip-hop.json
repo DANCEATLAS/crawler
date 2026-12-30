@@ -2,7 +2,7 @@
  "slug": "hip-hop",
  "name": "Hip Hop Dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-15T07:03:47Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -272,7 +272,7 @@
       "Footwork from the sources: Toprock (standing up) and downrock (hands and feet on the floor)."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -313,9 +313,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: dropping elbows low or letting them point downward like a chicken dance instead of keeping them aligned with shoulders",
       "Teachers of this dance warn against: becoming very stiff",
-      "Teachers of this dance warn against: arms not knowing what to do",
-      "Teachers of this dance warn against: putting legs flat down on the ground instead of staying on toes"
+      "Teachers of this dance warn against: arms not knowing what to do"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -415,7 +415,7 @@
       "Step 2: {'movement': 'Downrock', 'description': 'Footwork performed with both hands and feet on the floor.'}"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -459,9 +459,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: dropping elbows low or letting them point downward like a chicken dance instead of keeping them aligned with shoulders",
       "Teachers of this dance warn against: becoming very stiff",
-      "Teachers of this dance warn against: arms not knowing what to do",
-      "Teachers of this dance warn against: putting legs flat down on the ground instead of staying on toes"
+      "Teachers of this dance warn against: arms not knowing what to do"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -561,7 +561,7 @@
       "Step 2: {'movement': 'Freezes', 'description': 'Stylish poses done on your hands.'}"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -604,9 +604,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: dropping elbows low or letting them point downward like a chicken dance instead of keeping them aligned with shoulders",
       "Teachers of this dance warn against: becoming very stiff",
-      "Teachers of this dance warn against: arms not knowing what to do",
-      "Teachers of this dance warn against: putting legs flat down on the ground instead of staying on toes"
+      "Teachers of this dance warn against: arms not knowing what to do"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -808,27 +808,31 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, mirror, side",
    "tempo progression: slow → half → full",
-   "repetitions per step: about 8"
+   "repetitions per step: about 3"
   ],
   "cues": [
    "out and up down pull",
    "step left boom reach together",
    "toes heels toes lift",
+   "step-touch",
+   "grab and pull",
+   "roll and out",
+   "single single double",
    "left right left left right",
    "stretch bend parallel stretch",
    "seven eight",
    "keep the beat",
-   "stay on your toes",
-   "bend your knees"
+   "stay on your toes"
   ],
   "common_mistakes": [
+   "dropping elbows low or letting them point downward like a chicken dance instead of keeping them aligned with shoulders",
    "becoming very stiff",
    "arms not knowing what to do",
    "putting legs flat down on the ground instead of staying on toes"
@@ -837,6 +841,7 @@
    "intro",
    "context",
    "breakdown",
+   "count_in",
    "slow_practice",
    "layering",
    "music_practice",
@@ -852,6 +857,21 @@
     "name": "Kitty Cat Turn",
     "counts": "4-5-6-7-8",
     "description": "Step forward on the left foot, pull up, turn over the right shoulder to close arms."
+   },
+   {
+    "name": "Step Forward and Weight Shift",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Step forward left, hold, step forward right, then step foot out to the side while shifting weight."
+   },
+   {
+    "name": "Arm Roll and Pull",
+    "counts": "1-2-3-4",
+    "description": "Roll fist inward/outward near body, then reach out to grab and pull elbow back in line with shoulders."
+   },
+   {
+    "name": "Step Touch",
+    "counts": "1-2-3-4",
+    "description": "Step to the side and tap opposite foot, repeating side-to-side in a V pattern."
    },
    {
     "name": "Leg Taps and Cross Steps",
@@ -898,6 +918,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "100f1b1859a0480b7e38292c76c4853e5a9c13aad2dbc06854e388cc61d87dd2",
+ "input_fingerprint": "e64ff17120366a6316f1a65a369561e8f3963b8793fe082167d654efe9df4acc",
  "hero_checked": null
 }

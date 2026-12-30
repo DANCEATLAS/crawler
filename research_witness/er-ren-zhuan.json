@@ -1,0 +1,136 @@
+{
+ "slug": "er-ren-zhuan",
+ "version": 4,
+ "fingerprint": "083cd2784ea2d2d7",
+ "asked_at": "2026-12-30T19:08:44Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Errenzhuan",
+   "kind": "encyclopedia",
+   "chars": 4922
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Errenzhuan",
+   "kind": "encyclopedia",
+   "chars": 5562
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Er ren zhuan is a musical theater and folk dance genre usually involving two performers, one male and one female.",
+   "stands_on": "https://en.wikipedia.org/wiki/Errenzhuan",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance prominently features twirling folding fans or square red handkerchiefs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Errenzhuan",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Errenzhuan",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danse utilise des éventails pliés ou des mouchoirs rouges de forme carrée qui tournent au fur et à mesure que les chansons sont interprétées."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Er ren zhuan emerged more than 300 years ago across four main regional factions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Errenzhuan",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Errenzhuan",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il a été créé il y a plus de 300 ans. Des années de développement ont mené à une diversification des styles, séparés en quatre factions : l'École de l'Est, l'École de l'Ouest, l'École du Sud et l'École du Nord."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest known written record of the name Erren Zhuan dates to April 27, 1934 in the Taidong Daily.",
+   "stands_on": "https://en.wikipedia.org/wiki/Errenzhuan",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Errenzhuan",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le premier enregistrement du nom Erren Zhuan provient du Taidong Daily (publié à Kant, en Mandchourie) le 27 avril 1934."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "At the First National Folk Music and Dance Congress in April 1953, it was recognized as the official signboard of the Northeast delegation.",
+   "stands_on": "https://en.wikipedia.org/wiki/Errenzhuan",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Comedian Zhao Benshan initiated the Green Errenzhuan movement to eliminate sexual innuendo and controversial language.",
+   "stands_on": "https://en.wikipedia.org/wiki/Errenzhuan",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Errenzhuan",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Zhao Benshan, un comédien et interprète bien connu en Chine, a lancé un mouvement appelé « Èrrénzhuàn Vert » qui évite le langage controversé et les insinuations sexuelles."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Er ren zhuan is currently a living folk art tradition in Northeast China.",
+   "stands_on": "https://en.wikipedia.org/wiki/Errenzhuan",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 4,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Errenzhuan",
+   "quote": "Èrrénzhuàn ou rotation à deux personnes (chinois simplifié : 二人转 ; chinois traditionnel : 二人轉 ; pinyin : Èrrénzhuàn) est un genre de danse et de chant folklorique local du nord-est de la Chine, impliquant généralement deux interprètes, un h",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Errenzhuan",
+   "quote": "Lors du premier congrès national de musique folklorique et de danse (tenu à Pékin en avril 1953), l'èrrénzhuàn a été officiellement reconnu dans les cercles littéraires et artistiques chinois comme « l'enseigne de la délégation du Nord-Est ",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1460,9 +1460,99 @@
      "on": "2026-12-29"
     }
    ]
+  },
+  {
+   "id": "R98",
+   "what": "Clinical outcome baseline metrics for joint strain during unsupported home training",
+   "why": "Without quantified injury rates per session type, our foundation cannot justify funding public health distribution or defend against orthopedic liability claims.",
+   "fill": "Physiotherapy clinical trial registries and baseline orthopedic incident ratios per 1,000 practice hours",
+   "count": "0 verified baseline injury studies completed",
+   "named_by": [
+    {
+     "chair": "grant_officer",
+     "part": "mentor",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "R99",
+   "what": "Cultural provenance verification logs for indigenous ritual steps",
+   "why": "Disbursing grant funds for commercializing sacred or restricted community heritage without verified community authorization violates foundation ethical charter rules.",
+   "fill": "Signed cultural stewardship agreements or tribal council resolution documents",
+   "count": "0 community-approved distribution licenses secured",
+   "named_by": [
+    {
+     "chair": "grant_officer",
+     "part": "mentor",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "R100",
+   "what": "Standardized biomechanical injury risk benchmarks for specific dance maneuvers",
+   "why": "Without clinical safety limits, the mentor may instruct high-impact movements that cause orthopedic injury to unconditioned users, creating massive liability for the foundation.",
+   "fill": "A medical database correlating movement types with anatomical force vectors and age-based tolerance limits.",
+   "count": "0 of 1888 dances currently mapped to physiological safety thresholds",
+   "named_by": [
+    {
+     "chair": "grant_officer",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "R101",
+   "what": "Verified copyright clearance registry for traditional choreographic sequences",
+   "why": "The mentor risks infringing on intellectual property held by dance institutions or choreographers, leading to systemic legal challenges against the project's launch.",
+   "fill": "A legal metadata field in each dance entry verifying public domain status or active licensing terms.",
+   "count": "0 of 1888 entries contain verifiable copyright or provenance status",
+   "named_by": [
+    {
+     "chair": "grant_officer",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "R102",
+   "what": "Metric for cultural accuracy and 'authenticity' validation by community stakeholders",
+   "why": "The mentor may teach distorted versions of sacred or traditional dances, causing irreparable cultural harm and loss of institutional funding credibility.",
+   "fill": "A peer-review protocol requiring sign-off from authorized representatives of the dance's culture of origin.",
+   "count": "0 of 1888 dances include community-certified authenticity validation",
+   "named_by": [
+    {
+     "chair": "grant_officer",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "R103",
+   "what": "A standardized 'Instructional Drift' coefficient",
+   "why": "Differences between how the mentor teaches and how local experts teach will lead to learners failing real-world social or professional dance assessments.",
+   "fill": "A delta calculation comparing the mentor's instructional sequence against established local pedagogical norms.",
+   "count": "0 of 1888 dances have a measured pedagogical variance score",
+   "named_by": [
+    {
+     "chair": "grant_officer",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-30"
+    }
+   ]
   }
  ],
- "last_id": 97,
+ "last_id": 103,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -1625,6 +1715,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-29",
    "who": "A cybersecurity architect focused on edge-computing and secure hardware-software boundaries."
+  },
+  {
+   "by": "grant_officer",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-30",
+   "who": "foundation legal counsel overseeing liability and regulatory compliance for grant disbursements"
+  },
+  {
+   "by": "grant_officer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-30",
+   "who": "A Chief Legal Counsel specializing in international intellectual property and physical liability law."
   }
  ],
  "said_to_be_wrong": [
@@ -1659,7 +1761,7 @@
    "says": "G1 (The data is already neutral) is mistaken; data representing human movement and cultural expression is inherently biased by its collection source and framing."
   }
  ],
- "turn": 18,
+ "turn": 19,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -1678,6 +1780,7 @@
   "voice_agent_engineer": 1,
   "childrens_safety_regulator": 1,
   "rights_lawyer": 1,
-  "privacy_officer": 1
+  "privacy_officer": 1,
+  "grant_officer": 1
  }
 }

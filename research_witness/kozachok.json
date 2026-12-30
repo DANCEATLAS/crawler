@@ -1,0 +1,151 @@
+{
+ "slug": "kozachok",
+ "version": 4,
+ "fingerprint": "f79fc73c12f962d7",
+ "asked_at": "2026-12-30T19:12:13Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kozachok",
+   "kind": "encyclopedia",
+   "chars": 2939
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kazatchok",
+   "kind": "encyclopedia",
+   "chars": 2823
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kozatchok",
+   "kind": "encyclopedia",
+   "chars": 2005
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kasatschok",
+   "kind": "encyclopedia",
+   "chars": 1232
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Kazačok_(ballo)",
+   "kind": "encyclopedia",
+   "chars": 1829
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Kozachok originated with the Cossacks in the 16th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kozachok",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The woman leads the dance and the man follows her figures.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kozachok",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kazatchok",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La femme mène la danse et l’homme suit, imitant ses figures ; elle indique les changements en tapant dans ses mains."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kozatchok",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "As mulheres lideram a dança, assinalando mudanças de movimento com batidas de palmas, e os homens as acompanham."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is rooted in the Vertep itinerant puppet theatre.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kazatchok",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tempo of the dance increases constantly during performance.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Kozatchok",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kazatchok",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Elle est rapide, linéaire, se danse en couple, sur un tempo en constante augmentation et selon un mode improvisé."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Vasyl Avramenko standardized the Kozachok Podilskyi variant.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kozachok",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the 19th century, the formation changed to a circle.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kazatchok",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kozatchok",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "No século XIX a dança mudou e passou a ser executada em roda, de forma semelhante à sua versão contemporânea."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is currently practiced and has been revived globally since the 1960s.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kazatchok",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kozatchok",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Desde os anos 1960 ela tem sido reavivada em diversos países."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 5,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Kozatchok",
+   "quote": "As raízes do kozatchok, cujo nome tem origem no verbete kozak (em português, cossaco), podem ser traçadas até uma forma de teatro itinerante chamada Vertep, que se popularizou durante os séculos XVI e XVII.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

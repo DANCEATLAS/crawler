@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "formation-dance",
  "name": "Formation dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -306,22 +306,84 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ],
   "via": {
-   "sound": "performance"
+   "footwork_counts": "lesson",
+   "sound": "performance",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "Zuas_3MVcv4",
+   "url": "https://www.youtube.com/watch?v=Zuas_3MVcv4",
+   "title": "Triple Minors Are Easy - A Triple Minor Country Dance in a different formation with real Petronellas",
+   "channel": "John Sweeney",
+   "analysed_on": "2026-12-30",
+   "level": "mixed",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "The group dances a formation dance following the teacher's vocal cues and musical accompaniment."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Spin right and set",
+     "counts": "8",
+     "description": "Couples spin to the right and set."
+    },
+    {
+     "name": "Dosido",
+     "counts": "8",
+     "description": "Dancers pass around each other back-to-back."
+    },
+    {
+     "name": "Three ladies chain",
+     "counts": "16",
+     "description": "Ladies execute a chain movement across the formation."
+    }
+   ],
+   "cues": [
+    "Spin right and set",
+    "Spin left and set",
+    "Set your partner",
+    "Dosido",
+    "Three ladies chain",
+    "Semi-barner",
+    "Up a double and back"
+   ],
+   "teacher_style": "The teacher calls out steps and prompts for the group while they dance together in formation. He guides the dancers through the sequence using voice cues aligned with the music.",
+   "distinctive_method": "Continuous call-and-response style guidance during a live group dance run-through.",
+   "what_works": [
+    "Clear verbal prompts given in time with the music help dancers anticipate movements."
+   ],
+   "what_hinders": [
+    "Lack of a slow breakdown makes it harder for complete beginners to follow."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher calls out steps over accordion music while dancers move in a set formation.",
+     "viewpoint": "front elevated, unmirrored",
+     "cannot_infer": "detailed footwork technique",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "YUCuJZJa7Og",
@@ -382,6 +444,6 @@
   "polished": false,
   "file": "episodes/formation-dance.json"
  },
- "fingerprint": "6a7c70452b224867",
- "updated": "2026-12-26"
+ "fingerprint": "170f4346dc080393",
+ "updated": "2026-12-30"
 }

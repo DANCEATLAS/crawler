@@ -1,0 +1,155 @@
+{
+ "slug": "international-standard-waltz",
+ "version": 4,
+ "fingerprint": "ddfa5108e4830f80",
+ "asked_at": "2026-12-30T19:11:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/International_standard_waltz",
+   "kind": "encyclopedia",
+   "chars": 2390
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Valse_anglaise",
+   "kind": "encyclopedia",
+   "chars": 4432
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Langsamer_Walzer",
+   "kind": "encyclopedia",
+   "chars": 3083
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Valzer_lento",
+   "kind": "encyclopedia",
+   "chars": 3283
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Waltz is one of the five dances in the Standard category of the International Style ballroom dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/International_standard_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word 'waltz' is derived from the old German word 'walzen' meaning 'to roll, turn', or 'to glide'.",
+   "stands_on": "https://en.wikipedia.org/wiki/International_standard_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Waltz music is in 3/4 time and the first beat of a measure is strongly accented.",
+   "stands_on": "https://en.wikipedia.org/wiki/International_standard_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The International Standard Waltz is a progressive dance, meaning that dancers travel along a path known as the line of dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/International_standard_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by pendulum swing movements and incorporates general elements of ballroom technique such as foot parallelism, rise and fall, contra body movement and sway.",
+   "stands_on": "https://en.wikipedia.org/wiki/International_standard_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The International Standard Waltz is danced at a tempo of 84 to 90 beats per minute.",
+   "stands_on": "https://en.wikipedia.org/wiki/International_standard_waltz",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Valse_anglaise",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La valse anglaise de style international se danse sur un tempo de 87 BPM dans les compétitions de la NDCA et sur un tempo de 84 à 90 BPM dans les compétitions de la WDSF, avec trois temps par mesure."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 1,
+  "otherwise": 0,
+  "part": 7,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Valse_anglaise",
+   "quote": "Intégrée par les danses dites de style Standard, elle est la première à passer lors des compétitions de celles-là.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Valzer_lento",
+   "quote": "Il valzer lento o valzer inglese è una variante di valzer che appartiene, nello specifico, alle danze standard e al ballo da sala.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Valse_anglaise",
+   "quote": "Comme les autres valses, la musique qui l'accompagne est en .",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Langsamer_Walzer",
+   "quote": "Der Langsame Walzer, auch Englischer Walzer (engl.: Slow Waltz, auch English Waltz), ist ein Gesellschafts- und Turniertanz in einem beliebigen 3er-Takt.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Valse_anglaise",
+   "quote": "La valse anglaise, aussi appelée valse lente, est une danse de salon progressive caractérisée par de longs mouvements fluides et des élévations en vague des danseurs sur la piste de danse.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Langsamer_Walzer",
+   "quote": "Wichtig beim Langsamen Walzer ist das Auf- und Abschwingen des ganzen Körpers, das sich innerhalb eines Taktes ständig beschleunigt oder verzögert, aber nie ganz aufhört.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Valzer_lento",
+   "quote": "Caratteristiche fondamentali del valzer lento sono l'elevazione e l'abbassamento, molto più accentuati che in altri balli.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://it.wikipedia.org/wiki/Valzer_lento",
+   "quote": "In queste due discipline viene danzato con 28-30 battute al minuto per le competizioni delle danze standard e a 30 battute al minuto per quelle della disciplina ballo da sala.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

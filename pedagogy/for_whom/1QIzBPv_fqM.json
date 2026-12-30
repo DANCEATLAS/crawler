@@ -44,6 +44,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-29"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 6,
+   "outside_the_stretch": 0,
+   "limits": "The instructor performs the full choreography at a steady fitness pace throughout the stretch without giving verbal modifications for specific physical limitations.",
+   "made_for": "PRINCIPIANTES",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-30"
   }
  ],
  "moves": [
@@ -101,10 +122,76 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 600
+  },
+  {
+   "t": "20:12",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher tells the learners that they can handle anything to encourage them.",
+   "cue": "TÚ PUEDES CON TODO",
+   "case": "These learners might doubt their ability to keep up.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "21:05",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher reminds learners to control their breathing during exertion.",
+   "cue": "CONTROLA TU RESPIRACION",
+   "case": "These learners may get out of breath easily during exercise.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "25:20",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher reminds the learners to breathe properly to prevent a side stitch.",
+   "cue": "INHALA Y EXHALA PARA EVITAR BAZO",
+   "case": "These learners might experience side stitches from exertion.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "26:01",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher pauses the dancing to prompt the learners to hydrate and rest.",
+   "cue": "HIDRÁTATE",
+   "case": "These learners need regular water breaks during a long workout.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "27:12",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher praises the learners, telling them they are doing an excellent job.",
+   "cue": "LO ESTÁS HACIENDO EXCELENTE",
+   "case": "These learners need positive reinforcement to stay motivated.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "28:51",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher encourages the learners to give their best effort.",
+   "cue": "HAZ TU MEJOR ESFUERZO",
+   "case": "These learners may feel unsure of their physical limits.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1800,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "principiantes"

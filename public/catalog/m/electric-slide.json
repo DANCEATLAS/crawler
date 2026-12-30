@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
+  "held": 3,
   "one_witness": 4,
-  "missing": 23
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -41,12 +41,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Howcast, in a filmed lesson"
+    "the teacher Howcast, in a filmed lesson",
+    "the teacher York Vintage Dance Group, in a filmed lesson"
    ],
-   "count": 4,
+   "count": 8,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -59,45 +60,46 @@
    "state": "held",
    "value": [
     {
+     "step": "Grapevine right",
+     "counts": "1-2-3-4",
+     "teacher": "York Vintage Dance Group",
+     "lesson": "5jfNWIpT5OE"
+    },
+    {
+     "step": "Grapevine left",
+     "counts": "1-2-3-4",
+     "teacher": "York Vintage Dance Group",
+     "lesson": "5jfNWIpT5OE"
+    },
+    {
+     "step": "Walk back",
+     "counts": "1-2-3-4",
+     "teacher": "York Vintage Dance Group",
+     "lesson": "5jfNWIpT5OE"
+    },
+    {
+     "step": "Forward and back taps",
+     "counts": "1-2-3-4",
+     "teacher": "York Vintage Dance Group",
+     "lesson": "5jfNWIpT5OE"
+    },
+    {
+     "step": "Turn and scuff",
+     "counts": "1-2-3-4",
+     "teacher": "York Vintage Dance Group",
+     "lesson": "5jfNWIpT5OE"
+    },
+    {
      "step": "Grapevine Right",
      "counts": "1-2-3-4",
      "teacher": "Line Dance with Coral",
      "lesson": "Y-1sHRgy22Q"
-    },
-    {
-     "step": "Grapevine Left",
-     "counts": "1-2-3-4",
-     "teacher": "Line Dance with Coral",
-     "lesson": "Y-1sHRgy22Q"
-    },
-    {
-     "step": "Back Walks",
-     "counts": "1-2-3-4",
-     "teacher": "Line Dance with Coral",
-     "lesson": "Y-1sHRgy22Q"
-    },
-    {
-     "step": "Rock Steps",
-     "counts": "1-2-3-4",
-     "teacher": "Line Dance with Coral",
-     "lesson": "Y-1sHRgy22Q"
-    },
-    {
-     "step": "Step Scuff Turn",
-     "counts": "1-2",
-     "teacher": "Line Dance with Coral",
-     "lesson": "Y-1sHRgy22Q"
-    },
-    {
-     "step": "Steps to the right",
-     "counts": "1-2-3-4",
-     "teacher": "Howcast",
-     "lesson": "dv2qKpna3lM"
     }
    ],
    "witnesses": [
     "the teacher Howcast, in a filmed lesson",
-    "the teacher Line Dance with Coral, in a filmed lesson"
+    "the teacher Line Dance with Coral, in a filmed lesson",
+    "the teacher York Vintage Dance Group, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -190,7 +192,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -203,5 +211,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-30"
 }

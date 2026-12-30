@@ -63,11 +63,11 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to two, four or eight",
+   "value": "teachers count it aloud to three or six",
    "witnesses": [
     "the teacher Country Dance X, in a filmed lesson"
    ],
-   "count": 4,
+   "count": 6,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -83,6 +83,12 @@
   "where_the_steps_land": {
    "state": "one witness",
    "value": [
+    {
+     "step": "Left Side Pass / Rolling Pass",
+     "counts": "1, 2, 3&4, 5&6",
+     "teacher": "Country Dance X",
+     "lesson": "6olXEjG0KfY"
+    },
     {
      "step": "Left Side Pass",
      "counts": "6 beats",
@@ -109,12 +115,6 @@
     },
     {
      "step": "<side passes>",
-     "counts": "<1-2-3-and-4-5-6>",
-     "teacher": "Country Dance X",
-     "lesson": "hEzyT0LJ8F4"
-    },
-    {
-     "step": "<sugar pushes>",
      "counts": "<1-2-3-and-4-5-6>",
      "teacher": "Country Dance X",
      "lesson": "hEzyT0LJ8F4"
@@ -219,6 +219,10 @@
      "teachers": 1
     },
     {
+     "call": "inside turn",
+     "teachers": 1
+    },
+    {
      "call": "Something happens",
      "teachers": 1
     }
@@ -249,5 +253,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-30"
 }

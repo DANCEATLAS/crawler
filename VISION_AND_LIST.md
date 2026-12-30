@@ -80,8 +80,8 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 339 | 27 | 100 | 212 |
-| **L0.3** Its behaviour fitted to each person | nothing | 114 | 4 | 28 | 82 |
+| **L0.2** The widest knowledge | partial | 340 | 27 | 100 | 213 |
+| **L0.3** Its behaviour fitted to each person | nothing | 115 | 4 | 28 | 83 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
 The weakest links: the lines where nothing exists that the most of the launch rests on.
@@ -102,8 +102,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 1. The places: 89 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 20. 25 are free to read and are not read; 8 wait for a step of the owner's; 20 are closed; 16 were never asked.
 2. The taking: of the 20 places read, what the place says is taken from 12; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1606 published dances, 672 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4301 times, and nothing compares them 3639 times. Of 10776 statements in words, 101 are held by a second kind of source.
-4. To the agent: 260 dances have a small ready file for an agent; 260 of those files say, subject by subject, what stands behind what they state, and in 129 a second kind of source holds something; 0 agents were ever given the door.
+3. The one body: of 1606 published dances, 667 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4314 times, and nothing compares them 3639 times. Of 10771 statements in words, 104 are held by a second kind of source.
+4. To the agent: 272 dances have a small ready file for an agent; 272 of those files say, subject by subject, what stands behind what they state, and in 135 a second kind of source holds something; 0 agents were ever given the door.
 
 **The walls, and whose each is to move**
 - The assistant works only when the owner writes, and once a month. The night's machine repeats what it was built to do; it does not make itself better. _The owner's: regular work for the assistant, once the next wall has moved_
@@ -118,7 +118,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 54, worse: 4, new: 92, gone: 0
+better: 55, worse: 4, new: 94, gone: 0
+- better: **X.chair.grant_officer** from nothing to partial (2026-12-30)
 - better: **A7.2** from partial to nightly (2026-12-30)
 - better: **X10.4** from nothing to paper (2026-12-30)
 - better: **X.chair.privacy_officer** from nothing to partial (2026-12-29)
@@ -128,19 +129,18 @@ better: 54, worse: 4, new: 92, gone: 0
 - better: **A11.27.10** from paper to partial (2026-12-29)
 - worse: **A11.27.11** from paper to nothing (2026-12-29)
 - better: **A11.27.10** from nothing to paper (2026-12-29)
-- better: **F.watch.movement_and_music_together** from nothing to partial (2026-12-29)
-- and 48 more: `CHECKLIST.md` has each
+- and 49 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
-- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 24.
+- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 26.
   - **P5.m1** Joint stress metrics for specific physical conditions like prosthetic hips are mapped to ensure safe movement instruction.
   - **T12.m1** A defined set of benchmark dialogue prompts that test the agent's ability to handle frustration and confusion.
   - **T12.m2** A grading script that checks if the agent's replies violate any safety or medical advice rules.
   - **E5.m1** Recognizing a bored learner who has not yet walked away
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
-  - and 19 more: `CHECKLIST.md` has each
-- Candidates of the red team waiting for a judgement: 64.
+  - and 21 more: `CHECKLIST.md` has each
+- Candidates of the red team waiting for a judgement: 70.
 - Lines never gone over by a session: 822.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
@@ -681,8 +681,8 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 4 work, 18 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
-- `chair`: 27 lines: 0 work, 18 in part, 9 do not
+- `chair`: 27 lines: 0 work, 19 in part, 8 do not
 - `watch`: 19 lines: 0 work, 12 in part, 7 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 78655 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 78641 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

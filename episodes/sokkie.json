@@ -2,7 +2,7 @@
  "slug": "sokkie",
  "name": "Sokkie",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-11-27T19:48:34Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -276,7 +276,7 @@
       "Footwork from the sources: Mix of loopdans, two-step, swing, boogie, social foxtrot, and quickstep steps; boerewals (Viennese waltz) steps used for waltz meters."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -318,9 +318,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
+      "Teachers of this dance warn against: changing hands abruptly without a transition move, which looks 'silly'",
       "Teachers of this dance warn against: walking instead of shuffling",
-      "Teachers of this dance warn against: shifting shoulders back and forth or up and down",
-      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm"
+      "Teachers of this dance warn against: shifting shoulders back and forth or up and down"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -419,7 +419,7 @@
       "Step 2: Step rhythmically using loopdans or two-step basic travel steps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -464,9 +464,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
+      "Teachers of this dance warn against: changing hands abruptly without a transition move, which looks 'silly'",
       "Teachers of this dance warn against: walking instead of shuffling",
-      "Teachers of this dance warn against: shifting shoulders back and forth or up and down",
-      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm"
+      "Teachers of this dance warn against: shifting shoulders back and forth or up and down"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -565,7 +565,7 @@
       "Step 2: Blend in foxtrot, quickstep, or swing turns based on musical tempo"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -609,9 +609,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
+      "Teachers of this dance warn against: changing hands abruptly without a transition move, which looks 'silly'",
       "Teachers of this dance warn against: walking instead of shuffling",
-      "Teachers of this dance warn against: shifting shoulders back and forth or up and down",
-      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm"
+      "Teachers of this dance warn against: shifting shoulders back and forth or up and down"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -750,29 +750,31 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "4 tutorial(s) of this dance studied",
-  "videos_studied": 4,
+  "source": "5 tutorial(s) of this dance studied",
+  "videos_studied": 5,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 2"
   ],
   "cues": [
+   "step across the front",
+   "lift my arm over",
+   "slide around my back",
+   "keep connection",
+   "grab the rib cage",
    "weight on my toes",
    "keep your feet on the ground",
    "natural sway",
    "keep shuffling",
    "push your partner out",
    "send your partner out",
-   "keep maintaining that same rhythm",
-   "send her out",
-   "hand behind my back",
-   "step across",
-   "lift left arm",
-   "push with the palm"
+   "keep maintaining that same rhythm"
   ],
   "common_mistakes": [
+   "changing hands abruptly without a transition move, which looks 'silly'",
    "walking instead of shuffling",
    "shifting shoulders back and forth or up and down",
    "follower is too floppy and has to catch up with her arm",
@@ -791,11 +793,17 @@
    "breakdown",
    "full_demo",
    "slow_practice",
-   "layering",
    "mistakes",
+   "follow_along",
+   "layering",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Hand Change",
+    "counts": "",
+    "description": "The leader steps across the follower, lifting their arm over the follower's head while the follower slides around the leader's back to switch hands."
+   },
    {
     "name": "Basic Shuffle",
     "counts": "",
@@ -855,6 +863,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "99b49843d8d70bba73613e7f82d130f344afdd1b12c2ea815a85d562ce06808a",
+ "input_fingerprint": "566a401e80e702beebd6b78cd7dc7816374dd4977d53c1a2289d683e38bf95c6",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "waka-waka",
  "version": 4,
  "fingerprint": "65ff59854d892dc9",
- "asked_at": "2026-12-29T18:51:49Z",
+ "asked_at": "2026-12-30T19:05:33Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,18 +19,99 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Waka Waka is an urban popular dance from Bolivia with origins in the Municipality of Umala.",
+   "stands_on": "https://en.wikipedia.org/wiki/Waka_waka_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a satirical interpretation of bullfighting combined with agricultural themes.",
+   "stands_on": "https://es.wikipedia.org/wiki/Waka_Waka_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Female dancers wear over 16 skirts and sway their hips to the rhythm of the music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Waka_waka_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was declared emblematic of the Gran Poder festival in 2004.",
+   "stands_on": "https://en.wikipedia.org/wiki/Waka_waka_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Waka_Waka_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El 2004 la Oficialía Mayor de Culturas de La Paz la eligió como emblemática de la festividad paceña del Gran Poder."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a traditional part of the Oruro Carnival, which is a UNESCO Masterpiece of the Oral and Intangible Heritage of Humanity.",
+   "stands_on": "https://en.wikipedia.org/wiki/Waka_waka_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Waka_Waka_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En Bolivia el Waka Waka se danza durante el Carnaval de Oruro, declarado Obra Maestra del Patrimonio Oral e Intangible de la Humanidad por la UNESCO"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is currently practiced in both Bolivia and Peru.",
+   "stands_on": "https://es.wikipedia.org/wiki/Waka_Waka_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 5,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Waka_Waka_(danza)",
+   "quote": "Para los investigadores bolivianos, el origen del baile se remonta al pueblo de Umala, en el departamento boliviano de La Paz",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Waka_waka_(dance)",
+   "quote": "What differentiates the urban version of its rural variants is not only music and clothing, but also the choreographic content of dance.",
+   "why": "no"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Waka_Waka_(danza)",
+   "quote": "las mujeres altiplánicas o comúnmente llamadas lecheras, quienes ataviadas de más de 16 polleras y cogiendo un recipiente y una uncuña, distraen a los toros simulando torearlos",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

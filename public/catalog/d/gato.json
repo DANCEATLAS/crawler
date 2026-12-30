@@ -293,28 +293,150 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "rhythm": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "2FWOcjyRE4s",
+   "url": "https://www.youtube.com/watch?v=2FWOcjyRE4s",
+   "title": "DANZA\" EL GATO\" CAPITULO 5 \"COMO BAILAR DANZAS TRADICIONES ARGENTINAS\"",
+   "channel": "Maro Folk",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Introduction and clapping intro"
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "breakdown",
+     "note": "Practicing full turn and giro"
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "breakdown",
+     "note": "Zapateo section"
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "Zarandeo section and final turn"
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "music_practice",
+     "note": "Dancing the routine with live music (Primera)"
+    },
+    {
+     "t": "1:49",
+     "seconds": 109,
+     "segment": "music_practice",
+     "note": "Dancing the second part with music (Segunda)"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Vuelta entera",
+     "counts": "1 to 8",
+     "description": "Full turn around the partner"
+    },
+    {
+     "name": "Giro",
+     "counts": "1 to 4",
+     "description": "Turning movement"
+    },
+    {
+     "name": "Zapateo",
+     "counts": "1 to 8",
+     "description": "Male footwork stamping section"
+    },
+    {
+     "name": "Zarandeo",
+     "counts": "1 to 8",
+     "description": "Female swaying movement with skirt"
+    }
+   ],
+   "cues": [
+    "Zapateo",
+    "Zarandeo",
+    "Giro"
+   ],
+   "teacher_style": "The teacher leads group practice with verbal counts and cheerful encouragement. She demonstrates alongside her students while calling out the sequence steps.",
+   "distinctive_method": "Transitioning directly from spoken count-throughs into full music performance without intermediate slow-tempo practice.",
+   "what_works": [
+    "Clear counting and visual cues matching the music"
+   ],
+   "what_hinders": [
+    "No slow-motion breakdown of individual footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 12,
+     "topic": "teaching",
+     "observation": "Teacher clapping and counting introduction with students in a studio",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 12,
+     "end_s": 26,
+     "topic": "movement",
+     "observation": "Students practicing full turn formation",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "foot positioning details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 26,
+     "end_s": 39,
+     "topic": "movement",
+     "observation": "Demonstrating zapateo stepping in place",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "subtle foot articulation",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 90,
+     "topic": "movement",
+     "observation": "Dancing full routine to music with partner interactions",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "occluded footwork behind skirts",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "PpqECzjEY9E",
@@ -374,6 +496,6 @@
   "polished": false,
   "file": "episodes/gato.json"
  },
- "fingerprint": "5178c75e0b9da923",
- "updated": "2026-12-26"
+ "fingerprint": "f428bb1f488e5dff",
+ "updated": "2026-12-30"
 }

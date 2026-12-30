@@ -1,8 +1,8 @@
 # Cajun Waltz — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -11,82 +11,77 @@
 ## Episode 1 · Meet Cajun Waltz · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Cheek to Cheek at the Fais Do-Do
-NARRATION: This is Cajun Waltz. Early 20th century to present.
+NARRATION: Saturday Night at the Fais Do-Do
+NARRATION: This is Cajun Waltz. Late 19th century to present.
 ON SCREEN: Hero video, first 10 seconds (WSrWBqrfYuc)
-ON SCREEN: Title card: Cajun Waltz · United States · Early 20th century to present
+ON SCREEN: Title card: Cajun Waltz · United States · Late 19th century to present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The Cajun Waltz developed from the musical and social traditions of French-speaking Acadians who migrated to Louisiana following their deportation from Canada in 1755.
-NARRATION: Originally relying on unaccompanied French ballads known as complaintes, community dance traditions expanded as violins and fiddles appeared in colonial Louisiana records in the 1780s.
+NARRATION: The roots of Cajun dance and music lie in the history of the Acadians, French settlers who established a colony in Acadia (present-day Nova Scotia, Canada) in the early 17th century.
+NARRATION: Following the British takeover of Acadia, thousands of Acadians were forcibly deported starting in 1755 during 'Le Grand Dérangement.' Thousands of exiled Acadians eventually resettled in the flat bayou country of southern Louisiana, where their identity and language evolved into Cajun culture.
 ON SCREEN: Map: United States · North America
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: The waltz was central to Saturday night dances and family celebrations celebrating love and family life.
-NARRATION: The term fais do-do ('go to sleep') reflected gatherings where parents danced the night away while young children were put to sleep nearby.
-NARRATION: Cajun waltz lyrics explore narrative themes of love, solitude, ill-fated romance, and everyday rural labor under the community ethos of 'Laissez les bons temps rouler.'
+NARRATION: Social dancing served as a core communal bonding ritual for Cajun families surviving hard frontier conditions.
+NARRATION: The accompanying song lyrics historically reflected themes of love, family life, death, solitude, and ill-fated love, as well as humorous local tales.
+NARRATION: The music and dance embody the community ethos captured in the regional French phrase 'Laissez les bons temps rouler' ('Let the good times roll').
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The Cajun Waltz is danced by couples moving together across the dance floor.
-NARRATION: It follows a distinctive 1-2-3 timing pattern in 3/4 meter.
-NARRATION: Dancers travel smoothly, with little up and down motion at all, avoiding the vertical undulations of standard ballroom waltzing.
-NARRATION: Watch for Cheek-to-Cheek Glide, Floor-Covering Turn.
 ON SCREEN: Hero video full screen, 30–45 s (WSrWBqrfYuc)
-ON SCREEN: Captions name each signature move as it appears
-ON SCREEN: Formation: Partner dance traveling counterclockwise around the room; dancers cover the dance floor
+ON SCREEN: Signature moves — MISSING
+ON SCREEN: Formation: Couples covering the dance floor in public dance halls and community venues
 MUSIC: diegetic (the video's own sound), underscore under narration
+NEEDS: how_it_is_danced, signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Music for the Cajun Waltz is performed in 3/4 time, traditionally anchored by the diatonic Cajun button accordion, fiddle, and the metal triangle known as the 'tit fer or basstringue.
-NARRATION: Rhythm accompaniment also features the Spanish acoustic guitar, spoons, and occasionally harmonica.
-NARRATION: Listen for the Cajun diatonic accordion, Fiddle, Triangle ('tit fer), Acoustic guitar.
-NARRATION: The pulse is 3/4.
-NARRATION: A weeping twin fiddle or resonant diatonic accordion leads the melody over steady 3/4 rhythmic strums and the sharp ping of a metal triangle. The singing is voiced in a high, piercing chest tone that carries over dancehall crowds, followed by cascading accordion triplets and warm pedal steel remarks.
+NARRATION: The musical rhythm supporting the Cajun Waltz is provided by traditional Cajun music ensembles.
+NARRATION: The primary melodic lead is shared between the ten-button diatonic Cajun accordion and the fiddle.
+NARRATION: Listen for the Cajun accordion, Fiddle, 'Tit fer (triangle), Acoustic guitar.
+NARRATION: The pulse is 3/4 triple meter.
+NARRATION: A slow triple-meter Cajun sound driven by prominent diatonic accordion melodies doubling high-pitched vocals, grounded by twin fiddles, acoustic guitar rhythm, and the metallic ringing of the 'tit fer triangle.
 ON SCREEN: Instrument names on screen as each is mentioned
-ON SCREEN: Listen later: Les Bon Temps Rouler Waltz — Michael Doucet and BeauSoleil; La Valse du Pont d'Amour — Iry LeJeune; Mammoth Waltz — Lost Bayou Ramblers
-ON SCREEN: Waveform or rhythm-pattern graphic: Triple meter with regular 1-2-3 walking pulse accented by triangle and rhythm guitar
+ON SCREEN: Listen later: La Valse du Pont d'Amour — Iry LeJeune; Allons à Lafayette — Joe Falcon and Cléoma Breaux; Louisiana Man — Doug Kershaw
+ON SCREEN: Waveform or rhythm-pattern graphic: Slow triple-meter waltz beat with staccato melodic accordion and fiddle double stops
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
 NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Historically held at private porch get-togethers and house dances called bals de maison, the dance migrated to public rural dancehalls known as fais do-dos, as well as community festivals, dancehalls, and weddings throughout Acadiana.
-NARRATION: Everyday social attire suited for dancehall floors is typical, with no ritualized costume requirements described in the documentation.
+NARRATION: Cajun waltzes were traditionally performed in private residences during bals de maison or on front porches.
+NARRATION: As public venues developed, dancing moved to large community dancehalls known as fais do-dos.
+NARRATION: The name fais do-do originates from the French nursery phrase meaning 'go to sleep,' referring to the custom of putting children to sleep in an adjoining room while adults danced late into the night.
 ON SCREEN: Image gallery: 5 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Key musicians who established and preserved Cajun waltz music include Joe Falcon and Cléoma Breaux, who made the first commercial recording in 1928; Iry LeJeune, whose 1948 recording of 'La Valse du Pont d'Amour' helped launch a post-war traditional renaissance; and prominent traditional figures such as Amédé Ardoin, Dewey Segura, Wade Frugé, the Breaux Brothers, and Michael Doucet of BeauSoleil.
-NARRATION: While traditional Cajun dance covers the dance floor in smooth circular travel, neighboring Creole and zydeco dancing emphasizes a more syncopated footwork structure often performed in a more compact area.
-NARRATION: Derived from Acadian ballad traditions adapted in colonial Louisiana, combined with French folk dance roots and 19th-century European couple waltz forms, heavily shaped by the importation of German diatonic accordions and cross-cultural exchanges with Creole musicians in southwest Louisiana.
+NARRATION: Prominent traditional musicians whose waltzes defined the genre include accordionist Amédé Ardoin, Joe Falcon and Cléoma Breaux Falcon, the Breaux Brothers, Wade Frugé, and Dewey Segura.
+NARRATION: In the post-World War II dancehall era, Iry LeJeune popularized classic waltzes such as 'La Valse du Pont d'Amour' (1948), alongside figures like Lawrence Walker, Aldus Roger, Nathan Abshire, and Dewey Balfa.
+NARRATION: While Cajun waltzing is shared across southwest Louisiana (Acadiana), its musical accompaniment shares geographic roots with Creole zydeco music.
+NARRATION: The Cajun Waltz sits within the broader lineage of French-Canadian Acadian folk traditions adapted in North America.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Cajun Waltz is sibling of Cajun Two-Step: Shares the same dancehalls and musical bands; traditionally half of the tunes played at a Cajun dance are waltzes and the other half are two-steps.
-NARRATION: Cajun Waltz is variant of Zydeco: Creole sibling tradition from southwest Louisiana sharing accordion roots, but danced with syncopation in a tighter floor space.
-NARRATION: Cajun Waltz is sibling of Cajun One-Step: Alternate traditional Cajun dance form performed to faster meter in the same venues.
+NARRATION: Cajun Waltz is sibling of Cajun Two-Step: Shares the core traditional Cajun music repertoire and dancehall venues alongside the waltz.
+NARRATION: Cajun Waltz is sibling of Zydeco: Shares geographic roots in southwest Louisiana and French cultural influences.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Step forward or side on beat 1 with a smooth, level foot plant, keeping knees slightly softened to prevent vertical rise
-NARRATION: Step on beat 2 with the opposite foot, matching the continuous gliding level
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Step onto the hardwood floor of a south Louisiana dancehall to learn the smooth, level glide of the Cajun Waltz.
+NARRATION: Step inside the historic dancehalls of southwest Louisiana to discover how Acadian exile transformed into the Cajun Waltz.
 NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -100,15 +95,13 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright yet relaxed, maintaining close upper body contact with minimal vertical displacement
-NARRATION: Closed ballroom frame held tight and steady, traditionally cheek-to-cheek
-NARRATION: Torso held quiet and level; hip action is natural and secondary to the smooth glide
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+ON SCREEN: Demonstration withheld until posture is sourced
 MUSIC: silence
+NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
-NARRATION: Rhythm pattern: Triple meter with regular 1-2-3 walking pulse accented by triangle and rhythm guitar.
+NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 triple meter.
+NARRATION: Rhythm pattern: Slow triple-meter waltz beat with staccato melodic accordion and fiddle double stops.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -116,20 +109,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step forward or side on beat 1 with a smooth, level foot plant, keeping knees slightly softened to prevent vertical rise
-NARRATION: Step 2: Step on beat 2 with the opposite foot, matching the continuous gliding level
-NARRATION: Footwork from the sources: Smooth, flat gliding 1-2-3 steps without exaggerated heel leads or toe extensions
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Close or step on beat 3, completing the 1-2-3 basic metric cell smoothly
-NARRATION: Step 4: Progress counterclockwise along the line of dance while executing slow couple rotations cheek-to-cheek
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,9 +130,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid vertical rise-and-fall bouncing, excessive theatrical arm pumping, or staying confined to a small static square.
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -153,7 +143,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the first steps of Cajun Waltz.
-NARRATION: The waltz was central to Saturday night dances and family celebrations celebrating love and family life.
+NARRATION: Social dancing served as a core communal bonding ritual for Cajun families surviving hard frontier conditions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -168,15 +158,13 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright yet relaxed, maintaining close upper body contact with minimal vertical displacement
-NARRATION: Closed ballroom frame held tight and steady, traditionally cheek-to-cheek
-NARRATION: Torso held quiet and level; hip action is natural and secondary to the smooth glide
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+ON SCREEN: Demonstration withheld until posture is sourced
 MUSIC: silence
+NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
-NARRATION: Rhythm pattern: Triple meter with regular 1-2-3 walking pulse accented by triangle and rhythm guitar.
+NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 triple meter.
+NARRATION: Rhythm pattern: Slow triple-meter waltz beat with staccato melodic accordion and fiddle double stops.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -184,22 +172,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step forward or side on beat 1 with a smooth, level foot plant, keeping knees slightly softened to prevent vertical rise
-NARRATION: Step 2: Step on beat 2 with the opposite foot, matching the continuous gliding level
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Close or step on beat 3, completing the 1-2-3 basic metric cell smoothly
-NARRATION: Step 4: Progress counterclockwise along the line of dance while executing slow couple rotations cheek-to-cheek
-NARRATION: Cheek-to-Cheek Glide: Smooth 1-2-3 travel step executed with faces touching or in very close proximity without bouncing
-NARRATION: Floor-Covering Turn: Rotational waltz step navigating the outer perimeter of the dancehall floor
 ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,20 +193,20 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid vertical rise-and-fall bouncing, excessive theatrical arm pumping, or staying confined to a small static square.
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Partner dance traveling counterclockwise around the room; dancers cover the dance floor
+NARRATION: Full tempo, the whole sequence, twice. Formation: Couples covering the dance floor in public dance halls and community venues
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the building the dance of Cajun Waltz.
-NARRATION: Key musicians who established and preserved Cajun waltz music include Joe Falcon and Cléoma Breaux, who made the first commercial recording in 1928; Iry LeJeune, whose 1948 recording of 'La Valse du Pont d'Amour' helped launch a post-war traditional renaissance; and prominent traditional figures such as Amédé Ardoin, Dewey Segura, Wade Frugé, the Breaux Brothers, and Michael Doucet of BeauSoleil.
+NARRATION: Prominent traditional musicians whose waltzes defined the genre include accordionist Amédé Ardoin, Joe Falcon and Cléoma Breaux Falcon, the Breaux Brothers, Wade Frugé, and Dewey Segura.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -238,15 +221,13 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright yet relaxed, maintaining close upper body contact with minimal vertical displacement
-NARRATION: Closed ballroom frame held tight and steady, traditionally cheek-to-cheek
-NARRATION: Torso held quiet and level; hip action is natural and secondary to the smooth glide
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+ON SCREEN: Demonstration withheld until posture is sourced
 MUSIC: silence
+NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
-NARRATION: Rhythm pattern: Triple meter with regular 1-2-3 walking pulse accented by triangle and rhythm guitar.
+NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 triple meter.
+NARRATION: Rhythm pattern: Slow triple-meter waltz beat with staccato melodic accordion and fiddle double stops.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -254,20 +235,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Close or step on beat 3, completing the 1-2-3 basic metric cell smoothly
-NARRATION: Step 2: Progress counterclockwise along the line of dance while executing slow couple rotations cheek-to-cheek
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Cheek-to-Cheek Glide: Smooth 1-2-3 travel step executed with faces touching or in very close proximity without bouncing
-NARRATION: Floor-Covering Turn: Rotational waltz step navigating the outer perimeter of the dancehall floor
 ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,20 +256,20 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid vertical rise-and-fall bouncing, excessive theatrical arm pumping, or staying confined to a small static square.
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Partner dance traveling counterclockwise around the room; dancers cover the dance floor
+NARRATION: Full tempo, the whole sequence, twice. Formation: Couples covering the dance floor in public dance halls and community venues
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Cajun Waltz.
-NARRATION: Derived from Acadian ballad traditions adapted in colonial Louisiana, combined with French folk dance roots and 19th-century European couple waltz forms, heavily shaped by the importation of German diatonic accordions and cross-cultural exchanges with Creole musicians in southwest Louisiana.
+NARRATION: The Cajun Waltz sits within the broader lineage of French-Canadian Acadian folk traditions adapted in North America.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -299,11 +277,11 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Cajun Waltz (United States). Meter 3/4. Rhythm pattern: Triple meter with regular 1-2-3 walking pulse accented by triangle and rhythm guitar. Instruments: Cajun diatonic accordion, Fiddle, Triangle ('tit fer), Acoustic guitar, Steel guitar, Bass guitar, Drums, Spoons. Vocal style: High-register, strained singing matching the key of the diatonic accordion, often delivered with emotional cries and vocal embellishments. Form: Accordion melody followed by bridge, vocal verse, instrumental solos by steel guitar, fiddle, and accordion, and alternating bridges. Mood: smooth, lamenting, affectionate, driving, sentimental. It should sound like this: A weeping twin fiddle or resonant diatonic accordion leads the melody over steady 3/4 rhythmic strums and the sharp ping of a metal triangle. The singing is voiced in a high, piercing chest tone that carries over dancehall crowds, followed by cascading accordion triplets and warm pedal steel remarks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Cajun Waltz (United States). Meter 3/4 triple meter. Rhythm pattern: Slow triple-meter waltz beat with staccato melodic accordion and fiddle double stops. Instruments: Cajun accordion, Fiddle, 'Tit fer (triangle), Acoustic guitar, Steel guitar, Bass guitar, Drums, Spoons. Vocal style: High register singing, often in Cajun French, accompanied by vocal cries. Form: Accordion melody followed by instrumental bridge, vocal verse, and solos by steel guitar, fiddle, and accordion. Mood: nostalgic, expressive, lively, communal. It should sound like this: A slow triple-meter Cajun sound driven by prominent diatonic accordion melodies doubling high-pitched vocals, grounded by twin fiddles, acoustic guitar rhythm, and the metallic ringing of the 'tit fer triangle. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
-Listen before composing (never copy): Les Bon Temps Rouler Waltz — Michael Doucet and BeauSoleil; La Valse du Pont d'Amour — Iry LeJeune; Mammoth Waltz — Lost Bayou Ramblers; Mammoth Waltz — Lost Bayou Ramblers (2012)
+Listen before composing (never copy): La Valse du Pont d'Amour — Iry LeJeune; Allons à Lafayette — Joe Falcon and Cléoma Breaux; Louisiana Man — Doug Kershaw; J'ai été au bal (I Went to the Dance), Volume 2 — Various Artists (1990)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
@@ -315,8 +293,8 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 Hero video: {'youtube_id': 'WSrWBqrfYuc', 'checked_by_vision_model': True, 'title': 'Cajun waltz contest'}
 Images: 5 licensed — Michael miceli / Wikimedia Commons / Public domain (Public domain); Michael miceli / Wikimedia Commons / Public domain (Public domain); dsb nola / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); regan76 / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Russell Lee / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
-Motifs: Worn wooden dancehall floorboards, The gleaming metal triangle and striker ('tit fer), Couples gliding cheek to cheek with hats tilted, Bellows of a Cajun diatonic accordion expanding and compressing
-Costume notes: Historically held at private porch get-togethers and house dances called bals de maison, the dance migrated to public rural dancehalls known as fais do-dos, as well as community festivals, dancehalls, and weddings throughout Acadiana. Everyday social attire suited for dancehall floors is typical, with no ritualized costume requirements described in the documentation.
+Motifs: Diatonic accordion buttons, Metal 'tit fer triangle striking the rhythm, Wooden dancehall floor crowded with couples, Bayou landscape at twilight
+Costume notes: Cajun waltzes were traditionally performed in private residences during bals de maison or on front porches. As public venues developed, dancing moved to large community dancehalls known as fais do-dos. The name fais do-do originates from the French nursery phrase meaning 'go to sleep,' referring to the custom of putting children to sleep in an adjoining room while adults danced late into the night. Dancers also gather at community festivals, weddings, and public dance halls throughout southwest Louisiana.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 

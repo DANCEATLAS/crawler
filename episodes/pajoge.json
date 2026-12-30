@@ -2,7 +2,7 @@
  "slug": "pajoge",
  "name": "Pajoge",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-11-10T17:16:54Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -245,7 +245,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: tum-ta-ta-tum-tum.",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -268,7 +268,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "tum-ta-ta-tum-tum",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -283,7 +283,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "tum-ta-ta-tum-tum",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -323,7 +323,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: tum-ta-ta-tum-tum.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -387,7 +387,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: tum-ta-ta-tum-tum.",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -410,7 +410,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "tum-ta-ta-tum-tum",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -428,7 +428,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "tum-ta-ta-tum-tum",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -465,7 +465,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: tum-ta-ta-tum-tum.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice. Formation: Dancers move in a circle; the audience forms a circle around them."
      ],
      "on_screen": [
@@ -529,7 +529,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: tum-ta-ta-tum-tum.",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -552,7 +552,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "tum-ta-ta-tum-tum",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -570,7 +570,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "tum-ta-ta-tum-tum",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -607,7 +607,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: tum-ta-ta-tum-tum.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice. Formation: Dancers move in a circle; the audience forms a circle around them."
      ],
      "on_screen": [
@@ -787,9 +787,9 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "tum-ta-ta-tum-tum",
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
+  "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back",
@@ -800,6 +800,9 @@
    "tum-ta-ta-tum-tum",
    "putar tangan kiri",
    "putar tangan kanan",
+   "balik",
+   "sisi",
+   "atas",
    "putar",
    "balik kanan",
    "kunci",
@@ -811,8 +814,9 @@
   ],
   "segment_order": [
    "context",
-   "breakdown",
+   "intro",
    "mistakes",
+   "breakdown",
    "count_in",
    "follow_along"
   ],
@@ -821,6 +825,11 @@
     "name": "Pajoge basic step",
     "counts": "tum-ta-ta-tum-tum",
     "description": "A rhythmic step involving specific hand and body movements."
+   },
+   {
+    "name": "Pajoge basic movement",
+    "counts": "1-8",
+    "description": "Traditional court dance steps with fan movement and turns"
    },
    {
     "name": "Basic step",
@@ -856,6 +865,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "050700c60e16bd1bfa65cc732fbdf17aa740032c19cefe2db65eb598e9658162",
+ "input_fingerprint": "811ed3686c31d6eda195b9d3085cec188259876d2162915a7f755e75ad356d02",
  "hero_checked": "pass"
 }

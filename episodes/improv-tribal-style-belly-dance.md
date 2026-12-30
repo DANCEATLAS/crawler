@@ -1,6 +1,6 @@
 # Improv Tribal Style Belly Dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher does not use a formal counting scheme, instead u.
+NARRATION: Count: the teacher uses descriptive cues like 'right', 'front', 'le.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -113,13 +113,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
+COUNTS: the teacher uses descriptive cues like 'right', 'front', 'le · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
+COUNTS: the teacher uses descriptive cues like 'right', 'front', 'le · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -132,14 +132,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing combinations without a leader's cue; avoid breaking the 'ground zero' position during stalls.
+NARRATION: Teachers of this dance warn against: arching the back when lifting the chest
+NARRATION: Teachers of this dance warn against: collapsing the chest when dropping to neutral
 NARRATION: Teachers of this dance warn against: locking out the knees which throws off posture
-NARRATION: Teachers of this dance warn against: having the elbow pointing down and having sloppy arms
-NARRATION: Teachers of this dance warn against: having the arm too low down
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
+NARRATION: Count-in: the teacher uses descriptive cues like 'right', 'front', 'le.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -167,7 +167,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher does not use a formal counting scheme, instead u.
+NARRATION: Count: the teacher uses descriptive cues like 'right', 'front', 'le.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -178,7 +178,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
+COUNTS: the teacher uses descriptive cues like 'right', 'front', 'le · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -187,7 +187,7 @@ NARRATION: Cue: A unique movement initiated by the leader to signal the start of
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
+COUNTS: the teacher uses descriptive cues like 'right', 'front', 'le · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -199,14 +199,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing combinations without a leader's cue; avoid breaking the 'ground zero' position during stalls.
+NARRATION: Teachers of this dance warn against: arching the back when lifting the chest
+NARRATION: Teachers of this dance warn against: collapsing the chest when dropping to neutral
 NARRATION: Teachers of this dance warn against: locking out the knees which throws off posture
-NARRATION: Teachers of this dance warn against: having the elbow pointing down and having sloppy arms
-NARRATION: Teachers of this dance warn against: having the arm too low down
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
+NARRATION: Count-in: the teacher uses descriptive cues like 'right', 'front', 'le.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group formations including 'V' shapes and staggered lines; uses 'concepts' for directional turns and fadebacks.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -234,7 +234,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher does not use a formal counting scheme, instead u.
+NARRATION: Count: the teacher uses descriptive cues like 'right', 'front', 'le.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -245,7 +245,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
+COUNTS: the teacher uses descriptive cues like 'right', 'front', 'le · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -253,7 +253,7 @@ NARRATION: Combination: A short choreographed sequence of movements with a defin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
+COUNTS: the teacher uses descriptive cues like 'right', 'front', 'le · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -265,14 +265,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing combinations without a leader's cue; avoid breaking the 'ground zero' position during stalls.
+NARRATION: Teachers of this dance warn against: arching the back when lifting the chest
+NARRATION: Teachers of this dance warn against: collapsing the chest when dropping to neutral
 NARRATION: Teachers of this dance warn against: locking out the knees which throws off posture
-NARRATION: Teachers of this dance warn against: having the elbow pointing down and having sloppy arms
-NARRATION: Teachers of this dance warn against: having the arm too low down
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
+NARRATION: Count-in: the teacher uses descriptive cues like 'right', 'front', 'le.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group formations including 'V' shapes and staggered lines; uses 'concepts' for directional turns and fadebacks.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -309,10 +309,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: the teacher does not use a formal counting scheme, instead u
-Demonstration: views used by most teachers: front, side; tempo progression: slow
-Cues: feet are going to be flat; keep your knees soft; right hip goes down; slide the ribcage forward; lift it up; engage all the core muscles; pelvis goes back to neutral; wrists are on the outside wall; bring them to the inside wall
-Common mistakes the studied teachers name: locking out the knees which throws off posture; having the elbow pointing down and having sloppy arms; having the arm too low down; body wave stops and stalls out
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: the teacher uses descriptive cues like 'right', 'front', 'le
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: slide to the right; lift to the front; slide to the left; back to neutral; feet are going to be flat; keep your knees soft; right hip goes down; slide the ribcage forward; lift it up; engage all the core muscles; pelvis goes back to neutral; wrists are on the outside wall
+Common mistakes the studied teachers name: arching the back when lifting the chest; collapsing the chest when dropping to neutral; locking out the knees which throws off posture; having the elbow pointing down and having sloppy arms; having the arm too low down; body wave stops and stalls out
 
 Sources (2): https://en.wikipedia.org/wiki/Improvisational_Team_Synchronization; https://www.wikidata.org/wiki/Q6007801

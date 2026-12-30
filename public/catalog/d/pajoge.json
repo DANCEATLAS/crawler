@@ -413,6 +413,89 @@
  },
  "lessons": [
   {
+   "youtube_id": "NHqS1_wXW3g",
+   "url": "https://www.youtube.com/watch?v=NHqS1_wXW3g",
+   "title": "BELAJAR TARI PAJOGE' Part 3",
+   "channel": "B-one Tv",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Musician plays drum while student dances"
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates drum rhythm on the instrument"
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "follow_along",
+     "note": "Student practices movements with fan in courtyard"
+    },
+    {
+     "t": "3:16",
+     "seconds": 196,
+     "segment": "breakdown",
+     "note": "Another person demonstrates steps facing away"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pajoge basic movement",
+     "counts": "1-8",
+     "description": "Traditional court dance steps with fan movement and turns"
+    }
+   ],
+   "cues": [
+    "balik",
+    "sisi",
+    "atas"
+   ],
+   "teacher_style": "The teacher sits playing a traditional drum while observing and providing verbal counts and cues to the student. He gives instructions on timing and direction while the student practices the choreography.",
+   "distinctive_method": "Integrating live traditional drum accompaniment directly into the instructional pacing and counting.",
+   "what_works": [
+    "Clear counting by the drummer",
+    "Direct visual demonstration by the student"
+   ],
+   "what_hinders": [
+    "Audio is sometimes muffled",
+    "Camera angle stays static from behind the musician"
+   ],
+   "evidence": [
+    {
+     "start_s": 6,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher sits on ground playing traditional drum while student dances in background",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact footwork details due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 37,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates rhythm patterns directly on the drum surface",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "sheet music or notation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "UFl-hCcDrME",
    "url": "https://www.youtube.com/watch?v=UFl-hCcDrME",
    "title": "BELAJAR TARI PAJOGE' part 2",
@@ -669,6 +752,6 @@
   "polished": false,
   "file": "episodes/pajoge.json"
  },
- "fingerprint": "a9052883c9ccb596",
- "updated": "2026-12-26"
+ "fingerprint": "862556d52669439a",
+ "updated": "2026-12-30"
 }

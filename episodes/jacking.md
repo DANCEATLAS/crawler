@@ -1,6 +1,6 @@
 # Jacking — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections; teaching steps written out
 
@@ -117,9 +117,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: not adding bounce in knees
+NARRATION: Teachers of this dance warn against: making steps too big
 NARRATION: Teachers of this dance warn against: don't open your legs too much
-NARRATION: Teachers of this dance warn against: do not bend your knees deeply
-NARRATION: Teachers of this dance warn against: do not tilt your upper body forward too much
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -182,9 +182,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: not adding bounce in knees
+NARRATION: Teachers of this dance warn against: making steps too big
 NARRATION: Teachers of this dance warn against: don't open your legs too much
-NARRATION: Teachers of this dance warn against: do not bend your knees deeply
-NARRATION: Teachers of this dance warn against: do not tilt your upper body forward too much
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -247,9 +247,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: not adding bounce in knees
+NARRATION: Teachers of this dance warn against: making steps too big
 NARRATION: Teachers of this dance warn against: don't open your legs too much
-NARRATION: Teachers of this dance warn against: do not bend your knees deeply
-NARRATION: Teachers of this dance warn against: do not tilt your upper body forward too much
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -293,10 +293,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 8
-Cues: keep your knees loose; find that beat; down and up; heel step; stomp; farmer; basic jack; bend your knees with count en; open your legs sideways while jacking; walk while jacking; jacking to drop knees; jacking with height difference
-Common mistakes the studied teachers name: don't open your legs too much; do not bend your knees deeply; do not tilt your upper body forward too much
+Cues: keep your knees loose; find that beat; down and up; heel step; stomp; farmer; basic jack; dont forget the bounce in your knees; make your steps smaller this time; feel the music; bend your knees with count en; open your legs sideways while jacking
+Common mistakes the studied teachers name: not adding bounce in knees; making steps too big; don't open your legs too much; do not bend your knees deeply; do not tilt your upper body forward too much
 
 Sources (5): https://en.wikipedia.org/wiki/Jacking_(dance); https://www.wikidata.org/wiki/Q6116746; https://fr.wikipedia.org/wiki/Jacking_(danse); https://pt.wikipedia.org/wiki/Jacking; https://archive.org/details/GAT_1949011801

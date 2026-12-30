@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 3,
-  "one_witness": 9,
-  "missing": 17
+  "one_witness": 10,
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -79,6 +79,18 @@
      "lesson": "Rceoa76Ilhs"
     },
     {
+     "step": "Boga",
+     "counts": "1-2-3-4",
+     "teacher": "Congolese Dance Tutorials",
+     "lesson": "c2PWiovrI00"
+    },
+    {
+     "step": "Kibongile",
+     "counts": "1-2-3",
+     "teacher": "Congolese Dance Tutorials",
+     "lesson": "c2PWiovrI00"
+    },
+    {
      "step": "Akalebor legs",
      "counts": "and-1-and-2",
      "teacher": "BrothaEnock",
@@ -89,12 +101,6 @@
      "counts": "and-1-and-2",
      "teacher": "BrothaEnock",
      "lesson": "hqporZvRQ1M"
-    },
-    {
-     "step": "Hip Rotation",
-     "counts": "forwards, left, backwards, right",
-     "teacher": "Afro Dance",
-     "lesson": "rz7x3j7UKCg"
     }
    ],
    "witnesses": [
@@ -211,7 +217,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Stepping behind the foot instead of crossing across",
+     "teacher": "Congolese Dance Tutorials"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -235,5 +250,5 @@
   "the_tradition_is_named": "DR Congo, Central Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-30"
 }

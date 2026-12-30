@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 14,
-  "missing": 15
+  "held": 2,
+  "one_witness": 13,
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -62,12 +62,13 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Brooks Academy , in a filmed lesson"
+    "the teacher Brooks Academy , in a filmed lesson",
+    "the teacher Dancing Deb, in a filmed lesson"
    ],
-   "count": 7,
+   "count": 8,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -81,35 +82,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
+     "step": "hot-beat-beat",
+     "counts": "1-2-3",
+     "teacher": "Dancing Deb",
+     "lesson": "5fVGXPYsiYY"
+    },
+    {
+     "step": "spring point",
+     "counts": "1-2-3",
+     "teacher": "Dancing Deb",
+     "lesson": "5fVGXPYsiYY"
+    },
+    {
+     "step": "flora step",
+     "counts": "1-2-3",
+     "teacher": "Dancing Deb",
+     "lesson": "5fVGXPYsiYY"
+    },
+    {
+     "step": "setting step",
+     "counts": "1-2-3",
+     "teacher": "Dancing Deb",
+     "lesson": "5fVGXPYsiYY"
+    },
+    {
+     "step": "hop-hop-down",
+     "counts": "1-2-3",
+     "teacher": "Dancing Deb",
+     "lesson": "5fVGXPYsiYY"
+    },
+    {
      "step": "Jump",
-     "counts": "1-2-3",
-     "teacher": "Brooks Academy ",
-     "lesson": "TLhNKcA1i4c"
-    },
-    {
-     "step": "Hop",
-     "counts": "1-2-3",
-     "teacher": "Brooks Academy ",
-     "lesson": "TLhNKcA1i4c"
-    },
-    {
-     "step": "Sevens",
-     "counts": "1-2-3-4-5-6-7",
-     "teacher": "Brooks Academy ",
-     "lesson": "TLhNKcA1i4c"
-    },
-    {
-     "step": "Lead round",
      "counts": "1-2-3",
      "teacher": "Brooks Academy ",
      "lesson": "TLhNKcA1i4c"
     }
    ],
    "witnesses": [
-    "the teacher Brooks Academy , in a filmed lesson"
+    "the teacher Brooks Academy , in a filmed lesson",
+    "the teacher Dancing Deb, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -201,7 +215,19 @@
      "teachers": 1
     },
     {
+     "call": "hop-hop-down",
+     "teachers": 1
+    },
+    {
+     "call": "hot-beat-beat",
+     "teachers": 1
+    },
+    {
      "call": "Point that toe",
+     "teachers": 1
+    },
+    {
+     "call": "spring point",
      "teachers": 1
     }
    ],
@@ -218,7 +244,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -231,5 +263,5 @@
   "the_tradition_is_named": "Scotland, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-30"
 }

@@ -262,23 +262,136 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "formation": "performance"
+   "formation": "performance",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "THq2dww2S4s",
+   "url": "https://www.youtube.com/watch?v=THq2dww2S4s",
+   "title": "Le Letkiss: Apprendre à danser le letkiss, avec Philippe et Marie-Line dance, Learn to Letkiss Dance",
+   "channel": "Philippe Marie Line Danse",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "French",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "intro",
+     "note": "Teacher introduces the Letkiss dance."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the footwork step by step from the front and profile."
+    },
+    {
+     "t": "3:23",
+     "seconds": 203,
+     "segment": "music_practice",
+     "note": "Teacher demonstrates the dance to music."
+    },
+    {
+     "t": "4:07",
+     "seconds": 247,
+     "segment": "follow_along",
+     "note": "Group of dancers practice the Letkiss line dance together."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Letkiss Basic Step",
+     "counts": "1-8 and jumps",
+     "description": "Tapping feet left and right followed by small forward and backward jumps in a line."
+    }
+   ],
+   "cues": [
+    "Un petit saut en avant",
+    "Un petit saut en arrière"
+   ],
+   "common_mistakes": [
+    "Faire des sauts en hauteur qui fatiguent les genoux et les personnes devant"
+   ],
+   "safety": [
+    "Ne faites pas des sauts en hauteur pour ne pas faire souffrir les genoux et risquer de bousculer la personne devant"
+   ],
+   "teacher_style": "The teacher explains steps clearly while demonstrating from multiple angles and positions. He provides practical tips on posture and rhythm to ensure the line dance remains comfortable for everyone involved.",
+   "distinctive_method": "Emphasizing small, gentle jumps instead of high leaps to maintain comfort and synchronization in a long conga-style line.",
+   "what_works": [
+    "Clear demonstration from both front and profile views",
+    "Detailed advice on posture and avoiding excessive jumps"
+   ],
+   "what_hinders": [
+    "Lack of close-up footwork shots during the breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 12,
+     "end_s": 26,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera and introduces the lesson verbally.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 52,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot taps starting with the left foot.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 98,
+     "end_s": 107,
+     "topic": "movement",
+     "observation": "Teacher demonstrates side profile view of foot taps and small jumps.",
+     "viewpoint": "side, unknown mirror",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 323,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "Teacher dances solo to the music from a side angle.",
+     "viewpoint": "side, unknown mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 407,
+     "end_s": 450,
+     "topic": "teaching",
+     "observation": "Group of dancers form a line and perform the dance together.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "AZxL4rdeJ44",
@@ -335,6 +448,6 @@
   "polished": false,
   "file": "episodes/letkajenkka.json"
  },
- "fingerprint": "95d7de927435ff19",
- "updated": "2026-12-26"
+ "fingerprint": "bbf7a82e2edd1d50",
+ "updated": "2026-12-30"
 }

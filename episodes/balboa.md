@@ -1,6 +1,6 @@
 # Balboa — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -139,9 +139,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
+NARRATION: Teachers of this dance warn against: doing two measures instead of one before changing direction
 NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
 NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
-NARRATION: Teachers of this dance warn against: doing large steps
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -211,9 +211,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
+NARRATION: Teachers of this dance warn against: doing two measures instead of one before changing direction
 NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
 NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
-NARRATION: Teachers of this dance warn against: doing large steps
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -280,9 +280,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
+NARRATION: Teachers of this dance warn against: doing two measures instead of one before changing direction
 NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
 NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
-NARRATION: Teachers of this dance warn against: doing large steps
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,10 +326,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: rock step hold step; step step hold step; hold step; 7-8 foot always left ladies right guys; quick-quick-slow; 5-6-7-8; gather and replace; lock into that connection; keep the toothpaste in the follower; flow through each down
-Common mistakes the studied teachers name: not starting the direction change with the hold step; starting walking with feet instead of leaning with the upper body/head; doing large steps; using the arm to squeeze the follower; using the down as a stop
+Cues: quick quick hold step; step step gather replace; back back gather and forward; forward forward gather and back; rock step hold step; step step hold step; hold step; 7-8 foot always left ladies right guys; quick-quick-slow; 5-6-7-8; gather and replace; lock into that connection
+Common mistakes the studied teachers name: doing two measures instead of one before changing direction; not starting the direction change with the hold step; starting walking with feet instead of leaning with the upper body/head; doing large steps; using the arm to squeeze the follower; using the down as a stop
 
 Sources (8): https://en.wikipedia.org/wiki/Balboa_(dance); https://www.wikidata.org/wiki/Q804690; https://es.wikipedia.org/wiki/Balboa_(baile); https://fr.wikipedia.org/wiki/Balboa_(danse); https://pt.wikipedia.org/wiki/Balboa_(dança); https://de.wikipedia.org/wiki/Balboa_(Tanz); https://archive.org/details/stankentonthisis00spar; https://archive.org/details/NPTG19360929

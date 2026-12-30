@@ -2,7 +2,7 @@
  "slug": "viennese-waltz-austria",
  "name": "Viennese Waltz",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-23T17:04:37Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -767,12 +767,48 @@
   ]
  },
  "teaching_formula": {
-  "basis": "family",
-  "source": "no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
+  "basis": "this dance",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: full"
+  ],
+  "cues": [],
   "common_mistakes": [],
-  "steps_as_taught": []
+  "segment_order": [
+   "intro",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Grundschritt",
+    "counts": "",
+    "description": "The fundamental stepping base for Viennese waltz that can be danced sideways, forwards, backwards, or turning."
+   },
+   {
+    "name": "DamenSolo & Flirt",
+    "counts": "",
+    "description": "The follower turns under the arm to the side of the leader for flirting and photos."
+   },
+   {
+    "name": "Chassé / Seitenwechsel",
+    "counts": "",
+    "description": "A side-changing step requiring a little tension to switch sides gracefully."
+   },
+   {
+    "name": "Platzwechsel",
+    "counts": "",
+    "description": "A dynamic place-swapping move where the leader turns and partners trade places."
+   },
+   {
+    "name": "Dreischrittsystem",
+    "counts": "",
+    "description": "A three-step system used to build swing and travel across the dance floor."
+   }
+  ]
  },
  "gaps": [
   "a verified recording to listen to",
@@ -788,6 +824,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "87e7c72b763e47c518f7e90738ba1fb23cc232229b2a68ef7fe8a6e64df91ce3",
+ "input_fingerprint": "cae2fd388d2e1a03421ddae26f7fdf53709fec1811401bec93d75691cadcc236",
  "hero_checked": "pass"
 }

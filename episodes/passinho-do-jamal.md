@@ -1,6 +1,6 @@
 # Passinho do Jamal — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -142,6 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step
 NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
+NARRATION: Teachers of this dance warn against: moving the opposite arm naturally as when running or walking instead of same-side arm and leg
 NARRATION: Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -213,6 +214,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step
 NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
+NARRATION: Teachers of this dance warn against: moving the opposite arm naturally as when running or walking instead of same-side arm and leg
 NARRATION: Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -282,6 +284,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step
 NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
+NARRATION: Teachers of this dance warn against: moving the opposite arm naturally as when running or walking instead of same-side arm and leg
 NARRATION: Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -326,10 +329,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: pisa-pisa-pisa-marcha
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 8
-Cues: marcha soldado cabea de papel; pisa e marcha; subiu perna direita; pisa; marca; troca
-Common mistakes the studied teachers name: moving same arm and leg instead of opposite; andar com braço esquerdo e perna esquerda separados em vez de juntos
+Cues: marcha soldado cabea de papel; pisa e marcha; subiu perna direita; mesmo lado; mata barata; marcha; 1 2 3; p chapado; pisa; marca; troca
+Common mistakes the studied teachers name: moving same arm and leg instead of opposite; moving the opposite arm naturally as when running or walking instead of same-side arm and leg; andar com braço esquerdo e perna esquerda separados em vez de juntos
 
 Sources (3): https://en.wikipedia.org/wiki/Passinho_do_Jamal; https://www.wikidata.org/wiki/Q140274899; https://pt.wikipedia.org/wiki/Passinho_do_Jamal

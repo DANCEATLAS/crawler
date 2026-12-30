@@ -314,19 +314,156 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "6qYzVgWPGco",
+   "url": "https://www.youtube.com/watch?v=6qYzVgWPGco",
+   "title": "Hochzeitstanz lernen: Diese 5 Wiener-Walzer-Figuren eignen sich perfekt für euren Eröffnungstanz!",
+   "channel": "dancebuddy - So geht tanzen lernen heute!",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "German",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to wedding waltz figures with Josi & Julian"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Demonstration and overview of Figure 1: Grundschritt (Basic step)"
+    },
+    {
+     "t": "0:54",
+     "seconds": 54,
+     "segment": "breakdown",
+     "note": "Demonstration and overview of Figure 2: DamenSolo & Flirt"
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Demonstration and overview of Figure 3: Chassé (Seitenwechsel)"
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "Demonstration and overview of Figure 4: Platzwechsel"
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "breakdown",
+     "note": "Demonstration and overview of Figure 5: Dreischrittsystem"
+    },
+    {
+     "t": "2:08",
+     "seconds": 128,
+     "segment": "other",
+     "note": "Tips on incorporating special effects and poses for weddings"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Grundschritt",
+     "description": "The fundamental stepping base for Viennese waltz that can be danced sideways, forwards, backwards, or turning."
+    },
+    {
+     "name": "DamenSolo & Flirt",
+     "description": "The follower turns under the arm to the side of the leader for flirting and photos."
+    },
+    {
+     "name": "Chassé / Seitenwechsel",
+     "description": "A side-changing step requiring a little tension to switch sides gracefully."
+    },
+    {
+     "name": "Platzwechsel",
+     "description": "A dynamic place-swapping move where the leader turns and partners trade places."
+    },
+    {
+     "name": "Dreischrittsystem",
+     "description": "A three-step system used to build swing and travel across the dance floor."
+    }
+   ],
+   "teacher_style": "The instructors present five wedding waltz figures in an upbeat, structured overview style, alternating between speaking directly to the camera and demonstrating the movements together. They introduce each figure with descriptive titles and highlight its visual appeal for a wedding reception.",
+   "distinctive_method": "Structuring the waltz curriculum specifically around wedding choreography tips and photo opportunities.",
+   "what_works": [
+    "Clear visual categorization of five distinct wedding waltz figures",
+    "Demonstration of each figure to music with a partner"
+   ],
+   "what_hinders": [
+    "Lacks detailed footwork breakdowns or counts for individual steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 25,
+     "end_s": 38,
+     "topic": "movement",
+     "observation": "Demonstrating basic step variations including side-to-side and turning movements",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details and weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 62,
+     "topic": "movement",
+     "observation": "Follower turns under the leader's arm from the basic step position",
+     "viewpoint": "front",
+     "cannot_infer": "lead and follow tension mechanics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 124,
+     "topic": "movement",
+     "observation": "Executing side-to-side chassé movement holding one hand",
+     "viewpoint": "front",
+     "cannot_infer": "foot placement and rhythm counting",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 138,
+     "end_s": 144,
+     "topic": "movement",
+     "observation": "Partners trading places with a turn under connected hands",
+     "viewpoint": "front",
+     "cannot_infer": "rotational momentum transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 151,
+     "end_s": 162,
+     "topic": "movement",
+     "observation": "Traveling across the room using the three-step system in closed hold",
+     "viewpoint": "front",
+     "cannot_infer": "floorcraft and obstacle avoidance",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "qKE-HM4W4j8",
@@ -388,6 +525,6 @@
   "polished": false,
   "file": "episodes/viennese-waltz-austria.json"
  },
- "fingerprint": "093b47030d7af35b",
- "updated": "2026-12-26"
+ "fingerprint": "7a46e83b7873d55a",
+ "updated": "2026-12-30"
 }

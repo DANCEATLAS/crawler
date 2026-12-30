@@ -1,0 +1,127 @@
+{
+ "youtube_id": "LzHDyhWr6tc",
+ "slug": "barn-dance",
+ "dance": "Barn dance",
+ "title": "\"Barn Dance\" Dance Lesson v2",
+ "channel": "DJ COWBOY JAMES",
+ "viewer_ratio": null,
+ "analysed_at": "2026-12-30T18:05:22Z",
+ "url": "https://www.youtube.com/watch?v=LzHDyhWr6tc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher acts as a caller, providing clear, rhythmic instructions while the students dance. He maintains a friendly, encouraging tone throughout the session.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:02",
+    "segment": "breakdown",
+    "note": "The teacher demonstrates the basic step and turns."
+   },
+   {
+    "t": "0:15",
+    "segment": "breakdown",
+    "note": "The teacher demonstrates the step-kick sequence."
+   },
+   {
+    "t": "0:28",
+    "segment": "music_practice",
+    "note": "The teacher leads the group through the full routine with music."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "step together step touch",
+   "turn the lady out",
+   "step on the outside kick the in"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic step",
+    "counts": "1-2-3-4",
+    "description": "Step together, step touch."
+   },
+   {
+    "name": "Turn",
+    "counts": "1-2-3-4",
+    "description": "Turn the lady out and back."
+   },
+   {
+    "name": "Step-kick",
+    "counts": "1-2-3-4",
+    "description": "Step on the outside, kick the inside."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher uses simple, repetitive verbal cues that match the rhythm of the dance.",
+    "The teacher demonstrates the steps clearly in a group setting."
+   ],
+   "what_hinders": [
+    "The video is filmed in a dark, crowded environment, making it difficult to see the footwork clearly."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:05",
+    "text": "step together step touch"
+   },
+   {
+    "t": "0:10",
+    "text": "turn the lady out"
+   },
+   {
+    "t": "0:15",
+    "text": "step on the outside kick the in"
+   },
+   {
+    "t": "0:24",
+    "text": "stay with your same partner"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of the group and calls out the steps while demonstrating them.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 15,
+    "end_s": 25,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the step-kick sequence while the students follow along.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a 'caller' style, which is traditional for barn dances, rather than a standard dance studio instructional format."
+ },
+ "attempts": 1
+}

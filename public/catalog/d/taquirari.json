@@ -350,16 +350,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -370,11 +366,106 @@
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "2SXHIepa8iM",
+   "url": "https://www.youtube.com/watch?v=2SXHIepa8iM",
+   "title": "Finalizamos el aprendizaje de la Danza del \"Taquirari\"",
+   "channel": "Villa Alemana en casa",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson as a summary of previous classes on the Taquirari."
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "context",
+     "note": "The teacher explains the cultural origins and characteristics of the Taquirari."
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "full_demo",
+     "note": "The teacher shows a video of a group performing the Taquirari."
+    },
+    {
+     "t": "3:19",
+     "seconds": 199,
+     "segment": "breakdown",
+     "note": "The teacher discusses the importance of rhythm and coordination in the dance."
+    },
+    {
+     "t": "7:20",
+     "seconds": 440,
+     "segment": "full_demo",
+     "note": "The teacher shows a second video of a different group performing the Taquirari."
+    }
+   ],
+   "steps": [
+    {
+     "name": "paso de desplazamiento",
+     "description": "A basic step used for moving across the floor in various directions."
+    },
+    {
+     "name": "doble paso",
+     "description": "A variation of the basic step used for rhythmic emphasis."
+    }
+   ],
+   "cues": [
+    "trabajo de coordinación en parejas",
+    "marcar el ritmo",
+    "desplazamientos variados"
+   ],
+   "images": [
+    "la luz, del calor, de los colores"
+   ],
+   "teacher_style": "The teacher provides a reflective summary of previous lessons, emphasizing the cultural context and key characteristics of the dance. She uses a calm, informative tone to guide viewers through a review of the Taquirari's fundamental elements.",
+   "distinctive_method": "The teacher uses existing performance videos as a primary tool for analysis and review, rather than demonstrating the steps herself.",
+   "what_works": [
+    "The teacher provides clear cultural context and explains the purpose of the movements.",
+    "The use of performance videos helps illustrate the concepts discussed."
+   ],
+   "what_hinders": [
+    "The lesson lacks a step-by-step breakdown or specific counting instructions.",
+    "The video relies heavily on pre-recorded performance footage rather than direct instruction."
+   ],
+   "evidence": [
+    {
+     "start_s": 141,
+     "end_s": 151,
+     "topic": "movement",
+     "observation": "A group of dancers in traditional attire performs a sequence of steps in a street setting.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 210,
+     "topic": "movement",
+     "observation": "Dancers perform a coordinated step while holding hands and moving in a circle.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "JMHv3mVPARE",
    "url": "https://www.youtube.com/watch?v=JMHv3mVPARE",
@@ -621,6 +712,6 @@
   "polished": false,
   "file": "episodes/taquirari.json"
  },
- "fingerprint": "a7f1a8740c0b8e6a",
- "updated": "2026-12-26"
+ "fingerprint": "ff1c8bf7cfaffd14",
+ "updated": "2026-12-30"
 }

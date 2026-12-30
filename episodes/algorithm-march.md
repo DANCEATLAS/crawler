@@ -1,6 +1,6 @@
 # Algorithm March — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; two or more connections; what to avoid / common mistakes
 
@@ -11,22 +11,22 @@
 ## Episode 1 · Meet Algorithm March · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Logic of Movement: The Algorithm March
-NARRATION: This is Algorithm March. 21st century.
+NARRATION: This is the Algorithm March.
+NARRATION: It is the 21st century.
 ON SCREEN: Hero video, first 10 seconds (Vmek7LXahRs)
 ON SCREEN: Title card: Algorithm March · Japan · 21st century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The Algorithm March was created by the comedy group Itsumo Kokokara for the NHK educational program PythagoraSwitch.
-NARRATION: It gained prominence as a novelty dance fad in Japan during the early 2000s.
+NARRATION: The comedy group Itsumo Kokokara created the Algorithm March for the NHK educational program PythagoraSwitch.
+NARRATION: It became a popular novelty dance fad in Japan during the early 2000s.
 ON SCREEN: Map: Japan · East Asia
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: The dance is performed as a segment on the television show PythagoraSwitch, serving as a visual demonstration of systematic, step-by-step logic.
-NARRATION: Today it is a living tradition.
+NARRATION: The dance appears as a segment on PythagoraSwitch to demonstrate systematic, step-by-step logic.
+NARRATION: It is a living tradition today.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -47,15 +47,15 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: music_and_instruments, tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Performers wear their own professional or group attire, such as firefighter uniforms, soccer kits, or traditional clothing, depending on the specific group participating in the segment.
+NARRATION: Participants wear their own professional or group attire, such as firefighter uniforms, soccer kits, or traditional clothing.
 ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: The comedy group Itsumo Kokokara are the creators and primary performers of the dance.
-NARRATION: The Algorithm March is classified as a novelty dance.
+NARRATION: The comedy group Itsumo Kokokara are the creators and primary performers.
+NARRATION: The Algorithm March is a novelty dance.
 ON SCREEN: Names on screen as they are spoken
 MUSIC: underscore
 
@@ -65,10 +65,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Bend knees and reach out straight with hands
-NARRATION: Lean back with arms akimbo
+NARRATION: Try one step. Bend your knees and reach out with your hands.
+NARRATION: Lean back with your arms akimbo.
 NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
+NARRATION: Chapter 1 begins here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
@@ -82,8 +82,8 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Algorithm March · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Algorithm March.
-NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 covers the first steps of the Algorithm March.
+NARRATION: The level is beginner. The overall difficulty is beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -103,16 +103,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Bend knees and reach out straight with hands
-NARRATION: Step 2: Lean back with arms akimbo
-NARRATION: Footwork from the sources: Step forward after each movement.
+NARRATION: Step 1: Bend your knees and reach out with your hands.
+NARRATION: Step 2: Lean back with your arms akimbo.
+NARRATION: Follow the footwork from the sources: step forward after each movement.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Turn around and bow
-NARRATION: Step 4: Face right and perform a right hand horizon sweep
+NARRATION: Step 3: Turn around and bow.
+NARRATION: Step 4: Face right and perform a right hand horizon sweep.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -147,8 +147,8 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Algorithm March · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Algorithm March.
-NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 focuses on building the dance.
+NARRATION: The level is intermediate. The overall difficulty is beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -168,15 +168,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Bend knees and perform a breaststroke motion
-NARRATION: Step 2: Bend down and pretend to pick up a chestnut
+NARRATION: Step 1: Bend your knees and perform a breaststroke motion.
+NARRATION: Step 2: Bend down and pretend to pick up a chestnut.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Shake arms downwards like pumping a bicycle tire
-NARRATION: Step 4: Flap arms as though being inflated by a pump
+NARRATION: Step 3: Shake your arms downward like pumping a bicycle tire.
+NARRATION: Step 4: Flap your arms as though being inflated by a pump.
 NARRATION: Big Shot: Lean back with arms akimbo.
 NARRATION: Chestnut Pick: Bend down and pretend to pick up a chestnut from the ground.
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -214,8 +214,8 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Algorithm March · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Algorithm March.
-NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 is about dancing it fully.
+NARRATION: The level is advanced. The overall difficulty is beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -235,8 +235,8 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Shake arms downwards like pumping a bicycle tire
-NARRATION: Step 2: Flap arms as though being inflated by a pump
+NARRATION: Step 1: Shake your arms downward like pumping a bicycle tire.
+NARRATION: Step 2: Flap your arms as though being inflated by a pump.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow

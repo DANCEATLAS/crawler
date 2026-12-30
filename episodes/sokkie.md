@@ -1,6 +1,6 @@
 # Sokkie — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
@@ -117,7 +117,7 @@ NEEDS: tempo
 NARRATION: Step 1: Adopt a closed or open social ballroom frame with partner
 NARRATION: Step 2: Step rhythmically using loopdans or two-step basic travel steps
 NARRATION: Footwork from the sources: Mix of loopdans, two-step, swing, boogie, social foxtrot, and quickstep steps; boerewals (Viennese waltz) steps used for waltz meters.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -138,9 +138,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
+NARRATION: Teachers of this dance warn against: changing hands abruptly without a transition move, which looks 'silly'
 NARRATION: Teachers of this dance warn against: walking instead of shuffling
 NARRATION: Teachers of this dance warn against: shifting shoulders back and forth or up and down
-NARRATION: Teachers of this dance warn against: follower is too floppy and has to catch up with her arm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -185,7 +185,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Adopt a closed or open social ballroom frame with partner
 NARRATION: Step 2: Step rhythmically using loopdans or two-step basic travel steps
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -209,9 +209,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
+NARRATION: Teachers of this dance warn against: changing hands abruptly without a transition move, which looks 'silly'
 NARRATION: Teachers of this dance warn against: walking instead of shuffling
 NARRATION: Teachers of this dance warn against: shifting shoulders back and forth or up and down
-NARRATION: Teachers of this dance warn against: follower is too floppy and has to catch up with her arm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -256,7 +256,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step rhythmically using loopdans or two-step basic travel steps
 NARRATION: Step 2: Blend in foxtrot, quickstep, or swing turns based on musical tempo
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -279,9 +279,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
+NARRATION: Teachers of this dance warn against: changing hands abruptly without a transition move, which looks 'silly'
 NARRATION: Teachers of this dance warn against: walking instead of shuffling
 NARRATION: Teachers of this dance warn against: shifting shoulders back and forth or up and down
-NARRATION: Teachers of this dance warn against: follower is too floppy and has to catch up with her arm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -325,10 +325,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: weight on my toes; keep your feet on the ground; natural sway; keep shuffling; push your partner out; send your partner out; keep maintaining that same rhythm; send her out; hand behind my back; step across; lift left arm; push with the palm
-Common mistakes the studied teachers name: walking instead of shuffling; shifting shoulders back and forth or up and down; follower is too floppy and has to catch up with her arm; partner is too stiff with a stiff arm; partner feels like yanking each other; indicating too late to the follower about grabbing the hand; yanking partner around and dislocating shoulders; doing the move too fast too soon; finishing with an uncontrolled dip; using your left arm to do the leading work; extending too much and losing grip
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
+Cues: step across the front; lift my arm over; slide around my back; keep connection; grab the rib cage; weight on my toes; keep your feet on the ground; natural sway; keep shuffling; push your partner out; send your partner out; keep maintaining that same rhythm
+Common mistakes the studied teachers name: changing hands abruptly without a transition move, which looks 'silly'; walking instead of shuffling; shifting shoulders back and forth or up and down; follower is too floppy and has to catch up with her arm; partner is too stiff with a stiff arm; partner feels like yanking each other; indicating too late to the follower about grabbing the hand; yanking partner around and dislocating shoulders; doing the move too fast too soon; finishing with an uncontrolled dip; using your left arm to do the leading work; extending too much and losing grip
 
 Sources (2): https://en.wikipedia.org/wiki/Sokkie; https://www.wikidata.org/wiki/Q7555120

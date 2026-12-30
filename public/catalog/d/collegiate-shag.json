@@ -302,13 +302,9 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -316,6 +312,7 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -421,6 +418,171 @@
      "observation": "Instructors demonstrate basic step with backs to the camera.",
      "viewpoint": "back",
      "cannot_infer": "exact foot pressure",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "e8kxfoSRr8o",
+   "url": "https://www.youtube.com/watch?v=e8kxfoSRr8o",
+   "title": "2018-04-17 Rob & Emma Collegiate Shag FUNdamentals All Levels Class Recap",
+   "channel": "Brisbane Balboa Swing Dance",
+   "analysed_on": "2026-12-30",
+   "level": "mixed",
+   "language": "English",
+   "counting_scheme": "slow-slow-quick-quick",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "breakdown",
+     "note": "The teachers demonstrate the basic step."
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "breakdown",
+     "note": "The teachers demonstrate the tuck turn."
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "The teachers demonstrate the six-count move."
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "The teachers demonstrate the repeat steps."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "The teachers demonstrate the shapes."
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "breakdown",
+     "note": "The teachers demonstrate the elevator."
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "breakdown",
+     "note": "The teachers demonstrate the arch turn."
+    }
+   ],
+   "steps": [
+    {
+     "name": "basic step",
+     "counts": "slow-slow-quick-quick",
+     "description": "A six-count step with a constant bounce."
+    },
+    {
+     "name": "tuck turn",
+     "counts": "slow-slow-quick-quick",
+     "description": "A turn where the leader guides the follow."
+    },
+    {
+     "name": "six-count move",
+     "counts": "slow-slow-quick-quick",
+     "description": "A six-count move performed while moving around."
+    },
+    {
+     "name": "shapes",
+     "counts": "slow-slow-quick-quick",
+     "description": "A variation of the basic step."
+    },
+    {
+     "name": "elevator",
+     "counts": "slow-slow-quick-quick",
+     "description": "A move where the leader guides the follow."
+    },
+    {
+     "name": "arch turn",
+     "counts": "slow-slow-quick-quick",
+     "description": "A rotational move."
+    }
+   ],
+   "cues": [
+    "slow-slow-quick-quick"
+   ],
+   "images": [
+    "arch turn"
+   ],
+   "common_mistakes": [
+    "The follow stepping into the leader on rotations."
+   ],
+   "teacher_style": "The teachers demonstrate the steps together and then provide verbal explanations of the technique. They maintain a lighthearted and encouraging tone throughout the lesson.",
+   "distinctive_method": "The teachers use a recap format to review the steps taught in a previous class.",
+   "what_works": [
+    "The teachers demonstrate the steps clearly.",
+    "The teachers provide verbal explanations of the technique."
+   ],
+   "what_hinders": [
+    "The video is a recap of a class, so it does not provide detailed instructions for each step."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the basic step with a constant bounce.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 15,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the tuck turn.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 23,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the six-count move.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 36,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the repeat steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the shapes.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 125,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the arch turn.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
      "verification": "model_candidate"
     }
    ],
@@ -619,11 +781,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/collegiate-shag.json"
  },
- "fingerprint": "e39e22c1230267b7",
- "updated": "2026-12-26"
+ "fingerprint": "6d78eec2f462b3c7",
+ "updated": "2026-12-30"
 }

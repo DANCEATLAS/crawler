@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zouk-french-antilles",
  "name": "Zouk",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GP"
@@ -439,20 +439,110 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "dbQXh9s786k",
+   "url": "https://www.youtube.com/watch?v=dbQXh9s786k",
+   "title": "Learn how to do the Basic Step (Passo básico) in five minutes - Zouk For beginners - Joao Jezuz",
+   "channel": "João Jezuz",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 / 1-2-3-4-5-6-7",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Teacher introduces the tutorial for the basic step"
+    },
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "breakdown",
+     "note": "Teacher breaks down basic solo footwork step by step"
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "layering",
+     "note": "Teacher adds cha cha variations to the basic steps"
+    },
+    {
+     "t": "1:18",
+     "seconds": 78,
+     "segment": "music_practice",
+     "note": "Practice basic steps with music"
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "other",
+     "note": "Demonstration from another angle with assistant dancers"
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates partner hold and connection"
+    },
+    {
+     "t": "4:43",
+     "seconds": 283,
+     "segment": "music_practice",
+     "note": "Dancing with partners to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "5-6-7-8",
+     "description": "Step back with left leg, step forward with right leg"
+    },
+    {
+     "name": "Cha cha variation",
+     "counts": "5-6-7-8",
+     "description": "Adding quick cha cha steps after the basic movement"
+    }
+   ],
+   "cues": [
+    "left go backwards right go forwards",
+    "left cha cha right cha cha"
+   ],
+   "teacher_style": "The instructor explains steps clearly while facing the camera and demonstrating with assistant dancers in the background. He breaks down movements progressively from solo footwork to partner connection with music.",
+   "distinctive_method": "Progressing from solo footwork isolation to partner integration with music within a single short tutorial.",
+   "what_works": [
+    "Clear verbal instruction of left and right feet",
+    "Use of assistant dancers to show alternate angles"
+   ],
+   "what_hinders": [
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 7,
+     "end_s": 22,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates stepping back on the left foot while facing the camera.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "rc2gBnq_hnk",
    "url": "https://www.youtube.com/watch?v=rc2gBnq_hnk",
@@ -669,12 +759,10 @@
    "es",
    "fr",
    "de",
-   "pt",
-   "it",
-   "ja"
+   "pt"
   ],
   "file": "episodes/zouk-french-antilles.json"
  },
- "fingerprint": "3a89f8be7b5db680",
- "updated": "2026-12-28"
+ "fingerprint": "211b4678bff74947",
+ "updated": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-29T19:04:11Z",
+ "updated": "2026-12-30T19:17:58Z",
  "stages": {
   "research": {
    "says": "of 0 new candidates the writer researched in 7 days, 0 were published; 0 were not dances and 0 were second pages of listed dances; 0 candidates are queued; 0 listed dances were never researched",
@@ -17,32 +17,32 @@
    }
   },
   "pedagogy": {
-   "says": "3 lessons found wait to be watched; last night 38 were watched and 7 of them were not lessons; of 1170 lessons watched whose reader named the language, 675 are taught in English; 53 languages are named in all (after English: spanish 158, indonesian 57, portuguese 32)",
+   "says": "2 lessons found wait to be watched; last night 99 were watched and 27 of them were not lessons; of 1243 lessons watched whose reader named the language, 725 are taught in English; 53 languages are named in all (after English: spanish 164, indonesian 61, portuguese 33)",
    "weak": false,
    "figures": {
-    "lessons_waiting": 3,
-    "watched_last_night": 38,
-    "not_lessons": 7,
+    "lessons_waiting": 2,
+    "watched_last_night": 99,
+    "not_lessons": 27,
     "steps_asked": 0,
     "steps_counted": 0,
     "teachers_do_not_count": 0,
     "readers_differed": 0,
-    "lessons_with_a_language_named": 1170,
-    "taught_in_english": 675,
+    "lessons_with_a_language_named": 1243,
+    "taught_in_english": 725,
     "languages_named": 53,
     "lessons_by_language": {
-     "english": 675,
-     "spanish": 158,
-     "indonesian": 57,
-     "portuguese": 32,
-     "french": 19,
-     "japanese": 19,
-     "italian": 17,
+     "english": 725,
+     "spanish": 164,
+     "indonesian": 61,
+     "portuguese": 33,
+     "french": 21,
+     "japanese": 21,
+     "italian": 18,
      "russian": 15,
+     "malay": 14,
      "hindi": 13,
-     "malay": 13,
      "korean": 12,
-     "chinese": 10
+     "chinese": 11
     }
    }
   },
@@ -78,12 +78,12 @@
    }
   },
   "canon": {
-   "says": "a song is held for 83 of 1172 dances asked; for 904 the music has another name or none in the catalogue",
+   "says": "a song is held for 83 of 1173 dances asked; for 905 the music has another name or none in the catalogue",
    "weak": true,
    "figures": {
-    "asked": 1172,
+    "asked": 1173,
     "with_a_song": 83,
-    "another_name_or_none": 904
+    "another_name_or_none": 905
    }
   },
   "free_music": {
@@ -96,80 +96,80 @@
    }
   },
   "tempo": {
-   "says": "a tempo is measured for 158 of 700 recordings found",
+   "says": "a tempo is measured for 157 of 699 recordings found",
    "weak": true,
    "figures": {
-    "recordings": 700,
-    "with_a_tempo": 158
+    "recordings": 699,
+    "with_a_tempo": 157
    }
   },
   "episodes": {
-   "says": "3 of 1614 episode packs are complete",
+   "says": "3 of 1613 episode packs are complete",
    "weak": true,
    "figures": {
-    "packs": 1614,
+    "packs": 1613,
     "complete": 3
    }
   },
   "crossref": {
-   "says": "the count is held by two teachers for 150 dances; for 327 one teacher counts and no second was found; of 10776 statements the profiles make in words, 101 are held by a second source of another kind in its own words, 15 more are said by another kind of source in the same words (one copied the other), 692 by the same encyclopedia in another language, a source says otherwise for 117; 533 dances were researched from one text",
+   "says": "the count is held by two teachers for 160 dances; for 328 one teacher counts and no second was found; of 10771 statements the profiles make in words, 104 are held by a second source of another kind in its own words, 15 more are said by another kind of source in the same words (one copied the other), 761 by the same encyclopedia in another language, a source says otherwise for 127; 533 dances were researched from one text",
    "weak": true,
    "figures": {
-    "held_by_two": 150,
-    "one_witness": 327,
-    "statements": 10776,
-    "statements_held": 101,
+    "held_by_two": 160,
+    "one_witness": 328,
+    "statements": 10771,
+    "statements_held": 104,
     "statements_said_in_the_same_words_by_another_kind": 15,
-    "statements_said_too_by_the_same_encyclopedia": 692,
-    "statements_a_source_says_otherwise": 117,
+    "statements_said_too_by_the_same_encyclopedia": 761,
+    "statements_a_source_says_otherwise": 127,
     "dances_researched_from_one_text": 533
    }
   },
   "witness": {
-   "says": "578 dances are read against the other sources gathered for them and 502 wait; of 3876 statements read, a source of another kind states 101 too in its own words and 15 in the same words, only the same encyclopedia in another language 692, and a source states 118 otherwise; 0 readings were thrown away by a control; 356 dances were read against a work of scholarship; tonight: 79 questions, 61 works of scholarship (doaj 36, eric 7, hal 18, openalex 0), no index of scholarship answered for 0 dances",
+   "says": "625 dances are read against the other sources gathered for them and 456 wait; of 4204 statements read, a source of another kind states 104 too in its own words and 15 in the same words, only the same encyclopedia in another language 763, and a source states 129 otherwise; 0 readings were thrown away by a control; 376 dances were read against a work of scholarship; tonight: 93 questions, 68 works of scholarship (doaj 50, eric 7, hal 11, openalex 0), no index of scholarship answered for 0 dances",
    "weak": true,
    "figures": {
-    "dances_read": 578,
-    "dances_waiting": 502,
-    "statements_read": 3876,
-    "stated_too_by_another_kind": 101,
+    "dances_read": 625,
+    "dances_waiting": 456,
+    "statements_read": 4204,
+    "stated_too_by_another_kind": 104,
     "stated_too_in_the_same_words": 15,
-    "stated_too_only_by_the_same_encyclopedia": 692,
-    "a_source_states_otherwise": 118,
+    "stated_too_only_by_the_same_encyclopedia": 763,
+    "a_source_states_otherwise": 129,
     "thrown_away_by_a_control": 0,
-    "dances_read_against_a_work_of_scholarship": 356,
-    "questions_tonight": 79,
-    "works_of_scholarship_tonight": 61,
+    "dances_read_against_a_work_of_scholarship": 376,
+    "questions_tonight": 93,
+    "works_of_scholarship_tonight": 68,
     "index_of_scholarship_away_for": 0
    }
   },
   "dossier": {
-   "says": "of 4301 subjects of a dance that two kinds of source or more speak of, nothing compares 3639; witnesses are set side by side on 842 subjects and hold on 321; of 1606 published dances 672 are known by words alone, 564 of them from texts of one family; for 364 dances the only film was read by a reader that had been told what the profile says",
+   "says": "of 4314 subjects of a dance that two kinds of source or more speak of, nothing compares 3639; witnesses are set side by side on 868 subjects and hold on 332; of 1606 published dances 667 are known by words alone, 560 of them from texts of one family; for 364 dances the only film was read by a reader that had been told what the profile says",
    "weak": true,
    "figures": {
-    "subjects_two_kinds_speak_of": 4301,
+    "subjects_two_kinds_speak_of": 4314,
     "of_those_nothing_compares": 3639,
-    "subjects_compared": 842,
-    "subjects_held": 321,
-    "dances_known_by_words_alone": 672,
-    "of_them_from_texts_of_one_family": 564,
+    "subjects_compared": 868,
+    "subjects_held": 332,
+    "dances_known_by_words_alone": 667,
+    "of_them_from_texts_of_one_family": 560,
     "dances_whose_only_film_reader_was_told": 364
    }
   },
   "places": {
-   "says": "of 86 places where knowledge about dances lives, the night reads 19 (what the place says is taken from 11; 8 are only checked, looked at or measured); 24 are free to read and not read, 8 wait for the owner, 19 are closed, 16 were never asked; 255 dances have a small file for an agent, 255 of those files carry a grade on what they state, and 0 agents were ever given the door",
+   "says": "of 89 places where knowledge about dances lives, the night reads 20 (what the place says is taken from 12; 8 are only checked, looked at or measured); 25 are free to read and not read, 8 wait for the owner, 20 are closed, 16 were never asked; 260 dances have a small file for an agent, 260 of those files carry a grade on what they state, and 0 agents were ever given the door",
    "weak": true,
    "figures": {
-    "places_on_the_map": 86,
-    "read": 19,
-    "what_they_say_is_taken": 11,
+    "places_on_the_map": 89,
+    "read": 20,
+    "what_they_say_is_taken": 12,
     "only_checked_looked_at_or_measured": 8,
-    "open_and_not_read": 24,
+    "open_and_not_read": 25,
     "waiting_for_the_owner": 8,
-    "closed": 19,
+    "closed": 20,
     "never_asked": 16,
-    "small_files": 255,
-    "small_files_with_a_grade": 255,
+    "small_files": 260,
+    "small_files_with_a_grade": 260,
     "agents_ever_given_the_door": 0
    }
   },
@@ -187,37 +187,37 @@
    }
   },
   "pairs": {
-   "says": "of 4656 pairs that lie side by side in the library, 859 are read and 3797 wait; of those read, a second kind of source says the same specific thing in 185, agrees in general words only in 305, says otherwise in 4, speaks of something else in 190, cannot be compared in 154, and the two readers differed on 21; tonight 43 were read, 0 batches were thrown away by a pair whose answer is known, and of 9 pairs that were never about one dance the reader said 'same' of a specific thing in 1 and of a general one in 4; all the pairs of 96 of 245 ready dances are read; in its examination the reader made 1 false yes",
+   "says": "of 4690 pairs that lie side by side in the library, 877 are read and 3813 wait; of those read, a second kind of source says the same specific thing in 187, agrees in general words only in 310, says otherwise in 4, speaks of something else in 199, cannot be compared in 156, and the two readers differed on 21; tonight 14 were read, 0 batches were thrown away by a pair whose answer is known, and of 3 pairs that were never about one dance the reader said 'same' of a specific thing in 1 and of a general one in 1; all the pairs of 102 of 256 ready dances are read; in its examination the reader made 1 false yes",
    "weak": true,
    "figures": {
-    "pairs_in_the_library": 4656,
-    "read": 859,
-    "waiting": 3797,
-    "a_second_kind_says_the_same": 185,
-    "agree_in_general_words_only": 305,
+    "pairs_in_the_library": 4690,
+    "read": 877,
+    "waiting": 3813,
+    "a_second_kind_says_the_same": 187,
+    "agree_in_general_words_only": 310,
     "says_otherwise": 4,
-    "speaks_of_something_else": 190,
-    "cannot_be_compared": 154,
+    "speaks_of_something_else": 199,
+    "cannot_be_compared": 156,
     "the_two_readers_differed": 21,
-    "read_tonight": 43,
+    "read_tonight": 14,
     "batches_thrown_away_by_a_known_pair": 0,
-    "controls_read_tonight": 9,
+    "controls_read_tonight": 3,
     "controls_read_same_tonight": 1,
-    "controls_read_general_tonight": 4,
+    "controls_read_general_tonight": 1,
     "tells_specific_from_general": true,
-    "ready_dances_with_pairs": 245,
-    "ready_dances_all_read": 96,
+    "ready_dances_with_pairs": 256,
+    "ready_dances_all_read": 102,
     "examination_passed": true,
     "examination_false_yes": 1
    }
   },
   "moves": {
-   "says": "of 3301 steps teachers named, 2672 carry a name no other lesson uses; 134 words are shared by five dances",
+   "says": "of 3481 steps teachers named, 2795 carry a name no other lesson uses; 139 words are shared by five dances",
    "weak": true,
    "figures": {
-    "steps_named": 3301,
-    "different_names": 2672,
-    "words_shared_by_five_dances": 134
+    "steps_named": 3481,
+    "different_names": 2795,
+    "words_shared_by_five_dances": 139
    }
   },
   "craft": {
@@ -234,7 +234,7 @@
    }
   },
   "fit": {
-   "says": "of 22 kinds of person, 18 have a lesson made for them and 18 have one read for what is done for them (118 lessons, 98 read, 275 things confirmed by a second model); 20 kinds are spoken to by two kinds of witness, 1 by nothing",
+   "says": "of 22 kinds of person, 18 have a lesson made for them and 18 have one read for what is done for them (118 lessons, 98 read, 304 things confirmed by a second model); 20 kinds are spoken to by two kinds of witness, 1 by nothing",
    "weak": false,
    "figures": {
     "kinds_of_person": 22,
@@ -242,26 +242,26 @@
     "kinds_with_a_lesson_read": 18,
     "lessons": 118,
     "lessons_read": 98,
-    "things_confirmed": 275,
+    "things_confirmed": 304,
     "by_two_kinds_of_witness": 20,
     "by_nothing": 1
    }
   },
   "for_whom": {
-   "says": "of 118 lessons made for a kind of person, 1647 of 2037 minutes are read; 275 things done for such learners are kept; tonight: 24 questions, 18 statements reached the second model, 7 of them said to any class; before it 3 gave no fact about the learners as their reason and 0 only repeated the title; 1 readings thrown out by a control",
+   "says": "of 118 lessons made for a kind of person, 1762 of 2037 minutes are read; 304 things done for such learners are kept; tonight: 24 questions, 29 statements reached the second model, 0 of them said to any class; before it 0 gave no fact about the learners as their reason and 0 only repeated the title; 1 readings thrown out by a control",
    "weak": false,
    "figures": {
     "lessons": 118,
-    "minutes_read": 1647,
+    "minutes_read": 1762,
     "minutes_to_read": 2037,
-    "statements_kept": 275,
+    "statements_kept": 304,
     "questions": 24,
-    "proposed_tonight": 18,
+    "proposed_tonight": 29,
     "control_failed_tonight": 1
    }
   },
   "choices": {
-   "says": "of 64 choices a mentor can put before a person, 53 have a ready dance with a moment of a lesson to show, 53 one in which the dance is danced, and 11 have nothing to show; 67 of 165 places have a ready dance; of 260 ready dances 107 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (5 of 5 subjects of study read)",
+   "says": "of 64 choices a mentor can put before a person, 53 have a ready dance with a moment of a lesson to show, 53 one in which the dance is danced, and 11 have nothing to show; 68 of 165 places have a ready dance; of 272 ready dances 114 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (5 of 5 subjects of study read)",
    "weak": true,
    "figures": {
     "choices": 64,
@@ -269,40 +269,40 @@
     "with_the_dance_danced": 53,
     "with_nothing_to_show": 11,
     "places": 165,
-    "places_with_a_ready_dance": 67,
-    "ready_dances": 260,
-    "ready_with_the_dance_danced": 107
+    "places_with_a_ready_dance": 68,
+    "ready_dances": 272,
+    "ready_with_the_dance_danced": 114
    }
   },
   "experience": {
-   "says": "260 dances are ready and 913 are on the way; they lack most: footwork_counts 686, study_video 590, mistakes 385; 204 lack one item only (footwork_counts 53, picture 50, mistakes 40)",
+   "says": "272 dances are ready and 901 are on the way; they lack most: footwork_counts 674, study_video 579, mistakes 381; 203 lack one item only (footwork_counts 52, picture 51, mistakes 39)",
    "weak": false,
    "figures": {
-    "ready": 260,
-    "on_the_way": 913,
+    "ready": 272,
+    "on_the_way": 901,
     "what_they_lack": {
-     "footwork_counts": 686,
-     "study_video": 590,
-     "mistakes": 385,
-     "lesson_plan": 318,
+     "footwork_counts": 674,
+     "study_video": 579,
+     "mistakes": 381,
+     "lesson_plan": 314,
      "picture": 291,
      "hero_video": 224,
      "signature_moves": 152,
      "posture": 113,
+     "story": 106,
      "arms": 106,
-     "story": 105,
      "rhythm": 96,
      "sound": 86,
      "formation": 45,
      "status": 1
     },
-    "one_item_short": 204,
+    "one_item_short": 203,
     "the_one_item": {
-     "footwork_counts": 53,
-     "picture": 50,
-     "mistakes": 40,
-     "hero_video": 33,
-     "study_video": 14,
+     "footwork_counts": 52,
+     "picture": 51,
+     "mistakes": 39,
+     "hero_video": 34,
+     "study_video": 13,
      "story": 8,
      "sound": 2,
      "arms": 2,
@@ -312,41 +312,41 @@
    }
   },
   "health": {
-   "says": "the night asked 238 questions of all kinds; about 1000 cheap ones are free each day; 3 lessons found wait to be watched",
+   "says": "the night asked 275 questions of all kinds; about 1000 cheap ones are free each day; 2 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 238,
+    "questions_asked_last_night": 275,
     "cheap_questions_free_a_day": 1000,
-    "lessons_waiting": 3
+    "lessons_waiting": 2
    }
   }
  },
  "the_line": {
-  "ready": 260,
-  "on_the_way": 913,
+  "ready": 272,
+  "on_the_way": 901,
   "what_they_lack": {
-   "footwork_counts": 686,
-   "study_video": 590,
-   "mistakes": 385,
-   "lesson_plan": 318,
+   "footwork_counts": 674,
+   "study_video": 579,
+   "mistakes": 381,
+   "lesson_plan": 314,
    "picture": 291,
    "hero_video": 224,
    "signature_moves": 152,
    "posture": 113,
+   "story": 106,
    "arms": 106,
-   "story": 105,
    "rhythm": 96,
    "sound": 86,
    "formation": 45,
    "status": 1
   },
-  "one_item_short": 204,
+  "one_item_short": 203,
   "the_one_item": {
-   "footwork_counts": 53,
-   "picture": 50,
-   "mistakes": 40,
-   "hero_video": 33,
-   "study_video": 14,
+   "footwork_counts": 52,
+   "picture": 51,
+   "mistakes": 39,
+   "hero_video": 34,
+   "study_video": 13,
    "story": 8,
    "sound": 2,
    "arms": 2,
@@ -355,9 +355,9 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 238,
+  "questions_asked_last_night": 275,
   "cheap_questions_free_a_day": 1000,
-  "lessons_waiting": 3
+  "lessons_waiting": 2
  },
  "history": [
   {
@@ -703,6 +703,27 @@
    "ready": 260,
    "lessons_waiting": 3,
    "questions": 238,
+   "without_a_film": 237
+  },
+  {
+   "night": "2026-12-30",
+   "weak": [
+    "canon",
+    "choices",
+    "crossref",
+    "dossier",
+    "episodes",
+    "free_music",
+    "hero_qc",
+    "moves",
+    "pairs",
+    "places",
+    "tempo",
+    "witness"
+   ],
+   "ready": 272,
+   "lessons_waiting": 2,
+   "questions": 275,
    "without_a_film": 237
   }
  ]

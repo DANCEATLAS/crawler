@@ -589,7 +589,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -599,19 +599,139 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "rhythm": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "0J5XY_lewUk",
+   "url": "https://www.youtube.com/watch?v=0J5XY_lewUk",
+   "title": "Kuchipudi dance steps | Step 2 Tutorial | Learn Kuchipudi with Abhinaya",
+   "channel": "Abhinaya Kosuru",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the second step of the Kuchipudi dance."
+    },
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the footwork for the step."
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand movements (hastas) used in the step."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "slow_practice",
+     "note": "The teacher demonstrates the step at three different speeds with counts."
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "context",
+     "note": "The teacher explains the importance of posture and balance."
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "music_practice",
+     "note": "The teacher performs the full step with music and vocal counts."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kuchipudi Step 2",
+     "counts": "1-8",
+     "description": "A sequence involving a half-seated posture, jumps, and specific hand gestures."
+    }
+   ],
+   "cues": [
+    "Make sure you are half-seated all the time",
+    "Your back is straight",
+    "The below leg should be always bent",
+    "The eyes should follow the hasta"
+   ],
+   "images": [
+    "To balance on one leg, you need to sit on your hip, which gives this curve."
+   ],
+   "common_mistakes": [
+    "Standing while placing one leg on the other"
+   ],
+   "safety": [
+    "Make sure your back is straight"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement, emphasizing both footwork and hand gestures. She breaks down complex sequences into manageable parts, ensuring the student understands the posture and coordination required.",
+   "distinctive_method": "The teacher uses vocal counts (tattikina tom) to guide the student through the dance steps.",
+   "what_works": [
+    "Clear verbal instructions",
+    "Demonstration at different speeds",
+    "Focus on both footwork and hand movements"
+   ],
+   "what_hinders": [
+    "Lack of back-view demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 6,
+     "end_s": 12,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork by jumping on her toes while in a half-seated position.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 42,
+     "end_s": 48,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hand movements (hastas) by opening them and placing one hand on the other.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 132,
+     "end_s": 138,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the posture required for balancing on one leg.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 152,
+     "end_s": 158,
+     "topic": "movement",
+     "observation": "The teacher performs the full step with music and vocal counts.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "16z12hmPpME",
    "url": "https://www.youtube.com/watch?v=16z12hmPpME",
@@ -681,11 +801,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kuchipudi.json"
  },
- "fingerprint": "52e49061dfdc4188",
- "updated": "2026-12-27"
+ "fingerprint": "28fc6231eed74b57",
+ "updated": "2026-12-30"
 }

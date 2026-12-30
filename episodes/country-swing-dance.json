@@ -2,7 +2,7 @@
  "slug": "country-swing-dance",
  "name": "Country Swing",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-30T18:49:44Z",
  "researched_at": "2026-12-16T05:30:20Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -179,7 +179,7 @@
     "narration": [
      "Before we go, one step. Quick step",
      "Quick step",
-     "Count it: 1-2-3-4.",
+     "Count it: rock-step-go / quick-quick-slow.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -242,7 +242,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4.",
+      "Count: rock-step-go / quick-quick-slow.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -268,7 +268,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "rock-step-go / quick-quick-slow",
      "repetitions": 3
     },
     {
@@ -282,7 +282,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "rock-step-go / quick-quick-slow",
      "repetitions": 3
     },
     {
@@ -321,7 +321,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: rock-step-go / quick-quick-slow.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -384,7 +384,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4.",
+      "Count: rock-step-go / quick-quick-slow.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -410,7 +410,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "rock-step-go / quick-quick-slow",
      "repetitions": 3
     },
     {
@@ -426,7 +426,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "rock-step-go / quick-quick-slow",
      "repetitions": 3
     },
     {
@@ -465,7 +465,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: rock-step-go / quick-quick-slow.",
       "Full tempo, the whole sequence, twice. Formation: stationary, rotational partner dance in a small space"
      ],
      "on_screen": [
@@ -527,7 +527,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4.",
+      "Count: rock-step-go / quick-quick-slow.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -553,7 +553,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "rock-step-go / quick-quick-slow",
      "repetitions": 3
     },
     {
@@ -568,7 +568,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "rock-step-go / quick-quick-slow",
      "repetitions": 3
     },
     {
@@ -607,7 +607,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: rock-step-go / quick-quick-slow.",
       "Full tempo, the whole sequence, twice. Formation: stationary, rotational partner dance in a small space"
      ],
      "on_screen": [
@@ -738,16 +738,18 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "1-2-3-4",
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
+  "counting": "rock-step-go / quick-quick-slow",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, back",
    "tempo progression: slow → full",
    "repetitions per step: about 3"
   ],
   "cues": [
+   "rock step go",
+   "quick quick slow",
    "tuck your elbows into your sides",
    "keep your partner close to you",
    "step to the left",
@@ -765,10 +767,25 @@
   "segment_order": [
    "intro",
    "recap",
-   "breakdown",
-   "full_demo"
+   "full_demo",
+   "breakdown"
   ],
   "steps_as_taught": [
+   {
+    "name": "Rock step",
+    "counts": "1-2",
+    "description": "A weight transfer back and then forward."
+   },
+   {
+    "name": "Side step",
+    "counts": "3-4",
+    "description": "A step to the side to maintain the stationary position."
+   },
+   {
+    "name": "Under-arm turn",
+    "counts": "3-4",
+    "description": "The follower turns under the leader's arm."
+   },
    {
     "name": "The Basic Step",
     "counts": "1-2",
@@ -818,6 +835,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c6b9afbadb7a226c0779f841b98bd2dba4fd09553001692defe6cd2acf3f73f3",
+ "input_fingerprint": "d0ec4f6c08e79ef4a9ef3585274a15b7eeb46552553393396a31ce7ffa4405bc",
  "hero_checked": "pass"
 }

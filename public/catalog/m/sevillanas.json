@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "sevillanas",
  "name": "Sevillanas",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 6,
@@ -58,6 +58,7 @@
    "witnesses": [
     "the teacher Espacio de Danza y Creación, in a filmed lesson",
     "the teacher Pilar Astola, in a filmed lesson",
+    "the teacher Rina Orellana Flamenco, in a filmed lesson",
     "the teacher Sevilla.net, la red social de los sevillanos, in a filmed lesson"
    ],
    "count": 6,
@@ -76,6 +77,12 @@
   "where_the_steps_land": {
    "state": "held",
    "value": [
+    {
+     "step": "Paseíllo",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "Rina Orellana Flamenco",
+     "lesson": "-EY24ru3CVs"
+    },
     {
      "step": "Primer paso de la primera",
      "counts": "1-2-3-4-5",
@@ -105,19 +112,13 @@
      "counts": "1, 2, 3",
      "teacher": "Espacio de Danza y Creación",
      "lesson": "KWpbsoVo33g"
-    },
-    {
-     "step": "La Primera",
-     "counts": "1-2-3-4-5-6",
-     "teacher": "Sevilla.net, la red social de los sevillanos",
-     "lesson": "xwTG9CbUifw"
     }
    ],
    "witnesses": [
     "the teacher Academia de baile flamenco La Chana Écija, in a filmed lesson",
     "the teacher Espacio de Danza y Creación, in a filmed lesson",
     "the teacher Pilar Astola, in a filmed lesson",
-    "the teacher Sevilla.net, la red social de los sevillanos, in a filmed lesson"
+    "the teacher Rina Orellana Flamenco, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -254,7 +255,7 @@
      "teachers": 1
     },
     {
-     "call": "vuelta",
+     "call": "right left tap",
      "teachers": 1
     }
    ],
@@ -290,5 +291,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-30"
 }

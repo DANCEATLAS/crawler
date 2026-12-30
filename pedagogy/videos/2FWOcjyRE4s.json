@@ -1,0 +1,164 @@
+{
+ "youtube_id": "2FWOcjyRE4s",
+ "slug": "gato",
+ "dance": "Gato",
+ "title": "DANZA\" EL GATO\" CAPITULO 5 \"COMO BAILAR DANZAS TRADICIONES ARGENTINAS\"",
+ "channel": "Maro Folk",
+ "viewer_ratio": null,
+ "analysed_at": "2026-12-30T18:37:19Z",
+ "url": "https://www.youtube.com/watch?v=2FWOcjyRE4s",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads group practice with verbal counts and cheerful encouragement. She demonstrates alongside her students while calling out the sequence steps.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Introduction and clapping intro"
+   },
+   {
+    "t": "0:12",
+    "segment": "breakdown",
+    "note": "Practicing full turn and giro"
+   },
+   {
+    "t": "0:26",
+    "segment": "breakdown",
+    "note": "Zapateo section"
+   },
+   {
+    "t": "0:40",
+    "segment": "breakdown",
+    "note": "Zarandeo section and final turn"
+   },
+   {
+    "t": "0:57",
+    "segment": "music_practice",
+    "note": "Dancing the routine with live music (Primera)"
+   },
+   {
+    "t": "1:49",
+    "segment": "music_practice",
+    "note": "Dancing the second part with music (Segunda)"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Zapateo",
+   "Zarandeo",
+   "Giro"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Vuelta entera",
+    "counts": "1 to 8",
+    "description": "Full turn around the partner"
+   },
+   {
+    "name": "Giro",
+    "counts": "1 to 4",
+    "description": "Turning movement"
+   },
+   {
+    "name": "Zapateo",
+    "counts": "1 to 8",
+    "description": "Male footwork stamping section"
+   },
+   {
+    "name": "Zarandeo",
+    "counts": "1 to 8",
+    "description": "Female swaying movement with skirt"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting and visual cues matching the music"
+   ],
+   "what_hinders": [
+    "No slow-motion breakdown of individual footwork"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "Bien, comenzamos entonces con ocho compases de introducción"
+   },
+   {
+    "t": "0:27",
+    "text": "Aplicamos zapateo"
+   },
+   {
+    "t": "0:40",
+    "text": "Aplicamos zarandeo"
+   },
+   {
+    "t": "1:49",
+    "text": "Segunda!"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 12,
+    "topic": "teaching",
+    "observation": "Teacher clapping and counting introduction with students in a studio",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "exact weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 12,
+    "end_s": 26,
+    "topic": "movement",
+    "observation": "Students practicing full turn formation",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "foot positioning details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 26,
+    "end_s": 39,
+    "topic": "movement",
+    "observation": "Demonstrating zapateo stepping in place",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "subtle foot articulation",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 57,
+    "end_s": 90,
+    "topic": "movement",
+    "observation": "Dancing full routine to music with partner interactions",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "occluded footwork behind skirts",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Transitioning directly from spoken count-throughs into full music performance without intermediate slow-tempo practice."
+ },
+ "attempts": 1
+}

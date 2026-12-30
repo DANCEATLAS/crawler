@@ -43,6 +43,27 @@
    "limits": "The stretch does not show seated variations or modifications for specific physical limitations.",
    "made_for": "terceira idade",
    "on": "2026-12-29"
+  },
+  {
+   "start": 1200,
+   "end": 1400,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch shows no adaptations for learners with physical limitations beyond gentle movement and water reminders.",
+   "made_for": "terceira idade",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-30"
   }
  ],
  "moves": [
@@ -78,10 +99,21 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "20:06",
+   "who": "",
+   "kind": "to_begin",
+   "says": "The teacher tells the learners they can drink water at home.",
+   "cue": "Vocês podem beber água em casa",
+   "case": "These learners are dancing at home.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1400,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "terceira idade"

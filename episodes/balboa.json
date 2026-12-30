@@ -2,7 +2,7 @@
  "slug": "balboa",
  "name": "Balboa",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-30T18:49:44Z",
  "researched_at": "2026-12-03T12:25:14Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -314,9 +314,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
+      "Teachers of this dance warn against: doing two measures instead of one before changing direction",
       "Teachers of this dance warn against: not starting the direction change with the hold step",
-      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head",
-      "Teachers of this dance warn against: doing large steps"
+      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -459,9 +459,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
+      "Teachers of this dance warn against: doing two measures instead of one before changing direction",
       "Teachers of this dance warn against: not starting the direction change with the hold step",
-      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head",
-      "Teachers of this dance warn against: doing large steps"
+      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -601,9 +601,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
+      "Teachers of this dance warn against: doing two measures instead of one before changing direction",
       "Teachers of this dance warn against: not starting the direction change with the hold step",
-      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head",
-      "Teachers of this dance warn against: doing large steps"
+      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -786,8 +786,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -795,6 +795,10 @@
    "tempo progression: slow → full"
   ],
   "cues": [
+   "quick quick hold step",
+   "step step gather replace",
+   "back back gather and forward",
+   "forward forward gather and back",
    "rock step hold step",
    "step step hold step",
    "hold step",
@@ -802,11 +806,10 @@
    "quick-quick-slow",
    "5-6-7-8",
    "gather and replace",
-   "lock into that connection",
-   "keep the toothpaste in the follower",
-   "flow through each down"
+   "lock into that connection"
   ],
   "common_mistakes": [
+   "doing two measures instead of one before changing direction",
    "not starting the direction change with the hold step",
    "starting walking with feet instead of leaning with the upper body/head",
    "doing large steps",
@@ -815,6 +818,7 @@
   ],
   "segment_order": [
    "intro",
+   "recap",
    "context",
    "full_demo",
    "breakdown",
@@ -822,6 +826,21 @@
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Basic step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A step that involves gathering the feet together and replacing them."
+   },
+   {
+    "name": "Prep rocks",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A step that involves rocking back and forth with a partner."
+   },
+   {
+    "name": "Crab walks",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A step that involves moving in different directions."
+   },
    {
     "name": "Basic Rhythm",
     "counts": "1-2-3-4-5-6-7-8",
@@ -856,16 +875,6 @@
     "name": "Come Around",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "A circular step where the leader orbits the follower."
-   },
-   {
-    "name": "Lollies",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "A step involving a tap and a kick."
-   },
-   {
-    "name": "Throwout",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "A step used to transition from closed position to open position."
    }
   ]
  },
@@ -887,6 +896,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6a31e079de64d7c5b53a31fab05f2acc4dad1b976bf69654dd74deb51e0ed0c1",
+ "input_fingerprint": "240181e07fda41a7e6f1523244a3af599c99d04b0ec17144834578b9e8ea09af",
  "hero_checked": null
 }

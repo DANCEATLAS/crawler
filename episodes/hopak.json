@@ -2,7 +2,7 @@
  "slug": "hopak",
  "name": "Hopak",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-02T07:51:50Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -184,7 +184,7 @@
     "narration": [
      "Before we go, one step. Prysiadka (squatting kicks)",
      "Strybky (acrobatic jumps)",
-     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Count it: 1-2-3-4.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -247,7 +247,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Count: 1-2-3-4. The meter is 2/4.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -273,7 +273,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -287,7 +287,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -326,7 +326,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -389,7 +389,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Count: 1-2-3-4. The meter is 2/4.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -414,7 +414,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -431,7 +431,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -470,7 +470,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice. Formation: Circle forms and pairs moving in formation"
      ],
      "on_screen": [
@@ -533,7 +533,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Count: 1-2-3-4. The meter is 2/4.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -558,7 +558,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -574,7 +574,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -613,7 +613,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice. Formation: Circle forms and pairs moving in formation"
      ],
      "on_screen": [
@@ -776,16 +776,22 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
+  "counting": "1-2-3-4",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: side, front",
+   "views used by most teachers: front, side",
    "tempo progression: slow → full",
    "repetitions per step: about 10"
   ],
   "cues": [
+   "cross our right foot over",
+   "bring up our left knee",
+   "cross our left foot over",
+   "bring up our right knee",
+   "toe and rotate heel",
+   "step together",
    "always straight back",
    "always look in front of you",
    "kick to the side",
@@ -800,11 +806,26 @@
   ],
   "segment_order": [
    "intro",
+   "context",
    "warmup",
+   "full_demo",
+   "count_in",
    "breakdown",
-   "layering"
+   "slow_practice",
+   "layering",
+   "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Cross and Knee",
+    "counts": "1-2-3-4",
+    "description": "Cross one foot over, then bring the opposite knee up to turn."
+   },
+   {
+    "name": "Toe and Heel",
+    "counts": "1-2-3",
+    "description": "Place toe to the side, rotate body to place heel, then step together."
+   },
    {
     "name": "Warm-up lunges",
     "counts": "",
@@ -840,6 +861,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "73f1d8a156fbf52ba4d836dbe87dfc49007169d5ec03324ad0dbb96b2905b7b5",
+ "input_fingerprint": "30b4ec18fb109c687ce58a5d24089793b4ea5055d574c6269a91ff1914195391",
  "hero_checked": "pass"
 }

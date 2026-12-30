@@ -1,6 +1,6 @@
 # Reel — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out
 
@@ -68,7 +68,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).
 NARRATION: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).
-NARRATION: Count it: 1-2-3-4-5-6-7.
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -95,7 +95,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7. The meter is 2/2 or 4/4 simple metre.
+NARRATION: Count: 5-6-7-8. The meter is 2/2 or 4/4 simple metre.
 NARRATION: Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -109,12 +109,12 @@ NARRATION: Footwork from the sources: Travelling steps weaving along a figure-of
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -127,11 +127,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).
+NARRATION: Teachers of this dance warn against: the toe should be pointed down as you are doing that circling movement
+NARRATION: Teachers of this dance warn against: it is very easy for the foot as you go round to turn to be forward
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -159,7 +161,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7. The meter is 2/2 or 4/4 simple metre.
+NARRATION: Count: 5-6-7-8. The meter is 2/2 or 4/4 simple metre.
 NARRATION: Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -172,7 +174,7 @@ NARRATION: Step 2: Setting: Face partner in place and execute rhythmic setting s
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Reel of Three / Reel of Four: Continuous figure-of-eight weaving path danced simultaneously by three or four dancers over eight bars.
@@ -180,7 +182,7 @@ NARRATION: Setting: Dynamic footwork executed on the spot for eight bars allowin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -192,11 +194,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).
+NARRATION: Teachers of this dance warn against: the toe should be pointed down as you are doing that circling movement
+NARRATION: Teachers of this dance warn against: it is very easy for the foot as you go round to turn to be forward
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two facing lines (men facing women) or sets of three or four dancers weaving in a figure of eight.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -224,7 +228,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7. The meter is 2/2 or 4/4 simple metre.
+NARRATION: Count: 5-6-7-8. The meter is 2/2 or 4/4 simple metre.
 NARRATION: Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -237,7 +241,7 @@ NARRATION: Step 2: Setting: Face partner in place and execute rhythmic setting s
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Reel of Three / Reel of Four: Continuous figure-of-eight weaving path danced simultaneously by three or four dancers over eight bars.
@@ -245,7 +249,7 @@ NARRATION: Setting: Dynamic footwork executed on the spot for eight bars allowin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -257,11 +261,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).
+NARRATION: Teachers of this dance warn against: the toe should be pointed down as you are doing that circling movement
+NARRATION: Teachers of this dance warn against: it is very easy for the foot as you go round to turn to be forward
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two facing lines (men facing women) or sets of three or four dancers weaving in a figure of eight.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -299,9 +305,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6-7
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
-Cues: keep those arms in tight; point that toe; heels together
+Cues: hot-beat-beat; hop-hop-down; spring point; side-behind-hop-behind-side-front; keep those arms in tight; point that toe; heels together
+Common mistakes the studied teachers name: the toe should be pointed down as you are doing that circling movement; it is very easy for the foot as you go round to turn to be forward
 
 Sources (8): https://en.wikipedia.org/wiki/Reel_(dance); https://www.wikidata.org/wiki/Q118120; https://es.wikipedia.org/wiki/Reel; https://fr.wikipedia.org/wiki/Reel; https://de.wikipedia.org/wiki/Reel; https://it.wikipedia.org/wiki/Reel; https://archive.org/details/autossacramenta01candgoog; https://archive.org/details/evolutionlitera00mackgoog

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -65,7 +65,24 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Gehschritt",
+     "counts": "1-2",
+     "teacher": "dancebuddy - So geht tanzen lernen heute!",
+     "lesson": "eD2xatyNOT0"
+    },
+    {
+     "step": "Seitwärtsschritt",
+     "counts": "1-2",
+     "teacher": "dancebuddy - So geht tanzen lernen heute!",
+     "lesson": "eD2xatyNOT0"
+    }
+   ],
+   "witnesses": [
+    "the teacher dancebuddy - So geht tanzen lernen heute!, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -145,7 +162,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "eins-zwei-seit-ran",
+     "teachers": 1
+    },
+    {
+     "call": "lang-lang-schnell-schnell",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -169,5 +199,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-30"
 }

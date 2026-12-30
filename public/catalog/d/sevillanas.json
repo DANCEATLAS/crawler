@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sevillanas",
  "name": "Sevillanas",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -447,22 +447,107 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "-EY24ru3CVs",
+   "url": "https://www.youtube.com/watch?v=-EY24ru3CVs",
+   "title": "Sevillanas for Beginners: Learn the Paseillo aka Sevillana Step (Lesson 1)",
+   "channel": "Rina Orellana Flamenco",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Introduction to Sevillanas and the lesson focus"
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "context",
+     "note": "Explanation of the compás (beats) and musical structure"
+    },
+    {
+     "t": "1:20",
+     "seconds": 80,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the paseíllo step counts"
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "slow_practice",
+     "note": "Practicing the step repeatedly without music"
+    },
+    {
+     "t": "5:20",
+     "seconds": 320,
+     "segment": "music_practice",
+     "note": "Practicing the step with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paseíllo",
+     "counts": "1-2-3-4-5-6",
+     "description": "Basic connecting step starting on count four with right, left, tap, step, come around"
+    }
+   ],
+   "cues": [
+    "right left tap",
+    "step come around"
+   ],
+   "safety": [
+    "if it's too much to balance, you can drag that foot around"
+   ],
+   "teacher_style": "The instructor provides clear historical context before breaking down the steps at a deliberate, methodical pace. She demonstrates the movement facing away from the camera to make following along intuitive.",
+   "distinctive_method": "Turning completely around with her back to the camera during demonstrations so students can directly copy right and left feet without mirror reversal confusion.",
+   "what_works": [
+    "breaking down the counts slowly without music first",
+    "turning around to face the mirror so students can follow matching footwork"
+   ],
+   "what_hinders": [
+    "the fast transition into full speed with music can be abrupt"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Instructor talking to camera in a dance studio setting",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 124,
+     "end_s": 132,
+     "topic": "movement",
+     "observation": "Instructor turns around facing away from camera to demonstrate footwork",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "weight transfer details in fast movement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "ISCQCoykpRg",
    "url": "https://www.youtube.com/watch?v=ISCQCoykpRg",
@@ -936,6 +1021,6 @@
   "polished": false,
   "file": "episodes/sevillanas.json"
  },
- "fingerprint": "5c0944e7eb7e132a",
- "updated": "2026-12-26"
+ "fingerprint": "98a612294668646b",
+ "updated": "2026-12-30"
 }

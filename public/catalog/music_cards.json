@@ -2,7 +2,7 @@
  "contract": "da_music_cards_v1",
  "what_this_is": "The index of the music cards (m/<slug>.json). A card holds what a maker of teaching music must know about one style, point by point, each with its witnesses. held: two witnesses that do not depend on each other. one witness: kept, and waiting for a second. missing: nobody holds it; what_fills_it says what would. Here: for each point, how many dances hold it. Made by rule from the library; nobody listened. The cards are the food of a future tool that makes original teaching music; the tool is not chosen and nothing is made yet.",
  "cards": 1173,
- "on_the_starting_line": 260,
+ "on_the_starting_line": 272,
  "a_first_piece_could_be_asked_for": [
   "bachata-dance",
   "bhangra",
@@ -44,8 +44,8 @@
   "tempo": {
    "part": "time",
    "held": 17,
-   "one_witness": 143,
-   "missing": 1013,
+   "one_witness": 142,
+   "missing": 1014,
    "what_fills_it": "how fast the music is, by the research and by a measure of a real recording"
   },
   "meter": {
@@ -57,9 +57,9 @@
   },
   "counted": {
    "part": "time",
-   "held": 145,
-   "one_witness": 341,
-   "missing": 687,
+   "held": 155,
+   "one_witness": 346,
+   "missing": 672,
    "what_fills_it": "how teachers count the dance aloud, by two teachers"
   },
   "rhythm_cell": {
@@ -78,16 +78,16 @@
   },
   "where_the_steps_land": {
    "part": "time",
-   "held": 219,
-   "one_witness": 298,
-   "missing": 656,
+   "held": 232,
+   "one_witness": 297,
+   "missing": 644,
    "what_fills_it": "the counts the steps land on, from a lesson"
   },
   "beat_grids": {
    "part": "time",
    "held": 23,
-   "one_witness": 63,
-   "missing": 1087,
+   "one_witness": 62,
+   "missing": 1088,
    "what_fills_it": "every beat of a real recording, measured"
   },
   "instruments": {
@@ -107,8 +107,8 @@
   "key_and_mode": {
    "part": "sound",
    "held": 23,
-   "one_witness": 62,
-   "missing": 1088,
+   "one_witness": 61,
+   "missing": 1089,
    "what_fills_it": "major or minor, and the keys, measured on real recordings"
   },
   "harmony": {
@@ -135,8 +135,8 @@
   "length": {
    "part": "form",
    "held": 23,
-   "one_witness": 63,
-   "missing": 1087,
+   "one_witness": 62,
+   "missing": 1088,
    "what_fills_it": "how long real pieces are, measured"
   },
   "songs": {
@@ -163,8 +163,8 @@
   "recordings": {
    "part": "canon",
    "held": 126,
-   "one_witness": 133,
-   "missing": 914,
+   "one_witness": 132,
+   "missing": 915,
    "what_fills_it": "recordings with their identifiers, to learn from and to compare with"
   },
   "free_recordings": {
@@ -177,8 +177,8 @@
   "calls": {
    "part": "teaching",
    "held": 18,
-   "one_witness": 478,
-   "missing": 677,
+   "one_witness": 493,
+   "missing": 662,
    "what_fills_it": "the short words teachers call on the beat"
   },
   "own_called_instruction": {
@@ -190,16 +190,16 @@
   },
   "what_goes_wrong_with_the_music": {
    "part": "teaching",
-   "held": 3,
-   "one_witness": 45,
-   "missing": 1125,
+   "held": 4,
+   "one_witness": 47,
+   "missing": 1122,
    "what_fills_it": "what learners get wrong about the timing, from lessons"
   },
   "by_measure": {
    "part": "judgement",
    "held": 25,
-   "one_witness": 136,
-   "missing": 1012,
+   "one_witness": 145,
+   "missing": 1003,
    "what_fills_it": "something a made piece can be measured against"
   },
   "by_those_who_know": {
@@ -221,22 +221,22 @@
   {
    "practice": "counts_and_rhythm",
    "do": "Count out loud or speak the rhythm.",
-   "lessons": 135,
-   "teachers": 135,
+   "lessons": 139,
+   "teachers": 138,
    "learners_said_it_fell_into_place": 23
   },
   {
    "practice": "music_early",
    "do": "Bring in the music early, not only at the end.",
-   "lessons": 98,
-   "teachers": 96,
+   "lessons": 101,
+   "teachers": 99,
    "learners_said_it_fell_into_place": 13
   },
   {
    "practice": "tempo_ramp",
    "do": "Start slow and speed up in steps to full tempo.",
-   "lessons": 63,
-   "teachers": 63,
+   "lessons": 64,
+   "teachers": 64,
    "learners_said_it_fell_into_place": 17
   }
  ],
@@ -253,5 +253,5 @@
   "the music of a sacred or restricted dance",
   "a made piece passed off as a people's own recording: it is labelled as made, and as teaching music, and it names the tradition it learned from"
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 # Locking — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -333,10 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: sit in your hip; pop your knee up; pin your hands to your hips; elbows are going to go forward; flex your muscles; muscle lock; point to the sky; lock your arms
-Common mistakes the studied teachers name: doing the arm movements differently or weirdly; not flexing muscles enough; the teacher mentions that the student might try to move both legs, but only one is needed
+Cues: sit in your hip; pop your knee up; pin your hands to your hips; elbows are going to go forward; flex your muscles; muscle lock; point to the sky; lock your arms; up and out; in and down; locked and loaded; strong and sharp
+Common mistakes the studied teachers name: doing the arm movements differently or weirdly; not flexing muscles enough; the teacher mentions that the student might try to move both legs, but only one is needed; lifting the arm straight up without the 'half t' trajectory; shooting the arm straight out from the chest; hyperextending or 'locking out' the elbow joint too hard
 
 Sources (7): https://en.wikipedia.org/wiki/Locking_(dance); https://www.wikidata.org/wiki/Q661609; https://es.wikipedia.org/wiki/Locking; https://fr.wikipedia.org/wiki/Locking; https://de.wikipedia.org/wiki/Locking_(Tanz); https://it.wikipedia.org/wiki/Locking_(danza); https://archive.org/details/ushanbornwithindependantmarseille

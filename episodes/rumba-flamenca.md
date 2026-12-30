@@ -1,6 +1,6 @@
 # rumba flamenca — episode pack
 
-*Status: draft · built 2026-12-26 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out
 
@@ -100,7 +100,7 @@ ON SCREEN: Metronome at 77 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -162,7 +162,7 @@ ON SCREEN: Metronome at 77 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -224,7 +224,7 @@ ON SCREEN: Metronome at 77 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -290,10 +290,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow
-Cues: mantn las rodillas ligeramente flexionadas; mantn las abdominales contradas; golpea con toda la planta del pie
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: mantn las rodillas ligeramente flexionadas; mantn las abdominales contradas; golpea con toda la planta del pie; relax the hips; forward together; side together; scoot scoot
 Common mistakes the studied teachers name: not keeping knees slightly bent, which causes small, unwanted jumps; giving small, unwanted pulls when marking
 
 Sources (5): https://en.wikipedia.org/wiki/Rumba_flamenca; https://www.wikidata.org/wiki/Q3321920; https://es.wikipedia.org/wiki/Rumba_flamenca; https://fr.wikipedia.org/wiki/Rumba_flamenca; https://pt.wikipedia.org/wiki/Rumba_flamenca

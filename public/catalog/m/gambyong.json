@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "gambyong",
  "name": "Gambyong",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
@@ -172,6 +172,14 @@
    "state": "one witness",
    "value": [
     {
+     "call": "debeg",
+     "teachers": 1
+    },
+    {
+     "call": "gejug",
+     "teachers": 1
+    },
+    {
      "call": "hoyok",
      "teachers": 1
     },
@@ -180,7 +188,15 @@
      "teachers": 1
     },
     {
+     "call": "jinjit",
+     "teachers": 1
+    },
+    {
      "call": "kebyak",
+     "teachers": 1
+    },
+    {
+     "call": "kebyak sampur",
      "teachers": 1
     },
     {
@@ -188,23 +204,11 @@
      "teachers": 1
     },
     {
-     "call": "magak",
+     "call": "kipat trisik",
      "teachers": 1
     },
     {
-     "call": "ogek bahu",
-     "teachers": 1
-    },
-    {
-     "call": "sindhet",
-     "teachers": 1
-    },
-    {
-     "call": "srisik",
-     "teachers": 1
-    },
-    {
-     "call": "trap jamang",
+     "call": "madal pang",
      "teachers": 1
     }
    ],
@@ -240,5 +244,5 @@
   "the_tradition_is_named": "Indonesia, Central Java",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-30"
 }

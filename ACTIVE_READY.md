@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-29 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
+_Measured 2026-12-30 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
 
-## 260 profiles are active-ready
+## 272 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -15,31 +15,31 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 | In the atlas | 1,888 |
 | Researched from sources (in the atlas) | 1,815 |
 | Published (passed every gate) | 1,606 |
-| **Active-ready** | **260** |
-| One item short | 204 |
-| Two items short | 179 |
-| Three to five short | 384 |
+| **Active-ready** | **272** |
+| One item short | 203 |
+| Two items short | 176 |
+| Three to five short | 376 |
 | Story-ready, teaching withheld (sacred or restricted) | 258 |
 
-Video studied so far: 1,188 lessons, 1,146 performances.
+Video studied so far: 1,261 lessons, 1,146 performances.
 
-Pace over the last two weeks: +36 active-ready a week.
-Pace over the last two weeks: +208 published a week.
+Pace over the last two weeks: +35 active-ready a week.
+Pace over the last two weeks: +174 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 686 |
-| a lesson the machine studied, with timestamps | 590 |
-| what to avoid: common mistakes or safety | 385 |
-| ordered basic steps or a lesson ladder | 318 |
+| the steps with their counts | 674 |
+| a lesson the machine studied, with timestamps | 579 |
+| what to avoid: common mistakes or safety | 381 |
+| ordered basic steps or a lesson ladder | 314 |
 | a licensed picture or licensed footage | 291 |
 | a hero video that passed the vision check | 224 |
 | two or more signature moves | 152 |
 | posture | 113 |
+| origins, meaning and occasions, dress and setting — written from sources | 106 |
 | arms and hands | 106 |
-| origins, meaning and occasions, dress and setting — written from sources | 105 |
 | tempo, meter or the teacher's count | 96 |
 | the instruments and what the music sounds like | 86 |
 | formation and use of space | 45 |
@@ -76,7 +76,6 @@ Pace over the last two weeks: +208 published a week.
 - **Cachimbo** — needs: a licensed picture or licensed footage
 - **Cachucha** — needs: what to avoid: common mistakes or safety
 - **Cajun music** — needs: the steps with their counts
-- **Cajun Waltz** — needs: a lesson the machine studied, with timestamps
 - **Cakewalk** — needs: the steps with their counts
 - **Candombe** — needs: a lesson the machine studied, with timestamps
 - **Carimbó** — needs: what to avoid: common mistakes or safety
@@ -87,6 +86,7 @@ Pace over the last two weeks: +208 published a week.
 - **Cheraw (Bamboo dance)** — needs: the steps with their counts
 - **Cinta Sayang** — needs: a licensed picture or licensed footage
 - **Ciranda** — needs: posture
+- **Classical Ballet** — needs: the steps with their counts
 
 ## The fifteen items
 

@@ -1,6 +1,6 @@
 # Hip Hop Dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check
 
@@ -113,7 +113,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: {'movement': 'Toprock', 'description': 'Footwork-oriented steps performed while standing up.'}
 NARRATION: Step 2: {'movement': 'Downrock', 'description': 'Footwork performed with both hands and feet on the floor.'}
 NARRATION: Footwork from the sources: Toprock (standing up) and downrock (hands and feet on the floor).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -133,9 +133,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: dropping elbows low or letting them point downward like a chicken dance instead of keeping them aligned with shoulders
 NARRATION: Teachers of this dance warn against: becoming very stiff
 NARRATION: Teachers of this dance warn against: arms not knowing what to do
-NARRATION: Teachers of this dance warn against: putting legs flat down on the ground instead of staying on toes
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -180,7 +180,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'movement': 'Toprock', 'description': 'Footwork-oriented steps performed while standing up.'}
 NARRATION: Step 2: {'movement': 'Downrock', 'description': 'Footwork performed with both hands and feet on the floor.'}
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -203,9 +203,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: dropping elbows low or letting them point downward like a chicken dance instead of keeping them aligned with shoulders
 NARRATION: Teachers of this dance warn against: becoming very stiff
 NARRATION: Teachers of this dance warn against: arms not knowing what to do
-NARRATION: Teachers of this dance warn against: putting legs flat down on the ground instead of staying on toes
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -250,7 +250,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'movement': 'Downrock', 'description': 'Footwork performed with both hands and feet on the floor.'}
 NARRATION: Step 2: {'movement': 'Freezes', 'description': 'Stylish poses done on your hands.'}
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -272,9 +272,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: dropping elbows low or letting them point downward like a chicken dance instead of keeping them aligned with shoulders
 NARRATION: Teachers of this dance warn against: becoming very stiff
 NARRATION: Teachers of this dance warn against: arms not knowing what to do
-NARRATION: Teachers of this dance warn against: putting legs flat down on the ground instead of staying on toes
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -316,10 +316,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → half → full; repetitions per step: about 8
-Cues: out and up down pull; step left boom reach together; toes heels toes lift; left right left left right; stretch bend parallel stretch; seven eight; keep the beat; stay on your toes; bend your knees
-Common mistakes the studied teachers name: becoming very stiff; arms not knowing what to do; putting legs flat down on the ground instead of staying on toes
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → half → full; repetitions per step: about 3
+Cues: out and up down pull; step left boom reach together; toes heels toes lift; step-touch; grab and pull; roll and out; single single double; left right left left right; stretch bend parallel stretch; seven eight; keep the beat; stay on your toes
+Common mistakes the studied teachers name: dropping elbows low or letting them point downward like a chicken dance instead of keeping them aligned with shoulders; becoming very stiff; arms not knowing what to do; putting legs flat down on the ground instead of staying on toes
 
 Sources (6): https://en.wikipedia.org/wiki/Hip-hop_dance; https://www.wikidata.org/wiki/Q2071053; https://es.wikipedia.org/wiki/Hip-hop_(baile); https://fr.wikipedia.org/wiki/Danse_hip-hop; https://pt.wikipedia.org/wiki/Dança_hip-hop; https://it.wikipedia.org/wiki/Danza_hip_hop

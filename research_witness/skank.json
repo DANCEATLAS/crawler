@@ -2,7 +2,7 @@
  "slug": "skank",
  "version": 4,
  "fingerprint": "64ec04988659f374",
- "asked_at": "2026-12-29T18:38:27Z",
+ "asked_at": "2026-12-30T19:04:52Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,20 +24,105 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
+  "gemini-3.1-flash-lite",
   "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Skanking originated in Jamaica during the development of ska music in the late 1950s and early 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Skank_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Skanking",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El estilo comienza en los dance halls jamaicanos de los años 1950 y comienzos de los 60, donde sonaba música ska."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Skank_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Lo stile di questa danza ha avuto origine negli anni cinquanta o sessanta nelle dancehall giamaicane, dove si suonava musica ska."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Early Jamaican ska dance consisted of dances such as the 'Ska-Step', 'Riding the Horse', and 'Pulling the Rope'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Skank_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Caribbean immigrants held midnight-to-morning dance parties at home in the UK due to access barriers at dance clubs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Skank_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 2 Tone revival in Britain combined elements of Jamaican ska with British punk rock.",
+   "stands_on": "https://en.wikipedia.org/wiki/Skank_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Most types of skank consist of dancers leaning forward at the hip and alternating knee lifts and arm extensions to the beat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Skank_(dance)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Skanking",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Originariamente, el skanking consistía en el movimiento de brazos de una persona corriendo mientras se alternaban codos doblados y golpes de puño a derecha e izquierda al ritmo de la música."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Skank_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Originariamente lo skanking consisteva in un movimento delle gambe in corsa e al ritmo mentre ci si alternava a piegare i gomiti ed alzare i pugni, verso destra e verso sinistra."
+    }
+   ]
+  },
+  {
+   "text": "In drum and bass, skanking is also referred to as x-outing, x-stepping or dnb stepping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Skank_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1960s British mod and skinhead subcultures adopted and modified the Jamaican dance.",
+   "stands_on": "https://es.wikipedia.org/wiki/Skanking",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Skank_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "I mod e gli skinhead inglesi degli anni sessanta adottarono questo tipo di ballo e lo modificarono."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 4,
+  "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 2,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

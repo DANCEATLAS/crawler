@@ -1,6 +1,6 @@
 # Raqs Sharqi — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); teaching steps written out
 
@@ -111,7 +111,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Footwork from the sources: Turns and travelling patterns performed on relevé; moving through circles and figure-eight trajectories; historically barefoot, modernly in shoes or high heels.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
@@ -135,6 +135,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid floor work and exposed midriff during public Egyptian performances, both of which violate statutory performance regulations.
 NARRATION: Teachers of this dance warn against: salsa-style hip movement
 NARRATION: Teachers of this dance warn against: upper body movement during hip isolations
+NARRATION: Teachers of this dance warn against: thrusting the pelvis forward instead of tucking
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -175,7 +176,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
@@ -201,6 +202,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid floor work and exposed midriff during public Egyptian performances, both of which violate statutory performance regulations.
 NARRATION: Teachers of this dance warn against: salsa-style hip movement
 NARRATION: Teachers of this dance warn against: upper body movement during hip isolations
+NARRATION: Teachers of this dance warn against: thrusting the pelvis forward instead of tucking
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -241,7 +243,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
@@ -267,6 +269,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid floor work and exposed midriff during public Egyptian performances, both of which violate statutory performance regulations.
 NARRATION: Teachers of this dance warn against: salsa-style hip movement
 NARRATION: Teachers of this dance warn against: upper body movement during hip isolations
+NARRATION: Teachers of this dance warn against: thrusting the pelvis forward instead of tucking
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -308,10 +311,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: slide the hips right to left; grow your spine tall; soften your knees; squeeze the glute; swing the hips like a pendulum; zip up like a zipper
-Common mistakes the studied teachers name: salsa-style hip movement; upper body movement during hip isolations
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 8
+Cues: slide the hips right to left; grow your spine tall; soften your knees; squeeze the glute; swing the hips like a pendulum; zip up like a zipper; squeeze into your glutes; chin to chest; flat back; tuck and lift; brush your hair frame your face
+Common mistakes the studied teachers name: salsa-style hip movement; upper body movement during hip isolations; thrusting the pelvis forward instead of tucking; collapsing the chest forward during side crunches
 
 Sources (3): https://en.wikipedia.org/wiki/Raqs_sharqi; https://www.wikidata.org/wiki/Q1744658; https://de.wikipedia.org/wiki/Klassisch-orientalischer_Tanz

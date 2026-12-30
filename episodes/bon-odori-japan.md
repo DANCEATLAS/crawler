@@ -1,6 +1,6 @@
 # Bon Odori — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; teaching steps written out; what to avoid / common mistakes
 
@@ -299,7 +299,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: rhythm
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
 Cues: clap in rhythm three times; dig to your right twice; push forward twice; clap 2x clap 1x clap 1x; dig right 2x dig left 2x; coal over right shoulder coal over left shoulder; shade eyes and step back right left; push push spread arms out; migi ni yotsu; hidari ni yotsu; hatsu de mawatte; migi ni go-go

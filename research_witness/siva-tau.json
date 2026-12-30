@@ -2,7 +2,7 @@
  "slug": "siva-tau",
  "version": 4,
  "fingerprint": "682c5154721b58b1",
- "asked_at": "2026-12-29T18:38:23Z",
+ "asked_at": "2026-12-30T19:04:46Z",
  "human_verified": false,
  "read_against": [
   {
@@ -29,20 +29,112 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
+  "gemini-3.1-flash-lite",
   "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The Manu Siva Tau is a Samoan war dance, performed by the Samoan sporting teams before each match.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siva_Tau",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Siva_tau",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le siva tau est une danse samoane exécutée par l'équipe des Samoa de rugby à XV et l'équipe des Samoa de rugby à XIII avant chaque match."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Siva_Tau",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A Manu Siva Tau é uma dança de guerra samoana, executada pelos desportistas samoanos antes de cada competição."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Prior to the 1991 World Cup, the 'Manu' war chant was composed; it was considered more effective at psyching up players.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siva_Tau",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Siva_Tau",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Antes da Copa Mundial de 1991, quando o canto de guerra 'Manu' foi criado, ela era considerada mais efetiva em motivar psicologicamente os jogadores."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Siva Tau is a dance samoane inspirée des danses guerrières traditionnelles polynésiennes, conçue dans les années 1980.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Siva_tau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le siva tau a remplacé le Maulu'ulu Moa en 1991 pour la Coupe du monde de rugby à XV.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Siva_tau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Les gestes sont d'ordre militaire et viril : mimer le maniement d'une lance, frapper ses genoux et défier ses adversaires.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Siva_tau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Toa Samoa national rugby league team also perform the Siva Tau before each match (with the 'Toa' replacing 'Manu' in the words).",
+   "stands_on": "https://en.wikipedia.org/wiki/Siva_Tau",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Siva_Tau",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O Toa Seleção Samoana de Rugby League também costuma executar o Siva Tau antes de cada partida. (com \"Toa\" no lugar de \"Manu\", entretanto)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "During the 2007 Rugby World Cup, the Samoa national rugby union team used a more aggressive version of the Siva Tau.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siva_Tau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The song 'Le Manu' by the New Zealand metal band Shepherds Reign has the lyrics of the Siva Tau as performed by the Manu Samoa.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siva_Tau",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 5,
+  "offered": 8,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 4,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Siva_tau",
+   "quote": "Le siva tau, jugé plus impactant sur les adversaires, a remplacé celle-ci en 1991 pour la Coupe du monde de rugby à XV.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

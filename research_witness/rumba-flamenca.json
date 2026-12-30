@@ -1,0 +1,119 @@
+{
+ "slug": "rumba-flamenca",
+ "version": 4,
+ "fingerprint": "670ea00a40f83069",
+ "asked_at": "2026-12-30T18:57:04Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Rumba_flamenca",
+   "kind": "encyclopedia",
+   "chars": 3160
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Rumba_flamenca",
+   "kind": "encyclopedia",
+   "chars": 1600
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Rumba_flamenca",
+   "kind": "encyclopedia",
+   "chars": 1240
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Rumba_flamenca",
+   "kind": "encyclopedia",
+   "chars": 903
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Rumba flamenca, also known as flamenco rumba or simply rumba, is a palo of flamenco music developed in Andalusia, Spain.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rumba_flamenca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre originated in the 19th century in Andalusia, southern Spain, where Cuban music first reached the country.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rumba_flamenca",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Rumba_flamenca",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Au cours du XVIIIe siècle, la guaracha cubaine va être adoptée par les gitans de Séville en Espagne et au Portugal, et prendre le nom de rumba flamenca."
+    }
+   ]
+  },
+  {
+   "text": "Rumba flamenca was primarily influenced by guaracha, an uptempo style of vocal music which originated in Havana's musical theatre.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rumba_flamenca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm is a modified tresillo rhythm with eight beats grouped into a repeating pattern of 3+3+2.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rumba_flamenca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance that it accompanied was improvised with prominent hip and shoulder movements, more overtly sexual than other styles of flamenco dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rumba_flamenca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rumba flamenca instrumentation consists of flamenco guitars, hand clapping, occasional body slapping, castanets and the cajón.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rumba_flamenca",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 1,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Rumba_flamenca",
+   "quote": "Este estilo de Cante de Ida y Vuelta, como su nombre lo indica, se originó a partir de la mezcla del flamenco con la guaracha y rumba cubanas, en España se hizo conocida en teatros y espectáculos de variedades, de donde la adoptarían los in",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Rumba_flamenca",
+   "quote": "Este estilo, como seu nome o indica, se originou a partir da mistura do flamenco com a rumba cubana.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

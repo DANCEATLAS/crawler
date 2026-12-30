@@ -2,7 +2,7 @@
  "slug": "saya",
  "version": 4,
  "fingerprint": "d813b04c4eed36bc",
- "asked_at": "2026-12-29T18:36:15Z",
+ "asked_at": "2026-12-30T19:04:33Z",
  "human_verified": false,
  "read_against": [
   {
@@ -48,18 +48,93 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "La saya es una expresión cultural y política, expresada en baile y música de la comunidad afroboliviana",
+   "stands_on": "https://es.wikipedia.org/wiki/Saya_afroboliviana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "El nombre de esta expresión cultural deriva del vocablo Nsaya de origen kikongo",
+   "stands_on": "https://es.wikipedia.org/wiki/Saya_afroboliviana",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Saya_afroboliviana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le nom de cette expression culturelle dérive du  vocable Nsaya d'origine Kikongo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Die Taktart ist eine Mischung aus einem 4/4-Takt und einem 12/8-Takt, was der Musik eine besondere Art der Funkyness beschert",
+   "stands_on": "https://de.wikipedia.org/wiki/Saya_afroboliviana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Después de 500 años no me vas a cambiar el bello ritmo de la saya con el ritmo de caporal",
+   "stands_on": "https://es.wikipedia.org/wiki/Saya_afroboliviana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La danza fue declarada Patrimonio Departamental de La Paz en 2007",
+   "stands_on": "https://es.wikipedia.org/wiki/Saya_afroboliviana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "El caporal nace de la saya y representa al capataz de la hacienda",
+   "stands_on": "https://es.wikipedia.org/wiki/Saya_afroboliviana",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Saya",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Caporales são baseados nessas danças, criados e apresentados ao público em 1969 pelos irmãos Estrada Pacheco que se inspiraram no personagem afro-boliviano da saya, o Caporal (Caporal era uma espécie de feitor que vigiava os escravos nas fazendas dos Yungas)."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 6,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Saya",
+   "quote": "O nome dessa expressão artística vem do termo quicongo nsaya, que significa trabalho comunitário liderado por uma voz cantante, parecido com uma canção de trabalho.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Saya_(art_form)",
+   "quote": "The caporales depicts the caporal (slave overseer or foreman).",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

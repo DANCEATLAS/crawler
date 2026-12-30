@@ -1,6 +1,6 @@
 # West Coast Swing — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; the costume & setting section; two or more connections
 
@@ -137,6 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive pushing or pulling in the arms; colliding with other couples by leaving the slot.
 NARRATION: Teachers of this dance warn against: <learning the sugar push first>
+NARRATION: Teachers of this dance warn against: leaders stepping out of the way on the wrong side of the slot during a left side pass
 NARRATION: Teachers of this dance warn against: learning the sugar push as the only basic step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -207,6 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive pushing or pulling in the arms; colliding with other couples by leaving the slot.
 NARRATION: Teachers of this dance warn against: <learning the sugar push first>
+NARRATION: Teachers of this dance warn against: leaders stepping out of the way on the wrong side of the slot during a left side pass
 NARRATION: Teachers of this dance warn against: learning the sugar push as the only basic step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -276,6 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive pushing or pulling in the arms; colliding with other couples by leaving the slot.
 NARRATION: Teachers of this dance warn against: <learning the sugar push first>
+NARRATION: Teachers of this dance warn against: leaders stepping out of the way on the wrong side of the slot during a left side pass
 NARRATION: Teachers of this dance warn against: learning the sugar push as the only basic step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -320,10 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-and-4-5-6
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: anchor in place; cross; anchor and stretch; come towards me; get out of the way; she comes towards me; something happens
-Common mistakes the studied teachers name: <learning the sugar push first>; learning the sugar push as the only basic step
+Demonstration: views used by most teachers: front, side, overhead; tempo progression: slow → full
+Cues: anchor in place; cross; anchor and stretch; walk walk triple step triple step; inside turn; come towards me; get out of the way; she comes towards me; something happens
+Common mistakes the studied teachers name: <learning the sugar push first>; leaders stepping out of the way on the wrong side of the slot during a left side pass; learning the sugar push as the only basic step
 
 Sources (6): https://en.wikipedia.org/wiki/West_Coast_Swing; https://www.wikidata.org/wiki/Q1738733; https://es.wikipedia.org/wiki/West_coast_swing; https://fr.wikipedia.org/wiki/West_Coast_Swing; https://pt.wikipedia.org/wiki/West_Coast_Swing; https://de.wikipedia.org/wiki/West_Coast_Swing

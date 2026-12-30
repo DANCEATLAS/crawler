@@ -1,33 +1,28 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-29T18:28:45Z",
+ "generated_at": "2026-12-30T18:50:49Z",
  "last_night": {
-  "date": "2026-12-29",
-  "started": "2026-12-29T17:22:52Z",
-  "finished": "2026-12-29T18:28:43Z",
-  "minutes": 66,
-  "questions": 138,
-  "unanswered": 5,
+  "date": "2026-12-30",
+  "started": "2026-12-30T17:07:10Z",
+  "finished": "2026-12-30T18:50:47Z",
+  "minutes": 104,
+  "questions": 173,
+  "unanswered": 3,
   "stages": 23,
-  "errors": [],
+  "errors": [
+   "episodes: episodes alegras: 'code'"
+  ],
   "trouble": [
-   "pairs: model trouble: waited_seconds 45, overloaded 3, model_gone 1, timeout_or_network 1",
+   "pairs: model trouble: waited_seconds 42, overloaded 2, model_gone 1",
    "research: model trouble: overloaded 3",
-   "teaching: model trouble: overloaded 7, timeout_or_network 2, model_gone 1, unusable_answer 1",
-   "for_whom: model trouble: waited_seconds 191, overloaded 4, model_gone 1, timeout_or_network 1",
-   "pedagogy: model trouble: waited_seconds 67, overloaded 10, key_refused 7, model_gone 2, no_model_available 2, timeout_or_network 1",
+   "teaching: model trouble: overloaded 6, timeout_or_network 2, model_gone 1",
+   "for_whom: model trouble: waited_seconds 73, overloaded 2, model_gone 1",
+   "pedagogy: model trouble: waited_seconds 150, overloaded 37, timeout_or_network 9, key_refused 4, day_quota_used_up 3, model_gone 2, unusable_answer 2, no_model_available 2",
    "episodes: model trouble: overloaded 1",
    "translate: model trouble: overloaded 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-12-23",
-   "minutes": 151,
-   "questions": 434,
-   "unanswered": 8,
-   "errors": 0
-  },
   {
    "date": "2026-12-24",
    "minutes": 205,
@@ -65,22 +60,29 @@
   },
   {
    "date": "2026-12-29",
-   "minutes": 66,
-   "questions": 138,
-   "unanswered": 5,
+   "minutes": 109,
+   "questions": 252,
+   "unanswered": 13,
    "errors": 0
+  },
+  {
+   "date": "2026-12-30",
+   "minutes": 104,
+   "questions": 173,
+   "unanswered": 3,
+   "errors": 1
   }
  ],
  "counts": {
   "listed": 1888,
   "researched": 1815,
   "published": 1606,
-  "active_ready": 260,
-  "one_short": 204,
-  "two_short": 179,
-  "three_to_five_short": 384,
+  "active_ready": 272,
+  "one_short": 203,
+  "two_short": 176,
+  "three_to_five_short": 376,
   "story_ready_teaching_withheld": 258,
-  "lessons_studied": 1188,
+  "lessons_studied": 1261,
   "performances_observed": 1146
  },
  "line": [
@@ -452,36 +454,45 @@
    "active_ready": 260,
    "lessons_studied": 1188,
    "performances_observed": 1146
+  },
+  {
+   "date": "2026-12-30",
+   "listed": 1888,
+   "researched": 1815,
+   "published": 1606,
+   "active_ready": 272,
+   "lessons_studied": 1261,
+   "performances_observed": 1146
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 17.1,
-   "published": 29.8,
-   "active_ready": 5.1
+   "listed": 14.1,
+   "published": 24.9,
+   "active_ready": 5.0
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 686
+   "profiles": 674
   },
   {
    "key": "study_video",
    "label": "a lesson the machine studied, with timestamps",
-   "profiles": 590
+   "profiles": 579
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 385
+   "profiles": 381
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 318
+   "profiles": 314
   },
   {
    "key": "picture",
@@ -504,14 +515,14 @@
    "profiles": 113
   },
   {
-   "key": "arms",
-   "label": "arms and hands",
+   "key": "story",
+   "label": "origins, meaning and occasions, dress and setting — written from sources",
    "profiles": 106
   },
   {
-   "key": "story",
-   "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 105
+   "key": "arms",
+   "label": "arms and hands",
+   "profiles": 106
   },
   {
    "key": "rhythm",
@@ -826,16 +837,6 @@
    ]
   },
   {
-   "slug": "cajun-waltz",
-   "name": "Cajun Waltz",
-   "needs": [
-    "a lesson the machine studied, with timestamps"
-   ],
-   "need_keys": [
-    "study_video"
-   ]
-  },
-  {
    "slug": "cakewalk",
    "name": "Cakewalk",
    "needs": [
@@ -934,6 +935,16 @@
    "need_keys": [
     "posture"
    ]
+  },
+  {
+   "slug": "classical-ballet",
+   "name": "Classical Ballet",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
   }
  ],
  "owner": {
@@ -949,32 +960,32 @@
    "read": 75
   },
   "papers_read": 97,
-  "lessons_studied": 507,
-  "teachers_studied": 452,
+  "lessons_studied": 517,
+  "teachers_studied": 459,
   "findings_checked": 677,
   "practices": 43,
   "practices_in_dna": 39
  },
  "last_crawl": {
-  "at": "2026-12-29T16:30:16Z",
+  "at": "2026-12-30T16:01:45Z",
   "hero": {
-   "to_try": 4,
-   "tried": 4,
-   "found": 3,
+   "to_try": 2,
+   "tried": 2,
+   "found": 1,
    "once_more_under_the_new_search": 0,
    "still_waiting_for_it": 0,
-   "looked_for_with_a_name_in_its_own_language": 3,
-   "found_as_a_small_film": 0,
+   "looked_for_with_a_name_in_its_own_language": 1,
+   "found_as_a_small_film": 1,
    "videos_left_out_by_reason": {
     "its title and description do not name the dance": 28
    }
   },
   "lessons": {
-   "due": 7,
-   "looked_at": 7,
-   "found": 4,
+   "due": 1,
+   "looked_at": 1,
+   "found": 0,
    "second_looks": 0,
-   "one_more_lesson": 2,
+   "one_more_lesson": 0,
    "without_a_wider_articles_names": 0
   },
   "viral": {

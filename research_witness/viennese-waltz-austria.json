@@ -1,0 +1,167 @@
+{
+ "slug": "viennese-waltz-austria",
+ "version": 4,
+ "fingerprint": "c23d6281484e71cc",
+ "asked_at": "2026-12-30T19:05:27Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Viennese_waltz",
+   "kind": "encyclopedia",
+   "chars": 6183
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Wiener_Walzer",
+   "kind": "encyclopedia",
+   "chars": 7386
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Vals_vienés",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Valse_viennoise",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "http://www.usv.ro/fefs/pagini/revista_1/archive/volume_XII_issue_1/2.%20IMPROVING%20ARTICULAR%20MOBILITY%20AND%20THE%20BALANCE%20IN%20CHILDREN%20OF%2011-12%20YEARS%20THROUGH%20SPECIFIC%20DANCE%20ELEMENTS-%20Aida%20Petrea%20doc.pdf",
+   "kind": "study",
+   "chars": 934,
+   "index": "doaj",
+   "title": "IMPROVING ARTICULAR MOBILITY AND THE BALANCE IN CHILDREN OF 11-12 YEARS THROUGH SPECIFIC DANCE ELEMENTS"
+  },
+  {
+   "url": "https://doi.org/10.46819/TN.4.1.69-82",
+   "kind": "study",
+   "chars": 1139,
+   "index": "doaj",
+   "title": "The Viennese Waltz: Reception and Social Historical Context in Vienna and Budapest"
+  },
+  {
+   "url": "https://doi.org/10.7717/peerj.20556",
+   "kind": "study",
+   "chars": 2803,
+   "index": "doaj",
+   "title": "Application of the Ballroom Aerobic Test protocol for assessing performance in standard-style dancesport athletes"
+  },
+  {
+   "url": "https://doi.org/10.1080/13873954.2020.1727930",
+   "kind": "study",
+   "chars": 1107,
+   "index": "doaj",
+   "title": "Modelling a Viennese ballroom: agent-based simulation to investigate complex behaviour"
+  },
+  {
+   "url": "https://doi.org/10.5114/hm.2024.136055",
+   "kind": "study",
+   "chars": 1614,
+   "index": "doaj",
+   "title": "Kinematic criteria determining swing movement of world class dancesport athletes"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Viennese waltz is danced at about 180 beats per minute in 3/4 meter.",
+   "stands_on": "https://en.wikipedia.org/wiki/Viennese_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Viennese waltz was the first ballroom dance performed in the closed hold position.",
+   "stands_on": "https://en.wikipedia.org/wiki/Viennese_waltz",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Vals_vienés",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Fue el primer baile de salón realizado en la posición cerrada o posición de \"vals\"."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Wolf published a pamphlet against waltzing in 1797.",
+   "stands_on": "https://en.wikipedia.org/wiki/Viennese_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "On November 3, 2017, the Viennese waltz was inscribed on Austria's Intangible Cultural Heritage list.",
+   "stands_on": "https://de.wikipedia.org/wiki/Wiener_Walzer",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Paul Krebs combined traditional Austrian waltz with the English style in 1951.",
+   "stands_on": "https://de.wikipedia.org/wiki/Wiener_Walzer",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Vals_vienés",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En 1951, Paul Krebs, profesor de danza de Nuremberg, combinó el tradicional vals austríaco con el estilo inglés de vals y tuvo gran éxito en el festival de danza de Blackpool en el mismo año."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Frankie Yankovic's Blue Skirt Waltz went platinum in 1949.",
+   "stands_on": "https://es.wikipedia.org/wiki/Vals_vienés",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Wiener_Walzer",
+   "quote": "Mit ungefähr 60 Takten pro Minute (entspricht 180 bpm) ist er nach Takten, wenn auch nicht nach Taktschlägen, der schnellste Tanz des Welttanzprogramms.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Vals_vienés",
+   "quote": "mientras que el vals vienés se baila a unos 180 compases (58-60 medidas) por minuto.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Wiener_Walzer",
+   "quote": "Die Geschichte des Wiener Walzers beginnt mit seiner erstmaligen Erwähnung 1797 in Breslau",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 5,
+  "hal": 0,
+  "eric": 0
+ }
+}

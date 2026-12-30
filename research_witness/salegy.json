@@ -2,7 +2,7 @@
  "slug": "salegy",
  "version": 4,
  "fingerprint": "6e59b3524122ff42",
- "asked_at": "2026-12-29T18:34:12Z",
+ "asked_at": "2026-12-30T19:03:34Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,18 +19,103 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Salegy is a popular music genre from Madagascar originating in the northwestern coastal areas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salegy",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Eusèbe Jaojoby, a Sakalava singer from Anboahangibe, is widely considered the 'King of Salegy'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salegy",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Salegy features a rapid tempo typically around 290 BPM with a distinctive percussion pattern in 6/8 or 12/4 time accented on the 3rd or 7th beat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salegy",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Salegy shares the antsa's structure including a middle instrumental section called folaka where voice urges energetic dancing and hand clapping occurs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salegy",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Salegy music is dominated by ringing electric guitars, accordion, heavy electric bass, and percussion including drum kit, djembe, and shakers.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Salegy",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Salegy dance includes a women's dance called mbiwy accompanied by hand rhythm rombo manofo in northern Madagascar and Mayotte.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Salegy",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 0,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Salegy",
+   "quote": "C'est une version moderne du style musical antsa qui était traditionnellement joué lors des rituels de Betsimisaraka et de Tsimihety. [...] le salegy partage la structure de l’antsa en ce qu’il comporte toujours une section médiane appelée ",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Salegy",
+   "quote": "Le salegy, prononcé /sa.lɛɡ/, est un rythme typique de Madagascar, trouvant ses racines au nord.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Salegy",
+   "quote": "Jaojoby est sans aucun doute son interprète le plus renommé aussi bien à Madagascar que dans le monde entier.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Salegy",
+   "quote": "Le rythme syncopé et polyrythmique de la salegy est rapide (typiquement autour de 290 BPM) et comporte un motif de percussion distinctif exécuté sur une batterie occidentale en 6/8 ou 12/4 avec des accents sur le 3e ou 7e temps dont la puls",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Salegy",
+   "quote": "The style is funky and energetic, dominated by ringing electric guitars, real or synthesized accordion, and call-and-response polyphonic vocals, propelled by heavy electric bass and a driving percussion section typically including a drum ki",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Salegy",
+   "quote": "The sound of salegy can be heard at night clubs, cabarets, parties and dance floors across the island.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

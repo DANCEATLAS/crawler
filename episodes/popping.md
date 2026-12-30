@@ -1,6 +1,6 @@
 # Popping — episode pack
 
-*Status: draft · built 2026-12-28 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -324,10 +324,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: boom / ca-ca-ca
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: vibrate; stop; don't forget the feet; slow down; hit with your abs; focus energy in your wrist; relax hands; control and focus where you want to pop; contract
-Common mistakes the studied teachers name: overdoing the arms during vibration; going from fast to slow continuously without stopping; going too fast and lacking musicality; using shoulders or elbows instead of focusing energy in the wrist; breaking the wrist into a motorcycle motion; stressed fingers
+Cues: vibrate; stop; don't forget the feet; slow down; hit with your abs; focus energy in your wrist; relax hands; control and focus where you want to pop; contract; flex your muscle; keep it tight; pop your arm
+Common mistakes the studied teachers name: overdoing the arms during vibration; going from fast to slow continuously without stopping; going too fast and lacking musicality; using shoulders or elbows instead of focusing energy in the wrist; breaking the wrist into a motorcycle motion; stressed fingers; not fully contracting the muscle; moving too fast without control
 
 Sources (7): https://en.wikipedia.org/wiki/Popping; https://www.wikidata.org/wiki/Q937440; https://es.wikipedia.org/wiki/Popping; https://fr.wikipedia.org/wiki/Popping; https://pt.wikipedia.org/wiki/Popping; https://de.wikipedia.org/wiki/Popping; https://archive.org/details/VR_19121001

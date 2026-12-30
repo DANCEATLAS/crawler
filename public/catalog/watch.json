@@ -176,10 +176,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC and arXiv (preprints)",
-    "last_read": "2026-12-26",
+    "last_read": "2026-12-30",
     "current": true,
-    "read": 10,
-    "kept": 4
+    "read": 15,
+    "kept": 7
    }
   },
   "machines_that_befriend": {
@@ -289,6 +289,54 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-30",
+   "subject": "natural_behaviour_with_a_person",
+   "title": "An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue",
+   "published": "2026-11-10",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2611.14774",
+   "says": "A frozen multimodal LLM adapted with 97M parameters into a word-level full-duplex system matches large-scale speech models in backchannels, low false-interruption rate, and task accuracy.",
+   "touches": "L1.1",
+   "how": "supports",
+   "why": "Provides an efficient method for word-level full-duplex dialogue capable of responding at the speed of talk.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-30",
+   "subject": "natural_behaviour_with_a_person",
+   "title": "BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars",
+   "published": "2026-11-23",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2611.30388",
+   "says": "A backend-agnostic streaming embodiment layer driven solely by audio handles full-duplex conversational avatars with an FGD of 0.342, preferred in 82% of forced-choice judgments over tightly coupled models.",
+   "touches": "L1.1",
+   "how": "supports",
+   "why": "Demonstrates real-time responsive talk and body embodiment for conversational avatars at the required speed.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-30",
+   "subject": "natural_behaviour_with_a_person",
+   "title": "Interacting with Alexa: A Longitudinal Case Study of Voice Assistant Use in Down Syndrome",
+   "published": "2026-11-25",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2611.34159",
+   "says": "Alexa became progressively embedded in daily routines over nine months, showing stable interaction patterns, reduced retry behavior, and increased communicative engagement, alongside limitations in non-normative speech and conversational continuity.",
+   "touches": "L0.4",
+   "how": "supports",
+   "why": "Shows long-term everyday integration and continued use of a voice assistant in a real domestic environment.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-29",
    "subject": "children_and_devices",
@@ -1298,8 +1346,8 @@
    }
   }
  ],
- "studies_read": 105,
- "readings_kept": 63,
+ "studies_read": 110,
+ "readings_kept": 66,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -1338,5 +1386,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

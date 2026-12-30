@@ -1,0 +1,103 @@
+{
+ "slug": "joged-bali",
+ "version": 4,
+ "fingerprint": "a52919a135c0fa36",
+ "asked_at": "2026-12-30T19:11:50Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Joged_dance",
+   "kind": "encyclopedia",
+   "chars": 1716
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Joged is a secular dance from Bali derived from the Gandrung tradition.",
+   "stands_on": "https://en.wikipedia.org/wiki/Joged_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is accompanied by a specific bamboo gamelan ensemble.",
+   "stands_on": "https://en.wikipedia.org/wiki/Joged_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Joged is not a religious dance and is used for entertainment.",
+   "stands_on": "https://en.wikipedia.org/wiki/Joged_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers use a fan and sash to invite audience members to participate.",
+   "stands_on": "https://en.wikipedia.org/wiki/Joged_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance lacks set moves and relies on improvisation.",
+   "stands_on": "https://en.wikipedia.org/wiki/Joged_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is considered rude to turn down an invitation to dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Joged_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance has faced criticism and attempted bans due to provocative movements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Joged_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Joged is a type of Balinese dance from Indonesia.",
+   "stands_on": "https://www.wikidata.org/wiki/Q6214709",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 7,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 7,
+   "source": "https://en.wikipedia.org/wiki/Joged_dance",
+   "quote": "Joged dance (Balinese: ᬚᭀᬕᬾᬤ᭄) is a style of dance from the Island of Bali",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "slug": "formation-dance",
+ "version": 4,
+ "fingerprint": "facd8810735e0c39",
+ "asked_at": "2026-12-30T18:56:55Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Formation_dance",
+   "kind": "encyclopedia",
+   "chars": 5222
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Formationstanzen",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.17613/kye9q-5e839",
+   "kind": "study",
+   "chars": 1861,
+   "index": "doaj",
+   "title": "Dance Ethnography: An Analysis on Aeta Ambala Tribe of Barangay Tubo-tubo, Bataan"
+  },
+  {
+   "url": "https://doi.org/10.18675/1981-8106.vol26.n53.p595-611",
+   "kind": "study",
+   "chars": 1357,
+   "index": "doaj",
+   "title": "WANDERINGS: RESEARCH AND FORMATION AS A SUBJECTIFYING PROCESSUALITY"
+  },
+  {
+   "url": "https://fennia.journal.fi/article/view/8915",
+   "kind": "study",
+   "chars": 2365,
+   "index": "doaj",
+   "title": "Changes in local communities: The cultural geography of Finnish open-air dance pavilions"
+  },
+  {
+   "url": "https://doi.org/10.3390/app122211485",
+   "kind": "study",
+   "chars": 1471,
+   "index": "doaj",
+   "title": "Skin Health in Dance Focusing on Professional Dance and Latin American Formation Dance during Periods of Different Training Loads"
+  },
+  {
+   "url": "https://doi.org/10.1186/s12995-018-0218-5",
+   "kind": "study",
+   "chars": 1405,
+   "index": "doaj",
+   "title": "Muscular imbalances and balance capability in dance"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Formation dancing originated in 1932 in London's Astoria Ballroom.",
+   "stands_on": "https://en.wikipedia.org/wiki/Formation_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Teams consist of 6 to 8 couples performing synchronized choreography.",
+   "stands_on": "https://en.wikipedia.org/wiki/Formation_dance",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Formationstanzen",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Hier besteht ein Formationsteam aus mindestens fünf und maximal acht Paaren."
+    }
+   ]
+  },
+  {
+   "text": "Routines last up to six minutes including walk-on and walk-off sections.",
+   "stands_on": "https://en.wikipedia.org/wiki/Formation_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Formation choreography includes patterns like diamonds, squares, circles, and lines.",
+   "stands_on": "https://en.wikipedia.org/wiki/Formation_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Music is arranged with entrance, main judged section, and exit separated by a gong.",
+   "stands_on": "https://de.wikipedia.org/wiki/Formationstanzen",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lifts are allowed only in walk-on and walk-off sections, not during judged routine.",
+   "stands_on": "https://en.wikipedia.org/wiki/Formation_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Men in Standard formation wear black or midnight blue tailcoats; Latin men wear uniform colored shirts.",
+   "stands_on": "https://de.wikipedia.org/wiki/Formationstanzen",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Formation dance is governed internationally by the International DanceSport Federation (IDSF).",
+   "stands_on": "https://en.wikipedia.org/wiki/Formation_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 1,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Formationstanzen",
+   "quote": "Die Musik darf bei Standard- und Lateinturnierformationen maximal sechs Minuten lang sein.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Formationstanzen",
+   "quote": "So sehen die Wertungsrichter zum Beispiel Rauten, Diamanten, Linien, Kreise, Reihen und Diagonalen.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Formationstanzen",
+   "quote": "Im Ein- und Ausmarsch sind zudem Hebefiguren erlaubt.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 5,
+  "hal": 0,
+  "eric": 0
+ }
+}

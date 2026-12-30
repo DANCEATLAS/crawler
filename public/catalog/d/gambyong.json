@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gambyong",
  "name": "Gambyong",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -420,20 +420,15 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
    "rhythm": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -675,6 +670,157 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "NnQzyaAs-w0",
+   "url": "https://www.youtube.com/watch?v=NnQzyaAs-w0",
+   "title": "Tutorial Tari Gambyong Pareanom bagian awal",
+   "channel": "Nunik Widiasih",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson on Gambyong Pareanom."
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "other",
+     "note": "The teacher clarifies the correct pronunciation of a term."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the 'debeg' and 'gejug' steps."
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "The teacher explains the sequence of 'kipat trisik' and 'kebyak sampur' movements."
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "follow_along",
+     "note": "The teacher leads the students through the sequence with counts."
+    },
+    {
+     "t": "3:14",
+     "seconds": 194,
+     "segment": "recap",
+     "note": "The teacher concludes the lesson and encourages practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "debeg",
+     "counts": "1-2",
+     "description": "A basic foot movement involving a slight tap or step."
+    },
+    {
+     "name": "gejug",
+     "counts": "3-4",
+     "description": "A foot movement where one foot is placed behind the other."
+    },
+    {
+     "name": "kipat trisik",
+     "counts": "5-6",
+     "description": "A quick, rhythmic movement of the sampur (scarf)."
+    },
+    {
+     "name": "kebyak sampur",
+     "counts": "7-8",
+     "description": "A graceful movement of the sampur (scarf)."
+    }
+   ],
+   "cues": [
+    "debeg",
+    "gejug",
+    "kipat trisik",
+    "kebyak sampur",
+    "jinjit",
+    "madal pang"
+   ],
+   "common_mistakes": [
+    "The teacher clarifies the pronunciation of 'debeg' versus 'gebug'."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement. She uses a calm, encouraging tone and frequently repeats the names of the steps to ensure understanding.",
+   "distinctive_method": "The teacher emphasizes the importance of memorizing specific sequences of movements, such as the 'kipat trisik' and 'kebyak sampur', before attempting the full dance.",
+   "what_works": [
+    "The teacher breaks down complex movements into smaller, manageable parts.",
+    "The use of clear, repetitive verbal cues helps students follow along."
+   ],
+   "what_hinders": [
+    "The lack of multiple camera angles makes it difficult to see the footwork clearly."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and introduces the lesson.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 27,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'debeg' and 'gejug' steps.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 128,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "The teacher performs the sequence with counts.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 150,
+     "end_s": 160,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'madal pang' step.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 210,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'kebyak sampur' step.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 300,
+     "end_s": 310,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'merong' step.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -734,11 +880,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/gambyong.json"
  },
- "fingerprint": "798487a84e4b37d1",
- "updated": "2026-12-26"
+ "fingerprint": "a544eade2acc0eab",
+ "updated": "2026-12-30"
 }

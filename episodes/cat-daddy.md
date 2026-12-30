@@ -1,6 +1,6 @@
 # Cat Daddy — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections; teaching steps written out
 
@@ -109,7 +109,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -131,6 +131,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture or static arm positions.
+NARRATION: Teachers of this dance warn against: not shifting weight properly during the arm gestures
+NARRATION: Teachers of this dance warn against: lacking 'swag' or personal style in the movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -173,7 +175,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -197,6 +199,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture or static arm positions.
+NARRATION: Teachers of this dance warn against: not shifting weight properly during the arm gestures
+NARRATION: Teachers of this dance warn against: lacking 'swag' or personal style in the movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -239,7 +243,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -263,6 +267,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture or static arm positions.
+NARRATION: Teachers of this dance warn against: not shifting weight properly during the arm gestures
+NARRATION: Teachers of this dance warn against: lacking 'swag' or personal style in the movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -306,9 +312,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: just roll it; like you in a wheelchair; roll the wheel
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: just roll it; like you in a wheelchair; roll the wheel; right hand; left hand; drop drop; shift your weight; have a little swag with it
+Common mistakes the studied teachers name: not shifting weight properly during the arm gestures; lacking 'swag' or personal style in the movement
 
 Sources (2): https://en.wikipedia.org/wiki/Cat_Daddy; https://www.wikidata.org/wiki/Q5051017

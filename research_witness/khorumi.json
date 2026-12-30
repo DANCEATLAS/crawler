@@ -1,0 +1,154 @@
+{
+ "slug": "khorumi",
+ "version": 4,
+ "fingerprint": "299e86a0bda369c8",
+ "asked_at": "2026-12-30T19:12:03Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Khorumi",
+   "kind": "encyclopedia",
+   "chars": 1771
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Khorumi",
+   "kind": "encyclopedia",
+   "chars": 2189
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Khorumi originated in the Adjara region of southwestern Georgia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khorumi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was inscribed on the Intangible Cultural Heritage of Georgia list in 2013.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khorumi",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Khorumi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danse a été inscrite sur la liste du patrimoine culturel immatériel de la Géorgie en 2013."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Modern Khorumi performances can feature between 30 and 40 dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khorumi",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Khorumi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dans la version actuelle du khorumi, trente ou quarante danseurs peuvent participer."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Khorumi begins with a prelude where a few men search for a campsite and enemy camps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khorumi",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Khorumi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Quelques hommes qui parcourent la zone à la recherche d'un campement et de campements ennemis exécutent le « prélude » initial de la danse."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Khorumi is accompanied by instruments rather than singing and hand clapping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khorumi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Key instruments for Khorumi are the doli drum and chiboni bagpipe.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khorumi",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Khorumi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le tambour (doli) et la cornemuse (chiboni) sont deux instruments clés pour accompagner le khorumi."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Khorumi uses a specific rhythm based on a five-beat meter (3+2).",
+   "stands_on": "https://en.wikipedia.org/wiki/Khorumi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Khorumi also originates from the Guria region in southwestern Georgia.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Khorumi",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 4,
+  "otherwise": 0,
+  "part": 3,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Khorumi",
+   "quote": "Le khorumi (géorgien : ხორუმი) est une danse de guerre originaire des régions de Gourie et d'Adjarie, situées dans le sud-ouest de la Géorgie.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Khorumi",
+   "quote": "le khorumi est traditionnellement accompagné d'instruments et n'est pas accompagné d'applaudissements.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://fr.wikipedia.org/wiki/Khorumi",
+   "quote": "Un autre élément unique du khorumi est qu'il a un rythme spécifique, basé sur cinq temps.",
+   "why": "part"
+  },
+  {
+   "statement": 7,
+   "source": "https://en.wikipedia.org/wiki/Khorumi",
+   "quote": "The Khorumi (Georgian: ხორუმი) is a war dance that originated in the region of Adjara, which is located in the southwestern region of Georgia.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

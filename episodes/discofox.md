@@ -1,6 +1,6 @@
 # Discofox — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Leader steps forward with the left foot as follower steps back with the right foot (Beat 1).
 NARRATION: Leader steps forward with the right foot as follower steps back with the left foot (Beat 2).
-NARRATION: Count it: 5-6-7-8 / 1-2-tap.
+NARRATION: Count it: 5-6-7-8 / schritt-schritt-tap.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-tap. The meter is 4/4 or 2/4.
+NARRATION: Count: 5-6-7-8 / schritt-schritt-tap. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,17 +118,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Leader steps forward with the left foot as follower steps back with the right foot (Beat 1).
 NARRATION: Step 2: Leader steps forward with the right foot as follower steps back with the left foot (Beat 2).
 NARRATION: Footwork from the sources: Leader begins forward left, forward right, left tap beside right; follower steps back right, back left, right tap beside left. Reverse cycle follows.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
+COUNTS: 5-6-7-8 / schritt-schritt-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Leader taps the left toe parallel beside the right foot with bent knee as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).
 NARRATION: Step 4: Leader steps backward with the left foot as follower steps forward with the right foot (Beat 4 / new 1).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
+COUNTS: 5-6-7-8 / schritt-schritt-tap · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,13 +140,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid taking wide, traveling steps that collide in restricted discothèque spaces, and avoid shifting weight onto the tap foot.
+NARRATION: Teachers of this dance warn against: the follower not turning in the right direction
 NARRATION: Teachers of this dance warn against: loud stomping
 NARRATION: Teachers of this dance warn against: follower leaning on the leader
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-tap.
+NARRATION: Count-in: 5-6-7-8 / schritt-schritt-tap.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 128 bpm
@@ -176,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-tap. The meter is 4/4 or 2/4.
+NARRATION: Count: 5-6-7-8 / schritt-schritt-tap. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -186,10 +187,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Leader steps backward with the right foot as follower steps forward with the left foot (Beat 2).
 NARRATION: Step 2: Leader taps the left toe parallel beside the right foot as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
+COUNTS: 5-6-7-8 / schritt-schritt-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: 3er-Schritt (Three-Step Basic): Two weighted traveling steps followed by an unweighted tap with a bent knee over three beats.
@@ -197,7 +198,7 @@ NARRATION: 4er-Schritt (Split-Beat Basic): Four steps executed over three musica
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
+COUNTS: 5-6-7-8 / schritt-schritt-tap · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -209,13 +210,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid taking wide, traveling steps that collide in restricted discothèque spaces, and avoid shifting weight onto the tap foot.
+NARRATION: Teachers of this dance warn against: the follower not turning in the right direction
 NARRATION: Teachers of this dance warn against: loud stomping
 NARRATION: Teachers of this dance warn against: follower leaning on the leader
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-tap.
+NARRATION: Count-in: 5-6-7-8 / schritt-schritt-tap.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner couple dancing primarily on the spot, designed for crowded club floors.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 128 bpm
@@ -244,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-tap. The meter is 4/4 or 2/4.
+NARRATION: Count: 5-6-7-8 / schritt-schritt-tap. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -254,17 +256,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Leader steps backward with the right foot as follower steps forward with the left foot (Beat 2).
 NARRATION: Step 2: Leader taps the left toe parallel beside the right foot as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
+COUNTS: 5-6-7-8 / schritt-schritt-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wickelfiguren (Handwraps): Salsa-inspired rotational arm wraps and unraveling figures maintaining hand connection.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
+COUNTS: 5-6-7-8 / schritt-schritt-tap · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -276,13 +278,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid taking wide, traveling steps that collide in restricted discothèque spaces, and avoid shifting weight onto the tap foot.
+NARRATION: Teachers of this dance warn against: the follower not turning in the right direction
 NARRATION: Teachers of this dance warn against: loud stomping
 NARRATION: Teachers of this dance warn against: follower leaning on the leader
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-tap.
+NARRATION: Count-in: 5-6-7-8 / schritt-schritt-tap.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner couple dancing primarily on the spot, designed for crowded club floors.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 128 bpm
@@ -319,10 +322,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 5-6-7-8 / 1-2-tap
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: brezel; platzwechsel; schn die knie benutzen; fe schn anheben; nicht zu laut stampfen; immer schn entspannt; immer schn weitermachen
-Common mistakes the studied teachers name: loud stomping; follower leaning on the leader
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 5-6-7-8 / schritt-schritt-tap
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 2
+Cues: schritt-schritt-tap; brezel; platzwechsel; schn die knie benutzen; fe schn anheben; nicht zu laut stampfen; immer schn entspannt; immer schn weitermachen
+Common mistakes the studied teachers name: the follower not turning in the right direction; loud stomping; follower leaning on the leader
 
 Sources (4): https://en.wikipedia.org/wiki/Discofox; https://www.wikidata.org/wiki/Q1228530; https://de.wikipedia.org/wiki/Discofox; https://fr.wikipedia.org/wiki/Discofox

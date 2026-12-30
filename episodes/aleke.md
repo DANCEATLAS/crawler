@@ -1,6 +1,6 @@
 # Aleke — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; teaching steps written out
 
@@ -11,32 +11,32 @@
 ## Episode 1 · Meet Aleke · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Pulse of the Rainforest
-NARRATION: This is Aleke. 1950s-present.
+NARRATION: Feel the pulse of the rainforest.
+NARRATION: This is Aleke, a tradition spanning from the 1950s to the present.
 ON SCREEN: Hero video, first 10 seconds (vdkA3vgoWD4)
 ON SCREEN: Title card: Aleke · Suriname · 1950s-present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Aleke developed in the 1950s within the Maroon communities of eastern Suriname.
-NARRATION: It is a modern genre that evolved from traditional Ndjuka (Aukan) music.
-NARRATION: The genre is noted for being a more recent development compared to older forms like awasa, reflecting the modernization of Maroon culture as communities interacted more frequently with urban environments and modern technology.
+NARRATION: Aleke emerged in the 1950s within the Maroon communities of eastern Suriname.
+NARRATION: It is a modern genre that evolved from traditional Ndjuka, or Aukan, music.
+NARRATION: This genre is a recent development compared to older forms like awasa, reflecting the modernization of Maroon culture as communities interacted with urban environments and new technology.
 ON SCREEN: Map: Suriname · South America
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Aleke is primarily a genre of entertainment and social expression.
-NARRATION: It is played at festivities and public gatherings.
-NARRATION: Unlike older religious forms, Aleke lyrics often focus on social commentary, daily life, and modern experiences, making it a vital part of contemporary Maroon identity.
-NARRATION: Today it is a living tradition.
+NARRATION: Aleke serves as a form of entertainment and social expression.
+NARRATION: People play it at festivities and public gatherings.
+NARRATION: Unlike older religious forms, Aleke lyrics focus on social commentary, daily life, and modern experiences, marking it as a vital part of contemporary Maroon identity.
+NARRATION: Today, it remains a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance is a high-energy social form.
-NARRATION: While specific technical steps are not detailed in the sources, it is described as a 'popular' and 'danceable' genre that evolved from rhythmic music.
-NARRATION: It involves responding to the fast-paced, complex drumming typical of Maroon percussion styles.
+NARRATION: This is a high-energy social dance.
+NARRATION: It is a popular and danceable genre that evolved from rhythmic music.
+NARRATION: Dancers respond to the fast-paced, complex drumming characteristic of Maroon percussion styles.
 ON SCREEN: Hero video full screen, 30–45 s (vdkA3vgoWD4)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Social groups, often in open spaces or community halls
@@ -44,11 +44,11 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The music is characterized by a fast tempo and complex percussion.
+NARRATION: The music features a fast tempo and complex percussion.
 NARRATION: Instruments include traditional Maroon drums, often supplemented by kawina-style double-skinned drums.
-NARRATION: Listen for the Double-skinned drums, Electric guitar, Bass guitar, Keyboards.
+NARRATION: Listen for double-skinned drums, electric guitar, bass guitar, and keyboards.
 NARRATION: The pulse is 4/4.
-NARRATION: A high-speed blend of traditional Maroon drumming and modern electric instruments, featuring a prominent lead singer answered by a unison chorus.
+NARRATION: The sound is a high-speed blend of traditional Maroon drumming and modern electric instruments, featuring a lead singer answered by a unison chorus.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Complex polyrhythmic drumming with a driving backbeat
@@ -64,17 +64,17 @@ MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: The genre is associated with the Ndjuka (Aukan) people of eastern Suriname.
-NARRATION: While specific individual performers are not listed in the sources, the genre is recognized as a major popular form alongside kaseko and kawina.
-NARRATION: Aleke is specific to the Maroon communities, particularly the Ndjuka.
-NARRATION: Aleke is a descendant of traditional Maroon drumming and singing styles. it is a sibling to other Maroon genres like seketi and has been influenced by the instrumentation of kaseko and kawina.
+NARRATION: The genre belongs to the Ndjuka, or Aukan, people of eastern Suriname.
+NARRATION: It stands as a major popular form alongside kaseko and kawina.
+NARRATION: Aleke is specific to Maroon communities, particularly the Ndjuka.
+NARRATION: It descends from traditional Maroon drumming and singing, acts as a sibling to genres like seketi, and incorporates instrumentation from kaseko and kawina.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Aleke is influence of Kawina: Aleke uses similar double-skinned drums and call-and-response structures.
-NARRATION: Aleke is sibling of Awasa: Awasa is a traditional women's social dance from the same Maroon culture.
+NARRATION: Aleke is influenced by Kawina, sharing its double-skinned drums and call-and-response structures.
+NARRATION: It is a sibling to Awasa, a traditional women's social dance from the same Maroon culture.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
@@ -86,7 +86,7 @@ NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how the Maroon communities of Suriname turned ancient drum traditions into a high-speed modern dance revolution.
-NARRATION: Sources: 2 references are listed with the profile.
+NARRATION: Two references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
@@ -99,8 +99,8 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright but relaxed, with a low center of gravity
-NARRATION: Rhythmic pulsing in coordination with the drum beats
+NARRATION: Stand upright but relaxed, with a low center of gravity.
+NARRATION: Pulse rhythmically in coordination with the drum beats.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -135,19 +135,19 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Stiffness; the dance requires fluid response to rapid percussion.
+NARRATION: Avoid stiffness; the dance requires a fluid response to rapid percussion.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Count in: 1-2-3-4 then 5-6-7-8.
+NARRATION: Perform the full sequence twice at full tempo.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Aleke.
+NARRATION: You can now perform the first steps of Aleke.
 NARRATION: Aleke is primarily a genre of entertainment and social expression.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -163,8 +163,8 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright but relaxed, with a low center of gravity
-NARRATION: Rhythmic pulsing in coordination with the drum beats
+NARRATION: Stand upright but relaxed, with a low center of gravity.
+NARRATION: Pulse rhythmically in coordination with the drum beats.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -199,20 +199,20 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Stiffness; the dance requires fluid response to rapid percussion.
+NARRATION: Avoid stiffness; the dance requires a fluid response to rapid percussion.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Social groups, often in open spaces or community halls
+NARRATION: Count in: 1-2-3-4 then 5-6-7-8.
+NARRATION: Perform the full sequence twice at full tempo. Formation: Social groups, often in open spaces or community halls.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Aleke.
-NARRATION: The genre is associated with the Ndjuka (Aukan) people of eastern Suriname.
+NARRATION: You can now perform the building steps of Aleke.
+NARRATION: The genre is associated with the Ndjuka, or Aukan, people of eastern Suriname.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -227,8 +227,8 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright but relaxed, with a low center of gravity
-NARRATION: Rhythmic pulsing in coordination with the drum beats
+NARRATION: Stand upright but relaxed, with a low center of gravity.
+NARRATION: Pulse rhythmically in coordination with the drum beats.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -263,20 +263,20 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Stiffness; the dance requires fluid response to rapid percussion.
+NARRATION: Avoid stiffness; the dance requires a fluid response to rapid percussion.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Social groups, often in open spaces or community halls
+NARRATION: Count in: 1-2-3-4 then 5-6-7-8.
+NARRATION: Perform the full sequence twice at full tempo. Formation: Social groups, often in open spaces or community halls.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Aleke.
-NARRATION: Aleke is a descendant of traditional Maroon drumming and singing styles. it is a sibling to other Maroon genres like seketi and has been influenced by the instrumentation of kaseko and kawina.
+NARRATION: You can now dance Aleke in full.
+NARRATION: Aleke is a descendant of traditional Maroon drumming and singing styles, a sibling to genres like seketi, and influenced by kaseko and kawina.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

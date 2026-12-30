@@ -40,8 +40,8 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | Part of the product | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
 | **L0.1** The best teacher | 271 lines | 48 | 211 | 12 | 79 | T2.3, T2.2, T3.8, T3.7, T3.6, T3.4, T6, T6.m2, T6.m1, T12, T12.m2, T12.m1, T11, T14 |
-| **L0.2** The widest knowledge | 339 lines | 212 | 100 | 27 | 322 | V3, M1.m1, X1.13.9, X1.13.8, X1.13.8.m1, X1.13.7, X1.13.6, X1.13.5, X1.13.5.m1, X1.13.4, X1.13.3, X1.13.2, X1.12, X1.11 |
-| **L0.3** Its behaviour fitted to each person | 114 lines | 82 | 28 | 4 | 64 | P2, P2.6, P2.5, P2.5.1, P2.4, P2.3, P2.1, P4, P4.5, P4.3, P4.2, P4.1, P4.1.1, P8 |
+| **L0.2** The widest knowledge | 340 lines | 213 | 100 | 27 | 322 | V3, M1.m1, X1.13.9, X1.13.8, X1.13.8.m1, X1.13.7, X1.13.6, X1.13.5, X1.13.5.m1, X1.13.4, X1.13.3, X1.13.2, X1.12, X1.11 |
+| **L0.3** Its behaviour fitted to each person | 115 lines | 83 | 28 | 4 | 64 | P2, P2.6, P2.5, P2.5.1, P2.4, P2.3, P2.1, P4, P4.5, P4.3, P4.2, P4.1, P4.1.1, P8 |
 | **L0.4** People want to keep using it | 63 lines | 53 | 8 | 2 | 43 | R1, R1.m1, R1.3, R1.2, R1.1, R5, R5.4, R5.2, R5.1, R6, K1, R4, R7.1, R8 |
 
 | Condition of the launch gate | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
@@ -123,7 +123,7 @@ He is asked only when the work cannot go on without him (O5). What waits is kept
 
 ### Where the night goes
 
-The night feeds 393 lines (counted by the machine and standing at least in part). **40 of them are in the weakest domains** (B, E, K, L, R, V, W, P: those where seven lines in ten do not work). In E, L the night feeds nothing.
+The night feeds 394 lines (counted by the machine and standing at least in part). **40 of them are in the weakest domains** (B, E, K, L, R, V, W, P: those where seven lines in ten do not work). In E, L the night feeds nothing.
 
 | Domain | Lines | Do not work | Fed by the night | Rose in 30 days |
 | --- | --- | --- | --- | --- |
@@ -131,23 +131,23 @@ The night feeds 393 lines (counted by the machine and standing at least in part)
 | **E** The mentor's eyes and ears | 16 | 94% | 0 | 0 |
 | **K** Community | 23 | 87% | 1 | 0 |
 | **L** The launch: the stage at which we go to market | 103 | 86% | 0 | 0 |
-| **R** Returning: boredom, the feed, staying | 36 | 83% | 5 | 0 |
+| **R** Returning: boredom, the feed, staying | 37 | 84% | 5 | 0 |
 | **V** The movement: the dance itself | 29 | 76% | 5 | 1 |
 | **W** The worlds | 38 | 71% | 8 | 0 |
 | **P** The person | 98 | 70% | 20 | 3 |
 | **F** Foresight | 58 | 69% | 13 | 12 |
 | **C** Care and law | 37 | 65% | 3 | 6 |
-| **X** Truth | 191 | 65% | 24 | 29 |
 | **N** The machine | 196 | 64% | 56 | 15 |
+| **X** Truth | 191 | 64% | 25 | 30 |
 | **D** Devices and platforms | 19 | 63% | 2 | 2 |
 | **M** The music school | 95 | 58% | 33 | 1 |
-| **A** The library | 132 | 48% | 17 | 16 |
+| **A** The library | 133 | 48% | 17 | 16 |
 | **O** Money and organisation | 54 | 28% | 2 | 4 |
 | **T** The mentor: how dancing is taught | 266 | 17% | 203 | 56 |
 
 ### The oldest definition beside the newest
 
-260 dances stand on the starting line; that line is the definition of 17 November. The drill of 13 December asks what BDF needs in the scene: of the 260 dances it read, **0 answer every line it counts**; the best lacks 2 of 23, the one in the middle lacks 12; 17 more lines of the scene are made by nothing yet.
+272 dances stand on the starting line; that line is the definition of 17 November. The drill of 13 December asks what BDF needs in the scene: of the 272 dances it read, **0 answer every line it counts**; the best lacks 2 of 23, the one in the middle lacks 12; 17 more lines of the scene are made by nothing yet.
 
 ### Where the library leans
 
@@ -157,11 +157,11 @@ Of the dances of each part of the world that may be taught, how many stand on th
 | --- | --- | --- | --- | --- | --- |
 | no country written | 28 | 0 | 28 | 0 | 0% |
 | Africa | 219 | 48 | 171 | 14 | 8% |
-| Asia | 635 | 268 | 367 | 51 | 14% |
-| Oceania | 56 | 14 | 42 | 7 | 17% |
-| Europe | 454 | 19 | 435 | 77 | 18% |
-| North America (the United States and Canada) | 205 | 25 | 180 | 41 | 23% |
-| Latin America and the Caribbean | 291 | 59 | 232 | 70 | 30% |
+| Asia | 635 | 268 | 367 | 52 | 14% |
+| Europe | 454 | 19 | 435 | 81 | 19% |
+| Oceania | 56 | 14 | 42 | 8 | 19% |
+| North America (the United States and Canada) | 205 | 25 | 180 | 43 | 24% |
+| Latin America and the Caribbean | 291 | 59 | 232 | 74 | 32% |
 
 ### The level desired
 
@@ -199,17 +199,17 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 
 ## The picture on 2026-12-30
 
-- **1412 lines**: 638 written by hand, 750 counted by the machine, 24 proposed by the machine and confirmed by a second model. The list grew by 3 since 2026-12-29.
-- **794 do not work, 491 work in part, 127 work.** By state: nightly 100, kept 27, partial 491, unknown 120, nothing 366, paper 101, gap 207.
-- **919 questions nobody has answered** are written on the lines by sessions; 122 more were asked by the machine.
-- **The list works on itself:** 21 nights so far, the last on 2026-12-29; 75 lines gone over, 13 documents read, 37 of the red team's candidates judged; its checker failed the control 4 times. In the last seven days 54 lines moved up, 4 fell back, 92 are new, 0 are gone.
-- **Ties: 1244 declared. 12 hold, with what made them hold. 39 do not fit. 1193 are open.** In 413 of the open ones a line is ahead of the line it needs. 84 lines written by hand are tied to nothing.
+- **1414 lines**: 638 written by hand, 750 counted by the machine, 26 proposed by the machine and confirmed by a second model. The list grew by 5 since 2026-12-29.
+- **795 do not work, 492 work in part, 127 work.** By state: nightly 100, kept 27, partial 492, unknown 122, nothing 365, paper 101, gap 207.
+- **919 questions nobody has answered** are written on the lines by sessions; 128 more were asked by the machine.
+- **The list works on itself:** 22 nights so far, the last on 2026-12-30; 79 lines gone over, 14 documents read, 39 of the red team's candidates judged; its checker failed the control 4 times. In the last seven days 55 lines moved up, 4 fell back, 94 are new, 0 are gone.
+- **Ties: 1248 declared. 12 hold, with what made them hold. 40 do not fit. 1196 are open.** In 413 of the open ones a line is ahead of the line it needs. 84 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
-- **822 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 414 are still one line; 94 say nothing of what is not understood.
+- **822 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 412 are still one line; 94 say nothing of what is not understood.
 - **Documents: 37 in the repository; 9 read for this list, 19 never read for it, 8 made by the machine.** Outside the repository 3 were never read for it.
-- **From outside: of the watch's 19 subjects, 0 were answered by a search of the web, 12 are read in studies, and no open index answers 7.** 63 readings of studies are kept, bearing on 30 lines: 3 speak against a line, 0 are about something the list lacks.
+- **From outside: of the watch's 19 subjects, 0 were answered by a search of the web, 12 are read in studies, and no open index answers 7.** 66 readings of studies are kept, bearing on 31 lines: 3 speak against a line, 0 are about something the list lacks.
 - **Forecasts: 11 made, 0 due.** The next comes due on 2027-02-20.
-- **The red team: 64 candidates wait for a judgement.**
+- **The red team: 70 candidates wait for a judgement.**
 - **Nothing the machine counts and no document of the repository is missing from the list.** What was said and never written down cannot be checked this way.
 
 ### The domains, weakest first
@@ -220,21 +220,21 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 | **E** The mentor's eyes and ears | 16 | 11 | 15 (94%) | 1 | 0 | 11 | 0 |
 | **K** Community | 23 | 14 | 20 (87%) | 3 | 0 | 10 | 0 |
 | **L** The launch: the stage at which we go to market | 103 | 87 | 89 (86%) | 13 | 1 | 108 | 0 |
-| **R** Returning: boredom, the feed, staying | 36 | 28 | 30 (83%) | 4 | 2 | 35 | 0 |
+| **R** Returning: boredom, the feed, staying | 37 | 29 | 31 (84%) | 4 | 2 | 35 | 0 |
 | **V** The movement: the dance itself | 29 | 17 | 22 (76%) | 5 | 2 | 11 | 0 |
 | **W** The worlds | 38 | 17 | 27 (71%) | 8 | 3 | 7 | 0 |
 | **P** The person | 98 | 39 | 69 (70%) | 26 | 3 | 51 | 0 |
 | **F** Foresight | 58 | 34 | 40 (69%) | 18 | 0 | 33 | 0 |
 | **C** Care and law | 37 | 27 | 24 (65%) | 7 | 6 | 30 | 0 |
-| **X** Truth | 191 | 102 | 124 (65%) | 61 | 6 | 240 | 0 |
 | **N** The machine | 196 | 23 | 125 (64%) | 28 | 43 | 39 | 0 |
+| **X** Truth | 191 | 102 | 123 (64%) | 62 | 6 | 240 | 0 |
 | **D** Devices and platforms | 19 | 14 | 12 (63%) | 4 | 3 | 13 | 0 |
 | **M** The music school | 95 | 30 | 55 (58%) | 37 | 3 | 18 | 0 |
-| **A** The library | 132 | 109 | 63 (48%) | 51 | 18 | 180 | 0 |
+| **A** The library | 133 | 110 | 64 (48%) | 51 | 18 | 180 | 0 |
 | **O** Money and organisation | 54 | 50 | 15 (28%) | 14 | 25 | 46 | 0 |
 | **T** The mentor: how dancing is taught | 266 | 44 | 44 (17%) | 210 | 12 | 77 | 0 |
 
-## Where the ties do not fit (39)
+## Where the ties do not fit (40)
 
 - **L1.1 ↔ P4.1.** The gate asks for glasses with every child. Makers allow headsets from ten with a parent's account and most devices from thirteen, and a child of five cannot wear one. A kindergarten is on the owner's own list of needs. *(L1.1: A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping. P4.1: A child of three to six (kindergarten). Found 2026-12-13.)*
 - **L1.13 ↔ L1.2.** The aim is as many people as possible around the world. The picture that makes a person want to stay exists today on one device at about 2,200 dollars. *(L1.13: Reachable by as many people as possible around the world (the owner, 7 December). L1.2: The picture is good enough that a person wants to stay in it: a figure standing in the room, seen with both eyes, wide and bright. Found 2026-12-13.)*
@@ -275,6 +275,7 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 - **X1 ↔ X15.6.** Rule 12 puts nothing before a person on one witness; the library already leans to what is written and filmed most. Kept as a gate, the rule removes the dances of the least documented peoples (X1.11). *(X1: Nothing is put before a person on one witness (rule 12). X15.6: The library leans to where lessons are filmed and written in English. Found 2026-12-19.)*
 - **K8 ↔ T4.** While T4 focuses on warmth without dependency, K8 specifically targets peer comparison and healthy group belonging. *(K8: Belonging that helps, without comparison that hurts. T4: The person BDF is: friend, mentor, 'even spiritual'; warm without making a person depend on it. Found 2026-12-13; proposed by gemini-3.5-flash-lite and confirmed by gemini-3.1-flash-lite, no session has looked at it.)*
 - **D9 ↔ O12.** The rule against sign-in, e-mail, and trial accounts on the site directly opposes standard persistent tracking mechanisms. *(D9: Knowing who the person is from one visit to the next: there is no sign-in today, by rule. O12: No payment, trial, membership, referral, sign-in or e-mail on the site. Found 2026-12-29; proposed by gemini-3.5-flash-lite and confirmed by gemini-3.1-flash-lite, no session has looked at it.)*
+- **A11.4 ↔ R12.** Extending to multiple languages simultaneously competes with deepening the fit for existing users on the main platform. *(A11.4: Other platforms, other languages: Chinese, Japanese, Russian, Korean teaching lives elsewhere. R12: The longer a person stays, the better BDF fits them (17 November). Found 2026-12-30; proposed by gemini-3.5-flash-lite and confirmed by gemini-3.1-flash-lite, no session has looked at it.)*
 
 ## Ties that hold, and what made them hold (12)
 
@@ -291,7 +292,7 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 - **A16.4 ↔ A6.** The search for a film asks under the dance's names in its own language (crawler.pick_hero, 14 December). In its first run 92 dances got a film where a day had given 7; the film check then sent 20 of the 89 it looked at back to the search. *(since 2026-12-14)*
 - **A16.1 ↔ A1.** A new name is read by two cheap readers from its own article before the writer is asked (screen.py, 14 December). Of 200 read in two runs 107 were taken out; all 107 were read by eye and none was a dance. *(since 2026-12-14)*
 
-Every other tie is open: 1193 of them. A tie is not taken to hold because both of its ends look well.
+Every other tie is open: 1196 of them. A tie is not taken to hold because both of its ends look well.
 
 ### A line ahead of the line it needs (413)
 
@@ -711,6 +712,9 @@ Every other tie is open: 1193 of them. A tie is not taken to hold because both o
 
 ## What moved (the newest first)
 
+- 2026-12-30 · **A11.16.m1** is new (by the machine's proposal). A structured database mapping each dance and movement to potential strain and injury risks.
+- 2026-12-30 · **R12.m1** is new (by the machine's proposal). A history of previous movements that guides the choice of the next step.
+- 2026-12-30 · **X.chair.grant_officer** moved up: nothing → partial. The red team's chair: grant officer
 - 2026-12-30 · **N.open.65** is new (by what the machine counts). Open work 65: What is possible, what is measured, and the whole body in the night's turn
 - 2026-12-30 · **A11.27.13** is new (by a session). The whole body asked of two readers, one second a question: thirteen points; a part each night; the gate over the parts held
 - 2026-12-30 · **A11.27.12** is new (by a session). A film asked one second a question: no still picture; the person named by the picture; the ankle the joint; the gate read by the night
@@ -768,17 +772,17 @@ Every other tie is open: 1193 of them. A tie is not taken to hold because both o
 - 2026-12-27 · **N.stage.feet** is new (by what the machine counts). The night's stage: feet
 - 2026-12-27 · **A11.18.7** is new (by a session). The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens
 - 2026-12-27 · **A11.18.6** is new (by a session). The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends
-- 2026-12-27 · **A11.18.5** is new (by a session). The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses
-- 2026-12-27 · **N.stage.inner** is new (by what the machine counts). The night's stage: inner
-- 2026-12-27 · **F.watch.doors_of_the_video_platforms** is new (by what the machine counts). The watch: doors of the video platforms
 
-## What the watch read outside (63 readings of studies; the newest first)
+## What the watch read outside (66 readings of studies; the newest first)
 
 Each is one model's reading of one abstract, checked against it by a second model, read by no session. A lead, never a fact. Those that speak against a line and those about something the list lacks come first.
 
 - 2026-12-28 · what dancing does · **against L12.4** · A second-order meta-analysis of physical activity in autism youth found g = 0.58 overall, but water-based exercise, dance, and expressive movement showed no significant pooled effects. *(Physical Activity Interventions for Children and Adolescents With Autism: A Second-Order Meta-Analysis, 2026-08-14; https://europepmc.org/article/MED/42599629)*
 - 2026-12-27 · machines that befriend · **against T4** · Fine-tuning an AI companion for young adult caregivers increased practical advice but reduced perceived emotional support compared to the base model, revealing a discrepancy between metric evaluation and user perception. *(AI Companions for Young Adult Caregivers: Practical Advice, Emotional Depth, and the Limits of Metric Evaluation, 2026-11-17; https://arxiv.org/abs/2611.23147)*
 - 2026-12-17 · children and devices · **against C1** · Published safety taxonomies lack dedicated categories for externally inflicted harms like disclosed child abuse, treating them only as prohibited content. *(Safety Systems Watch What the Model Says, Not What the Child Says, 2026-10-06; https://arxiv.org/abs/2611.28029)*
+- 2026-12-30 · natural behaviour with a person · **supports L1.1** · A frozen multimodal LLM adapted with 97M parameters into a word-level full-duplex system matches large-scale speech models in backchannels, low false-interruption rate, and task accuracy. *(An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue, 2026-11-10; https://arxiv.org/abs/2611.14774)*
+- 2026-12-30 · natural behaviour with a person · **supports L1.1** · A backend-agnostic streaming embodiment layer driven solely by audio handles full-duplex conversational avatars with an FGD of 0.342, preferred in 82% of forced-choice judgments over tightly coupled models. *(BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars, 2026-11-23; https://arxiv.org/abs/2611.30388)*
+- 2026-12-30 · natural behaviour with a person · **supports L0.4** · Alexa became progressively embedded in daily routines over nine months, showing stable interaction patterns, reduced retry behavior, and increased communicative engagement, alongside limitations in non-normative speech and conversational continuity. *(Interacting with Alexa: A Longitudinal Case Study of Voice Assistant Use in Down Syndrome, 2026-11-25; https://arxiv.org/abs/2611.34159)*
 - 2026-12-29 · children and devices · **supports P4** · An immersive virtual reality home safety program for parents successfully applied human-centered design to address home safety hazard identification and parental supervision. *(Leveraging Immersive Virtual Reality to Prevent Child Injuries in the Home: Proof-of-Concept Study, 2026-09-30; https://europepmc.org/article/MED/42814653)*
 - 2026-12-29 · children and devices · **supports L1.2** · A randomized clinical trial found that 6 months of head-mounted virtual reality digital defocus vision training slowed axial length progression in children aged 6 to 12. *(Digital Defocus Vision Training Using Virtual Reality for Myopia Control: A Randomized Clinical Trial, 2026-10-01; https://europepmc.org/article/MED/42658516)*
 - 2026-12-29 · children and devices · **supports C1** · AI chatbots for adolescent health behavior promotion show favorable brief usability, but evidence of sustained engagement or behavioral efficacy remains limited, with safety and ethical concerns. *(Integrating Artificial Intelligence (AI) Chatbots to Promote Health Behaviors in Adolescents, 2026-10-29; https://europepmc.org/article/MED/43089628)*
@@ -813,9 +817,6 @@ Each is one model's reading of one abstract, checked against it by a second mode
 - 2026-12-22 · why people stay · **supports L12.5** · Extended reality and virtual reality interventions improve mobility, movement quality, and muscular strength in older adults, with high engagement and low dropout rates. *(Artificial Intelligence in Extended Reality and Digital Rehabilitation Technologies for Fall Prevention in Older Adults: A Rapid Review of the Evidence, 2026-09-17; https://europepmc.org/article/MED/42754841)*
 - 2026-12-22 · why people stay · **supports L12.4** · A 12-week group dance intervention for institutionalized older adults significantly decreased depressive symptoms by 27% with high adherence despite frailty. *(A 12-week dance intervention to improve quality of life and depressive symptoms in institutionalized older adults: A multicenter pilot study PASAPAS, 2026-10-07; https://europepmc.org/article/MED/42843433)*
 - 2026-12-22 · why people stay · **supports C2** · Ring Fit Adventure gameplay in adults with chronic diseases yields a mean continuous heart rate of 111.6 bpm, reaching 67.2% of age-predicted maximum. *(Physiological Responses, Exercise Intensity, and Enjoyment During Ring Fit Adventure in Adults With Chronic Diseases: Single-Arm, Pre-Post Experimental Study, 2026-10-19; https://europepmc.org/article/MED/42896149)*
-- 2026-12-22 · why people stay · **supports P5** · Nintendo Ring Fit Adventure in-bed exergaming is feasible and safe for posttransplant inpatients with marked functional impairment after intensive care. *(Individually Prescribed In-Bed Exergaming Using Nintendo Ring Fit Adventure in Posttransplant Inpatients With Marked Functional Impairment After Intensive Care: Prospective Single-Arm Feasibility Study, 2026-10-20; https://europepmc.org/article/MED/42904386)*
-- 2026-12-21 · makers of motion · **supports L1.2** · SceneIFO improves scene-aware motion generation by using interaction-feedback optimization to ensure motions respect scene geometry and interaction goals during long-term rollouts. *(Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation, 2026-12-15; https://arxiv.org/abs/2612.23561)*
-- 2026-12-21 · makers of motion · **supports L1.5** · A perception-guided framework improves motion generation by using feedback from rendered videos to optimize for visual realism and temporal coherence, rather than just 3D motion-space metrics. *(From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation, 2026-12-16; https://arxiv.org/abs/2612.26893)*
 
 ## Forecasts
 
@@ -1505,7 +1506,7 @@ Every person is different: who is dancing, what for, in which body, mind and moo
     - ? Wheelchair forms of dances exist as a sport and as an art. None was looked for (A11.16).
     - with: A11.16, P12, V14
   - [ ] **P5.m1** Joint stress metrics for specific physical conditions like prosthetic hips are mapped to ensure safe movement instruction. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-18; no session has looked at it; from the red team's R17
-  - [ ] **P.drill.a_seated_version** The mentor offers a way to dance it seated that a teacher or a published source stands behind — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for lessons that teachers made for seated dancers (the lesson search never asked for one: none is held) or published guidance; what the profiles carry today is their writer's own proposal, checked against nothing
+  - [ ] **P.drill.a_seated_version** The mentor offers a way to dance it seated that a teacher or a published source stands behind — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for lessons that teachers made for seated dancers (the lesson search never asked for one: none is held) or published guidance; what the profiles carry today is their writer's own proposal, checked against nothing
 - [ ] **P6** Senses: a learner who is deaf; a learner who is blind — *nothing*
   - ? A blind learner needs every move said in words complete without sight: that is the map of movement again. A deaf learner needs the beat seen or felt.
   - with: V3, M12
@@ -1527,7 +1528,7 @@ Every person is different: who is dancing, what for, in which body, mind and moo
   - ? Nothing is designed: which facts, where they live, who may delete them.
   - with: D4, C3, O12
   - [ ] **T.board.memory** The learner's memory, in the learner's hands — *paper*; the board: level 1; no fact written
-  - [ ] **P.drill.remembers_the_learner** The mentor remembers the person from one talk to the next — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for a learner's record, and a place to keep it
+  - [ ] **P.drill.remembers_the_learner** The mentor remembers the person from one talk to the next — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for a learner's record, and a place to keep it
   - [ ] **P.hole.E2** The mentor remembers nobody. — *gap*; a named gap of the register (VULNERABILITIES.md, E2)
 - [~] **P9** The person's language and manners: the mother tongue; praise and correction differ between cultures — *partial*
   - with: T9
@@ -1560,7 +1561,7 @@ The DNA of BDF: the research into how the best teachers teach, and the conversat
   - [x] **T.board.lessons** Lessons studied — *nightly*; the board: level 3; 607
   - [x] **T.board.practices** Teaching practices — *nightly*; the board: level 3; 43 practices, 33 in the DNA
   - [x] **T.board.teachers** Learning from the best teachers — *nightly*; the board: level 3; 168 lessons of 154 teachers
-  - [x] **T.drill.what_teachers_say** The mentor says what teachers say — *nightly*; 260 of 260 dances on the starting line; 622 of 1173 that may be taught
+  - [x] **T.drill.what_teachers_say** The mentor says what teachers say — *nightly*; 272 of 272 dances on the starting line; 629 of 1173 that may be taught
   - 43 lines counted by the machine (practice): 0 do not work, 43 in part, 0 work.
 - [ ] **T10** The culture taught beside the steps without slowing the lesson — *paper*
   - with: W1
@@ -1711,24 +1712,24 @@ The DNA of BDF: the research into how the best teachers teach, and the conversat
     - with: L1.1.1, E4
   - [ ] **T.board.agent** The agent itself: a live conversation — *paper*; the board: level 1; no fact written
   - [ ] **T.board.open_microphone** The open microphone: offers unasked, waits, does not repeat itself — *paper*; the board: level 1; asked by the owner on 7 December; written as a requirement (the register, F5); the drill counts dances that hold ten small things to offer
-  - [ ] **T.drill.knows_when_to_speak** The mentor offers, waits, and does not repeat itself when nobody answers — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for the rules of an open microphone, written down and tried on a simulated learner
+  - [ ] **T.drill.knows_when_to_speak** The mentor offers, waits, and does not repeat itself when nobody answers — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for the rules of an open microphone, written down and tried on a simulated learner
   - [ ] **T.hole.F5** The open microphone is not designed. — *gap*; a named gap of the register (VULNERABILITIES.md, F5)
 - [ ] **T7** Showing: a move, 'do you want to try this move?', from which side, how slowly — *paper*
   - with: B1, B6
   - [x] **E.board.moments** Moments of a lesson, in seconds: what to show — *nightly*; the board: level 3; 126 of 131 ready dances have a moment to show; 31 carry a lesson's own table of contents; every night
-  - [~] **V.drill.a_lesson_map** The mentor finds a named step inside a lesson — *partial*; 51 of 260 dances on the starting line; 99 of 1173 that may be taught
-  - [~] **V.drill.a_moment_to_show** The mentor shows a moment of a real lesson, to the second — *partial*; 259 of 260 dances on the starting line; 585 of 1173 that may be taught
+  - [~] **V.drill.a_lesson_map** The mentor finds a named step inside a lesson — *partial*; 53 of 272 dances on the starting line; 100 of 1173 that may be taught
+  - [~] **V.drill.a_moment_to_show** The mentor shows a moment of a real lesson, to the second — *partial*; 271 of 272 dances on the starting line; 595 of 1173 that may be taught
 - [~] **T8** Correcting: what goes wrong and how to say it so that the person goes on — *partial*
   - with: E3
-  - [~] **T.drill.what_goes_wrong** The mentor knows what goes wrong — *partial*; 191 of 260 dances on the starting line; 392 of 1173 that may be taught
+  - [~] **T.drill.what_goes_wrong** The mentor knows what goes wrong — *partial*; 199 of 272 dances on the starting line; 401 of 1173 that may be taught
 - [ ] **T9** The voice over the music: the count, the call, the sung instruction, in the learner's language — *paper*
   - ? The words of a count have different lengths in every language; nothing holds them.
   - with: M13
   - [~] **T.board.music_for_teaching** Research: music as a teaching instrument — *partial*; the board: level 2; eight topics on music and fourteen on the voice of the lesson (the caller, a voice over music, words on a beat, the first language) added to the nightly reading on 7 December, ahead of what waited; none read yet; five paper searches did not answer and wait
-  - [~] **M.card.calls** The music card: calls — *partial*; held for 18 dances, one witness for 478, missing for 677
+  - [~] **M.card.calls** The music card: calls — *partial*; held for 18 dances, one witness for 493, missing for 662
   - [ ] **M.card.own_called_instruction** The music card: own called instruction — *nothing*; held for 0 dances, one witness for 0, missing for 1173
-  - [~] **M.card.what_goes_wrong_with_the_music** The music card: what goes wrong with the music — *partial*; held for 3 dances, one witness for 45, missing for 1125
-  - [ ] **T.drill.words_on_the_count** The mentor speaks over the music, a word on each count — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for what to say on each count of the step
+  - [~] **M.card.what_goes_wrong_with_the_music** The music card: what goes wrong with the music — *partial*; held for 4 dances, one witness for 47, missing for 1122
+  - [ ] **T.drill.words_on_the_count** The mentor speaks over the music, a word on each count — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for what to say on each count of the step
   - [ ] **M.hole.A11** The mentor's research said nothing about music made for a lesson. — *gap*; a named gap of the register (VULNERABILITIES.md, A11)
 
 ### V. The movement: the dance itself
@@ -1765,11 +1766,11 @@ What is danced: steps, counts, the map of movement, levels, roles, what goes wro
   - [x] **E.board.units** Lesson units: steps with counts — *nightly*; the board: level 3; 465 lessons studied
   - [ ] **T.board.universal_map** A universal map for teaching movement: every step written in one vocabulary — *paper*; the board: level 1; asked by the owner on 7 December; on paper (the register, B0 and B1); waits for the cross-reference machine
   - [~] **T.board.words_of_movement** The words of movement that teachers of different dances share, and what they say with them — *partial*; the board: level 2; 61 words from 560 lessons of 347 dances; run on 7 December and read; 108 dances hold three; a word is not a movement
-  - [ ] **V.drill.a_score_of_the_step** The mentor knows the step count by count: which foot, where, the weight — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for the step written as a score, count by count
-  - [x] **V.drill.counted_steps** The mentor teaches the basic step with its counts — *nightly*; 260 of 260 dances on the starting line; 599 of 1173 that may be taught
-  - [~] **V.drill.counts_as_two_teachers_count** The mentor counts the dance aloud the way two teachers who do not depend on each other count it — *partial*; 75 of 260 dances on the starting line; 145 of 1173 that may be taught
-  - [ ] **V.drill.in_the_universal_map** The mentor knows which movements this dance shares with the others — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for every step written in one shared vocabulary of movement, the same for all dances, by two readers; today only words are shared
-  - [~] **V.drill.shares_words_of_movement** The mentor finds how teachers of other dances teach a turn, a kick, a heel: by the words its own teachers use — *partial*; 134 of 260 dances on the starting line; 243 of 1173 that may be taught
+  - [ ] **V.drill.a_score_of_the_step** The mentor knows the step count by count: which foot, where, the weight — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for the step written as a score, count by count
+  - [x] **V.drill.counted_steps** The mentor teaches the basic step with its counts — *nightly*; 272 of 272 dances on the starting line; 610 of 1173 that may be taught
+  - [~] **V.drill.counts_as_two_teachers_count** The mentor counts the dance aloud the way two teachers who do not depend on each other count it — *partial*; 80 of 272 dances on the starting line; 155 of 1173 that may be taught
+  - [ ] **V.drill.in_the_universal_map** The mentor knows which movements this dance shares with the others — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for every step written in one shared vocabulary of movement, the same for all dances, by two readers; today only words are shared
+  - [~] **V.drill.shares_words_of_movement** The mentor finds how teachers of other dances teach a turn, a kick, a heel: by the words its own teachers use — *partial*; 141 of 272 dances on the starting line; 261 of 1173 that may be taught
   - [ ] **V.hole.B0** There is no universal map of movement. — *gap*; a named gap of the register (VULNERABILITIES.md, B0)
   - [ ] **V.hole.B1** There is no score of a step. — *gap*; a named gap of the register (VULNERABILITIES.md, B1)
 - [ ] **V4** The levels of a dance, from the first step to mastery — *nothing*
@@ -1784,6 +1785,8 @@ What is danced: steps, counts, the map of movement, levels, roles, what goes wro
     - ? Never examined for any dance.
     - with: A13
 - [ ] **V6** Roles: who leads, who follows, for each step — *nothing*
+  - ? (the machine asks) How does a virtual partner signal a lead change without physical contact?
+  - ? (the machine asks) What happens when a learner attempts to follow the wrong role during a live step?
   - [ ] **V.hole.I10** A dance of two or of many, learned alone. — *gap*; a named gap of the register (VULNERABILITIES.md, I10)
 - [ ] **V7** Formations: the circle, the line, the set: direction, hold, spacing — *nothing*
   - [ ] **D.board.stages** Stages, an audience, large formations — *paper*; the board: level 1; no fact written
@@ -1811,7 +1814,7 @@ The music of every style held as the richest data: to teach the music itself, to
   - ? 30 December, the owner (W206): he wants proof that music of our own stands at a standard 'accepted also by the people who guard each style the most'. Told to him: a machine can check that a piece copies no tune that is held and that it keeps what can be measured of the style (metre, speed, the pattern of the rhythm, form); acceptance is people's to give, nobody is approached, and his own ear is first. What those who guard each style have written that they listen for is still not gathered.
   - [ ] **M.board.ear** The ear: the owner, then a musician of the tradition — *nothing*; the board: level 0; no fact written
   - [ ] **M.card.by_listeners** The music card: by listeners — *nothing*; held for 0 dances, one witness for 0, missing for 1173
-  - [~] **M.card.by_measure** The music card: by measure — *partial*; held for 25 dances, one witness for 136, missing for 1012
+  - [~] **M.card.by_measure** The music card: by measure — *partial*; held for 25 dances, one witness for 145, missing for 1003
   - [ ] **M.card.by_those_who_know** The music card: by those who know — *nothing*; held for 0 dances, one witness for 0, missing for 1173
 - [~] **M11** The canon: the songs, performers, albums and recordings of a style — *partial*
   - ? 21 December: a song is held for 72 of the 1,044 dances asked; for 826 the music has another name or none in the catalogue asked. 'The best' music of a style is what the sources of the style name; what teachers play in their lessons is a second witness nobody has gathered.
@@ -1823,14 +1826,14 @@ The music of every style held as the richest data: to teach the music itself, to
   - [~] **M.card.albums** The music card: albums — *partial*; held for 60 dances, one witness for 0, missing for 1113
   - [ ] **M.card.free_recordings** The music card: free recordings — *nothing*; held for 0 dances, one witness for 0, missing for 1173
   - [~] **M.card.performers** The music card: performers — *partial*; held for 62 dances, one witness for 0, missing for 1111
-  - [~] **M.card.recordings** The music card: recordings — *partial*; held for 126 dances, one witness for 133, missing for 914
+  - [~] **M.card.recordings** The music card: recordings — *partial*; held for 126 dances, one witness for 132, missing for 915
   - [~] **M.card.songs** The music card: songs — *partial*; held for 83 dances, one witness for 0, missing for 1090
-  - [ ] **M.drill.may_play_it_itself** The mentor plays a recording by itself, with no service in between — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught
-  - [~] **M.drill.names_a_song** The mentor names a real recording of this dance's music — *partial*; 97 of 260 dances on the starting line; 259 of 1173 that may be taught
-  - [ ] **M.drill.opens_that_very_recording** The mentor opens that very recording on the person's own service — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for the recording's own address on each service; today the library holds a search address
-  - [~] **M.drill.ten_songs_to_discover** The mentor has ten songs of the style to explore — *partial*; 15 of 260 dances on the starting line; 25 of 1173 that may be taught
-  - [~] **M.drill.the_performers_of_the_style** The mentor names the performers who made the style — *partial*; 26 of 260 dances on the starting line; 48 of 1173 that may be taught
-  - [~] **M.drill.three_songs** The mentor has three recordings to choose from — *partial*; 26 of 260 dances on the starting line; 48 of 1173 that may be taught
+  - [ ] **M.drill.may_play_it_itself** The mentor plays a recording by itself, with no service in between — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught
+  - [~] **M.drill.names_a_song** The mentor names a real recording of this dance's music — *partial*; 100 of 272 dances on the starting line; 258 of 1173 that may be taught
+  - [ ] **M.drill.opens_that_very_recording** The mentor opens that very recording on the person's own service — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for the recording's own address on each service; today the library holds a search address
+  - [~] **M.drill.ten_songs_to_discover** The mentor has ten songs of the style to explore — *partial*; 15 of 272 dances on the starting line; 25 of 1173 that may be taught
+  - [~] **M.drill.the_performers_of_the_style** The mentor names the performers who made the style — *partial*; 28 of 272 dances on the starting line; 48 of 1173 that may be taught
+  - [~] **M.drill.three_songs** The mentor has three recordings to choose from — *partial*; 27 of 272 dances on the starting line; 48 of 1173 that may be taught
   - [ ] **M.hole.A2** No recording has an address of its own. — *gap*; a named gap of the register (VULNERABILITIES.md, A2)
   - [ ] **M.hole.A3** The services' rules forbid the scene as he told it. — *gap*; a named gap of the register (VULNERABILITIES.md, A3)
   - [ ] **M.hole.A5** Nothing says which songs are not for a child. — *gap*; a named gap of the register (VULNERABILITIES.md, A5)
@@ -1858,15 +1861,15 @@ The music of every style held as the richest data: to teach the music itself, to
   - with: X2
   - [ ] **M2.m1** A source that states the tempo such as a teacher's page or music reference. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-28; no session has looked at it; from the red team's NEXT_STEPS.md
   - [~] **M.board.beat** The beat of a recording: its tempo and every beat — *partial*; the board: level 2; run by hand on 7 December and read: 95 of 459 recordings found have a measured tempo and every beat; the source holds one recording in five
-  - [~] **M.card.beat_grids** The music card: beat grids — *partial*; held for 23 dances, one witness for 63, missing for 1087
-  - [~] **M.card.counted** The music card: counted — *partial*; held for 145 dances, one witness for 341, missing for 687
+  - [~] **M.card.beat_grids** The music card: beat grids — *partial*; held for 23 dances, one witness for 62, missing for 1088
+  - [~] **M.card.counted** The music card: counted — *partial*; held for 155 dances, one witness for 346, missing for 672
   - [ ] **M.card.meter** The music card: meter — *nothing*; held for 0 dances, one witness for 613, missing for 560
   - [ ] **M.card.rhythm_as_a_grid** The music card: rhythm as a grid — *nothing*; held for 0 dances, one witness for 0, missing for 1173
   - [ ] **M.card.rhythm_cell** The music card: rhythm cell — *nothing*; held for 0 dances, one witness for 791, missing for 382
-  - [~] **M.card.tempo** The music card: tempo — *partial*; held for 17 dances, one witness for 143, missing for 1013
-  - [~] **M.card.where_the_steps_land** The music card: where the steps land — *partial*; held for 219 dances, one witness for 298, missing for 656
-  - [~] **M.drill.knows_the_beat_of_the_song** The mentor dances and counts on the beat of that recording — *partial*; 39 of 260 dances on the starting line; 86 of 1173 that may be taught
-  - [~] **M.drill.tempo_with_a_second_witness** The mentor knows how fast the dance's music is from two witnesses: its research and a measure of a real recording — *partial*; 9 of 260 dances on the starting line; 17 of 1173 that may be taught
+  - [~] **M.card.tempo** The music card: tempo — *partial*; held for 17 dances, one witness for 142, missing for 1014
+  - [~] **M.card.where_the_steps_land** The music card: where the steps land — *partial*; held for 232 dances, one witness for 297, missing for 644
+  - [~] **M.drill.knows_the_beat_of_the_song** The mentor dances and counts on the beat of that recording — *partial*; 40 of 272 dances on the starting line; 85 of 1173 that may be taught
+  - [~] **M.drill.tempo_with_a_second_witness** The mentor knows how fast the dance's music is from two witnesses: its research and a measure of a real recording — *partial*; 10 of 272 dances on the starting line; 17 of 1173 that may be taught
   - [ ] **M.hole.A10** The tempo of a dance is free text. — *gap*; a named gap of the register (VULNERABILITIES.md, A10)
   - [ ] **M.hole.A4** Nobody knows the beat of a song. — *gap*; a named gap of the register (VULNERABILITIES.md, A4)
 - [ ] **M3** Where things happen inside a recording: sections, entries of instruments — *nothing*
@@ -1876,11 +1879,11 @@ The music of every style held as the richest data: to teach the music itself, to
   - [ ] **M.card.feel** The music card: feel — *nothing*; held for 0 dances, one witness for 0, missing for 1173
   - [ ] **M.card.harmony** The music card: harmony — *nothing*; held for 0 dances, one witness for 0, missing for 1173
   - [ ] **M.card.instruments** The music card: instruments — *nothing*; held for 0 dances, one witness for 936, missing for 237
-  - [~] **M.card.key_and_mode** The music card: key and mode — *partial*; held for 23 dances, one witness for 62, missing for 1088
+  - [~] **M.card.key_and_mode** The music card: key and mode — *partial*; held for 23 dances, one witness for 61, missing for 1089
   - [ ] **M.card.voice** The music card: voice — *nothing*; held for 0 dances, one witness for 743, missing for 430
 - [~] **M5** Form and length — *partial*
   - [ ] **M.card.form** The music card: form — *nothing*; held for 0 dances, one witness for 843, missing for 330
-  - [~] **M.card.length** The music card: length — *partial*; held for 23 dances, one witness for 63, missing for 1087
+  - [~] **M.card.length** The music card: length — *partial*; held for 23 dances, one witness for 62, missing for 1088
 - [~] **M6** Teaching music of our own: orders, levels, the gate, the line, what the go day needs — *partial*
   - ? 21 December: the orders are written; no piece is made, and none may be without his written go. Outside, makers that say they trained on licensed music now give the right to use their songs in trade, and the open model named on 1 December stands under a free licence. The first pieces are to be put to him as one prepared step, and heard by him first.
   - ? 29 December, the owner: the library makes its own music, for every style, now. No maker that costs nothing has been tried on the night's machine. Decided that day: the score first (M6.1), written from what a dance's own research says of its rhythm, by two writers that must agree, played by any player at any speed; the first pieces are put to him to hear before any is offered (M.go.6).
@@ -1929,21 +1932,21 @@ The music of every style held as the richest data: to teach the music itself, to
   - [~] **M.board.music_card** The music card of every dance: what a maker of teaching music must know — *partial*; the board: level 2; built 7 December (the owner: an absolute teaching instrument of music): 718 cards, 29 points with witnesses; a first piece could be asked for 2 dances; 7 points are held for no dance
   - [ ] **M.board.music_line** The production line for the go moment: queue, gate and three locks — *paper*; the board: level 1; built 7 December and tried with a stand-in maker in the tests; it asks nothing without the owner's go in the spending policy, a maker's adapter and a measure of our own; none exists, and nothing was ever made
   - [~] **M.board.music_orders** Orders for teaching music: only facts authenticated by two witnesses — *partial*; the board: level 2; published and run 13 December (the owner: cross ref authentication must): 843 orders from the cards; 5 ready (11 pieces) after a span of tempo too wide to test was no longer counted as confirmed; none complete; a level carries both readings of its tempo
-  - [ ] **M.drill.a_song_of_our_own** The mentor plays music made for the lesson, in the style's own way — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for music of our own, when a tool can make it faithfully from the style's own description
-  - [~] **M.drill.teaching_music_could_be_asked_for** The mentor hands a maker of teaching music the style as data: which music it is, how fast and how it is counted, each held by two witnesses — *partial*; 5 of 260 dances on the starting line; 7 of 1173 that may be taught
+  - [ ] **M.drill.a_song_of_our_own** The mentor plays music made for the lesson, in the style's own way — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for music of our own, when a tool can make it faithfully from the style's own description
+  - [~] **M.drill.teaching_music_could_be_asked_for** The mentor hands a maker of teaching music the style as data: which music it is, how fast and how it is counted, each held by two witnesses — *partial*; 5 of 272 dances on the starting line; 7 of 1173 that may be taught
   - [ ] **M.hole.A9** Music of our own — *gap*; a named gap of the register (VULNERABILITIES.md, A9)
 - [ ] **M7** A playlist in the person's own listening service — *nothing*
   - ? Each service's rules for another app were read once (7 December); they change.
   - with: C11
-  - [ ] **M.drill.a_playlist_exists** The mentor sends a playlist of the style — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for a playlist of the style on each service, made from recordings that were found
-  - [~] **M.drill.five_songs_for_a_playlist** The mentor has five recordings, enough for a first playlist — *partial*; 17 of 260 dances on the starting line; 25 of 1173 that may be taught
+  - [ ] **M.drill.a_playlist_exists** The mentor sends a playlist of the style — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for a playlist of the style on each service, made from recordings that were found
+  - [~] **M.drill.five_songs_for_a_playlist** The mentor has five recordings, enough for a first playlist — *partial*; 17 of 272 dances on the starting line; 25 of 1173 that may be taught
 - [ ] **M8** Teaching the music itself: finding the beat and the one, hearing each instrument, the form, the history, the musicians — *nothing*
   - ? No recording is marked with where things happen in it, beyond its beats. A lesson in listening needs 'hear the bell enter here'.
   - with: M3
   - [~] **M.board.lesson** A lesson in the music and its musicians' stories — *partial*; the board: level 2; each player can be heard alone, with a line about the instrument
 - [ ] **M9** Music fitted to the person: a clear slow beat for a beginner, what suits a child, a mood — *nothing*
   - with: P4
-  - [ ] **M.drill.knows_if_a_song_suits_a_child** The mentor knows which songs not to play to a child — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for the explicit mark of each recording
+  - [ ] **M.drill.knows_if_a_song_suits_a_child** The mentor knows which songs not to play to a child — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for the explicit mark of each recording
 
 ### W. The worlds
 
@@ -1952,9 +1955,9 @@ The realities and environments BDF creates: the place, the dress, the people and
 - [~] **W1** Where and when the dance belongs, by two witnesses — *partial*
   - ? The country of every dance has one witness.
   - [~] **W.board.place** The place and the occasion — *partial*; the board: level 2; a paragraph per dance
-  - [x] **W.drill.linked_to_the_world** The mentor is tied to its people, place and instruments as things of their own — *nightly*; 260 of 260 dances on the starting line; 1173 of 1173 that may be taught
-  - [~] **W.drill.on_the_map** The mentor puts the dance on the map — *partial*; 53 of 260 dances on the starting line; 189 of 1173 that may be taught
-  - [x] **W.drill.where_it_belongs** The mentor tells where and when the dance is danced — *nightly*; 260 of 260 dances on the starting line; 1155 of 1173 that may be taught
+  - [x] **W.drill.linked_to_the_world** The mentor is tied to its people, place and instruments as things of their own — *nightly*; 272 of 272 dances on the starting line; 1173 of 1173 that may be taught
+  - [~] **W.drill.on_the_map** The mentor puts the dance on the map — *partial*; 54 of 272 dances on the starting line; 189 of 1173 that may be taught
+  - [x] **W.drill.where_it_belongs** The mentor tells where and when the dance is danced — *nightly*; 272 of 272 dances on the starting line; 1155 of 1173 that may be taught
   - [ ] **W.hole.D1** 11 of 131 ready dances have a place on the map. — *gap*; a named gap of the register (VULNERABILITIES.md, D1)
   - [ ] **W.hole.D2** 55 of 131 have three pictures that may be shown. — *gap*; a named gap of the register (VULNERABILITIES.md, D2)
   - [ ] **W.hole.D3** People, places, instruments and festivals are words in a paragraph. — *gap*; a named gap of the register (VULNERABILITIES.md, D3)
@@ -1987,7 +1990,7 @@ The realities and environments BDF creates: the place, the dress, the people and
   - [ ] **W2.m1** The physical acoustics and sensory properties defining the original environment of each dance. — *unknown*; proposed by gemini-3.1-flash-lite, confirmed by gemini-3.5-flash-lite, 2026-12-22; no session has looked at it; from the red team's R40
 - [ ] **W3** Dress as data: cloth, colour, how it moves — *nothing*
   - [ ] **W.board.dress** The dress, by its own names — *paper*; the board: level 1; no fact written
-  - [ ] **W.drill.dress_and_place_as_data** The mentor changes dress and place to the dance's own — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for dress and setting as data, not as a paragraph
+  - [ ] **W.drill.dress_and_place_as_data** The mentor changes dress and place to the dance's own — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for dress and setting as data, not as a paragraph
   - [ ] **W.hole.D5** Dress and setting are a paragraph — *gap*; a named gap of the register (VULNERABILITIES.md, D5)
 - [ ] **W4** The people in the scene: who dances, who plays, who watches — *nothing*
   - with: B1
@@ -1998,17 +2001,17 @@ The realities and environments BDF creates: the place, the dress, the people and
   - with: P9
   - [ ] **T.board.own_words** The dance's own words in its own language, with how they are said — *paper*; the board: level 1; no fact written
   - [~] **W.board.words** The dance's own words and how they are said — *partial*; the board: level 2; three Spanish words, by hand
-  - [ ] **W.drill.its_own_words** The mentor teaches a few of the dance's own words and how they sound — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for a short glossary per dance, with the sound of each word
+  - [ ] **W.drill.its_own_words** The mentor teaches a few of the dance's own words and how they sound — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for a short glossary per dance, with the sound of each word
   - [ ] **W.hole.D4** No dance has its own words with their sound. — *gap*; a named gap of the register (VULNERABILITIES.md, D4)
 - [~] **W7** Pictures: three for each dance; every important picture kept with its rights, shown or not — *partial*
   - with: C6
   - [ ] **W7.1** A part that is truly hidden: the repository is public — *nothing*
     - ? Needs a private store: a step of the owner's. Not taken.
   - [x] **W.board.picture** A licensed picture — *nightly*; the board: level 3; 524
-  - [~] **W.drill.three_pictures** The mentor shows three pictures it may show — *partial*; 113 of 260 dances on the starting line; 354 of 1173 that may be taught
+  - [~] **W.drill.three_pictures** The mentor shows three pictures it may show — *partial*; 119 of 272 dances on the starting line; 353 of 1173 that may be taught
 - [ ] **W8** What must not be shown or said: care for each people; no caricature — *nothing*
   - with: C7
-  - [ ] **W.drill.care_notes** The mentor knows what must not be done or said about this dance — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for notes of care from sources, per dance
+  - [ ] **W.drill.care_notes** The mentor knows what must not be done or said about this dance — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for notes of care from sources, per dance
   - [ ] **W.hole.D6** No notes of care as data. — *gap*; a named gap of the register (VULNERABILITIES.md, D6)
 - [ ] **W9** The journey between worlds: moving from one style to the next like turning a page — *nothing*
   - with: R1
@@ -2025,7 +2028,7 @@ The figure that shows every move. *21 lines: 20 do not work, 1 in part, 0 work; 
   - with: V3
   - [ ] **B1.m1** Normalization of limb-length ratios for avatar scaling to allow learners to replicate mentor movements accurately. — *unknown*; proposed by gemini-3.1-flash-lite, confirmed by gemini-3.5-flash-lite, 2026-12-29; no session has looked at it; from the red team's R53
   - [~] **D.board.figure** BDF as a figure that moves and speaks — *partial*; the board: level 2; a drawn figure that steps the basic in time; it does not hear or see
-  - [ ] **B.drill.motion_a_figure_can_dance** The mentor dances the step with a body of its own — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for movement as data, or footage that may be used as a reference
+  - [ ] **B.drill.motion_a_figure_can_dance** The mentor dances the step with a body of its own — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for movement as data, or footage that may be used as a reference
   - [ ] **B.hole.B2** No figure can dance these dances, and none will from nothing. — *gap*; a named gap of the register (VULNERABILITIES.md, B2)
 - [ ] **B10** A made movement is kept only when a measure that is not its maker's agrees with the dance: the gate, as for music — *nothing*
   - ? Against what is a made dance measured? The films checked for each dance are the only witness held, and they are films, not motion.
@@ -2080,7 +2083,7 @@ How BDF perceives the person: movement, voice, state. *16 lines: 15 do not work,
     - ? Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.
     - ? A checker that knows only the count calls the dancer who plays with the beat wrong. What makes steps into dancing (V9) is what such a checker removes.
     - with: V9, E7
-  - [ ] **E.drill.what_to_look_for_in_the_learner** The mentor sees what the learner does and says what to change — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for checkpoints a camera can see, tied to the counts
+  - [ ] **E.drill.what_to_look_for_in_the_learner** The mentor sees what the learner does and says what to change — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for checkpoints a camera can see, tied to the counts
   - [ ] **E.hole.B3** Nothing tells a camera what to look for. — *gap*; a named gap of the register (VULNERABILITIES.md, B3)
   - [ ] **E.hole.I6** The glasses cannot see the dancer. — *gap*; a named gap of the register (VULNERABILITIES.md, I6)
 - [ ] **E3** From the sensors to 'you were late on three': the reader of movement, and where it runs — *nothing*
@@ -2188,7 +2191,7 @@ People who share a love of a dance, or learn together. *23 lines: 20 do not work
   - with: D1
   - [ ] **K.board.classes** A shared class, each from home — *paper*; the board: level 1; no fact written
 - [ ] **K3** Where to dance nearby: places, events, teachers — *nothing*
-  - [ ] **K.drill.where_to_dance_nearby** The mentor says where this dance is danced near the person — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for places to dance, by style, from open map data
+  - [ ] **K.drill.where_to_dance_nearby** The mentor says where this dance is danced near the person — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for places to dance, by style, from open map data
   - [ ] **K.hole.E1** Nothing says where a dance is danced near a person. — *gap*; a named gap of the register (VULNERABILITIES.md, E1)
 - [ ] **K4** Showing others what one learned: a film of oneself — *nothing*
   - ? A child's film; a stranger's comment.
@@ -2217,7 +2220,7 @@ People who share a love of a dance, or learn together. *23 lines: 20 do not work
 
 ### R. Returning: boredom, the feed, staying
 
-Why a bored person turns to BDF and not to short videos, and comes back. *36 lines: 30 do not work, 4 in part, 2 work; 35 questions.*
+Why a bored person turns to BDF and not to short videos, and comes back. *37 lines: 31 do not work, 4 in part, 2 work; 35 questions.*
 
 - [ ] **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort — *nothing*
   - ? 19 December: he described it again and more fully (R1.1), and asked for the actions and ideas of how it is done to be drawn from it. Broken down that day: R1.1, R1.2, and what in a feed harms (R5.3).
@@ -2241,8 +2244,8 @@ Why a bored person turns to BDF and not to short videos, and comes back. *36 lin
     - ? Nothing chooses. The choices a mentor can put before a person are listed every night (P2.2); nothing orders them by what the person did.
     - with: P2.2, P2.5, R12
   - [x] **P.board.near** Which dance stands near which, and why — *nightly*; the board: level 3; 5,177 links, each with its reasons; every night since 2 December
-  - [~] **R.drill.a_next_dance** The mentor leads to a next dance that is ready — *partial*; 217 of 260 dances on the starting line; 881 of 1173 that may be taught
-  - [~] **R.drill.ten_things_to_offer** The mentor has ten small things to put before a person without being asked — *partial*; 252 of 260 dances on the starting line; 865 of 1173 that may be taught
+  - [~] **R.drill.a_next_dance** The mentor leads to a next dance that is ready — *partial*; 234 of 272 dances on the starting line; 899 of 1173 that may be taught
+  - [~] **R.drill.ten_things_to_offer** The mentor has ten small things to put before a person without being asked — *partial*; 262 of 272 dances on the starting line; 867 of 1173 that may be taught
   - [ ] **T.hole.F4** The cost of a live minute is not known. — *gap*; a named gap of the register (VULNERABILITIES.md, F4)
 - [ ] **R10** Why people stop: what is known of why learners leave a dance class or an app — *unknown*
   - ? Is it among the topics the mentor reads? Not checked.
@@ -2250,12 +2253,15 @@ Why a bored person turns to BDF and not to short videos, and comes back. *36 lin
   - [ ] **R10.m1** At which points of a lesson learners stop — *nothing*
     - ? Not read anywhere. The films studied are whole lessons; they do not show who left and when.
   - [x] **T.board.learners_words** What learners say: where they are stuck and when it fell into place — *nightly*; the board: level 3; counted by fixed phrases for the lessons of 122 ready dances; every film read again within 20 days
-  - [~] **T.drill.what_learners_say** The mentor knows where learners of a lesson say they are stuck — *partial*; 195 of 260 dances on the starting line; 467 of 1173 that may be taught
+  - [~] **T.drill.what_learners_say** The mentor knows where learners of a lesson say they are stuck — *partial*; 203 of 272 dances on the starting line; 467 of 1173 that may be taught
 - [ ] **R11** Thirty seconds: something worth having for a person with half a minute — *nothing*
   - with: R1
 - [ ] **R12** The longer a person stays, the better BDF fits them (17 November) — *nothing*
   - ? Rests on a memory of the person, which does not exist.
-  - with: P8, R6, D9
+  - ? (the machine asks) How does the system decide the exact moment to increase the challenge as a person stays longer?
+  - ? (the machine asks) What defines the limit where fitting the person becomes too complex for a single session?
+  - with: P8, R6, D9, P10
+  - [ ] **R12.m1** A history of previous movements that guides the choice of the next step. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-30; no session has looked at it
 - [ ] **R13** Rewarding at once: the first thing a person does succeeds — *nothing*
   - ? (the machine asks) How does the system distinguish a hesitant fidget from an intentional first step?
   - ? (the machine asks) What specific sound or visual cue provides the most satisfying immediate reward for a beginner?
@@ -2328,7 +2334,7 @@ Why a bored person turns to BDF and not to short videos, and comes back. *36 lin
 
 ### X. Truth
 
-How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *191 lines: 124 do not work, 61 in part, 6 work; 240 questions.*
+How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *191 lines: 123 do not work, 62 in part, 6 work; 240 questions.*
 
 - [~] **X1** Nothing is put before a person on one witness (rule 12) — *partial*
   - ? Held by two witnesses on 17 December: how 114 dances are counted, the tempo of 23, and the songs and performers two catalogues name. Not held: any of the 8,371 statements the profiles make in words (X1.1).
@@ -2525,7 +2531,7 @@ How anything said to a person is made true: witnesses, identity, sources, and th
       - ? (the machine asks) What happens when external questions contradict the encyclopedia's core witness?
       - with: X1.9.1
   - [~] **X.board.by_rule** Cross-reference by rule: how teachers count, and how fast the music is — *partial*; the board: level 2; built 7 December (rule 12): 70 dances counted the same by two teachers; 16 tempos held by the research and a measure; the dissent is named
-  - [ ] **T.drill.cross_checked** The mentor says only what sources that do not depend on each other agree on — *nothing*; 0 of 260 dances on the starting line; 0 of 1173 that may be taught; waits for the cross-reference machine (the package)
+  - [ ] **T.drill.cross_checked** The mentor says only what sources that do not depend on each other agree on — *nothing*; 0 of 272 dances on the starting line; 0 of 1173 that may be taught; waits for the cross-reference machine (the package)
   - 36 lines counted by the machine (hole): 36 do not work, 0 in part, 0 work. Those that do not: J32; J33; J34; J35; J36; J37; J38; J39; J40; J41; J42; J43; J44; J45; J46; J47; J48; J49; J50; J51; J52; J53; J54; J55; J56; J57; J58; J59; J60; J61; J62; J63; J64; J65; J66; J67.
 - [ ] **X10** This list itself: that it grows, that every line is gone over, that it does not flatter — *paper*
   - ? It was written in one sitting by one model. What is not on it because that model cannot see it?
@@ -2766,7 +2772,7 @@ How anything said to a person is made true: witnesses, identity, sources, and th
 - [~] **X8** The red team: candidates, judgement, its own score — *partial*
   - ? It does not join two wordings of one thing; five candidates wait unjudged.
   - [~] **X8.1** The hunt's first hunter: the chairs, one a night before one part of the vision — *partial*
-    - 27 lines counted by the machine (chair): 9 do not work, 18 in part, 0 work. Those that do not: bride in six weeks; dj who reads a floor; game designer; grandchild of emigrants; grant officer; larger rival; learning scientist; sceptical journalist; someone nobody thought of.
+    - 27 lines counted by the machine (chair): 8 do not work, 19 in part, 0 work. Those that do not: bride in six weeks; dj who reads a floor; game designer; grandchild of emigrants; larger rival; learning scientist; sceptical journalist; someone nobody thought of.
   - [~] **X8.2** The second: the person, whose needs find no dance — *partial*
     - with: P1
   - [ ] **X8.3** The third: the watch of the frontier — *nothing*
@@ -3238,7 +3244,7 @@ Where the technology, the market, the science and the law are going; forecasts t
 
 ### A. The library
 
-Every dance of the world: listed, researched, published, ready. *132 lines: 63 do not work, 51 in part, 18 work; 180 questions.*
+Every dance of the world: listed, researched, published, ready. *133 lines: 64 do not work, 51 in part, 18 work; 180 questions.*
 
 - [ ] **A0** What developing a dance means: the road it travels and the seven fronts that never close — *paper*
   - [~] **F.board.never_ends** What never ends: seven fronts, each with a meter — *partial*; the board: level 2; written 7 December at the head of the register; five of the seven meters run every night, two are not built
@@ -3270,6 +3276,7 @@ Every dance of the world: listed, researched, published, ready. *132 lines: 63 d
     - ? A row of the plan of 30 November; not re-read against what was built since.
   - [ ] **A11.4** Other platforms, other languages: Chinese, Japanese, Russian, Korean teaching lives elsewhere — *unknown*
     - ? A row of the plan of 30 November; not re-read against what was built since.
+    - ? (the machine asks) How do cultural differences in movement correction affect the automatic translation of teaching prompts?
   - [ ] **A11.5** Dance descriptions on paper: steps with counts for dances no video teaches — *nothing*
     - ? A row of the plan of 30 November; not re-read against what was built since.
     - ? 17 December: see A8. Open archives were found by a search; nothing reads them.
@@ -3303,6 +3310,9 @@ Every dance of the world: listed, researched, published, ready. *132 lines: 63 d
     - ? A row of the plan of 30 November; not re-read against what was built since.
   - [ ] **A11.16** The body: strain and injuries by style, intensity, seated and wheelchair forms — *unknown*
     - ? A row of the plan of 30 November; not re-read against what was built since.
+    - ? (the machine asks) How does the AI determine the threshold between healthy exertion and potential injury for an individual?
+    - with: P5, C2
+    - [ ] **A11.16.m1** A structured database mapping each dance and movement to potential strain and injury risks. — *unknown*; proposed by gemini-3.1-flash-lite, confirmed by gemini-3-flash-preview, 2026-12-30; no session has looked at it
   - [ ] **A11.17** Time: first mentions, the name's rise and fall — *unknown*
     - ? A row of the plan of 30 November; not re-read against what was built since.
   - [ ] **A11.18** Motion data: the movement as numbers, for a mentor that sees — *unknown*

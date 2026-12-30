@@ -2,7 +2,7 @@
  "slug": "yangko",
  "name": "Yangko",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-21T19:37:25Z",
  "qc_score": 8.9,
  "status": "draft",
@@ -324,7 +324,8 @@
      "narration": [
       "Elimination of sexually suggestive torso swinging, flirtatious gestures, and excessive makeup in reformed styles; avoiding stilt work without appropriate balance proficiency.",
       "Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形",
-      "Teachers of this dance warn against: the hands should not swing back and forth"
+      "Teachers of this dance warn against: stiff wrist movements",
+      "Teachers of this dance warn against: incorrect posture"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -470,7 +471,8 @@
      "narration": [
       "Elimination of sexually suggestive torso swinging, flirtatious gestures, and excessive makeup in reformed styles; avoiding stilt work without appropriate balance proficiency.",
       "Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形",
-      "Teachers of this dance warn against: the hands should not swing back and forth"
+      "Teachers of this dance warn against: stiff wrist movements",
+      "Teachers of this dance warn against: incorrect posture"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -616,7 +618,8 @@
      "narration": [
       "Elimination of sexually suggestive torso swinging, flirtatious gestures, and excessive makeup in reformed styles; avoiding stilt work without appropriate balance proficiency.",
       "Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形",
-      "Teachers of this dance warn against: the hands should not swing back and forth"
+      "Teachers of this dance warn against: stiff wrist movements",
+      "Teachers of this dance warn against: incorrect posture"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -767,26 +770,31 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "5-6-7-8 / 1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, mirror",
+   "views used by most teachers: front, mirror, back",
    "tempo progression: slow → full"
   ],
   "cues": [
+   "keep the movements fluid",
+   "focus on the wrist",
+   "maintain the posture",
    "5-6-7-8",
    "1-2-3-4-5-6-7-8"
   ],
   "common_mistakes": [
    "注意我们的胳膊肘不是伸直的，要有和一个圆弧形",
+   "stiff wrist movements",
+   "incorrect posture",
    "the hands should not swing back and forth"
   ],
   "segment_order": [
    "intro",
-   "context",
    "full_demo",
+   "context",
    "breakdown",
    "music_practice",
    "follow_along"
@@ -796,6 +804,16 @@
     "name": "十字步 (Cross Step / Yangge Step)",
     "counts": "1-2-3-4",
     "description": "Four steps: two moving forward diagonally, two stepping backward diagonally and returning to center"
+   },
+   {
+    "name": "Handkerchief swing",
+    "counts": "1-8",
+    "description": "A fluid, circular motion of the handkerchiefs while maintaining a graceful posture."
+   },
+   {
+    "name": "Step and turn",
+    "counts": "1-8",
+    "description": "A series of steps combined with a turn, emphasizing coordination and flow."
    },
    {
     "name": "Rao Hua",
@@ -831,6 +849,6 @@
  "claims_verified": 6,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "8b6bcb58ff87a617e1017aa0b4627364e675864c91e084137d5696c92ff320b8",
+ "input_fingerprint": "c9bb4d79053fcf740e241840da5b30cf6b3635cf7f8a4c8bfe35c36ec73bb63a",
  "hero_checked": null
 }

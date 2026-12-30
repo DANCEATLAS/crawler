@@ -2,7 +2,7 @@
  "slug": "renaissance-dance",
  "name": "Renaissance dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-11-21T19:15:13Z",
  "qc_score": 9.0,
  "status": "draft",
@@ -244,7 +244,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: kick-kick-kick-kick-step.",
+      "Count: 1-2-3-4 / 1-2-3-pause.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -267,7 +267,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "kick-kick-kick-kick-step",
+     "counts": "1-2-3-4 / 1-2-3-pause",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -282,7 +282,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "kick-kick-kick-kick-step",
+     "counts": "1-2-3-4 / 1-2-3-pause",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -323,7 +323,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: kick-kick-kick-kick-step.",
+      "Count-in: 1-2-3-4 / 1-2-3-pause.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -386,7 +386,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: kick-kick-kick-kick-step.",
+      "Count: 1-2-3-4 / 1-2-3-pause.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -409,7 +409,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "kick-kick-kick-kick-step",
+     "counts": "1-2-3-4 / 1-2-3-pause",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -427,7 +427,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "kick-kick-kick-kick-step",
+     "counts": "1-2-3-4 / 1-2-3-pause",
      "repetitions": 3
     },
     {
@@ -465,7 +465,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: kick-kick-kick-kick-step.",
+      "Count-in: 1-2-3-4 / 1-2-3-pause.",
       "Full tempo, the whole sequence, twice. Formation: Dances are performed in couples, lines, or circles."
      ],
      "on_screen": [
@@ -528,7 +528,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: kick-kick-kick-kick-step.",
+      "Count: 1-2-3-4 / 1-2-3-pause.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -551,7 +551,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "kick-kick-kick-kick-step",
+     "counts": "1-2-3-4 / 1-2-3-pause",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -569,7 +569,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "kick-kick-kick-kick-step",
+     "counts": "1-2-3-4 / 1-2-3-pause",
      "repetitions": 3
     },
     {
@@ -607,7 +607,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: kick-kick-kick-kick-step.",
+      "Count-in: 1-2-3-4 / 1-2-3-pause.",
       "Full tempo, the whole sequence, twice. Formation: Dances are performed in couples, lines, or circles."
      ],
      "on_screen": [
@@ -761,16 +761,19 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "kick-kick-kick-kick-step",
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
+  "counting": "1-2-3-4 / 1-2-3-pause",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
+   "step together step",
+   "1 2 3 pause",
+   "piva",
    "kick kick kick kick step",
    "curtsy and bow",
    "turn side by side",
@@ -784,9 +787,15 @@
    "intro",
    "context",
    "breakdown",
-   "full_demo"
+   "full_demo",
+   "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Piva",
+    "counts": "1-2-3",
+    "description": "Skippy step alternating feet starting with the left foot"
+   },
    {
     "name": "Galliard Basic",
     "counts": "1-2-3-4-5",
@@ -830,6 +839,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "545cd4f59fdab6884bbbd94c41cad9433e3b4471b92e7f6cc8235b89dcdb1bfa",
+ "input_fingerprint": "d19832c22816a71d442a3cbc890c7d7ac442cd570bd94ad323bf81779c327490",
  "hero_checked": "pass"
 }

@@ -1,6 +1,6 @@
 # Alardah Alnajdiyah (Saudi Ardah) — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; notable figures; what to avoid / common mistakes
 
@@ -11,31 +11,31 @@
 ## Episode 1 · Meet Alardah Alnajdiyah (Saudi Ardah) · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Sword and the Song: The Saudi Ardah
-NARRATION: This is Alardah Alnajdiyah (Saudi Ardah). Tribal origin; UNESCO inscribed 2015.
+NARRATION: This is the Saudi Ardah, also known as Alardah Alnajdiyah.
+NARRATION: It originates from tribal traditions and earned UNESCO inscription in 2015.
 ON SCREEN: Hero video, first 10 seconds (lu01R77Pp9k)
 ON SCREEN: Title card: Alardah Alnajdiyah (Saudi Ardah) · Saudi Arabia · Tribal origin; UNESCO inscribed 2015
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The term 'ardah' is believed to derive from the Arabic verb 'ard', meaning 'to show' or 'to parade'.
-NARRATION: Historically, the dance was performed by men of the Najd region to publicly demonstrate tribal combat strength and elevate morale before entering war.
-NARRATION: In the 21st century, the Saudi government formally adopted the name 'Saudi Ardah' to distinguish this specific Najdi variant.
+NARRATION: The term 'ardah' likely comes from the Arabic verb 'ard', meaning to show or parade.
+NARRATION: Men of the Najd region historically performed this dance to demonstrate combat strength and boost morale before war.
+NARRATION: In the 21st century, the Saudi government adopted the name 'Saudi Ardah' to identify this specific Najdi variant.
 ON SCREEN: Map: Saudi Arabia · Middle East
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Alardah Alnajdiyah marks important personal, local, and national occasions, including weddings, births, and graduations.
-NARRATION: It is a symbol of group cohesion and respect, serving as a vital expression of Saudi cultural identity.
-NARRATION: Today it is a living tradition.
+NARRATION: Alardah Alnajdiyah marks personal, local, and national events, including weddings, births, and graduations.
+NARRATION: It serves as a symbol of group cohesion and respect, expressing Saudi cultural identity.
+NARRATION: It remains a living tradition today.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance is performed by two rows of men facing each other.
-NARRATION: Participants move their bodies forward and backward in rhythm with the drums and poetry.
-NARRATION: Dancers may brandish a sword or cane, raising and lowering it while tilting their hand to one side.
+NARRATION: Two rows of men face each other to perform the dance.
+NARRATION: Participants move forward and backward in rhythm with drums and poetry.
+NARRATION: Dancers brandish a sword or cane, raising and lowering it while tilting their hand.
 ON SCREEN: Hero video full screen, 30–45 s (lu01R77Pp9k)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: two rows of men facing each other with a central space
@@ -43,10 +43,10 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The performance is accompanied by rhythmic drumming and chanted poetry.
-NARRATION: The drumming sequence begins with larger drums, followed by smaller ones.
-NARRATION: Listen for the large drums, small drums.
-NARRATION: The music is defined by the layered sound of large and small drums providing a steady beat for the rhythmic chanting of poetry.
+NARRATION: Rhythmic drumming and chanted poetry accompany the performance.
+NARRATION: The drumming sequence starts with large drums, followed by smaller ones.
+NARRATION: Listen for the large and small drums.
+NARRATION: Layered sounds from these drums provide a steady beat for the rhythmic chanting.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -55,23 +55,23 @@ NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers wear traditional costumes and carry light swords or canes.
-NARRATION: The setting is typically an open space suitable for two rows of men to face each other, often at weddings, national festivals, or state ceremonies.
+NARRATION: They perform in open spaces at weddings, national festivals, or state ceremonies where two rows can face each other.
 ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: While Najdi Ardah is the most common and televised form in Saudi Arabia, other variations exist throughout the Arabian Peninsula.
-NARRATION: The dance is part of the broader tradition of Ardah found across the Arabian Peninsula, sharing thematic similarities with other regional performances like the Mizmar and Yowlah.
+NARRATION: While Najdi Ardah is the most common televised form in Saudi Arabia, other variations exist across the Arabian Peninsula.
+NARRATION: This dance belongs to a broader tradition, sharing themes with regional performances like the Mizmar and Yowlah.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Alardah Alnajdiyah (Saudi Ardah) is shares region of Mizmar: A traditional Middle Eastern performance often grouped with Ardah.
-NARRATION: Alardah Alnajdiyah (Saudi Ardah) is shares region of Yowlah: A traditional Middle Eastern performance often grouped with Ardah.
+NARRATION: Alardah Alnajdiyah shares its region with the Mizmar, a traditional Middle Eastern performance.
+NARRATION: It also shares its region with the Yowlah, another traditional Middle Eastern performance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
@@ -93,13 +93,13 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Alardah Alnajdiyah (Saudi Ardah) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Alardah Alnajdiyah (Saudi Ardah).
-NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 covers the first steps of Alardah Alnajdiyah.
+NARRATION: This is a beginner-level dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: raising and lowering swords or canes, tilting the hand to one side
+NARRATION: Raise and lower your sword or cane, tilting your hand to one side.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -114,13 +114,13 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form two parallel rows facing each other.
 NARRATION: Step 2: Step forward and backward in rhythm with the drums.
-NARRATION: Footwork from the sources: steps forward and backward
+NARRATION: Footwork involves stepping forward and backward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Raise and lower the sword or cane in time with the body movement.
+NARRATION: Step 3: Raise and lower the sword or cane with your body movement.
 NARRATION: Step 4: Tilt the hand holding the sword to one side.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
@@ -156,13 +156,13 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Alardah Alnajdiyah (Saudi Ardah) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Alardah Alnajdiyah (Saudi Ardah).
-NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 focuses on building the dance of Alardah Alnajdiyah.
+NARRATION: This is an intermediate lesson for a beginner-level dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: raising and lowering swords or canes, tilting the hand to one side
+NARRATION: Raise and lower your sword or cane, tilting your hand to one side.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -182,7 +182,7 @@ ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Raise and lower the sword or cane in time with the body movement.
+NARRATION: Step 3: Raise and lower the sword or cane with your body movement.
 NARRATION: Step 4: Tilt the hand holding the sword to one side.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
@@ -217,13 +217,13 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Alardah Alnajdiyah (Saudi Ardah) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Alardah Alnajdiyah (Saudi Ardah).
-NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 focuses on dancing Alardah Alnajdiyah fully.
+NARRATION: This is an advanced lesson for a beginner-level dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: raising and lowering swords or canes, tilting the hand to one side
+NARRATION: Raise and lower your sword or cane, tilting your hand to one side.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -236,7 +236,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Raise and lower the sword or cane in time with the body movement.
+NARRATION: Step 1: Raise and lower the sword or cane with your body movement.
 NARRATION: Step 2: Tilt the hand holding the sword to one side.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen

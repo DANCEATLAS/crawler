@@ -1,6 +1,6 @@
 # Attan — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -320,10 +320,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 3-2-1
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: right left left right; focus on the legs; 3 2 1; that's it; got it; now turn; clap with the beat; put your left leg to the right side
+Cues: right left left right; focus on the legs; 3 2 1; that's it; got it; now turn; clap with the beat; put your left leg to the right side; focus on the hands; when you go to the left side
 Common mistakes the studied teachers name: losing balance from too many spins
 
 Sources (3): https://en.wikipedia.org/wiki/Attan; https://www.wikidata.org/wiki/Q176076; https://de.wikipedia.org/wiki/Atan

@@ -1,6 +1,6 @@
 # Kolbastı — episode pack
 
-*Status: draft · built 2026-12-26 · judge 8.15 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 8.15 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out
 
@@ -301,10 +301,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: the teacher does not use a formal counting scheme, but inste
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: step step step hop; arms out arms in; keep it moving; ift; ift sol ift sa
+Cues: step step step hop; arms out arms in; keep it moving; ift; ift sol ift sa; 1-2-3; cross it over; step back; step to the side
 Common mistakes the studied teachers name: not keeping the arms engaged; not maintaining a consistent rhythm; not bending knees properly during the steps
 
 Sources (5): https://en.wikipedia.org/wiki/Kolbast%C4%B1; https://www.wikidata.org/wiki/Q1779051; https://es.wikipedia.org/wiki/Kolbastı; https://pt.wikipedia.org/wiki/Kolbastı; https://de.wikipedia.org/wiki/Kolbastı

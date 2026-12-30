@@ -345,6 +345,92 @@
  },
  "lessons": [
   {
+   "youtube_id": "LzHDyhWr6tc",
+   "url": "https://www.youtube.com/watch?v=LzHDyhWr6tc",
+   "title": "\"Barn Dance\" Dance Lesson v2",
+   "channel": "DJ COWBOY JAMES",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic step and turns."
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the step-kick sequence."
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "music_practice",
+     "note": "The teacher leads the group through the full routine with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3-4",
+     "description": "Step together, step touch."
+    },
+    {
+     "name": "Turn",
+     "counts": "1-2-3-4",
+     "description": "Turn the lady out and back."
+    },
+    {
+     "name": "Step-kick",
+     "counts": "1-2-3-4",
+     "description": "Step on the outside, kick the inside."
+    }
+   ],
+   "cues": [
+    "step together step touch",
+    "turn the lady out",
+    "step on the outside kick the in"
+   ],
+   "teacher_style": "The teacher acts as a caller, providing clear, rhythmic instructions while the students dance. He maintains a friendly, encouraging tone throughout the session.",
+   "distinctive_method": "The teacher uses a 'caller' style, which is traditional for barn dances, rather than a standard dance studio instructional format.",
+   "what_works": [
+    "The teacher uses simple, repetitive verbal cues that match the rhythm of the dance.",
+    "The teacher demonstrates the steps clearly in a group setting."
+   ],
+   "what_hinders": [
+    "The video is filmed in a dark, crowded environment, making it difficult to see the footwork clearly."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the group and calls out the steps while demonstrating them.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 15,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the step-kick sequence while the students follow along.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "_xO-bojKCJQ",
    "url": "https://www.youtube.com/watch?v=_xO-bojKCJQ",
    "title": "Barn Dance Tutorial - Dick And Geneva's Western Barn Dance (P)",
@@ -525,6 +611,6 @@
   "polished": false,
   "file": "episodes/barn-dance.json"
  },
- "fingerprint": "47667f807b98370f",
- "updated": "2026-12-26"
+ "fingerprint": "5478a8377b91aa08",
+ "updated": "2026-12-30"
 }

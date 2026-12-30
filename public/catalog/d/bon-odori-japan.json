@@ -827,6 +827,85 @@
    }
   },
   {
+   "youtube_id": "a6G3XN29cb4",
+   "url": "https://www.youtube.com/watch?v=a6G3XN29cb4",
+   "title": "みんなで楽しく！定番盆踊り『江州音頭』をおうちで踊ろう｜Beginner Friendly Bon Odori Goshu Ondo",
+   "channel": "ごん乃屋omusubi",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "Japanese",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Title screen for Goshu Ondo with text saying 'Let's practice slowly first'"
+    },
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "breakdown",
+     "note": "Slow demonstration with on-screen text instructions describing each movement"
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "follow_along",
+     "note": "Full tempo practice with background illustration of a festival stall"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Goshu Ondo basic step",
+     "description": "Facing the scaffold, stepping back with the right foot, bringing left foot to match, and raising hands in sequence."
+    }
+   ],
+   "cues": [
+    "櫓向いてポンっ！",
+    "右手・右足",
+    "左手かざす",
+    "進行方向",
+    "右足少し後ろに引いて",
+    "左手をひいて揃えて",
+    "両手は下から前に",
+    "左足、右足揃えて櫓向いて～ポンっ！"
+   ],
+   "teacher_style": "The instructor demonstrates the Bon Odori dance wearing a traditional yukata. Text overlays provide step-by-step instructions corresponding to the movements.",
+   "distinctive_method": "Using side-by-side front and back perspective views with synchronized text overlays detailing posture and footwork during the slow breakdown.",
+   "what_works": [
+    "On-screen text guides give clear textual descriptions for every movement.",
+    "Slow practice phase allows learners to catch up with the timing."
+   ],
+   "what_hinders": [
+    "No spoken voice instruction; relies entirely on written text and visual demonstration."
+   ],
+   "evidence": [
+    {
+     "start_s": 9,
+     "end_s": 20,
+     "topic": "teaching",
+     "observation": "Split view showing front and back angles of the teacher in yukata with descriptive text callouts on screen",
+     "viewpoint": "front and back, mirrored",
+     "cannot_infer": "exact foot weight distribution due to static kimono hem",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 104,
+     "end_s": 113,
+     "topic": "movement",
+     "observation": "Teacher performing full tempo routine against festival background",
+     "viewpoint": "side, not mirrored",
+     "cannot_infer": "ground friction and exact floor contact",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "fZbGxJzXB8M",
    "url": "https://www.youtube.com/watch?v=fZbGxJzXB8M",
    "title": "Learn How To Dance Japanese Bon Dance “Tanko Bushi” (Coal mine folk song) Kobe Umi no Bon-Odori",
@@ -969,6 +1048,6 @@
   "polished": false,
   "file": "episodes/bon-odori-japan.json"
  },
- "fingerprint": "bb21e5efa9e6bb16",
- "updated": "2026-12-26"
+ "fingerprint": "c70c9cd3bea84b63",
+ "updated": "2026-12-30"
 }

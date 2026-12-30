@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 1,
   "one_witness": 7,
-  "missing": 22
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,7 +45,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Abhinaya Kosuru, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -54,8 +60,14 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Kuchipudi Step 2",
+     "counts": "1-8",
+     "teacher": "Abhinaya Kosuru",
+     "lesson": "0J5XY_lewUk"
+    },
     {
      "step": "Kuchipudi Adavus",
      "counts": "sam-digi-digi-tai",
@@ -64,6 +76,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Abhinaya Kosuru, in a filmed lesson",
     "the teacher Thrailokya Arts Association, in a filmed lesson"
    ]
   },
@@ -160,5 +173,5 @@
   "the_tradition_is_named": "India, South Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-30"
 }

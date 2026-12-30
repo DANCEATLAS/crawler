@@ -2,7 +2,7 @@
  "slug": "voguing",
  "name": "Vogue",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-12-03T12:41:10Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -832,8 +832,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "4 tutorial(s) of this dance studied",
-  "videos_studied": 4,
+  "source": "5 tutorial(s) of this dance studied",
+  "videos_studied": 5,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -847,18 +847,20 @@
    "remember the rule of opposition",
    "go in a straight line",
    "accent the crashes",
+   "tap",
+   "roll",
+   "figure eight",
+   "hit",
+   "kick",
    "relax your hands",
-   "keep open your fingers",
-   "make your hands look bigger",
-   "don't hide your face",
-   "put your hand on your shoulder",
-   "lower your head",
-   "keep your hips moving"
+   "keep open your fingers"
   ],
   "common_mistakes": [
    "crossing over while walking",
    "having a wide stance",
    "favoring one side",
+   "left hand should be on the hip here",
+   "over crossing like this",
    "hiding the face with hands",
    "moving the whole body instead of isolating the hips",
    "moving too fast"
@@ -868,6 +870,7 @@
    "context",
    "breakdown",
    "full_demo",
+   "recap",
    "slow_practice",
    "layering",
    "follow_along",
@@ -878,6 +881,21 @@
     "name": "basic catwalk",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "A stylized, feminine walk performed on a mid-level."
+   },
+   {
+    "name": "arm roll and figure eight",
+    "counts": "5-6-7-8",
+    "description": "Shoulder tap followed by a half figure-eight over the head and roll forward."
+   },
+   {
+    "name": "catwalk",
+    "counts": "1-2-3-4",
+    "description": "Hip-centered steps forward with a straight-line motion and soft arms."
+   },
+   {
+    "name": "cross-and-open arms",
+    "counts": "1-2-3-4",
+    "description": "Crossing arms in front and opening them with soft fingers and wrist stability."
    },
    {
     "name": "Hand movements",
@@ -916,6 +934,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6294e26a7071f3983fb4624854cad0641a478fc331a910040459b90c962804a0",
+ "input_fingerprint": "525d60920e17b50e7450c00ff99a66781267e9cdf7da135f03dcb4e73ad83d3a",
  "hero_checked": "pass"
 }

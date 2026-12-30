@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "rumba-flamenca",
  "name": "rumba flamenca",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -350,23 +350,15 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -494,6 +486,120 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "X2OP2_cB5gw",
+   "url": "https://www.youtube.com/watch?v=X2OP2_cB5gw",
+   "title": "Rumba Flamenca for Beginners (Entre dos Aguas)",
+   "channel": "Rina Orellana Flamenco",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the rumba flamenca lesson"
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "Teacher explains the compas and counting in fours"
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the first marking step forward and together"
+    },
+    {
+     "t": "1:49",
+     "seconds": 109,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the second marking step to the side"
+    },
+    {
+     "t": "2:26",
+     "seconds": 146,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the third marking step moving in a circle"
+    },
+    {
+     "t": "3:28",
+     "seconds": 208,
+     "segment": "music_practice",
+     "note": "Teacher practices the choreography with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Forward marking step",
+     "counts": "1-2-3-4",
+     "description": "Stepping forward together with relaxed hips and arm variations"
+    },
+    {
+     "name": "Side marking step",
+     "counts": "1-2-3-4",
+     "description": "Stepping to the side with arm in front"
+    },
+    {
+     "name": "Circle marking step",
+     "counts": "1-2-3-4",
+     "description": "Scuttling around in a circle with alternating arms up"
+    }
+   ],
+   "cues": [
+    "relax the hips",
+    "forward together",
+    "side together",
+    "scoot scoot"
+   ],
+   "teacher_style": "The teacher introduces combinations step-by-step with verbal breakdowns and counts before practicing with music. She breaks down the choreography into distinct marking steps and arm variations.",
+   "distinctive_method": "Structuring the routine into three distinct marking steps paired with specific arm variations and practicing them sequentially before running them to live guitar music.",
+   "what_works": [
+    "Clear breakdown of three distinct marking steps",
+    "Repetition of steps before adding music"
+   ],
+   "what_hinders": [
+    "No close-ups on footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands in a dance studio speaking to the camera explaining the lesson plan.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 103,
+     "end_s": 123,
+     "topic": "teaching",
+     "observation": "Teacher claps hands rhythmically while counting out loud to explain the compas.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 128,
+     "end_s": 148,
+     "topic": "movement",
+     "observation": "Teacher demonstrates stepping forward and together while moving arms.",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer details of the feet in flamenco shoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -556,6 +662,6 @@
   "polished": false,
   "file": "episodes/rumba-flamenca.json"
  },
- "fingerprint": "dfbe1f74375da025",
- "updated": "2026-12-26"
+ "fingerprint": "0fb7a9e2688dc72a",
+ "updated": "2026-12-30"
 }

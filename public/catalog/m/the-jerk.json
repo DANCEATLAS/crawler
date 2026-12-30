@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 5,
-  "one_witness": 8,
+  "held": 7,
+  "one_witness": 6,
   "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
@@ -60,12 +60,13 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Lord Hec, in a filmed lesson"
+    "the teacher Lord Hec, in a filmed lesson",
+    "the teacher MahaloDance, in a filmed lesson"
    ],
-   "count": 2,
+   "count": 8,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -75,8 +76,20 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Reject",
+     "counts": "1-2-3-4",
+     "teacher": "MahaloDance",
+     "lesson": "ZY1jKpNUbqk"
+    },
+    {
+     "step": "Jerk",
+     "counts": "1-2-3-4",
+     "teacher": "MahaloDance",
+     "lesson": "ZY1jKpNUbqk"
+    },
     {
      "step": "Reject",
      "counts": "and-1",
@@ -97,7 +110,8 @@
     }
    ],
    "witnesses": [
-    "the teacher Lord Hec, in a filmed lesson"
+    "the teacher Lord Hec, in a filmed lesson",
+    "the teacher MahaloDance, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -206,11 +220,31 @@
    "state": "one witness",
    "value": [
     {
+     "call": "back",
+     "teachers": 1
+    },
+    {
+     "call": "drop",
+     "teachers": 1
+    },
+    {
      "call": "Open and close",
      "teachers": 1
     },
     {
+     "call": "out",
+     "teachers": 1
+    },
+    {
      "call": "Push it back",
+     "teachers": 1
+    },
+    {
+     "call": "side",
+     "teachers": 1
+    },
+    {
+     "call": "up",
      "teachers": 1
     }
    ],
@@ -229,6 +263,7 @@
   "by_measure": {
    "state": "held",
    "value": [
+    "it is counted as teachers count the dance",
     "major or minor as the style's recordings are",
     "its length is that of real pieces"
    ],
@@ -247,5 +282,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 # Active Profile readiness
 
-Evaluated 2026-12-29. No model calls; existing budgets unchanged.
+Evaluated 2026-12-30. No model calls; existing budgets unchanged.
 
 2,071 dossiers; 0 ready for activation; 0 running interactive experiences.
 
@@ -9,7 +9,7 @@ Evaluated 2026-12-29. No model calls; existing budgets unchanged.
 | Work stream | Profiles with gaps |
 |---|---:|
 | research | 2046 |
-| video | 1919 |
+| video | 1911 |
 | rights | 2071 |
 | review | 2071 |
 | platform | 2071 |

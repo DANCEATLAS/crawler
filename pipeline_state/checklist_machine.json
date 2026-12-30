@@ -703,6 +703,28 @@
    },
    "added": "2026-12-29",
    "from": "R53"
+  },
+  {
+   "id": "R12.m1",
+   "parent": "R12",
+   "text": "A history of previous movements that guides the choice of the next step.",
+   "why": "The system cannot adapt to a person's growing skill without knowing what they have already practiced.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "A11.16.m1",
+   "parent": "A11.16",
+   "text": "A structured database mapping each dance and movement to potential strain and injury risks.",
+   "why": "The system cannot prevent harm if it does not know the physical risks of the movements it teaches.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "added": "2026-12-30"
   }
  ],
  "ties": [
@@ -1290,6 +1312,58 @@
     "confirmed": "gemini-3-flash-preview"
    },
    "added": "2026-12-29"
+  },
+  {
+   "between": [
+    "R12",
+    "P10"
+   ],
+   "kind": "needs",
+   "why": "Fitting the person better requires knowing their current level and progress in each dance.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "between": [
+    "A11.4",
+    "R12"
+   ],
+   "kind": "does_not_fit",
+   "why": "Extending to multiple languages simultaneously competes with deepening the fit for existing users on the main platform.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "between": [
+    "A11.16",
+    "P5"
+   ],
+   "kind": "needs",
+   "why": "The line depends on understanding the specific physical constraints and needs of different body types.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "between": [
+    "A11.16",
+    "C2"
+   ],
+   "kind": "needs",
+   "why": "The system must know how hard each dance is to fulfill the safety requirement of not prescribing movement.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "added": "2026-12-30"
   }
  ],
  "questions": [
@@ -2390,6 +2464,60 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-29"
+  },
+  {
+   "line": "R12",
+   "asks": "How does the system decide the exact moment to increase the challenge as a person stays longer?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "line": "R12",
+   "asks": "What defines the limit where fitting the person becomes too complex for a single session?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "line": "V6",
+   "asks": "How does a virtual partner signal a lead change without physical contact?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "line": "V6",
+   "asks": "What happens when a learner attempts to follow the wrong role during a live step?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "line": "A11.4",
+   "asks": "How do cultural differences in movement correction affect the automatic translation of teaching prompts?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "line": "A11.16",
+   "asks": "How does the AI determine the threshold between healthy exertion and potential injury for an individual?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "added": "2026-12-30"
   }
  ],
  "refused": [
@@ -3482,6 +3610,86 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-29"
+  },
+  {
+   "line": "V6",
+   "what": "The exact timing within a measure when the lead signal must be given to be followed.",
+   "said": "This is a technical implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-30"
+  },
+  {
+   "line": "V6",
+   "what": "How weight transfer is signalled by the leader so the follower mirrors it correctly.",
+   "said": "This is a technical implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-30"
+  },
+  {
+   "line": "A11.4",
+   "what": "Catalog of foreign language teaching platforms and their current state of operation.",
+   "said": "This is a task/research activity, not a structural element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-30"
+  },
+  {
+   "line": "A11.4",
+   "what": "Which foreign language teaching platforms currently hold the largest active user bases for dance instruction?",
+   "said": "This is a research question, not a question about the product's architecture.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-30"
+  },
+  {
+   "line": "A11.16",
+   "what": "A mechanism for real-time intensity adjustment based on a person's physical state.",
+   "said": "This is a solution or functional mechanism, not an element of the intelligence picture.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "on": "2026-12-30"
+  },
+  {
+   "line": "A11.16",
+   "what": "Can the system detect the onset of physical strain before a user reports it?",
+   "said": "This is a question about sensor capability (E5) rather than the intelligence library of A11.16.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "on": "2026-12-30"
+  },
+  {
+   "line": "L8.1",
+   "what": "A formal process for recorded validation of instructional correctness and cultural approval must exist.",
+   "said": "already on the list as L9.m1. A formal process for validation by roles including teaching and rights is already covered under L9.m1 and L8.2.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "on": "2026-12-30"
+  },
+  {
+   "line": "L8.5",
+   "what": "A system for the validation of asset rights and learning outcomes must exist.",
+   "said": "already on the list as L9.m2. Validation of asset rights is already covered by L9.m2 and C4; learning outcomes are covered by L4.2 and L9.m1.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3-flash-preview"
+   },
+   "on": "2026-12-30"
   }
  ],
  "nights": [
@@ -5783,6 +5991,123 @@
     "gemini-3-flash-preview",
     "gemini-3.7-flash"
    ]
+  },
+  {
+   "day": "2026-12-30",
+   "visited": [
+    {
+     "line": "R12",
+     "how": "gone over",
+     "needed": [
+      "A continuous record of what the person has already learned",
+      "A measure of how well the current lesson matches the person's level",
+      "A way to adjust the speed and difficulty of steps without asking",
+      "A mechanism to remember preferences across different sessions",
+      "A method to notice when a person is improving or struggling",
+      "A collection of lessons scaled in difficulty for each dance style"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "V6",
+     "how": "gone over",
+     "needed": [
+      "Who takes the lead at each beat",
+      "How steps accommodate different follower responses",
+      "The division of weight between partners",
+      "When the lead changes hands during movement",
+      "How a follower learns to read the lead",
+      "Clear rules for maintaining joint balance"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "A11.4",
+     "how": "gone over",
+     "needed": [
+      "Teaching materials for Chinese, Japanese, Russian, and Korean in digital formats",
+      "Native speakers to review instructions in each language",
+      "Automated translation or generation pipelines for foreign language content",
+      "Verified platforms hosting dance teaching content in target languages",
+      "Access to regional repositories and archives of foreign dance pedagogy",
+      "Cross-language alignment tests for movement instruction correctness"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "A11.16",
+     "how": "gone over",
+     "needed": [
+      "A database of physical risks for each dance style",
+      "A method to map body movement to strain levels",
+      "A way to adjust intensity based on physical limitations",
+      "A system to identify wheelchair-specific strain points",
+      "A set of safety thresholds for seated movement",
+      "A record of injury history for each dance form"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 6
+    }
+   ],
+   "documents": [
+    {
+     "document": "STANDARD.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Research and structural preparation of dance profiles",
+      "Validation of instructional correctness and cultural approval",
+      "Validation of asset rights and learning outcomes",
+      "Automated measurement of research progress via weekly reports",
+      "Editor approval of dance profiles for quality and intent",
+      "Separate validation processes for production and teaching",
+      "Verified sources and quoted claims for all profile data",
+      "Management of duplicate entries and sacred content"
+     ],
+     "returned": 2,
+     "offered": 2
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R54",
+     "how": "known"
+    },
+    {
+     "candidate": "R55",
+     "how": "known"
+    }
+   ],
+   "proposed": 20,
+   "confirmed": 12,
+   "refused": 8,
+   "control_failed": 0,
+   "new_lines": 2,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3-flash-preview"
+   ]
   }
  ],
  "visited": {
@@ -5860,7 +6185,11 @@
   "D9": "2026-12-29",
   "K6": "2026-12-29",
   "P11": "2026-12-29",
-  "P13": "2026-12-29"
+  "P13": "2026-12-29",
+  "R12": "2026-12-30",
+  "V6": "2026-12-30",
+  "A11.4": "2026-12-30",
+  "A11.16": "2026-12-30"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -5953,6 +6282,13 @@
    "of": 1,
    "on": "2026-12-26",
    "by": "gemini-3.5-flash-lite"
+  },
+  "STANDARD.md": {
+   "mark": "8180d5431daf",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-30",
+   "by": "gemini-3.1-flash-lite"
   }
  },
  "candidates_judged": {
@@ -6214,29 +6550,43 @@
    "on": "2026-12-29",
    "why": "",
    "as": "B1.m1"
+  },
+  "R54": {
+   "verdict": "known",
+   "by": "gemini-3-flash-preview",
+   "on": "2026-12-30",
+   "why": "L8.3 specifically covers weight as a condition for motion and interaction.",
+   "as": "L8.3"
+  },
+  "R55": {
+   "verdict": "known",
+   "by": "gemini-3-flash-preview",
+   "on": "2026-12-30",
+   "why": "T8 covers what goes wrong and how to say it so that the person goes on.",
+   "as": "T8"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 314,
-   "refused": 101,
-   "confirmed": 209,
+   "proposed": 326,
+   "refused": 105,
+   "confirmed": 217,
    "thrown_out_by_a_session": 14,
    "checked": 13,
    "failed_the_control": 1
   },
   "gemini-3.1-flash-lite": {
-   "checked": 307,
+   "checked": 319,
    "failed_the_control": 2,
-   "proposed": 44,
-   "refused": 8,
-   "confirmed": 14
+   "proposed": 52,
+   "refused": 12,
+   "confirmed": 18
   },
   "gemini-3.6-flash": {
    "checked": 7
   },
   "gemini-3-flash-preview": {
-   "checked": 5
+   "checked": 13
   },
   "gemini-3.7-flash": {
    "failed_the_control": 1

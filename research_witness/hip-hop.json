@@ -1,0 +1,165 @@
+{
+ "slug": "hip-hop",
+ "version": 4,
+ "fingerprint": "a01d1aacb0d970d0",
+ "asked_at": "2026-12-30T19:11:24Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hip-hop_dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Hip-hop_(baile)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_hip-hop",
+   "kind": "encyclopedia",
+   "chars": 3127
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Dança_hip-hop",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Danza_hip_hop",
+   "kind": "encyclopedia",
+   "chars": 4944
+  },
+  {
+   "url": "https://doi.org/10.3389/fpsyg.2022.934158",
+   "kind": "study",
+   "chars": 1230,
+   "index": "doaj",
+   "title": "Improving reliability and validity in hip-hop dance assessment: Judging standards that elevate the sport and competition"
+  },
+  {
+   "url": "https://hal.science/hal-05771261v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "La danse hip-hop autogérée à travers le prisme des rapports sociaux : entre résistance et reproduction / Independent Hip-hop Dance through the Light of Social Relations: Between Resistance and Reprodu"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1103926",
+   "kind": "study",
+   "chars": 938,
+   "index": "eric",
+   "title": "From B-Girl to B-Baby: Constructing a Breakin' Pedagogy"
+  },
+  {
+   "url": "https://doi.org/10.20310/1810-0201-2017-22-2(166)-48-54",
+   "kind": "study",
+   "chars": 2531,
+   "index": "doaj",
+   "title": "THE METHODS OF CHOREOGRAPHY PREPARATION OF GYMNASTS WITH THE USE OF MODERN DANCE MEANS"
+  },
+  {
+   "url": "https://inria.hal.science/hal-02877670v1",
+   "kind": "study",
+   "chars": 1122,
+   "index": "hal",
+   "title": "The Possibility of Personality Extraction Using Skeletal Information in Hip-Hop Dance by Human or Machine"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Hip-hop dance is a range of street dance styles primarily performed to hip-hop music or that have evolved as part of hip-hop culture.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hip-hop_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1973, DJ Kool Herc popularized the break beat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hip-hop_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_hip-hop",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En 1973, DJ Kool Herc invente le break beat."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A cypher is a circular shaped dance space formed by spectators that breakers use to perform or battle in.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hip-hop_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Breaking includes four foundational dances: toprock, footwork-oriented steps performed while standing up; downrock, footwork performed with both hands and feet on the floor; freezes, stylish poses done on your hands; and power moves, complex and impressive acrobatic moves.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hip-hop_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Locking, originally called Campbellocking, was created in 1969 in Los Angeles, California by Don 'Campbellock' Campbell and popularized by his crew The Lockers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hip-hop_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Popping was derived from the earlier boogaloo street dance movement taking place in Oakland, California during the late 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hip-hop_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Dança_hip-hop",
+   "quote": "Campbell, mais connu sous le nom de DJ Kool Herc, était un DJ jamaico-americano que fréquemment fazia gravações na parte adolescente do bairro do The Bronx.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Dança_hip-hop",
+   "quote": "competições são geralmente realizadas em uma Saifer, um espaço de dança circular que se forma naturalmente quando a dança inicia.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://pt.wikipedia.org/wiki/Dança_hip-hop",
+   "quote": "The Lockers foi fundado em Los Angeles por Don \"Campbellock\" Campbell, o qual criou o locking posteriormente.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 8,
+  "hal": 8,
+  "eric": 8
+ }
+}

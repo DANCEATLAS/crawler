@@ -1,0 +1,118 @@
+{
+ "slug": "dab",
+ "version": 4,
+ "fingerprint": "2ece35c77bf809db",
+ "asked_at": "2026-12-30T19:08:15Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Dab_(dance)",
+   "kind": "encyclopedia",
+   "chars": 7803
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Dab_(baile)",
+   "kind": "encyclopedia",
+   "chars": 3670
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Dab",
+   "kind": "encyclopedia",
+   "chars": 1594
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Dab_(Tanzfigur)",
+   "kind": "encyclopedia",
+   "chars": 7761
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Dab_(danza)",
+   "kind": "encyclopedia",
+   "chars": 2922
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Dab is a gesture where one leans into a bent elbow while extending the other arm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dab_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The move was popularized by the Atlanta hip-hop scene, specifically artists like Migos and Skippa Da Flippa.",
+   "stands_on": "https://de.wikipedia.org/wiki/Dab_(Tanzfigur)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "NFL player Cam Newton significantly boosted the move's popularity in 2015.",
+   "stands_on": "https://it.wikipedia.org/wiki/Dab_(danza)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Dab",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "À la fin de l’année 2015, le dab est popularisé comme geste pour célébrer sa victoire par certains sportifs, tels que les joueurs de football américain Cam Newton et Jeremy Hill"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dabbing was banned in Saudi Arabia due to perceived drug references.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dab_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The gesture appeared in Japanese pop culture decades before its US popularity.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dab_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Dab is currently considered a living tradition through its use in media and games like Fortnite.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dab_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Dab_(Tanzfigur)",
+   "quote": "Einer der bekanntesten Dabs war der vom American-Football-Spieler Cam Newton, der früher bei den Carolina Panthers spielte. Dabei führte er in einem Spiel vom 15. November 2015 gegen die Tennessee Titans den Dab nach einem Touchdown aus.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: the dance's name is too short to ask an index by",
+  "doaj": "not asked: the dance's name is too short to ask an index by",
+  "hal": "not asked: the dance's name is too short to ask an index by",
+  "eric": "not asked: the dance's name is too short to ask an index by"
+ }
+}

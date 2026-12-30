@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 15,
+  "held": 1,
+  "one_witness": 14,
   "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
@@ -68,7 +68,7 @@
     "the teacher Dance Insanity, in a filmed lesson"
    ],
    "count": 6,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -81,17 +81,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
-     "step": "basic jive footwork",
-     "counts": "1-2-3-a-4-5-6",
-     "teacher": "Dance Insanity",
-     "lesson": "KGYQK-8WUPI"
+     "step": "Basic in Place",
+     "counts": "1, 2, triple step, triple step",
+     "teacher": "DanceSport Explained with Mila",
+     "lesson": "0axclXYBB4k"
+    },
+    {
+     "step": "Basic Step",
+     "counts": "1, 2, triple step, triple step",
+     "teacher": "DanceSport Explained with Mila",
+     "lesson": "0axclXYBB4k"
+    },
+    {
+     "step": "Fallaway Rock",
+     "counts": "1, 2, triple step, triple step",
+     "teacher": "DanceSport Explained with Mila",
+     "lesson": "0axclXYBB4k"
+    },
+    {
+     "step": "Change of Place Right to Left",
+     "counts": "1, 2, triple step, triple step",
+     "teacher": "DanceSport Explained with Mila",
+     "lesson": "0axclXYBB4k"
+    },
+    {
+     "step": "Change of Place Left to Right",
+     "counts": "1, 2, triple step, triple step",
+     "teacher": "DanceSport Explained with Mila",
+     "lesson": "0axclXYBB4k"
+    },
+    {
+     "step": "Fallaway Throwaway",
+     "counts": "1, 2, triple step, triple step",
+     "teacher": "DanceSport Explained with Mila",
+     "lesson": "0axclXYBB4k"
     }
    ],
    "witnesses": [
-    "the teacher Dance Insanity, in a filmed lesson"
+    "the teacher Dance Insanity, in a filmed lesson",
+    "the teacher DanceSport Explained with Mila, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -225,5 +256,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-30"
 }

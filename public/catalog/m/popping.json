@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 14,
+  "held": 1,
+  "one_witness": 13,
   "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
@@ -194,6 +194,18 @@
      "teachers": 1
     },
     {
+     "call": "Flex your muscle",
+     "teachers": 1
+    },
+    {
+     "call": "Keep it tight",
+     "teachers": 1
+    },
+    {
+     "call": "Pop your arm",
+     "teachers": 1
+    },
+    {
      "call": "relax hands",
      "teachers": 1
     },
@@ -218,8 +230,12 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "says": "Moving too fast without control",
+     "teacher": "LearnToDance"
+    },
     {
      "says": "Going too fast and lacking musicality",
      "teacher": "TheRussianTiger"
@@ -245,5 +261,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-30"
 }

@@ -1,0 +1,128 @@
+{
+ "slug": "kumi-odori-japan",
+ "version": 4,
+ "fingerprint": "33d3d181ad3921de",
+ "asked_at": "2026-12-30T19:12:32Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kumi_Odori",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kumi_odori",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kumi odori was established in 1719 by Tamagusuku Chokun to entertain Chinese envoys visiting the Ryukyu Kingdom.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumi_Odori",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tamagusuku Chokun served as the minister of dance and studied Japanese arts including Noh, kyogen, and kabuki on trips to Satsuma and Edo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumi_Odori",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first kumi odori performance occurred at the Choyo banquet in 1719 presenting Chokun's plays Shushin kaneiri and Nido tekiuchi.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumi_Odori",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kumi_odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le kumi odori est mis en scène pour la première fois lors du banquet Choyo au printemps de 1719 : Shushin kaneiri (« Possédée par l'amour, elle prend possession de la cloche du temple ») et Nido tekiuchi (« La revanche des enfants »)"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kumi odori movements are defined by slow, deliberate restraint, featuring a characteristic gliding walk.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumi_Odori",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In kumi odori performances, the eyes lead the turn of the head and rest of the body.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumi_Odori",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Singing in kumi odori is divided into two distinct vocal styles: strong singing and soft singing.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumi_Odori",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performances limit the number of actors on stage to no more than six at any one time.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumi_Odori",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kumi odori was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2010.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumi_Odori",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kumi_odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le kumi odori est inscrit en 2010 au patrimoine culturel immatériel de l'humanité de l'UNESCO sous le titre « Le Kumiodori, théâtre traditionnel musical d’Okinawa »."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Kumi_odori",
+   "quote": "Originaire de Shuri, capitale de l'île d'Okinawa en 1719, la fonction première de cette danse est d'amuser et de divertir, ce qui est appelé ukwanshin, les diplomates chinois en visite à Okinawa. Tamagusuku Chōkun, courtisan de Ryūkyū (1684",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Kumi_odori",
+   "quote": "Il a déjà fait cinq voyages au Japon, en s'arrêtant à la fois à Satsuma et Edo (l'actuelle Tokyo). Il étudie sur place tous les beaux-arts et acquiert des connaissances sur le kyogen, le kabuki et le théâtre nô, ce qui influence considérabl",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

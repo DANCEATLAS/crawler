@@ -2,7 +2,7 @@
  "slug": "uzundara",
  "name": "Uzundara",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-30T18:49:45Z",
  "researched_at": "2026-11-06T17:43:00Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -743,12 +743,12 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, back",
    "tempo progression: slow → full"
   ],
   "cues": [
@@ -756,12 +756,17 @@
    "dayanrq",
    "bir daha",
    "stop",
-   "bir iki uc dord"
+   "bir iki uc dord",
+   "bir-iki--drd",
+   "saa",
+   "sola",
+   "dayann"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "breakdown",
+   "recap",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -786,6 +791,16 @@
     "name": "Arm movements",
     "counts": "1-2-3-4",
     "description": "Graceful circular arm positioning accompanying the feet"
+   },
+   {
+    "name": "Süzmələr (floating steps)",
+    "counts": "1-2-3-4",
+    "description": "Smooth lateral stepping movement with arms extended or moving circularly."
+   },
+   {
+    "name": "Sağa və sola fırlanma (turning right and left)",
+    "counts": "1-2-3-4",
+    "description": "Turning in place while raising arms and stepping."
    }
   ]
  },
@@ -807,6 +822,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3a08b3ca2dedbc64a875de72e49b19c7bf4624bf41482a5deee8bae2e3419d9b",
+ "input_fingerprint": "80fde0777695405f832eb7770c2b566de8ebbb1d352093074ffbcd911c02cdc8",
  "hero_checked": "pass"
 }

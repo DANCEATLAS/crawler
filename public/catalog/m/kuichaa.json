@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -46,11 +46,11 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to two, four or eight",
+   "value": "teachers count it aloud to three or six",
    "witnesses": [
     "the teacher お祝付け松金, in a filmed lesson"
    ],
-   "count": 4,
+   "count": 3,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -66,6 +66,24 @@
   "where_the_steps_land": {
    "state": "one witness",
    "value": [
+    {
+     "step": "Sassai",
+     "counts": "1-2-3",
+     "teacher": "お祝付け松金",
+     "lesson": "iDYIQi0Twk0"
+    },
+    {
+     "step": "Jump",
+     "counts": "1-2-3",
+     "teacher": "お祝付け松金",
+     "lesson": "iDYIQi0Twk0"
+    },
+    {
+     "step": "Stomp",
+     "counts": "1-2-3",
+     "teacher": "お祝付け松金",
+     "lesson": "iDYIQi0Twk0"
+    },
     {
      "step": "Basic Step",
      "counts": "1-2-3",
@@ -155,11 +173,19 @@
      "teachers": 1
     },
     {
+     "call": "Hiiya sassai",
+     "teachers": 1
+    },
+    {
      "call": "Hiyasassa",
      "teachers": 1
     },
     {
      "call": "Nino-yoi-sassai",
+     "teachers": 1
+    },
+    {
+     "call": "Sassai, sassai",
      "teachers": 1
     }
    ],
@@ -171,7 +197,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "The teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group.",
+     "teacher": "お祝付け松金"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -189,5 +224,5 @@
   "the_tradition_is_named": "Japan, East Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-30"
 }

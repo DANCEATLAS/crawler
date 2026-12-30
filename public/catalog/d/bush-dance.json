@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bush-dance",
  "name": "Bush dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AU"
@@ -300,23 +300,113 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "footwork_counts": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "wn1LnTcGXDU",
+   "url": "https://www.youtube.com/watch?v=wn1LnTcGXDU",
+   "title": "EASY Australian Bush Dance Tutorial",
+   "channel": "kodomo kids",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "0-1-2-3 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Teacher greets with G'day and introduces the Australian bush dance."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "full_demo",
+     "note": "Full demonstration of the bush dance sequence."
+    },
+    {
+     "t": "0:54",
+     "seconds": 54,
+     "segment": "breakdown",
+     "note": "Breakdown of the steps and partner positioning."
+    },
+    {
+     "t": "4:22",
+     "seconds": 262,
+     "segment": "music_practice",
+     "note": "Practicing the full sequence from the top."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Heel Toe Step",
+     "counts": "heel-toe 1-2-3",
+     "description": "Touch heel, touch toe, then three steps in place."
+    },
+    {
+     "name": "Partner High Five",
+     "counts": "1-2-3",
+     "description": "High five partner three times with right hand, then left hand."
+    },
+    {
+     "name": "Partner Circle",
+     "counts": "1 to 8",
+     "description": "Hook elbows with partner and circle around for eight counts."
+    }
+   ],
+   "cues": [
+    "Heel, toe, 1-2-3",
+    "Right, right, right",
+    "Left, left, left",
+    "Down, down, down",
+    "Clap, clap, clap"
+   ],
+   "images": [
+    "last piece of the puzzle"
+   ],
+   "teacher_style": "The teacher uses an enthusiastic, friendly tone with clear verbal breakdowns. She demonstrates steps facing forward while explaining partner adjustments and solo options.",
+   "distinctive_method": "Explaining movements simultaneously for both partnered and solo execution so students without a partner can follow along easily.",
+   "what_works": [
+    "Clear step-by-step breakdown",
+    "Providing both partner and solo options"
+   ],
+   "what_hinders": [
+    "Digital background changes can be slightly distracting"
+   ],
+   "evidence": [
+    {
+     "start_s": 30,
+     "end_s": 48,
+     "topic": "movement",
+     "observation": "Teacher demonstrates heel-toe footwork followed by directional steps and clapping.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "exact weight transfer details due to soft footwear",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 137,
+     "topic": "teaching",
+     "observation": "Teacher explains how to mirror a partner when standing opposite.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "actual partner interaction since she is alone",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "ONlN-1WBsVQ",
@@ -377,6 +467,6 @@
   "polished": false,
   "file": "episodes/bush-dance.json"
  },
- "fingerprint": "ce055483484ec866",
- "updated": "2026-12-26"
+ "fingerprint": "4b70c185f007f34a",
+ "updated": "2026-12-30"
 }

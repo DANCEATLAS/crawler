@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "bush-dance",
  "name": "Bush dance",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 5,
-  "missing": 24
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,7 +49,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher kodomo kids, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -58,7 +64,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Heel Toe Step",
+     "counts": "heel-toe 1-2-3",
+     "teacher": "kodomo kids",
+     "lesson": "wn1LnTcGXDU"
+    },
+    {
+     "step": "Partner High Five",
+     "counts": "1-2-3",
+     "teacher": "kodomo kids",
+     "lesson": "wn1LnTcGXDU"
+    },
+    {
+     "step": "Partner Circle",
+     "counts": "1 to 8",
+     "teacher": "kodomo kids",
+     "lesson": "wn1LnTcGXDU"
+    }
+   ],
+   "witnesses": [
+    "the teacher kodomo kids, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -129,7 +158,32 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Clap, clap, clap",
+     "teachers": 1
+    },
+    {
+     "call": "Down, down, down",
+     "teachers": 1
+    },
+    {
+     "call": "Heel, toe, 1-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "Left, left, left",
+     "teachers": 1
+    },
+    {
+     "call": "Right, right, right",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -153,5 +207,5 @@
   "the_tradition_is_named": "Australia, Oceania",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-30"
 }

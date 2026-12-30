@@ -1,6 +1,6 @@
 # Kuichaa — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -117,7 +117,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form a circular formation with other participants
 NARRATION: Step 2: Begin the rhythmic group chant to establish tempo
 NARRATION: Footwork from the sources: Stamping on the ground and jumping high
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
@@ -140,6 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of synchronization with the group's vocal rhythm
 NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
+NARRATION: Teachers of this dance warn against: the teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -183,7 +184,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate high jumps and hand claps during the chorus
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
@@ -207,6 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of synchronization with the group's vocal rhythm
 NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
+NARRATION: Teachers of this dance warn against: the teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -251,7 +253,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stamp feet firmly on the ground on the primary beats
 NARRATION: Step 2: Incorporate high jumps and hand claps during the chorus
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
@@ -275,6 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of synchronization with the group's vocal rhythm
 NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
+NARRATION: Teachers of this dance warn against: the teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -316,10 +319,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3 / 1-2-3-4
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: nino-yoi-sassai; hiyasassa; haiya
-Common mistakes the studied teachers name: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
+Cues: nino-yoi-sassai; hiyasassa; haiya; sassai sassai; ni no yoi sassai; hiiya sassai
+Common mistakes the studied teachers name: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary; the teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group
 
 Sources (2): https://en.wikipedia.org/wiki/Kuichaa; https://www.wikidata.org/wiki/Q6442237

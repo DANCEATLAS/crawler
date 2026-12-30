@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "voguing",
  "name": "Vogue",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -445,15 +445,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
    "study_video": "lesson"
@@ -527,6 +522,143 @@
    ],
    "what_hinders": [
     "Frequent comedic interruptions and lack of structured counting"
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "ZKW0kyulRjQ",
+   "url": "https://www.youtube.com/watch?v=ZKW0kyulRjQ",
+   "title": "XLOV - Serve (chorus) - Vogue Choreo Tutorial",
+   "channel": "Gravity Jacobs",
+   "analysed_on": "2026-12-30",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the vogue chorus tutorial and context of the choreography"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the first arm and hip movements"
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "recap",
+     "note": "Recap of the first section with counts"
+    },
+    {
+     "t": "1:56",
+     "seconds": 116,
+     "segment": "breakdown",
+     "note": "Breakdown of the next portion involving chest pushes and arms"
+    },
+    {
+     "t": "3:19",
+     "seconds": 199,
+     "segment": "breakdown",
+     "note": "Explanation of the cat walk and hip activation"
+    },
+    {
+     "t": "6:30",
+     "seconds": 390,
+     "segment": "breakdown",
+     "note": "Breakdown of the cross-and-open arm section"
+    },
+    {
+     "t": "7:51",
+     "seconds": 471,
+     "segment": "recap",
+     "note": "Slow walkthrough from the top"
+    }
+   ],
+   "steps": [
+    {
+     "name": "arm roll and figure eight",
+     "counts": "5-6-7-8",
+     "description": "Shoulder tap followed by a half figure-eight over the head and roll forward."
+    },
+    {
+     "name": "catwalk",
+     "counts": "1-2-3-4",
+     "description": "Hip-centered steps forward with a straight-line motion and soft arms."
+    },
+    {
+     "name": "cross-and-open arms",
+     "counts": "1-2-3-4",
+     "description": "Crossing arms in front and opening them with soft fingers and wrist stability."
+    }
+   ],
+   "cues": [
+    "tap",
+    "roll",
+    "figure eight",
+    "hit",
+    "kick"
+   ],
+   "images": [
+    "tracing one hand with the other"
+   ],
+   "common_mistakes": [
+    "Left hand should be on the hip here",
+    "Over crossing like this"
+   ],
+   "teacher_style": "The teacher breaks down the choreography step-by-step with meticulous verbal descriptions of arm placements and hip movements. They frequently alternate between demonstrating the full movement and dissecting specific details for clarity.",
+   "distinctive_method": "The teacher combines a detailed anatomical breakdown of hand placement and wrist movement with verbal corrections addressing common alignment mistakes visible on screen.",
+   "what_works": [
+    "Clear verbal breakdowns of arm trajectories and body positioning",
+    "Slow repetitions from the top"
+   ],
+   "what_hinders": [
+    "Some fast footwork transitions can be hard to follow from a single front angle"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Teacher demonstrates arm tapping shoulder and rolling over the head while shifting weight to the hip.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 127,
+     "topic": "movement",
+     "observation": "Both arms tapping and executing figure eight above the head into a wide arm line.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "tension in wrists",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 211,
+     "topic": "movement",
+     "observation": "Prowling arms forward with chest pushing out and in.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "muscle engagement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 330,
+     "end_s": 343,
+     "topic": "movement",
+     "observation": "Demonstrating hip activation and level control during the walk.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "precise foot placement under clothing",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
     "from_s": 0,
@@ -894,6 +1026,6 @@
   "polished": false,
   "file": "episodes/voguing.json"
  },
- "fingerprint": "2f2d17dccab45766",
- "updated": "2026-12-26"
+ "fingerprint": "04db9eec359cc310",
+ "updated": "2026-12-30"
 }

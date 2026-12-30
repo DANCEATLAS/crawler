@@ -1,0 +1,152 @@
+{
+ "slug": "juego-de-man",
+ "version": 4,
+ "fingerprint": "f498aace8d11675b",
+ "asked_at": "2026-12-30T19:11:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD",
+   "kind": "encyclopedia",
+   "chars": 6278
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)",
+   "kind": "encyclopedia",
+   "chars": 2645
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Juego de maní is a stick-fighting martial art and dance developed in Cuba by enslaved Africans that remains active through folkloric ensembles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Juego_de_maní",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term maní is understood to denote war in an unspecified African language rather than peanut.",
+   "stands_on": "https://en.wikipedia.org/wiki/Juego_de_maní",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Juego de maní emerged clearly by the 19th century on sugar plantations and was prominent in Matanzas and Las Villas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Juego_de_maní",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "desarrollada en el siglo XIX entre los esclavos de las plantaciones azucareras de la isla de Cuba, y que fue muy practicado, la mayoría de las veces de manera clandestina, en el centro y occidente del país, siendo famosos en Trinidad y Marianao hasta inicios del siglo XX."
+    }
+   ]
+  },
+  {
+   "text": "Women originally danced juego de maní before female participation was banned in the 1930s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Juego_de_maní",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Su actividad estaba destinada sólo para hombres, similar a la capoeira."
+    }
+   ]
+  },
+  {
+   "text": "Martínez Moles characterized the dance as African contortions where a dancer pretends to strike a nearby person while actually hitting someone farther away.",
+   "stands_on": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Fernando Ortiz noted that maní was performed in daylight on bare dead earth.",
+   "stands_on": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Fighters in maní con grasa greased their bodies with corojo palm butter to blunt blows.",
+   "stands_on": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In maní con muñequeras, players reinforced ox-hide wrist cuffs with nail heads, steel spikes, or stones.",
+   "stands_on": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music utilized in juego de maní is that of Palo Monte, and drummers are expected to synchronize drumming accents with movement accents.",
+   "stands_on": "https://en.wikipedia.org/wiki/Juego_de_maní",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Competitive male circling in maní influenced non-combative Cuban social dances such as rumba columbia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Juego_de_maní",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 2,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 8,
+   "source": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)",
+   "quote": "Es importante el uso de los tambores que armonizaban con los golpes dados en el juego y con los cantos improvisados de los púgiles y demás participantes del corro",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD",
+   "quote": "An even longer name recorded is juego de maní con grasa (loosely, 'maní greased game') because of its smooth and slippery qualities.",
+   "why": "part"
+  },
+  {
+   "statement": 7,
+   "source": "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD",
+   "quote": "The original martial art form of juego de maní risked particular danger, because the dancer/fighter sometimes wore leather wrist covers, muñequeras, that were adorned with nails and other sorts of metal.",
+   "why": "part"
+  },
+  {
+   "statement": 9,
+   "source": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)",
+   "quote": "Los jugadores o bailadores realizaban un corro alrededor del púgil que debía sorprender a alguno de ellos, golpeándolos y sacándolos del círculo que cada vez se estrechaba más.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

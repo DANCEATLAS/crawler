@@ -1,8 +1,8 @@
 # Zamba (music) — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed reference footage; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -18,67 +18,68 @@ ON SCREEN: Title card: Zamba (music) · Argentina · 19th century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Musicologists trace the zamba to the zamacueca tradition that arose around late 18th-century and early 19th-century Lima, Peru, although Argentine historiography notes earlier roots in the late 1700s.
+NARRATION: The origins of zamba trace to the zamacueca of Lima, Peru, which emerged in the late eighteenth and early nineteenth centuries.
+NARRATION: Musicologist Carlos Zapiola Cortés noted that around 1812 and 1813 in Chile, the zamba was among the most popular dances of Peruvian provenance.
+NARRATION: Maria Graham recorded in her 1822 Chilean journal that she observed the zamba danced with great expression and enthusiasm while remaining within the bounds of decorum.
 ON SCREEN: Map: Argentina · South America
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: The zamba represents an intimate narrative of respectful romantic courtship, described as a theatrical story in motion where the gentleman pursues and the lady eventually accepts his advances.
-NARRATION: Beyond romantic themes, zamba compositions celebrate Argentine historical events, regional geography, the beauty of local women, and the harsh realities of rural life, extending even into political protest and civic reflection.
-NARRATION: The genre has been formally proposed as the national dance of Argentina.
+NARRATION: Zamba serves as an expressive couple dance of courtship and seduction, described in documentary accounts as an emotional novel where dancers interact solely via handkerchiefs.
+NARRATION: Lyrics explore romantic drama, the beauty of Argentine landscapes, historical commemorations, rural hardship, and political protest.
+NARRATION: Formally proposed as the national dance of Argentina, it is intensely cultivated across the northern and western provinces of the country.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance is performed by independent couples standing opposite one another without physical contact, communicating through white handkerchiefs.
-NARRATION: Following an instrumental introduction of 8 to 10 bars, dancers perform three foundational figures: the vuelta entera (a full circular trajectory starting and ending in one's own spot), the media vuelta (a half-turn switching opposite places across a semicircle), and the arresto or festejo (central encounters where partners circle closely in both directions).
-NARRATION: Watch for Vuelta entera, Media vuelta, Arresto.
+NARRATION: Couples dance as independent pairs facing one another without direct bodily contact, holding white handkerchiefs.
+NARRATION: The choreographic structure consists of two identical halves, the 'primera' and the 'segunda', each preceded by an instrumental introduction of 8 to 10 measures.
+NARRATION: Watch for Vuelta entera, Media vuelta, Arresto (Festejo).
 ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
-ON SCREEN: Formation: Couples face each other across a circular track, executing full circles (vuelta entera), semicircular crossovers (media vuelta), and central encounters (arrestos).
+ON SCREEN: Formation: Open couple facing each other across an orbital circle, moving into the center for arrestos and changing sides during medias vueltas.
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Music for zamba is defined by guitar accompaniment, singing, and the prominent rhythmic foundation of the bombo legüero drum, which is struck alternately on the skin and the wooden shell.
-NARRATION: The rhythmic structure remains an ongoing debate among Argentine musicians: some categorise it strictly in 6/8 time, others like Juan Falú identify a mixed rhythm with a 3/4 base and a 6/8 melodic line, and masters like Adolfo Ábalos or Hilda Herrera treat it purely as 3/4 time.
-NARRATION: Listen for the Guitar, Bombo legüero drum, Voice.
+NARRATION: Zamba is performed with singing, acoustic guitar, and the bombo legüero drum.
+NARRATION: The rhythm is struck on both the stretched skin and the wooden rim of the bombo legüero, providing deep resonant thumps and sharp wooden clicks.
+NARRATION: Listen for the Voz (voice), Guitarra (guitar), Bombo legüero.
 NARRATION: The pulse is 3/4 or 6/8.
-NARRATION: A slow, gripping South American folk rhythm propelled by the dual resonance of the bombo legüero striking skin and wooden rim. Acoustic nylon-string guitars alternate between melodic runs and strummed chords, supporting expressive, lyrical vocal phrasing built on poetic quatrains.
+NARRATION: A slow, gripping acoustic dialogue between nylon-string guitar arpeggios, expressive vocal melody, and the deep, syncopated hollow resonance of the bombo legüero struck simultaneously on animal skin and wooden rim.
 ON SCREEN: Instrument names on screen as each is mentioned
-ON SCREEN: Listen later: Zamba del pañuelo — Atahualpa Yupanqui; Las Golondrinas — Eduardo Falú; Alfonsina y el mar — Mercedes Sosa
+ON SCREEN: Listen later: Zamba de mi esperanza — Jorge Cafrune; Alfonsina y el mar — Mercedes Sosa; Zamba del pañuelo — Atahualpa Yupanqui
 ON SCREEN: Waveform or rhythm-pattern graphic: Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire).
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
 NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Performed historically in regional salons, outdoor community gatherings, and on stage, zamba requires both partners to carry an individual cloth, specifically a white handkerchief ('pañuelo').
-NARRATION: The handkerchief serves as the central visual apparatus of the dance, held with one or both hands, raised to face level, waved in sweeping circular arcs, and drawn over the partner's head during the final coronation figure.
 ON SCREEN: Image gallery: 4 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
+NEEDS: costume_and_setting
 
 ### 7. The people (60 s) · `people`
-NARRATION: Key historical commentators and arrangers include musicologist Carlos Vega, who cataloged zamacueca choreographies in 1953, and 19th-century composer José Zapiola Cortés.
-NARRATION: Renowned interpreters and composers cited in the tradition include Atahualpa Yupanqui, Eduardo Falú, Mercedes Sosa, Jorge Cafrune, Amando Risueño, Juan Falú, Adolfo Ábalos, Hilda Herrera, and contemporary performers such as Facundo Toro and Raly Barrionuevo.
-NARRATION: The dance spread intensely across northern and western Argentina, including Salta, Jujuy, Tucumán, and Mendoza, with structural variants departing from standard verse forms.
-NARRATION: Derived from the colonial zamacueca born in Lima, Peru, and related closely to the cueca, the zamba takes its name from the colonial racial caste designation 'zambo' (referring to people of mixed Amerindian and African ancestry).
+NARRATION: Key historical commentators include Chilean composer José Zapiola Cortés, British traveler Maria Graham, and Argentine musicologist Carlos Vega.
+NARRATION: Prominent performers and composers who shaped the modern repertoire include Atahualpa Yupanqui, Eduardo Falú, Mercedes Sosa, Jorge Cafrune, Juan Falú, Adolfo Ábalos, Hilda Herrera, Carlos Gardel, José Razzano, Artidorio Cresseri, Juan Francia, Facundo Toro, and Raly Barrionuevo.
+NARRATION: Entering Argentina via the Andean trade corridors, zamba flourished primarily in the northern provinces (Jujuy, Salta, Tucumán) and the western Cuyo region (Mendoza).
+NARRATION: Zamba descends from the Peruvian zamacueca created in Lima around 1824, sharing stylistic ancestry and choreographic elements with the Chilean and Argentine cueca, the yaraví, and the vidala.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Zamba (music) is parent of Zamacueca: Zamba directly derived from the 19th-century Peruvian zamacueca that spread across Chile and Bolivia into Argentina.
-NARRATION: Zamba (music) is sibling of Cueca: Shares choreographic structures, handkerchief usage, and historical lineage with Chilean and Argentine cueca variants.
-NARRATION: Zamba (music) is same region of Chacarera: Fellow Argentine partner folk dance featuring independent couples facing each other in structured patterns.
-NARRATION: Zamba (music) is influence of Yaraví: Musical predecessor whose slow, gripping vocal melancholy influenced the expressive character of zamba.
+NARRATION: Zamba (music) is parent of Zamacueca: Zamba derived from the Peruvian zamacueca in the 1820s.
+NARRATION: Zamba (music) is sibling of Cueca: Shares choreographic elements and handkerchief-based courtship figures.
+NARRATION: Zamba (music) is sibling of Chacarera: Another Argentine folk dance performed in facing couple formation without physical touch.
+NARRATION: Zamba (music) is influence of Yaraví: Shares a slow, gripping lyrical character and melancholic song structure.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Paso simple: lateral displacement with right foot taking full body weight on a curved path, followed by crossing the left foot in front of the right.
-NARRATION: Paso con sobrepaso: lateral displacement right, cross left in front, lateral displacement right, and close left next to right taking full body weight.
+NARRATION: Before we go, one step. Paso simple: lateral displacement with the right foot bearing body weight onto the whole sole along the circular path, followed by the left foot crossing in front of the right.
+NARRATION: Paso con sobrepaso: four displacements alternating feet across one and a half measures, keeping foot soles grounded along the circular arc.
 NARRATION: Count it: 8 compases / 4 compases.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -86,7 +87,7 @@ ON SCREEN: Count on screen
 MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Across northern Argentina's valleys, dancers weave an unhurried game of seduction and memory guided only by a flutter of white cloth and the deep pulse of a cedar drum.
+NARRATION: Across the dusty salons of nineteenth-century Argentina, two dancers trace circular paths of romance without ever touching hands, united only by fluttering white cloth and a wooden drum.
 NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -100,9 +101,9 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, elegant folk posture facing partner without physical contact.
-NARRATION: Handkerchief held in one or both hands, raised toward partner's eye level, waved in circular trajectories, or extended over the head.
-NARRATION: Engaged in subtle courtship posture facing partner across the circular path.
+NARRATION: Upright, elegant posture facing partner across the circular dancing space.
+NARRATION: Holding and waving a white handkerchief with one or both hands, raising it overhead or extending it at eye height.
+NARRATION: Oriented toward the center of the dancing circle and facing the partner.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -116,17 +117,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Paso simple: lateral displacement with right foot taking full body weight on a curved path, followed by crossing the left foot in front of the right.
-NARRATION: Step 2: Paso con sobrepaso: lateral displacement right, cross left in front, lateral displacement right, and close left next to right taking full body weight.
-NARRATION: Footwork from the sources: Walking steps (simple), alternate steps (sobrepaso), and tip-toe alternate steps (punteo) travelling along curved floor patterns.
+NARRATION: Step 1: Paso simple: lateral displacement with the right foot bearing body weight onto the whole sole along the circular path, followed by the left foot crossing in front of the right.
+NARRATION: Step 2: Paso con sobrepaso: four displacements alternating feet across one and a half measures, keeping foot soles grounded along the circular arc.
+NARRATION: Footwork from the sources: Lateral stepping along circular curves using full-sole contact, crossing steps in front, and toe points.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 8 compases / 4 compases · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Paso con punteo: alternate tip-toe stepping taking three movements within half a bar of music.
-NARRATION: Step 4: Vuelta entera: full circular trajectory through the partner's starting territory and returning to the home position.
+NARRATION: Step 3: Sobrepaso punteado (con punteo): three displacements executed in half a measure incorporating a lateral toe point.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 8 compases / 4 compases · repetitions: 3
@@ -140,7 +140,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid rushing the slow cadence, dropping the handkerchief below chest height during arrestos, or making bodily physical contact with the partner.
+NARRATION: Avoid physical contact between partners; keep all interaction mediated through the handkerchief and gaze.
 NARRATION: Teachers of this dance warn against: mixing up the foot placement for cruza and abre in the picado step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -154,7 +154,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the first steps of Zamba (music).
-NARRATION: The zamba represents an intimate narrative of respectful romantic courtship, described as a theatrical story in motion where the gentleman pursues and the lady eventually accepts his advances.
+NARRATION: Zamba serves as an expressive couple dance of courtship and seduction, described in documentary accounts as an emotional novel where dancers interact solely via handkerchiefs.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -169,9 +169,9 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, elegant folk posture facing partner without physical contact.
-NARRATION: Handkerchief held in one or both hands, raised toward partner's eye level, waved in circular trajectories, or extended over the head.
-NARRATION: Engaged in subtle courtship posture facing partner across the circular path.
+NARRATION: Upright, elegant posture facing partner across the circular dancing space.
+NARRATION: Holding and waving a white handkerchief with one or both hands, raising it overhead or extending it at eye height.
+NARRATION: Oriented toward the center of the dancing circle and facing the partner.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -185,17 +185,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Media vuelta: semicircular path exchanging places with the partner across eight or seven steps.
-NARRATION: Step 2: Arresto: central interaction figure turning in both directions while waving the white handkerchief.
+NARRATION: Step 1: Paso simple: lateral displacement with the right foot bearing body weight onto the whole sole along the circular path, followed by the left foot crossing in front of the right.
+NARRATION: Step 2: Paso con sobrepaso: four displacements alternating feet across one and a half measures, keeping foot soles grounded along the circular arc.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 8 compases / 4 compases · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Coronación: final movement where the partner delicately extends the handkerchief behind the woman's head.
-NARRATION: Vuelta entera: Full circular path where each dancer visits the partner's side before returning to the original post.
-NARRATION: Media vuelta: Semicircular trajectory across eight or seven steps where partners exchange territorial sides.
+NARRATION: Step 3: Sobrepaso punteado (con punteo): three displacements executed in half a measure incorporating a lateral toe point.
+NARRATION: Vuelta entera: Full circular trajectory where both partners travel around the perimeter through each other's starting positions and return home.
+NARRATION: Media vuelta: Semicircular trajectory where partners travel across the space to exchange positions.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,21 +210,21 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid rushing the slow cadence, dropping the handkerchief below chest height during arrestos, or making bodily physical contact with the partner.
+NARRATION: Avoid physical contact between partners; keep all interaction mediated through the handkerchief and gaze.
 NARRATION: Teachers of this dance warn against: mixing up the foot placement for cruza and abre in the picado step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8 compases / 4 compases.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Couples face each other across a circular track, executing full circles (vuelta entera), semicircular crossovers (media vuelta), and central encounters (arrestos).
+NARRATION: Full tempo, the whole sequence, twice. Formation: Open couple facing each other across an orbital circle, moving into the center for arrestos and changing sides during medias vueltas.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the building the dance of Zamba (music).
-NARRATION: Key historical commentators and arrangers include musicologist Carlos Vega, who cataloged zamacueca choreographies in 1953, and 19th-century composer José Zapiola Cortés.
+NARRATION: Key historical commentators include Chilean composer José Zapiola Cortés, British traveler Maria Graham, and Argentine musicologist Carlos Vega.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -239,9 +239,9 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, elegant folk posture facing partner without physical contact.
-NARRATION: Handkerchief held in one or both hands, raised toward partner's eye level, waved in circular trajectories, or extended over the head.
-NARRATION: Engaged in subtle courtship posture facing partner across the circular path.
+NARRATION: Upright, elegant posture facing partner across the circular dancing space.
+NARRATION: Holding and waving a white handkerchief with one or both hands, raising it overhead or extending it at eye height.
+NARRATION: Oriented toward the center of the dancing circle and facing the partner.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -255,16 +255,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Arresto: central interaction figure turning in both directions while waving the white handkerchief.
-NARRATION: Step 2: Coronación: final movement where the partner delicately extends the handkerchief behind the woman's head.
+NARRATION: Step 1: Paso con sobrepaso: four displacements alternating feet across one and a half measures, keeping foot soles grounded along the circular arc.
+NARRATION: Step 2: Sobrepaso punteado (con punteo): three displacements executed in half a measure incorporating a lateral toe point.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 8 compases / 4 compases · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Arresto: Central face-to-face courtship encounter where partners revolve together with handkerchiefs raised.
-NARRATION: Coronación: Closing gesture where the gentleman drapes or extends his handkerchief behind the woman's head.
+NARRATION: Arresto (Festejo): Central figure of courtship where dancers advance toward the middle, framing each other with handkerchiefs held in both hands.
+NARRATION: Coronación: The closing figure of the second part where the man gently places his extended handkerchief behind the woman's head.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,21 +279,21 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid rushing the slow cadence, dropping the handkerchief below chest height during arrestos, or making bodily physical contact with the partner.
+NARRATION: Avoid physical contact between partners; keep all interaction mediated through the handkerchief and gaze.
 NARRATION: Teachers of this dance warn against: mixing up the foot placement for cruza and abre in the picado step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8 compases / 4 compases.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Couples face each other across a circular track, executing full circles (vuelta entera), semicircular crossovers (media vuelta), and central encounters (arrestos).
+NARRATION: Full tempo, the whole sequence, twice. Formation: Open couple facing each other across an orbital circle, moving into the center for arrestos and changing sides during medias vueltas.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Zamba (music).
-NARRATION: Derived from the colonial zamacueca born in Lima, Peru, and related closely to the cueca, the zamba takes its name from the colonial racial caste designation 'zambo' (referring to people of mixed Amerindian and African ancestry).
+NARRATION: Zamba descends from the Peruvian zamacueca created in Lima around 1824, sharing stylistic ancestry and choreographic elements with the Chilean and Argentine cueca, the yaraví, and the vidala.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -301,24 +301,24 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Zamba (music) (Argentina). Meter 3/4 or 6/8. Rhythm pattern: Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire).. Instruments: Guitar, Bombo legüero drum, Voice. Vocal style: Poetic singing in Spanish, alternating four-line stanzas with an eight to ten bar instrumental introduction and recurring refrain.. Form: Binary symmetrical structure in two halves ('primera' and 'segunda'), each with an instrumental introduction, two 12-bar stanzas, and a 12-bar estribillo.. Mood: majestic, slow, gripping, lyrical, elegant. It should sound like this: A slow, gripping South American folk rhythm propelled by the dual resonance of the bombo legüero striking skin and wooden rim. Acoustic nylon-string guitars alternate between melodic runs and strummed chords, supporting expressive, lyrical vocal phrasing built on poetic quatrains. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Zamba (music) (Argentina). Meter 3/4 or 6/8. Rhythm pattern: Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire).. Instruments: Voz (voice), Guitarra (guitar), Bombo legüero. Vocal style: Expressive lyrical singing often exploring rural themes, romance, and political commentary.. Form: Binary form (primera and segunda) with an 8- to 10-measure instrumental introduction, two 12-measure stanzas, and a 12-measure refrain (estribillo).. Mood: slow, majestic, expressive, gripping, romantic. It should sound like this: A slow, gripping acoustic dialogue between nylon-string guitar arpeggios, expressive vocal melody, and the deep, syncopated hollow resonance of the bombo legüero struck simultaneously on animal skin and wooden rim. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
-Listen before composing (never copy): Zamba del pañuelo — Atahualpa Yupanqui; Las Golondrinas — Eduardo Falú; Alfonsina y el mar — Mercedes Sosa; Zamba de mi esperanza — Jorge Cafrune; Las golondrinas — Eduardo Falú (year unknown); Alfonsina y el mar — Mercedes Sosa (2015)
+Listen before composing (never copy): Zamba de mi esperanza — Jorge Cafrune; Alfonsina y el mar — Mercedes Sosa; Zamba del pañuelo — Atahualpa Yupanqui; Las Golondrinas — Eduardo Falú; Alfonsina y el mar — Mercedes Sosa (2015); Las golondrinas — Eduardo Falú (year unknown)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed historically in regional salons, outdoor community gatherings, and on stage, zamba requires both partners to carry an individual cloth, specifically a white handkerchief ('pañuelo'). The handkerchief serves as the central visual apparatus of the dance, held with one or both hands, raised to face level, waved in sweeping circular arcs, and drawn over the partner's head during the final coronation figure.
+Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
 Images: 4 licensed — Roblespepe / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Roblespepe / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Roblespepe / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Roblespepe / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
-Motifs: Billowing white cotton handkerchief against regional textiles., The wood and goatskin tension ropes of the bombo legüero., Floor tracks of circling footprints crossing in semicircular lines.
-Costume notes: Performed historically in regional salons, outdoor community gatherings, and on stage, zamba requires both partners to carry an individual cloth, specifically a white handkerchief ('pañuelo'). The handkerchief serves as the central visual apparatus of the dance, held with one or both hands, raised to face level, waved in sweeping circular arcs, and drawn over the partner's head during the final coronation figure.
+Motifs: White cloth swirling in mid-air, Hands striking the dried hide and wooden rim of a bombo legüero, Full circular floor tracks traced by leather-shod feet, Glares of eye contact without physical embrace
+
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -31,7 +31,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "A weeping twin fiddle or resonant diatonic accordion leads the melody over steady 3/4 rhythmic strums and the sharp ping of a metal triangle. The singing is voiced in a high, piercing chest tone that carries over dancehall crowds, followed by cascading accordion triplets and warm pedal steel remarks.",
+   "value": "A slow triple-meter Cajun sound driven by prominent diatonic accordion melodies doubling high-pitched vocals, grounded by twin fiddles, acoustic guitar rhythm, and the metallic ringing of the 'tit fer triangle.",
    "witnesses": [
     "the dance's research"
    ]
@@ -39,23 +39,11 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at about 72 beats a minute (or half, or double)",
-   "witnesses": [
-    "a measure of Mammoth Waltz, Lost Bayou Ramblers"
-   ],
-   "beats_a_minute": [
-    67,
-    78
-   ],
-   "measured": [
-    144.9
-   ],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
    "state": "one witness",
-   "value": "3/4",
+   "value": "3/4 triple meter",
    "witnesses": [
     "the dance's research"
    ]
@@ -65,7 +53,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Triple meter with regular 1-2-3 walking pulse accented by triangle and rhythm guitar",
+   "value": "Slow triple-meter waltz beat with staccato melodic accordion and fiddle double stops",
    "witnesses": [
     "the dance's research"
    ]
@@ -77,23 +65,16 @@
    "state": "missing"
   },
   "beat_grids": {
-   "state": "one witness",
-   "value": 1,
-   "witnesses": [
-    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
-   ],
-   "recordings": [
-    "a274033e-15b8-41bd-8be1-39ca85f11845"
-   ]
+   "state": "missing"
   }
  },
  "sound": {
   "instruments": {
    "state": "one witness",
    "value": [
-    "Cajun diatonic accordion",
+    "Cajun accordion",
     "Fiddle",
-    "Triangle ('tit fer)",
+    "'Tit fer (triangle)",
     "Acoustic guitar",
     "Steel guitar",
     "Bass guitar",
@@ -108,23 +89,13 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "High-register, strained singing matching the key of the diatonic accordion, often delivered with emotional cries and vocal embellishments",
+   "value": "High register singing, often in Cajun French, accompanied by vocal cries",
    "witnesses": [
     "the dance's research"
    ]
   },
   "key_and_mode": {
-   "state": "one witness",
-   "value": {
-    "major": 1,
-    "minor": 0,
-    "keys": {
-     "D major": 1
-    }
-   },
-   "witnesses": [
-    "a measure of the sound of 1 recordings (AcousticBrainz)"
-   ]
+   "state": "missing"
   },
   "harmony": {
    "state": "missing"
@@ -136,21 +107,13 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Accordion melody followed by bridge, vocal verse, instrumental solos by steel guitar, fiddle, and accordion, and alternating bridges",
+   "value": "Accordion melody followed by instrumental bridge, vocal verse, and solos by steel guitar, fiddle, and accordion",
    "witnesses": [
     "the dance's research"
    ]
   },
   "length": {
-   "state": "one witness",
-   "value": {
-    "shortest": 117,
-    "middle": 117,
-    "longest": 117
-   },
-   "witnesses": [
-    "the length of 1 real recordings"
-   ]
+   "state": "missing"
   }
  },
  "canon": {
@@ -164,19 +127,7 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "one witness",
-   "value": [
-    {
-     "title": "Mammoth Waltz",
-     "performer": "Lost Bayou Ramblers",
-     "musicbrainz": "a274033e-15b8-41bd-8be1-39ca85f11845",
-     "named_by": "the dance's research",
-     "the_name_stands_in_a_checked_source": false
-    }
-   ],
-   "witnesses": [
-    "MusicBrainz, where each was found"
-   ]
+   "state": "missing"
   },
   "free_recordings": {
    "state": "missing",
@@ -209,5 +160,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-30"
 }

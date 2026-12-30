@@ -415,23 +415,182 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "0axclXYBB4k",
+   "url": "https://www.youtube.com/watch?v=0axclXYBB4k",
+   "title": "9 Jive Basic Steps every Beginner should Learn | FOLLOWER Steps | Jive Dance Beginner Steps Tutorial",
+   "channel": "DanceSport Explained with Mila",
+   "analysed_on": "2026-12-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-triple-step-triple-step",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Greeting and introduction of the 9 basic jive steps"
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "Basic in Place"
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "Basic Step"
+    },
+    {
+     "t": "1:18",
+     "seconds": 78,
+     "segment": "breakdown",
+     "note": "Fallaway Rock"
+    },
+    {
+     "t": "2:01",
+     "seconds": 121,
+     "segment": "breakdown",
+     "note": "Change of Place Right to Left"
+    },
+    {
+     "t": "2:15",
+     "seconds": 135,
+     "segment": "breakdown",
+     "note": "Change of Place Left to Right"
+    },
+    {
+     "t": "2:51",
+     "seconds": 171,
+     "segment": "breakdown",
+     "note": "Fallaway Throwaway"
+    },
+    {
+     "t": "3:19",
+     "seconds": 199,
+     "segment": "breakdown",
+     "note": "The Walk"
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "breakdown",
+     "note": "Hip Bump"
+    },
+    {
+     "t": "4:20",
+     "seconds": 260,
+     "segment": "breakdown",
+     "note": "American Spin"
+    },
+    {
+     "t": "4:46",
+     "seconds": 286,
+     "segment": "recap",
+     "note": "Closing remarks and routine invitation"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic in Place",
+     "counts": "1, 2, triple step, triple step",
+     "description": "Basic jive step danced in place."
+    },
+    {
+     "name": "Basic Step",
+     "counts": "1, 2, triple step, triple step",
+     "description": "Basic jive step moving slightly."
+    },
+    {
+     "name": "Fallaway Rock",
+     "counts": "1, 2, triple step, triple step",
+     "description": "Rock back in fallaway position followed by chassés."
+    },
+    {
+     "name": "Change of Place Right to Left",
+     "counts": "1, 2, triple step, triple step",
+     "description": "Follower changes from right to left side of leader."
+    },
+    {
+     "name": "Change of Place Left to Right",
+     "counts": "1, 2, triple step, triple step",
+     "description": "Follower changes from left to right side of leader."
+    },
+    {
+     "name": "Fallaway Throwaway",
+     "counts": "1, 2, triple step, triple step",
+     "description": "Fallaway rock leading into a throwaway movement turning left."
+    },
+    {
+     "name": "The Walk",
+     "counts": "1, 2, 3, 4, triple step, triple step",
+     "description": "Progressive walks in jive."
+    },
+    {
+     "name": "Hip Bump",
+     "counts": "1, 2, triple step and triple step",
+     "description": "Jive step incorporating hip bumps."
+    },
+    {
+     "name": "American Spin",
+     "counts": "1, 2, triple step, triple step",
+     "description": "Follower spins 360 degrees."
+    }
+   ],
+   "cues": [
+    "1, 2, triple-step, triple-step"
+   ],
+   "teacher_style": "Mila presents structured tutorials focusing on follower footwork in jive. She demonstrates each step clearly from the back perspective while counting aloud.",
+   "distinctive_method": "Focuses exclusively on follower footwork demonstrated entirely from the back angle for easy mirroring.",
+   "what_works": [
+    "Clear demonstration from the back view",
+    "Consistent counting for every step"
+   ],
+   "what_hinders": [
+    "No front-facing mirror view provided during breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 48,
+     "end_s": 59,
+     "topic": "movement",
+     "observation": "Instructor performs Basic in Place facing away from camera",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "exact weight distribution on balls of feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 119,
+     "end_s": 128,
+     "topic": "movement",
+     "observation": "Instructor performs Fallaway Rock facing away from camera",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "partner connection",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "KGYQK-8WUPI",
    "url": "https://www.youtube.com/watch?v=KGYQK-8WUPI",
@@ -530,6 +689,6 @@
   "polished": false,
   "file": "episodes/jive.json"
  },
- "fingerprint": "e13000300be96397",
- "updated": "2026-12-26"
+ "fingerprint": "7c2537b282479422",
+ "updated": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 # Strathspey — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -323,10 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: step-close-step-hop
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 8
-Cues: step close step hop; side behind side in front; keep the foot turned out; keep the arm stretched; step close step through
+Cues: step close step hop; side behind side in front; keep the foot turned out; keep the arm stretched; step close step through; spring; side behind toe out; rock 2 3 4; partial full
 Common mistakes the studied teachers name: arm drooping while moving to the side; doing the hop too early before the end of the step
 
 Sources (7): https://en.wikipedia.org/wiki/Strathspey_(dance); https://www.wikidata.org/wiki/Q355247; https://fr.wikipedia.org/wiki/Strathspey_(danse); https://de.wikipedia.org/wiki/Strathspey; https://archive.org/details/strathspeyreelsw00camp; https://archive.org/details/collectionofstra00gown; https://archive.org/details/campbellstenthbo00camp
