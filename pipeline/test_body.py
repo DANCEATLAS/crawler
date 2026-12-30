@@ -267,6 +267,21 @@ class TheBody(unittest.TestCase):
                 self.assertEqual(sum("held from 2026-12-30 (asked by a session, by hand; 20 moments read by both, the gate not passed)" in n for n in rec["notes"]), 1 - _)
             self.assertEqual(len(json.load(open(os.path.join(root, B.BODY_FILE)))["trials"]), 1)
 
+    def test_a_fault_of_the_measure_is_a_note_and_never_stops_the_night(self):
+        with tempfile.TemporaryDirectory() as root:
+            world(root, windows=2)
+            llm, asked, spent, body_moment = self.night_world(2, limit=10 ** 6)
+            rep = D.Report("points")
+            rep.inc("questions", 12)                                                             # what the stage had counted before it
+            with patch.object(B, "body_moment", side_effect=body_moment), patch.object(B, "over", side_effect=KeyError("a field that is not there")):
+                B.night(rep, "2026-12-30", root, llm)
+            rec = rep.finish()
+            self.assertEqual((rec["errors"], rec["counters"]["questions"]), ([], 12))
+            self.assertTrue(any("stopped on a fault of its own and the night went on: KeyError" in n for n in rec["notes"]))
+            self.assertEqual(llm.timeout_fast, 120)
+            with patch.object(B, "today", return_value="2026-12-30"), patch.object(B, "body_moment", side_effect=body_moment), patch.object(B, "over", side_effect=KeyError("x")):
+                self.assertRaises(KeyError, B.run, root, llm, 1, True)                           # by hand a fault is seen as a fault
+
 
 if __name__ == "__main__":
     unittest.main()

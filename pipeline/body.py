@@ -235,8 +235,12 @@ def told_in_the_points_file(root, doc):
 def night(rep, day, root=".", llm=None):
     """The night's own turn, written into the night's report of the trial of points and failing no night (30 December 2026: the owner asked for the
     whole body, and what is not solved at once is checked every day). The model made for pointing is one of the two readers; it has some twenty free
-    questions a day and no other question of the night reaches it. Each night reads the part of a lesson read longest ago, twenty minutes at most."""
-    _bounded(rep, day, root, llm, None, True, D.BY_THE_NIGHT)
+    questions a day and no other question of the night reaches it. Each night reads the part of a lesson read longest ago, twenty minutes at most.
+    It is a measure: a fault of its own is a note, and the night goes on with what the stage had already counted."""
+    try:
+        _bounded(rep, day, root, llm, None, True, D.BY_THE_NIGHT)
+    except Exception as e:                                  # noqa: BLE001 (a measure never stops a night)
+        rep.note("the trial of the whole body stopped on a fault of its own and the night went on: %s: %s" % (type(e).__name__, str(e)[:200]))
 
 
 def run(root=".", llm=None, windows=None, pointing=False):
