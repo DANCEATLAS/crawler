@@ -80,7 +80,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 337 | 27 | 98 | 212 |
+| **L0.2** The widest knowledge | partial | 338 | 27 | 99 | 212 |
 | **L0.3** Its behaviour fitted to each person | nothing | 114 | 4 | 28 | 82 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -118,7 +118,7 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 54, worse: 4, new: 89, gone: 0
+better: 54, worse: 4, new: 90, gone: 0
 - better: **A7.2** from partial to nightly (2026-12-30)
 - better: **X10.4** from nothing to paper (2026-12-30)
 - better: **X.chair.privacy_officer** from nothing to partial (2026-12-29)
@@ -148,8 +148,9 @@ better: 54, worse: 4, new: 89, gone: 0
   - **Q5** Is anything done in public before the gate opens? (never put to him)
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
   - **Q8** May the repository be connected to the assistant's own platform, so that the assistant can change the machine when his browser is closed, and later be given regular work without him? (put to him on 2026-12-19, no answer)
+  - **Q12** To buy the least credit the provider's screen offers, in advance and with no automatic reload, on the project made for the paid key ('Dance Atlas paid'), whose first billing screen was left open for him; and to write the number instead if the least is above ten dollars. (put to him on 2026-12-30, no answer)
 
-## Every line kept by hand (636), by domain
+## Every line kept by hand (637), by domain
 
 `[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. A line longer than 140 characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called. Lines of which nothing exists or nothing is known, standing the same way, are given together too, each by its first words: read the domain in `CHECKLIST.md`, in full, before working in it.
 
@@ -590,7 +591,7 @@ better: 54, worse: 4, new: 89, gone: 0
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 …
 
-### A. The library (105 lines: 4 work, 46 in part, 55 do not)
+### A. The library (106 lines: 4 work, 47 in part, 55 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -634,6 +635,7 @@ better: 54, worse: 4, new: 89, gone: 0
     - [ ] **A11.27.2** The whole body in the map: hands …; **A11.27.3** Two dancers and a group in the …; **A11.27.4** Music that may be played in a …; **A11.27.5** Music of our own for a dance …; **A11.27.6** The person's own rhythm heard or …; **A11.27.7** How a move is done, not only …; **A11.27.8** One form for the map that any …; **A11.27.9** The feet of the map from words … (8 lines of which nothing exists or is known; `CHECKLIST.md` has each)
     - [~] **A11.27.10** Music from notes: a tune free of rights, played by the machine at any speed, every beat and bar known from the notation
     - [~] **A11.27.11** The one watcher that may be given a film by its address is asked for places, not words: the two ankles as numbers, every half second
+    - [~] **A11.27.12** A film asked one second a question: no still picture; the person named by the picture; the ankle the joint; the gate read by the night
 - [~] **A12** Packages built to the end by hand: three of five
 - [~] **A13** One dance, one page
 - [~] **A14** The list of what spreads
@@ -683,4 +685,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 19 lines: 0 work, 12 in part, 7 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 78346 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 78826 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

@@ -62,13 +62,13 @@
     "id": "L0.2",
     "says": "The widest knowledge",
     "state": "partial",
-    "rests_on": 337,
+    "rests_on": 338,
     "work": 27,
-    "partly": 98,
+    "partly": 99,
     "do_not": 212,
-    "by_hand": 182,
+    "by_hand": 183,
     "by_hand_that_do_not_work": 113,
-    "questions": 307,
+    "questions": 313,
     "weakest": [
      "V3",
      "M1.m1",
@@ -332,7 +332,7 @@
     "do_not": 5,
     "by_hand": 5,
     "by_hand_that_do_not_work": 4,
-    "questions": 3,
+    "questions": 4,
     "weakest": [
      "O3",
      "O1",
@@ -450,36 +450,36 @@
   ]
  },
  "picture": {
-  "lines": 1409,
-  "written_by_hand": 636,
+  "lines": 1410,
+  "written_by_hand": 637,
   "counted_by_the_machine": 749,
   "proposed_by_the_machine_and_confirmed_by_a_second_model": 24,
   "by_state": {
    "nightly": 100,
    "proven": 0,
    "kept": 27,
-   "partial": 489,
+   "partial": 490,
    "unknown": 120,
    "nothing": 366,
    "paper": 101,
    "gap": 206
   },
   "work": 127,
-  "partly": 489,
+  "partly": 490,
   "do_not_work": 793,
-  "questions_nobody_has_answered": 900,
+  "questions_nobody_has_answered": 907,
   "questions_asked_by_the_machine": 122,
   "never_gone_over_by_a_session": 821,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 412,
-  "say_nothing_of_what_is_not_understood": 95,
+  "still_one_line": 413,
+  "say_nothing_of_what_is_not_understood": 94,
   "ties": {
-   "declared": 1237,
+   "declared": 1240,
    "hold_with_what_made_them_hold": 12,
    "do_not_fit": 39,
-   "open": 1186,
-   "a_line_ahead_of_the_line_it_needs": 409,
-   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 192,
+   "open": 1189,
+   "a_line_ahead_of_the_line_it_needs": 411,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 193,
    "lines_by_hand_tied_to_nothing": 84,
    "do_not_fit_proposed_by_the_machine": 2
   },
@@ -521,7 +521,7 @@
   "moved_in_the_last_7_days": {
    "better": 54,
    "worse": 4,
-   "new": 89,
+   "new": 90,
    "gone": 0
   },
   "shield": {
@@ -531,7 +531,7 @@
    "messages_of_the_chat": 98,
    "messages_carried_by_no_entry": 0,
    "messages_compared_long_ago": 0,
-   "asked_of_the_owner_and_open": 5,
+   "asked_of_the_owner_and_open": 6,
    "decisions_of_his_never_put_to_him": 4,
    "weak_domains_the_night_feeds_nothing_in": 2,
    "states_on_the_word_of_a_session": 98,
@@ -540,12 +540,12 @@
    "least_ready_part_of_the_world": "Africa",
    "its_share_ready": 0.082,
    "long_lead_items_not_begun": 6,
-   "ties_that_can_be_judged_today": 192
+   "ties_that_can_be_judged_today": 193
   },
-  "grew_by": 0,
+  "grew_by": 1,
   "since": "2026-12-29",
-  "last_grew_on": "2026-12-29",
-  "days_since_it_grew": 1
+  "last_grew_on": "2026-12-30",
+  "days_since_it_grew": 0
  },
  "shield": {
   "what_this_is": "Where the work leans, read from the list's own records every night (pipeline/shield.py). A number here is a question to a session, never a verdict.",
@@ -1447,8 +1447,8 @@
    "compared_more_than_30_days_ago": []
   },
   "asked_of_the_owner": {
-   "open": 5,
-   "put_to_him_and_waiting": 1,
+   "open": 6,
+   "put_to_him_and_waiting": 2,
    "never_put_to_him": 4,
    "answered": 6,
    "oldest_days": 17,
@@ -1512,6 +1512,18 @@
      ],
      "answered": null,
      "days": 11
+    },
+    {
+     "id": "Q12",
+     "on": "2026-12-30",
+     "put_to_him": "2026-12-30",
+     "lines": [
+      "O11",
+      "M.go.1"
+     ],
+     "asks": "To buy the least credit the provider's screen offers, in advance and with no automatic reload, on the project made for the paid key ('Dance Atlas paid'), whose first billing screen was left open for him; and to write the number instead if the least is above ten dollars.",
+     "answered": null,
+     "days": 0
     }
    ]
   },
@@ -1662,7 +1674,7 @@
     {
      "id": "A",
      "name": "The library",
-     "lines": 130,
+     "lines": 131,
      "do_not_work": 63,
      "fed_by_the_night": 17,
      "rose_in_30_days": 16,
@@ -1915,7 +1927,7 @@
    ]
   },
   "ties_to_judge_first": {
-   "can_be_judged_today": 192,
+   "can_be_judged_today": 193,
    "first": [
     {
      "between": [
@@ -2242,12 +2254,12 @@
    "name": "The library",
    "he": "הספרייה",
    "why": "Every dance of the world: listed, researched, published, ready.",
-   "lines": 130,
-   "by_hand": 107,
+   "lines": 131,
+   "by_hand": 108,
    "work": 18,
-   "partly": 49,
+   "partly": 50,
    "do_not": 63,
-   "questions": 166,
+   "questions": 172,
    "share_that_does_not_work": 0.48,
    "not_reached_from_the_launch": 0
   },
@@ -2261,7 +2273,7 @@
    "work": 25,
    "partly": 14,
    "do_not": 15,
-   "questions": 44,
+   "questions": 45,
    "share_that_does_not_work": 0.28,
    "not_reached_from_the_launch": 0
   },
@@ -7355,6 +7367,18 @@
     "A11.27.9"
    ],
    [
+    "A11.27.12",
+    "A11.27.11"
+   ],
+   [
+    "A11.27.12",
+    "A11.27.3"
+   ],
+   [
+    "A11.27.12",
+    "A11.27.2"
+   ],
+   [
     "O14.26",
     "O14.25"
    ],
@@ -9819,6 +9843,18 @@
     "whose_state_is": "nothing"
    },
    {
+    "line": "A11.27.12",
+    "state": "partial",
+    "waits_for": "A11.27.3",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A11.27.12",
+    "state": "partial",
+    "waits_for": "A11.27.2",
+    "whose_state_is": "nothing"
+   },
+   {
     "line": "N1.10",
     "state": "nightly",
     "waits_for": "N1.11",
@@ -10649,6 +10685,10 @@
     "A11.18.2"
    ],
    [
+    "A11.27.12",
+    "A11.27.11"
+   ],
+   [
     "O14.26",
     "O14.25"
    ],
@@ -10675,6 +10715,13 @@
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-30",
+   "id": "A11.27.12",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
   {
    "day": "2026-12-30",
    "id": "A7.2",
@@ -12067,13 +12114,6 @@
    "how": "worse",
    "from": "kept",
    "to": "partial"
-  },
-  {
-   "day": "2026-12-21",
-   "id": "O14.19",
-   "how": "worse",
-   "from": "kept",
-   "to": "partial"
   }
  ],
  "forecasts": [
@@ -12597,6 +12637,7 @@
    "A11.27.9",
    "A11.27.10",
    "A11.27.11",
+   "A11.27.12",
    "N1.11",
    "A11.18.1",
    "A11.18.2",
@@ -12698,7 +12739,6 @@
    "A17.6",
    "P2.3",
    "A19.5",
-   "A11.27.3",
    "A11.27.6",
    "A11.27.7",
    "A11.27.8"
@@ -24142,7 +24182,8 @@
    "state": "kept",
    "not_understood": [
     "What cannot be built for nothing at all? Not listed.",
-    "30 December, the owner: 'With a very low payment that solves the question, we can go forward with payment.' The rule of no money no longer stands alone: a payment is allowed under the conditions written in `LEDGER.md`, 'The breakthrough and its bottlenecks' (very low, its bottleneck named, a ceiling that cannot be passed, his own act, a key of its own project, written in the spending policy first). Nothing has been paid."
+    "30 December, the owner: 'With a very low payment that solves the question, we can go forward with payment.' The rule of no money no longer stands alone: a payment is allowed under the conditions written in `LEDGER.md`, 'The breakthrough and its bottlenecks' (very low, its bottleneck named, a ceiling that cannot be passed, his own act, a key of its own project, written in the spending policy first). Nothing has been paid.",
+    "30 December: an empty project of its own was made at the provider for a paid key ('Dance Atlas paid': free lane, no key) and the owner was asked for one thing (Q12). Nothing has been paid. What the first credit is for is written in `LEDGER.md`, the rule of money."
    ],
    "with": [
     "O4"
@@ -28234,7 +28275,7 @@
    "text": "The owner's go, written in pipeline_state/spending_policy",
    "state": "nothing",
    "not_understood": [
-    "30 December: the owner allowed a very low payment that solves a bottleneck. It is not yet the go this line asks for: no paid key exists, and the policy still authorises the unbilled lane only. The provider's maker of music would cost about ten US cents a piece through a paid key (public pages, read that day)."
+    "30 December: the owner allowed a very low payment that solves a bottleneck. It is not yet the go this line asks for: no paid key exists, and the policy still authorises the unbilled lane only. The provider's maker of music would cost eight to ten US cents a piece through a paid key (public pages, read that day)."
    ],
    "asked_by_the_machine": [
     "What specific conditions trigger a change in the spending policy state?",
@@ -34627,6 +34668,9 @@
    "domain": "A",
    "text": "Two dancers and a group in the map: who leads, the hold, where each stands and travels",
    "state": "nothing",
+   "not_understood": [
+    "30 December: in three of the four parts of lessons the trial of points reads, two people show the step side by side, and a reader asked for 'the teacher' goes from one to the other. The trial now names one person by the picture; reading both and saying who is who is not built."
+   ],
    "with": [
     "V7",
     "V10",
@@ -34634,7 +34678,7 @@
     "B8"
    ],
    "added": "2026-12-27",
-   "examined": "2026-12-27"
+   "examined": "2026-12-30"
   },
   {
    "id": "A11.27.4",
@@ -34765,7 +34809,8 @@
     "The gate as first written could be passed by two still pictures (the register, J67); mended the same day.",
     "One reading of 8 moments with no second reader beside it is a lead and no finding. Whether two heavier watchers agree is what the night's own turn asks, until one whole trial is read.",
     "The service's model made for pointing is not on the guard of spending's list and was not asked.",
-    "30 December: the provider's model made for pointing (Robotics-ER 1.6, preview), which its price list gives a free lane, can now be asked the trial's own question (`points`, the word `pointing`): one reader, so a sounding and no gate; each reading is set beside the fullest reading of the same part held from another model."
+    "30 December: the provider's model made for pointing (`gemini-robotics-er-2-preview` on the provider's own list), which its price list gives a free lane, can now be asked the trial's own question (`points`, the word `pointing`): one reader, so a sounding and no gate; each reading is set beside the fullest reading of the same part held from another model.",
+    "30 December, run 181 read by name: asked for every half second in one question the model made for pointing writes one place again and again, as the lighter watchers do (no ankle moves in two readings of four; nine places in 49 moments in a third; two answers of six could not be parsed). Its free lane is twenty questions a day. What followed is A11.27.12."
    ],
    "with": [
     "A11.18.7",
@@ -34773,6 +34818,26 @@
     "A11.27.9"
    ],
    "added": "2026-12-29",
+   "examined": "2026-12-30"
+  },
+  {
+   "id": "A11.27.12",
+   "parent": "A11.27",
+   "domain": "A",
+   "text": "A film asked one second a question: no still picture; the person named by the picture; the ankle the joint; the gate read by the night",
+   "state": "partial",
+   "not_understood": [
+    "The gate has not been read this way: it needs two readers of different models, and on the morning of 30 December one lighter watcher answered. The first night that can read it is that of 30 December.",
+    "Which ankle moved is taken from one pair of moments half a second apart, and a reader's own unsteadiness is nearly as large as a step: whether arithmetic over more moments reads it better is not tried.",
+    "Films in which the person furthest to the left changes (a couple that turns): every person asked for and followed by place is not built.",
+    "Whether the ankle said to be the joint brings two readers of different models to the same height is not measured: the wording was changed after the last reading."
+   ],
+   "with": [
+    "A11.27.11",
+    "A11.27.3",
+    "A11.27.2"
+   ],
+   "added": "2026-12-30",
    "examined": "2026-12-30"
   },
   {

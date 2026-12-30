@@ -205,12 +205,12 @@
    "day": "2026-12-29"
   },
   {
-   "lines": 1409,
-   "by_hand": 636,
+   "lines": 1410,
+   "by_hand": 637,
    "by_the_machine": 24,
-   "questions": 900,
+   "questions": 907,
    "questions_by_the_machine": 122,
-   "ties": 1237,
+   "ties": 1240,
    "hold": 12,
    "do_not_fit": 39,
    "the_owner_said": 203,
@@ -1581,6 +1581,7 @@
   "A11.27.9": "nothing",
   "A11.27.10": "partial",
   "A11.27.11": "partial",
+  "A11.27.12": "partial",
   "O14.26": "nightly",
   "N.hole.J61": "gap",
   "N.hole.J62": "gap",
@@ -1629,13 +1630,6 @@
   "B1.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-14",
-   "id": "N.hole.J12",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
   {
    "day": "2026-12-14",
    "id": "L1.12.8.2",
@@ -5819,6 +5813,13 @@
    "how": "better",
    "from": "partial",
    "to": "nightly"
+  },
+  {
+   "day": "2026-12-30",
+   "id": "A11.27.12",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
   }
  ]
 }
