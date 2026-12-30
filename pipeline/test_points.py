@@ -123,6 +123,44 @@ class TheTrial(unittest.TestCase):
             self.assertEqual((t["readings"], t["readings_in_which_no_ankle_ever_moves"], rec["counters"]["readings_in_which_no_ankle_ever_moves"], t["the_gate_is_passed"]), (12, 6, 6, False))
             self.assertEqual((doc["the_gate"], doc["earlier_gates"][0]["gate"], doc["earlier_gates"][0]["why_it_was_changed"]), (D.THE_POINTS_GATE, "the gate as first written", D.WHY_THE_GATE_CHANGED))
 
+    def test_a_sounding_by_the_model_made_for_pointing_is_one_reader_set_beside_what_is_already_held(self):
+        # 30 December 2026: the provider's model made for pointing is asked the trial's own question. One reader passes no gate; its reading of a part is set
+        # beside the fullest reading of that part an earlier trial holds from another model.
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            held = {"the_gate": D.THE_POINTS_GATE, "trials": [{"on": "2026-12-29", "the_readers_are": D.HEAVIER, "windows": [
+                {"youtube_id": "film0000000", "start_s": 10, "end_s": 20, "readings": {"a-writer": steps(shift=10), "a-still": {"samples": [{"t": k * 0.5, "a": [800, 400], "b": [800, 600]} for k in range(21)]}}},
+                {"youtube_id": "film0000001", "start_s": 10, "end_s": 20, "readings": {"a-writer": {"samples": steps()["samples"][:4]}}}]}]}
+            json.dump(held, open(os.path.join(root, D.POINTS_FILE), "w"))
+            asked = []
+
+            class L(self.agent().__class__):
+                def pointing_models(self):
+                    return ["the-pointer", "an-older-pointer"]
+
+            def point(llm, yid, start, end, only, pointing=False):
+                asked.append((yid, only, pointing))
+                return steps(), only
+
+            with patch.object(D, "today", return_value="2026-12-30"), patch.object(D, "point", side_effect=point):
+                rec = D.run_sounding(root, llm=L(), pace=0)
+            doc = json.load(open(os.path.join(root, D.POINTS_FILE)))
+            t = doc["trials"][-1]
+            self.assertEqual((len(asked), {m for _, m, _ in asked}, {p for _, _, p in asked}), (D.POINTS_WINDOWS, {"the-pointer"}, {True}))      # one model, six questions
+            self.assertEqual((t["the_readers_are"], t["a_sounding_of_one_reader"], t["the_gate_is_passed"], t["windows_read_by_two"], t["readings"]), (D.POINTING_READER, True, False, 0, 6))
+            first, second, third = t["windows"][0], t["windows"][1], t["windows"][2]
+            self.assertEqual((first["beside_an_earlier_reading"]["by"], first["beside_an_earlier_reading"]["compare"]["moments_both_gave"], first["beside_an_earlier_reading"]["compare"]["within_near"]),
+                             ("a-writer", 21, 21))                                               # the reading in which something moves, not the still one
+            self.assertEqual((second["beside_an_earlier_reading"]["compare"]["moments_both_gave"], "beside_an_earlier_reading" in third), (4, False))
+            self.assertEqual((t["parts_set_beside_an_earlier_reading"], t["set_beside_earlier_readings"]["moments_both_gave"], rec["errors"]), (2, 25, []))
+            self.assertTrue(D.points_due(doc, "2026-12-30"))                                       # a sounding is no whole trial of the heavier watchers: the night still takes its turn
+            self.assertEqual(len(doc["trials"]), 2)
+        with tempfile.TemporaryDirectory() as root:                                                # no such model can be asked: a note, nothing written, no error
+            self.world(root)
+            rec = D.run_sounding(root, llm=type("L", (), {"pointing_models": lambda self: []})(), pace=0)
+            self.assertEqual((rec["errors"], os.path.exists(os.path.join(root, D.POINTS_FILE))), ([], False))
+        self.assertIn('deepwatch.run_sounding() if (not daily and "pointing" in (only or []))', open(R.__file__, encoding="utf-8").read())
+
     def test_a_service_that_does_not_answer_stops_the_trial_after_two_questions_and_fails_no_run(self):
         # 29 December 2026, run 174: the two heavier free watchers answered "unavailable" for half an hour; the trial would have
         # asked twelve questions, waited minutes on each, and ended the run with an error nobody could act on.

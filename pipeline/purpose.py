@@ -75,6 +75,13 @@ PURPOSE = OrderedDict((
         "Control of the whole road (19 December 2026): 'I want to feel that there is absolute control of the concept of turning crumbs into one piece': that every available source that "
         "has information in it is commanded, that the way to take the information out of each is known, and that all of it is consolidated into one body of evidence, from which one can go "
         "quickly to the next stage: the agent that works with the client on the dance."]),
+    ("the_breakthrough", [
+        "The owner, 30 December 2026: 'This whole process is the breakthrough we need. If you solve it, we have a business; if you do not, there is no business here.' "
+        "Every AI here is to understand that it is to be solved absolutely.",
+        "The films: to see all the films of all the dances, to understand what is seen, and to turn it into code that a platform can understand and act on.",
+        "The music: made for each dance, original, with no problem of rights, authentic to its source; fitted to the moves, slowed and sped with them; simple moves first, then more complex.",
+        "A very low payment that solves a bottleneck is allowed. Not for profit: the lower the cost, the more it can be free for people everywhere.",
+        "Where each stands and what counts as solved: LEDGER.md, 'The breakthrough and its bottlenecks'."]),
     ("what_this_asks", [
         "That BDF cannot harm is not given by dancing being good: it is built into what a visit does and shown. The body moves, the visit ends, the person is led to other people.",
         "Time spent is not the measure of success (the owner, 13 December 2026): what happened to the person is.",

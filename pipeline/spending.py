@@ -11,7 +11,10 @@ import datetime as dt
 import json
 from pathlib import Path
 
-FAMILIES = ("flash-lite", "flash")          # never "pro": not part of the free lane
+FAMILIES = ("flash-lite", "flash", "robotics-er")   # never "pro": not part of the free lane. "robotics-er" (30 December 2026): the provider's model made for
+                                                    # pointing at places in a picture; its price list gives it a free lane. No question goes to it in the ordinary order
+                                                    # of models: only the trial of points asks it, by name of the family (common.py, pointing_models)
+POINTING = "robotics-er"
 SKIP = ("image", "tts", "live", "audio", "embedding", "thinking", "exp", "dialog", "computer-use", "robotics",
         "deep-research", "veo", "imagen", "learnlm", "gemma", "aqa", "nano", "vision", "8b", "omni", "lyria", "pro")
 
@@ -21,8 +24,10 @@ class SpendingBlocked(RuntimeError):
 
 
 def family_of(model):
-    """'flash-lite' | 'flash' | None for a Gemini model name; None for anything outside the free lane."""
+    """'flash-lite' | 'flash' | 'robotics-er' | None for a Gemini model name; None for anything outside the free lane."""
     low = str(model or "").lower()
+    if low.startswith("gemini-" + POINTING) and "latest" not in low:
+        return POINTING
     if not low.startswith("gemini-") or "latest" in low or any(k in low for k in SKIP):
         return None
     return "flash-lite" if "flash-lite" in low else ("flash" if "flash" in low else None)

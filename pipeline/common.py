@@ -379,10 +379,16 @@ class LLM:
         names = self.allowance.models("gemini") + [m for fam in order for m in lane.get(fam, [])]
         return [m for m in dict.fromkeys(names) if m not in self.dead]
 
+    def pointing_models(self):
+        """The provider's models made for pointing at places in a picture (30 December 2026), when the guard of spending lists their family.
+        They stand in no question's ordinary order: a question reaches them only with prefer="pointing" (the trial of points)."""
+        from .spending import POINTING
+        return [m for m in self._gemini_free_lane().get(POINTING, []) if m not in self.dead]
+
     def _pace(self, model):
         """Stay under the free tier's per-minute limits (flash 5 a minute, flash-lite 15) instead of collecting 429s."""
         from .spending import family_of
-        gap = {"flash": 12.5, "flash-lite": 4.2}.get(family_of(model), 0)
+        gap = {"flash": 12.5, "flash-lite": 4.2, "robotics-er": 12.5}.get(family_of(model), 0)
         wait = self._last_call.get(model, 0) + gap - time.time()
         if 0 < wait <= 15:
             time.sleep(wait)
@@ -574,6 +580,8 @@ class LLM:
             order += [("openai", m) for m in self.openai_models(strong)]
         if prefer == "openai":
             order = [o for o in order if o[0] == "openai"] + [o for o in order if o[0] != "openai"]
+        if prefer == "pointing":                     # this question is for the models made for pointing and for no other
+            order = [("gemini", m) for m in self.pointing_models()] if self.gemini_key else []
         return [o for o in order if o[1] not in (avoid or ())]
 
     def askable(self, strong=False, video=False, avoid=None):

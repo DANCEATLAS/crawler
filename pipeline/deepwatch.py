@@ -676,17 +676,112 @@ def points_due(doc, day):
         return True
 
 
-def point(llm, yid, start, end, only):
-    """One reading of one window by the one model named in `only`: the places of the two ankles at fixed moments. -> (reading or None, the model that answered)"""
+def point(llm, yid, start, end, only, pointing=False):
+    """One reading of one window by the one model named in `only`: the places of the two ankles at fixed moments. -> (reading or None, the model that answered)
+    `pointing`: the question goes to the provider's models made for pointing and to no other (30 December 2026)."""
+    seconds = end - start
+    if pointing:
+        jd = llm.json(POINT_SYSTEM, "THE PART OF THE LESSON: from second %d to second %d of the film. THE MOMENTS, in seconds from the start of the part: %s."
+                      % (start, end, ", ".join("%.1f" % t for t in moments(seconds))),
+                      strong=False, temperature=0.0, max_tokens=8000, video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=seconds, video_start=start,
+                      prefer="pointing", avoid={m for m in llm.pointing_models() if m != only}, video_fps=POINTS_FPS, video_detail=True)
+        return tidy_points(jd, seconds), llm.last_model
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
     others = {m for m in llm.gemini_models(False) if m != only}
-    seconds = end - start
     jd = llm.json(POINT_SYSTEM, "THE PART OF THE LESSON: from second %d to second %d of the film. THE MOMENTS, in seconds from the start of the part: %s."
                   % (start, end, ", ".join("%.1f" % t for t in moments(seconds))),
                   strong=only in writers, temperature=0.0, max_tokens=8000 if only in writers else 4000,      # 29 December: the one reading a heavier watcher gave broke off after 8 moments of 49
                   video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=seconds, video_start=start,
                   avoid=others if only in writers else writers | others, video_fps=POINTS_FPS, video_detail=True)
     return tidy_points(jd, seconds), llm.last_model
+
+
+POINTING_READER = "the provider's model made for pointing"
+
+
+def earlier_reading(doc, row, not_by):
+    """The fullest reading of the same part of the same film that an earlier trial holds from another model. -> (model, day, reading) or None"""
+    best = None
+    for t in (doc or {}).get("trials") or []:
+        for w in t.get("windows") or []:
+            if (w.get("youtube_id"), w.get("start_s"), w.get("end_s")) != (row["youtube_id"], row["start_s"], row["end_s"]):
+                continue
+            for model, reading in (w.get("readings") or {}).items():
+                given = sum(1 for x in (reading or {}).get("samples") or [] if x.get("a") and x.get("b"))
+                if model != not_by and given and not still(reading) and (best is None or given >= best[0]):
+                    best = (given, model, t.get("on"), reading)
+    return best[1:] if best else None
+
+
+def run_sounding(root=".", llm=None, pace=None, windows=None):
+    """30 December 2026, by hand (`points`, the word `pointing`). The provider's model made for pointing at places in a picture is asked the trial's own
+    question on the trial's own parts of lessons. It is one reader, so no gate is read from it: the gate is for two readers of different models. Each
+    reading is counted for whether an ankle ever moves in it, and set beside the fullest reading of the same part that an earlier trial holds from
+    another model, by the trial's own arithmetic. Nothing here enters a profile or an inner film."""
+    rep, day = Report("points"), today()
+    if llm is None:
+        from .common import LLM
+        llm = LLM()
+    pace = PACE if pace is None else pace
+    readers = llm.pointing_models()[:1]
+    trial = jload(os.path.join(root, FILE), {}) or {}
+    todo = [w for w in (trial.get("windows") or []) if isinstance(w, dict) and w.get("youtube_id")][:POINTS_WINDOWS if windows is None else windows]
+    doc = jload(os.path.join(root, POINTS_FILE), {}) or {}
+    doc.setdefault("trials", [])
+    if not readers or not todo:
+        rep.note("the sounding by the model made for pointing was not read: %d such models can be asked now (the guard of spending lists the family, and the "
+                 "provider's list of models names one), %d windows" % (len(readers), len(todo)))
+        return rep.finish()
+    model = readers[0]
+    test, last, silent = {"on": day, "readers": [model], "the_readers_are": POINTING_READER, "asked_by": "a session, by hand", "a_sounding_of_one_reader": True,
+                          "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}, 0.0, 0
+    for w in todo:
+        if silent >= SILENT_ENOUGH:
+            break
+        row = {"slug": w.get("slug"), "youtube_id": w["youtube_id"], "start_s": w.get("start_s"), "end_s": w.get("end_s"), "moments_asked": len(moments(w["end_s"] - w["start_s"])), "readings": {}, "compare": None}
+        wait = pace - (time.time() - last)
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            reading, by = point(llm, w["youtube_id"], w["start_s"], w["end_s"], model, pointing=True)
+        except Exception:                           # noqa: BLE001 (an answer that cannot be read is no answer)
+            reading, by = None, None
+        last = time.time()
+        rep.inc("questions")
+        silent = silent + 1 if by is None else 0
+        rep.inc("questions_no_watcher_answered", 1 if by is None else 0)
+        if reading and by == model:
+            row["readings"][model] = reading
+            rep.inc("readings")
+            rep.inc("moments_with_both_ankles", sum(1 for x in reading["samples"] if x["a"] and x["b"]))
+            rep.inc("moments_asked_of_a_reader", row["moments_asked"])
+            beside = earlier_reading(doc, row, model)
+            if beside:
+                row["beside_an_earlier_reading"] = {"by": beside[0], "on": beside[1], "compare": agree_points(reading, beside[2])}
+        test["windows"].append(row)
+        rep.inc("windows")
+    pairs = [w["beside_an_earlier_reading"]["compare"] for w in test["windows"] if w.get("beside_an_earlier_reading")]
+    readings = [r for w in test["windows"] for r in w["readings"].values()]
+    test["windows_read_by_two"] = 0
+    test["set_beside_earlier_readings"] = total = added_points(pairs)
+    test["parts_set_beside_an_earlier_reading"] = len(pairs)
+    test["the_gate_is_passed"] = False
+    test["why_no_gate_is_read"] = "one reader was asked: the gate is for two readers of different models"
+    test["readings"], test["readings_in_which_no_ankle_ever_moves"] = len(readings), sum(1 for r in readings if still(r))
+    if silent >= SILENT_ENOUGH:
+        test["stopped"] = "the model did not answer %d questions in a row" % silent
+    doc["trials"].append(test)
+    jsave(os.path.join(root, POINTS_FILE), doc)
+    for k in ("moments_both_gave", "within_near", "within_nearish", "pairs_of_moments_compared", "same_moving_ankle", "of_them_an_ankle_moved", "same_where_an_ankle_moved", "leaps"):
+        rep.inc(k, total[k])
+    rep.inc("readings_in_which_no_ankle_ever_moves", test["readings_in_which_no_ankle_ever_moves"])
+    rep.inc("parts_set_beside_an_earlier_reading", len(pairs))
+    rep.note("a sounding by the model made for pointing (%s): %d of %d parts read; readings in which no ankle ever moves: %d of %d; set beside an earlier reading of the same "
+             "part by another model for %d parts: both ankles given by both at %d moments, within %d of a thousand of each other at %d, in the middle %s apart; an ankle moved "
+             "between %d of %d pairs of moments and both name the same ankle at %d of them. One reader: no gate is read from it"
+             % (model, len(readings), len(test["windows"]), test["readings_in_which_no_ankle_ever_moves"], len(readings), len(pairs), total["moments_both_gave"], NEAR,
+                total["within_near"], total["apart_in_the_middle"], total["of_them_an_ankle_moved"], total["pairs_of_moments_compared"], total["same_where_an_ankle_moved"]))
+    return rep.finish()
 
 
 def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightly=False):
