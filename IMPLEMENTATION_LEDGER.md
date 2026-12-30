@@ -1476,4 +1476,6 @@ The owner, 08:55: a very low payment that solves the question is allowed; the bo
 
 **At the provider, by a session, told to the owner in the same message:** an empty project of its own for the paid key ("Dance Atlas paid": free lane, no key). The window that offered to make a key in it was closed without making one. The first screen of its billing was left open for him. Nothing was paid.
 
+**Pull request 156:** in the night the heavier watchers are asked their few questions first and the trial by moments after them, so that it is the newest trial in `pipeline_state/points_trial.json`: the one the daily reading tells the owner about. The daily reading's own instruction was not changed.
+
 **Not done:** the gate has not been read with one second a question (tonight's night is the first that can); the code of a paid lane; a piece of music.
