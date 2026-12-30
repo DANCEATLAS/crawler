@@ -44,7 +44,7 @@ class TheBody(unittest.TestCase):
             self.assertIn(words, B.BODY_SYSTEM)
         self.assertTrue(all('"%s"' % p in B.BODY_SYSTEM for p in B.BODY))
         src = open(R.__file__, encoding="utf-8").read()
-        self.assertIn('body.run() if (not daily and "body" in (only or []))', src)
+        self.assertIn('body.run(pointing="pointing" in (only or [])) if (not daily and "body" in (only or []))', src)
         self.assertNotIn("download", open(B.__file__, encoding="utf-8").read().split('"""', 2)[2].lower())      # it takes no film: the film is shown to the service's own model by its address
 
     def test_what_a_reader_wrote_is_made_safe_and_a_body_no_body_makes_is_named(self):
@@ -84,7 +84,7 @@ class TheBody(unittest.TestCase):
             world(root)
             asked = []
 
-            def body_moment(llm, yid, second, only):
+            def body_moment(llm, yid, second, only, pointing=False):
                 asked.append((yid, second, only))
                 if only == "reader-spent-lite":
                     return None, None
@@ -113,6 +113,50 @@ class TheBody(unittest.TestCase):
             with patch.object(B, "body_moment", return_value=(None, None)):
                 rec = B.run(root, llm=Agent())
             self.assertEqual((rec["errors"], os.path.exists(os.path.join(root, B.BODY_FILE)), rec["counters"]["body_questions"]), ([], False, 4))
+
+    def test_the_model_made_for_pointing_reads_first_when_asked_by_word_and_the_trial_stops_when_one_reader_is_left(self):
+        # 30 December 2026, afternoon: of the lighter watchers one answered and one hung, so the second reader is the provider's model made for pointing.
+        # Its free lane is twenty questions a day: the trial reads what both read and stops, and one question may not take the engine's two minutes.
+        class WithPointer(Agent):
+            timeout_fast = 120
+
+            def pointing_models(self):
+                return ["the-pointer", "an-older-pointer"]
+        with tempfile.TemporaryDirectory() as root:
+            world(root)
+            asked, limits = [], []
+
+            def body_moment(llm, yid, second, only, pointing=False):
+                asked.append((yid, second, only, pointing))
+                limits.append(llm.timeout_fast)
+                if only == "the-pointer" and len([q for q in asked if q[2] == "the-pointer"]) > 6:
+                    return None, None                                                            # its day is spent after six questions
+                return {"facing": "camera", "first": standing(x=300 + 40 * (second - 10)), "half": standing(x=320 + 40 * (second - 10))}, only
+
+            llm = WithPointer()
+            with patch.object(B, "today", return_value="2026-12-30"), patch.object(B, "body_moment", side_effect=body_moment):
+                rec = B.run(root, llm=llm, pointing=True)
+            t = json.load(open(os.path.join(root, B.BODY_FILE)))["trials"][-1]
+            self.assertEqual((t["readers"], t["made_for_pointing"], asked[0], asked[1]),
+                             (["the-pointer", "reader-a-lite"], ["the-pointer"], ("film0000000", 10, "the-pointer", True), ("film0000000", 10, "reader-a-lite", False)))
+            self.assertEqual((t["windows"][0]["seconds_answered"], len(t["windows"]), t["between_two_readers"]["moments_both_read"]), ({"the-pointer": 6, "reader-a-lite": 10}, 1, 12))
+            self.assertIn("the-pointer", t["stopped"])
+            self.assertEqual(len([q for q in asked if q[2] == "the-pointer"]), 6 + B.BODY_SILENT)       # four seconds of nothing, and it is not asked again
+            self.assertEqual((set(limits), llm.timeout_fast, rec["errors"]), ({B.TRIAL_TIMEOUT}, 120, []))  # a question may take 45 seconds here, and the engine's own limit is put back
+        with tempfile.TemporaryDirectory() as root:                                              # without the word the lighter watchers read, and the pointer is asked only if one of them is missing
+            world(root, windows=1)
+            asked = []
+
+            def both(llm, yid, second, only, pointing=False):
+                asked.append(only)
+                return {"facing": "side", "first": standing(), "half": standing()}, only
+            with patch.object(B, "today", return_value="2026-12-30"), patch.object(B, "body_moment", side_effect=both):
+                B.run(root, llm=WithPointer())
+            self.assertEqual(set(asked), {"reader-a-lite", "reader-b-lite"})
+            asked.clear()
+            with patch.object(B, "today", return_value="2026-12-30"), patch.object(B, "body_moment", side_effect=both):
+                B.run(root, llm=WithPointer(readers=("reader-a-lite",)))
+            self.assertEqual(set(asked), {"reader-a-lite", "the-pointer"})
 
 
 if __name__ == "__main__":
