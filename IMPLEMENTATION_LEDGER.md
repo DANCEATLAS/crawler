@@ -1478,4 +1478,6 @@ The owner, 08:55: a very low payment that solves the question is allowed; the bo
 
 **Pull request 156:** in the night the heavier watchers are asked their few questions first and the trial by moments after them, so that it is the newest trial in `pipeline_state/points_trial.json`: the one the daily reading tells the owner about. The daily reading's own instruction was not changed.
 
+**Pull request 157:** the night gives the trial by moments twenty minutes and keeps what was read. On the morning of 30 December a lighter watcher once took two minutes over one second of film and gave nothing; a hundred and twenty such questions would be the night. A hand-run has no such bound.
+
 **Not done:** the gate has not been read with one second a question (tonight's night is the first that can); the code of a paid lane; a piece of music.

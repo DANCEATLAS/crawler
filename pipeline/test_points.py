@@ -275,9 +275,36 @@ class TheTrial(unittest.TestCase):
             self.assertEqual((order.index("moment"), order.count("moment")), (12, 2 * 10 * D.MOMENT_WINDOWS))                         # the heavier watchers are asked their few first
             c = rec["counters"]
             self.assertEqual((c["by_moments_questions"], c["by_moments_readings"], c["questions"], c["readings"], rec["errors"]), (80, 8, 12, 12, []))
+            self.assertNotIn("stopped", by_moments)
             self.assertFalse(D.moments_due(doc, "2026-12-31"))                                   # a whole one is held: the next night does not ask again
             with patch.object(D, "today", return_value="2026-12-31"), patch.object(D, "moment", side_effect=AssertionError("asked again")), patch.object(D, "point", side_effect=point):
                 D.run_points(root, llm=self.agent(), pace=0, nightly=True)
+
+    def test_the_night_gives_the_trial_by_moments_a_bounded_time_and_keeps_what_was_read(self):
+        # 30 December 2026: a lighter watcher once took two minutes over one second of film and gave nothing. A hundred and twenty such questions would be the
+        # night, so the night's own turn is bounded; a hand-run is not.
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            clock = [1000.0]
+
+            def moment(llm, yid, second, only, pointing=False):
+                clock[0] += 60                                                                   # every question takes a minute
+                return {"feet_seen": "yes", "first": {"a": [800, 300 + 40 * (second - 10)], "b": [805, 900]}, "half": {"a": [800, 300 + 40 * (second - 10)], "b": [805, 900]}}, only
+
+            with patch.object(D, "today", return_value="2026-12-30"), patch.object(D, "moment", side_effect=moment), patch.object(D.time, "time", side_effect=lambda: clock[0]):
+                rep = D.Report("points")
+                D._moments(rep, "2026-12-30", root, self.agent(), None, False, D.BY_THE_NIGHT)
+            t = json.load(open(os.path.join(root, D.POINTS_FILE)))["trials"][-1]
+            self.assertIn("%d minutes" % D.MOMENT_MINUTES, t["stopped"])
+            self.assertEqual((len(t["windows"]), t["windows"][0]["seconds_answered"], t["windows"][1]["seconds_answered"]),
+                             (2, {"reader-a-lite": 10, "reader-b-lite": 10}, {"reader-a-lite": 2, "reader-b-lite": 2}))                  # what was read is kept; the other two parts are not begun
+            self.assertLessEqual(rep.counters["by_moments_questions"], D.MOMENT_MINUTES + 4)
+        with tempfile.TemporaryDirectory() as root:                                              # by hand there is no such bound
+            self.world(root, windows=1)
+            clock = [1000.0]
+            with patch.object(D, "today", return_value="2026-12-30"), patch.object(D, "moment", side_effect=moment), patch.object(D.time, "time", side_effect=lambda: clock[0]):
+                D.run_moments(root, llm=self.agent())
+            self.assertNotIn("stopped", json.load(open(os.path.join(root, D.POINTS_FILE)))["trials"][-1])
 
     def test_a_service_that_does_not_answer_stops_the_trial_after_two_questions_and_fails_no_run(self):
         # 29 December 2026, run 174: the two heavier free watchers answered "unavailable" for half an hour; the trial would have
