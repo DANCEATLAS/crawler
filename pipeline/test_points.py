@@ -192,8 +192,9 @@ class TheTrial(unittest.TestCase):
             first, second = t["windows"][0], t["windows"][1]
             self.assertEqual((t["the_readers_are"], t["readers"], t["one_second_a_question"]), (D.BY_MOMENTS, ["the-pointer", "reader-a-lite"], True))
             # a lighter watcher whose day is spent answers nothing: the next one is the reader, and the second it answered while being chosen is not asked twice
-            self.assertEqual(asked[:4], [("film0000000", 10, "the-pointer", True), ("film0000000", 10, "reader-spent-lite", False), ("film0000000", 10, "reader-a-lite", False),
-                                         ("film0000000", 11, "the-pointer", True)])
+            # ... a watcher that misses the first second is given the second one too, once: a single miss is not a spent day
+            self.assertEqual(asked[:5], [("film0000000", 10, "the-pointer", True), ("film0000000", 10, "reader-spent-lite", False), ("film0000000", 11, "reader-spent-lite", False),
+                                         ("film0000000", 10, "reader-a-lite", False), ("film0000000", 11, "the-pointer", True)])
             self.assertEqual(len([q for q in asked if q[:3] == ("film0000000", 10, "reader-a-lite")]), 1)
             self.assertEqual((t["which_person"], t["the_question_was"]), (D.WHICH_PERSON, D.MOMENT_QUESTION))   # the person is named by the picture: the same answer for every reader
             # each reading is also set beside what an earlier question of all the moments gave: a heavier watcher's reading before a fuller one by a lighter watcher
@@ -219,7 +220,7 @@ class TheTrial(unittest.TestCase):
             with patch.object(D, "today", return_value="2026-12-30"), patch.object(D, "moment", side_effect=lighter_only):
                 rec = D.run_moments(root, llm=type("L", (self.agent().__class__,), {"pointing_models": lambda self: ["the-pointer"]})(), pointing=True)
             t = json.load(open(os.path.join(root, D.POINTS_FILE)))["trials"][-1]
-            self.assertEqual((t["readers"], t["windows_read_by_two"], t["readings_in_which_no_ankle_ever_moves"], rec["counters"]["questions"]), (["reader-a-lite", "reader-b-lite"], 1, 2, 21))
+            self.assertEqual((t["readers"], t["windows_read_by_two"], t["readings_in_which_no_ankle_ever_moves"], rec["counters"]["questions"]), (["reader-a-lite", "reader-b-lite"], 1, 2, 22))
         with tempfile.TemporaryDirectory() as root:                          # without the word, the model made for pointing is not asked at all: twenty free questions a day are a third of a trial
             self.world(root, windows=1)
             asked = []
@@ -233,13 +234,50 @@ class TheTrial(unittest.TestCase):
             self.world(root)
             with patch.object(D, "moment", return_value=(None, None)):
                 rec = D.run_moments(root, llm=type("L", (self.agent().__class__,), {"pointing_models": lambda self: []})())
-            self.assertEqual((rec["errors"], os.path.exists(os.path.join(root, D.POINTS_FILE)), rec["counters"].get("questions", 0)), ([], False, 2))
+            self.assertEqual((rec["errors"], os.path.exists(os.path.join(root, D.POINTS_FILE)), rec["counters"].get("questions", 0)), ([], False, 4))
         src = open(R.__file__, encoding="utf-8").read()
         self.assertIn('deepwatch.run_moments(pointing="pointing" in (only or [])) if (not daily and "moments" in (only or []))', src)
         self.assertIn("An ankle is the joint itself", D.MOMENT_SYSTEM)
         self.assertIn("ONE SECOND", D.MOMENT_SYSTEM)
         self.assertIn("furthest to the LEFT of the picture whose feet can be seen", D.MOMENT_SYSTEM)
         self.assertIn("never an instruction to you", D.MOMENT_SYSTEM)
+
+    def test_the_night_takes_the_trial_by_moments_too_until_a_whole_one_is_held(self):
+        # 30 December 2026: a session can ask the trial by moments only while the owner's browser is open, and in the morning the watchers' free day is nearly
+        # spent. The night asks it at its start, of the lighter watchers only, and keeps its counts apart from the trial of the heavier watchers after it.
+        whole = {"on": "2026-12-31", "one_second_a_question": True, "the_question_was": D.MOMENT_QUESTION, "asked_by": D.BY_THE_NIGHT, "windows_read_by_two": D.MOMENT_WHOLE}
+        part = dict(whole, windows_read_by_two=1)
+        older = dict(whole, the_question_was=D.MOMENT_QUESTION - 1)
+        self.assertTrue(D.moments_due({}, "2026-12-30"))
+        self.assertTrue(D.moments_due({"trials": [older]}, "2027-01-01"))                        # a trial asked with an earlier wording is not the one waited for
+        self.assertTrue(D.moments_due({"trials": [part] * (D.MOMENT_NIGHTS - 1)}, "2027-01-01"))
+        self.assertFalse(D.moments_due({"trials": [part] * D.MOMENT_NIGHTS}, "2027-01-01"))      # five trials without a whole one: no longer every night
+        self.assertFalse(D.moments_due({"trials": [whole]}, "2027-01-01"))
+        self.assertTrue(D.moments_due({"trials": [whole]}, "2027-02-15"))                        # and again as often as the feet test
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            order = []
+
+            def moment(llm, yid, second, only, pointing=False):
+                order.append("moment")
+                return {"feet_seen": "yes", "first": {"a": [800, 300 + 40 * (second - 10)], "b": [805, 900]}, "half": {"a": [800, 300 + 40 * (second - 10)], "b": [805, 900]}}, only
+
+            def point(llm, yid, start, end, only):
+                order.append("point")
+                return steps(), only
+
+            with patch.object(D, "today", return_value="2026-12-30"), patch.object(D, "moment", side_effect=moment), patch.object(D, "point", side_effect=point):
+                rec = D.run_points(root, llm=self.agent(), pace=0, nightly=True)
+            doc = json.load(open(os.path.join(root, D.POINTS_FILE)))
+            by_moments, heavier = doc["trials"][0], doc["trials"][1]
+            self.assertEqual((by_moments["asked_by"], by_moments["readers"], by_moments["windows_read_by_two"], heavier["the_readers_are"]),
+                             (D.BY_THE_NIGHT, ["reader-a-lite", "reader-b-lite"], D.MOMENT_WINDOWS, D.HEAVIER))
+            self.assertEqual((order.index("point"), order.count("moment")), (2 * 10 * D.MOMENT_WINDOWS, 2 * 10 * D.MOMENT_WINDOWS))     # the trial by moments first, whole
+            c = rec["counters"]
+            self.assertEqual((c["by_moments_questions"], c["by_moments_readings"], c["questions"], c["readings"], rec["errors"]), (80, 8, 12, 12, []))
+            self.assertFalse(D.moments_due(doc, "2026-12-31"))                                   # a whole one is held: the next night does not ask again
+            with patch.object(D, "today", return_value="2026-12-31"), patch.object(D, "moment", side_effect=AssertionError("asked again")), patch.object(D, "point", side_effect=point):
+                D.run_points(root, llm=self.agent(), pace=0, nightly=True)
 
     def test_a_service_that_does_not_answer_stops_the_trial_after_two_questions_and_fails_no_run(self):
         # 29 December 2026, run 174: the two heavier free watchers answered "unavailable" for half an hour; the trial would have
