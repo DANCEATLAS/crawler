@@ -1,4 +1,4 @@
-"""The whole body, one second of film a question (30 December 2026, afternoon; by hand: `points`, the word `body`).
+"""The whole body, one second of film a question (30 December 2026, afternoon; by hand: `points`, the word `body`; and in the night's own turn).
 
 The owner, that day at 14:30: 'not only a leg up and a leg down but the whole movement, the body in a mapping of all the joints'; and what interests him
 more than anything is to know that the solutions are possible. The same morning the trial of points had shown that the lawful watcher of a film (the video
@@ -7,8 +7,16 @@ at a time. This asks the same small question for thirteen points of one body, of
 
 It is a measure and nothing more: what it writes enters no profile and no inner film, and no figure is moved by it. Its gate was written before any
 reading. It reads no film itself: the film stays with the video service and is shown only to that service's own model.
+
+The first trial (run 189, that afternoon; the provider's model made for pointing and one lighter watcher, 44 moments of a salsa lesson): no frame was a
+body no body makes; of 571 places both gave, 289 lay within 30 of a thousand of each other; no point passed by itself; in 20 moments the two named the
+dancer's left and right the other way round; where an ankle moved, by either reader, both named the same ankle 4 times of 20. Read by name, the two
+agree on where a point is across the picture and differ on its height. So the trial also writes how far apart the two are across the picture and in
+height, each by itself. The same day it took the night's turn: the pointing model's free lane is some twenty questions a day, a third of one gate, so
+the night reads a different part of a lesson each night and the gate is also read over all the parts the same two readers hold.
 """
 import os
+import time
 
 from .common import Report, jload, jsave, today
 from . import deepwatch as D
@@ -22,6 +30,9 @@ ENOUGH_POINTS = 10        # of the thirteen points: so many have to pass, each b
 LIMB = 0.6                # of the height from the head to the ankles: no arm bone and no leg bone is longer
 FEW_WRONG = 20            # one frame in so many may be a body no body makes
 BODY_QUESTION = 1         # which wording of the question a trial was asked with
+BODY_MINUTES = 20         # the night gives the trial this long and keeps what was read
+WHOLE_BODY = "one second a question, thirteen points of one body: two readers of different models"
+BY_HAND = "a session, by hand"
 TRIAL_TIMEOUT = 45        # seconds one question may take. A second of film is a small question: on 30 December a lighter watcher hung on it for the engine's
                           # whole two minutes, four times of four, and a trial of a hundred and twenty questions cannot wait so
 THE_BODY_GATE = ("two readers of different models, asked one second of film a question: over at least %d moments read by both, at least %d of the thirteen points are "
@@ -98,27 +109,32 @@ def agree_bodies(one, two):
     better with left and right changed over is counted so, and compared that way: which side is the dancer's own left is its own question."""
     by = {f["t"]: f["p"] for f in (two or {}).get("frames") or []}
     points = {p: {"both": 0, "near": 0, "nearish": 0} for p in BODY}
-    moments, other_way, far = 0, 0, []
+    moments, other_way, far, across, height = 0, 0, [], [], []
     for f in (one or {}).get("frames") or []:
         g = by.get(f["t"])
         if g is None:
             continue
         def gaps(h):
             return {p: D.apart(f["p"][p], h[p]) for p in BODY if f["p"].get(p) and h.get(p)}
-        straight, crossed = gaps(g), gaps(swapped(g))
+        other = swapped(g)
+        straight, crossed = gaps(g), gaps(other)
         if not straight:
             continue
         moments += 1
         if crossed and len(crossed) >= len(straight) and sum(crossed.values()) / len(crossed) < 0.8 * sum(straight.values()) / len(straight):
             other_way += 1
             straight = crossed
+        else:
+            other = g
         for p, v in straight.items():
             points[p]["both"] += 1
             points[p]["near"] += v <= D.NEAR
             points[p]["nearish"] += v <= D.NEARISH
             far.append(v)
+            height.append(abs(f["p"][p][0] - other[p][0]))  # a place is [y, x]: the first number is the height in the picture
+            across.append(abs(f["p"][p][1] - other[p][1]))
     return {"moments_both_read": moments, "frames_that_fit_better_with_the_sides_changed_over": other_way, "points": points,
-            "apart": sorted(int(round(v)) for v in far)}
+            "apart": sorted(int(round(v)) for v in far), "across": sorted(across), "height": sorted(height)}
 
 
 def added_bodies(pairs):
@@ -128,6 +144,9 @@ def added_bodies(pairs):
     out["places_given_by_both"] = len(every)
     out["within_near"], out["within_nearish"] = sum(1 for v in every if v <= D.NEAR), sum(1 for v in every if v <= D.NEARISH)
     out["apart_in_the_middle"] = every[len(every) // 2] if every else None
+    for way, name in (("across", "apart_across_the_picture_in_the_middle"), ("height", "apart_in_height_in_the_middle")):
+        each = sorted(v for p in pairs for v in p.get(way) or [])      # the first trial was counted before the two were told apart
+        out[name] = each[len(each) // 2] if each else None
     out["points_that_pass"] = sorted(p for p in BODY if out["points"][p]["both"] and out["points"][p]["near"] * 10 >= out["points"][p]["both"] * 9)
     return out
 
@@ -149,10 +168,87 @@ def ankles_by_the_picture(reading):
     return {"samples": out}
 
 
+def part_of(w):
+    return (w.get("youtube_id"), w.get("start_s"), w.get("end_s"))
+
+
+def in_turn(doc, parts):
+    """The parts of lessons in the night's order: one that no trial has read by two readers before any other, then the one read longest ago."""
+    last = {}
+    for i, t in enumerate((doc or {}).get("trials") or []):
+        for w in t.get("windows") or []:
+            if w.get("compare"):
+                last[part_of(w)] = i
+    return sorted(parts, key=lambda w: last.get(part_of(w), -1))
+
+
+def held_by(doc, readers, question):
+    """The newest reading of each part of a lesson by these two readers, with the question as it now stands: what the nights add up to."""
+    rows = {}
+    for t in (doc or {}).get("trials") or []:
+        if t.get("the_question_was") != question:
+            continue
+        for w in t.get("windows") or []:
+            if w.get("compare") and all(((w.get("readings") or {}).get(m) or {}).get("frames") for m in readers):
+                rows[part_of(w)] = w
+    return list(rows.values())
+
+
+def over(rows, readers):
+    """The gate read over several parts held from the same two readers, counted again from the frames themselves."""
+    one, two = readers
+    total = added_bodies([agree_bodies(w["readings"][one], w["readings"][two]) for w in rows])
+    wrong = {m: (sum(1 for w in rows for f in w["readings"][m]["frames"] if no_body_makes(f["p"])), sum(len(w["readings"][m]["frames"]) for w in rows)) for m in readers}
+    ankles = D.added_points([D.agree_points(ankles_by_the_picture(w["readings"][one]), ankles_by_the_picture(w["readings"][two])) for w in rows])
+    return {"parts": len(rows), "between_two_readers": total, "frames_no_body_makes": {m: {"of": wrong[m][1], "no_body": wrong[m][0]} for m in readers},
+            "the_gate_is_passed": body_gate(total, wrong), "the_ankles_by_the_picture": ankles, "the_gate_of_points_on_these_ankles": D.points_gate(ankles)}
+
+
+def told_in_the_points_file(root, doc):
+    """The newest whole-body trial read by two readers, written once into the file of the trial of points as its newest trial. The two ankles are two of
+    the thirteen points, so it is that trial read from the whole body; and that file is where the daily reading looks for what was measured. The frames
+    stay in this trial's own file. -> what was written, or nothing"""
+    trials = (doc or {}).get("trials") or []
+    i = max((k for k, t in enumerate(trials) if t.get("windows_read_by_two")), default=None)
+    if i is None:
+        return None
+    points = jload(os.path.join(root, D.POINTS_FILE), {}) or {}
+    if any(isinstance(t, dict) and (t.get("the_whole_body") or {}).get("trial") == i for t in points.get("trials") or []):
+        return None
+    t = trials[i]
+    entry = {"on": t.get("on"), "readers": t.get("readers"), "the_readers_are": WHOLE_BODY, "asked_by": t.get("asked_by"), "one_second_a_question": True,
+             "which_person": t.get("which_person"), "the_question_was": "the whole body, question %s" % t.get("the_question_was"),
+             "windows": [{"slug": w.get("slug"), "youtube_id": w.get("youtube_id"), "start_s": w.get("start_s"), "end_s": w.get("end_s"),
+                          "seconds_answered": w.get("seconds_answered"), "compare": w.get("the_ankles_by_the_picture")} for w in t.get("windows") or []],
+             "windows_read_by_two": t.get("windows_read_by_two"), "between_two_readers": t.get("the_ankles_by_the_picture"),
+             "the_gate_is_passed": bool(t.get("the_gate_of_points_on_these_ankles")),
+             "the_whole_body": {"trial": i, "the_frames_are_in": BODY_FILE.replace(os.sep, "/"), "the_gate": THE_BODY_GATE, "between_two_readers": t.get("between_two_readers"),
+                                "frames_no_body_makes": t.get("frames_no_body_makes"), "the_gate_is_passed": bool(t.get("the_gate_is_passed")),
+                                "over_the_parts_these_two_readers_hold": t.get("over_the_parts_these_two_readers_hold")}}
+    if t.get("stopped"):
+        entry["stopped"] = t["stopped"]
+    points.setdefault("trials", []).append(entry)
+    jsave(os.path.join(root, D.POINTS_FILE), points)
+    return entry
+
+
+def night(rep, day, root=".", llm=None):
+    """The night's own turn, written into the night's report of the trial of points and failing no night (30 December 2026: the owner asked for the
+    whole body, and what is not solved at once is checked every day). The model made for pointing is one of the two readers; it has some twenty free
+    questions a day and no other question of the night reaches it. Each night reads the part of a lesson read longest ago, twenty minutes at most."""
+    _bounded(rep, day, root, llm, None, True, D.BY_THE_NIGHT)
+
+
 def run(root=".", llm=None, windows=None, pointing=False):
     """`pointing` (the word `pointing` beside `body`): the provider's model made for pointing is asked first, as one of the two readers. Its free lane is
     twenty questions a day, so such a trial reads twenty seconds by two and stops. Without the word it is asked only when fewer than two lighter watchers
     answer. A trial stops when fewer than two readers are left: one reader alone compares with nobody."""
+    rep = Report("points")
+    _bounded(rep, today(), root, llm, windows, pointing, BY_HAND)
+    return rep.finish()
+
+
+def _bounded(rep, day, root, llm, windows, pointing, asked_by):
     if llm is None:
         from .common import LLM
         llm = LLM()
@@ -160,19 +256,21 @@ def run(root=".", llm=None, windows=None, pointing=False):
     if was is not None:
         llm.timeout_fast = min(was, TRIAL_TIMEOUT)
     try:
-        return _run(root, llm, windows, pointing)
+        _run(rep, day, root, llm, windows, pointing, asked_by)
     finally:
         if was is not None:
             llm.timeout_fast = was
 
 
-def _run(root, llm, windows, pointing):
-    rep, day = Report("points"), today()
+def _run(rep, day, root, llm, windows, pointing, asked_by):
+    nightly = asked_by == D.BY_THE_NIGHT
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
     lighter = [(m, False) for m in llm.askable(video=True, avoid=writers)]
     pointer = [(m, True) for m in llm.pointing_models()[:1]] if hasattr(llm, "pointing_models") else []
     trial = jload(os.path.join(root, D.FILE), {}) or {}
-    todo = [w for w in (trial.get("windows") or []) if isinstance(w, dict) and w.get("youtube_id")][:BODY_WINDOWS if windows is None else windows]
+    doc = jload(os.path.join(root, BODY_FILE), {}) or {}
+    todo = [w for w in (trial.get("windows") or []) if isinstance(w, dict) and w.get("youtube_id")]
+    todo = in_turn(doc, todo) if nightly else todo[:BODY_WINDOWS if windows is None else windows]
     held = {}
 
     def ask(model, yid, second):
@@ -193,18 +291,28 @@ def _run(root, llm, windows, pointing):
     if len(readers) < 2:
         rep.note("the trial of the whole body was not read: of %d lighter watchers and %d models made for pointing, %d answered one of the first two seconds; %d parts"
                  % (len(lighter), len(pointer), len(readers), len(todo)))
-        return rep.finish()
-    test = {"on": day, "readers": readers, "made_for_pointing": sorted(m for m in readers if m in made_for_pointing), "asked_by": "a session, by hand",
+        told = told_in_the_points_file(root, doc)           # a trial an earlier hand held, not yet told where the daily reading looks
+        if told:
+            rep.inc("body_trials_told_in_the_points_file")
+            rep.note("the trial of the whole body held from %s (asked by %s; %s moments read by both, the gate %s) was written as the newest trial of the file of the trial of points"
+                     % (told["on"], told["asked_by"], (told["the_whole_body"]["between_two_readers"] or {}).get("moments_both_read"),
+                        "passed" if told["the_whole_body"]["the_gate_is_passed"] else "not passed"))
+        return
+    test = {"on": day, "readers": readers, "made_for_pointing": sorted(m for m in readers if m in made_for_pointing), "asked_by": asked_by,
             "one_second_a_question": True, "which_person": D.WHICH_PERSON, "the_question_was": BODY_QUESTION, "frames_a_second": D.POINTS_FPS, "windows": []}
     silent, gone, wrong = {m: 0 for m in readers}, set(), {m: [0, 0] for m in readers}
+    until, late = (time.time() + BODY_MINUTES * 60 if nightly else None), False
     for w in todo:
-        if gone:
+        if gone or late:
             break
         seconds = int(w["end_s"] - w["start_s"])
         row = {"slug": w.get("slug"), "youtube_id": w["youtube_id"], "start_s": w.get("start_s"), "end_s": w.get("end_s"), "readings": {}, "seconds_answered": {}}
         frames, facing = {m: [] for m in readers}, {m: [] for m in readers}
         for s in range(seconds):
             if gone:                                        # one reader alone compares with nobody: the trial stops and keeps what both read
+                break
+            if until is not None and time.time() > until:
+                late = True
                 break
             for model in readers:                           # the two readers take turns: each waits its own gap, and one's wait is the other's turn
                 jd, by = ask(model, w["youtube_id"], int(w["start_s"]) + s)
@@ -241,22 +349,32 @@ def _run(root, llm, windows, pointing):
     test["the_gate_is_passed"] = body_gate(total, {m: tuple(v) for m, v in wrong.items()})
     test["the_ankles_by_the_picture"] = ankles = D.added_points([w["the_ankles_by_the_picture"] for w in read_by_two])
     test["the_gate_of_points_on_these_ankles"] = D.points_gate(ankles)
-    if gone:
-        test["stopped"] = "gave nothing for %d seconds in a row and was not asked again: %s" % (BODY_SILENT, ", ".join(sorted(gone)))
-    doc = jload(os.path.join(root, BODY_FILE), {}) or {}
-    doc.setdefault("what_this_is", "Trials by hand: thirteen points of one body asked of two readers of different models, one second of film a question, and what they agree on by rule. "
-                                   "A measure: nothing here has entered a profile or an inner film, and no figure is moved by it.")
+    why = (["gave nothing for %d seconds in a row and was not asked again: %s" % (BODY_SILENT, ", ".join(sorted(gone)))] if gone else []) + \
+          (["the night's %d minutes for it were over" % BODY_MINUTES] if late else [])
+    if why:
+        test["stopped"] = "; ".join(why)
+    doc["what_this_is"] = ("Trials, by hand and by the night: thirteen points of one body asked of two readers of different models, one second of film a question, and what "
+                           "they agree on by rule. A place is [y, x] of a thousand, from the top and from the left. A measure: nothing here has entered a profile or an "
+                           "inner film, and no figure is moved by it.")
     doc["the_gate"] = THE_BODY_GATE
     doc.setdefault("trials", []).append(test)
+    test["over_the_parts_these_two_readers_hold"] = pooled = over(held_by(doc, readers, BODY_QUESTION), readers) if read_by_two else None
     jsave(os.path.join(root, BODY_FILE), doc)
+    if told_in_the_points_file(root, doc):
+        rep.inc("body_trials_told_in_the_points_file")
     for k in ("moments_both_read", "places_given_by_both", "within_near", "within_nearish", "frames_that_fit_better_with_the_sides_changed_over"):
         rep.inc("body_" + k, total[k])
     rep.inc("body_points_that_pass", len(total["points_that_pass"]))
-    rep.note("the trial of the whole body, one second a question (%s): %d parts, %d read by both; %d moments read by both; of %d places both gave, %d lie within %d of a "
-             "thousand of each other and %d within %d, in the middle %s apart; points that pass by themselves (nine moments of ten): %d of 13 (%s); frames that fit better "
-             "with left and right changed over: %d; frames no body makes: %s; the gate is %s%s"
-             % (", ".join(readers), len(test["windows"]), len(read_by_two), total["moments_both_read"], total["places_given_by_both"], total["within_near"], D.NEAR,
-                total["within_nearish"], D.NEARISH, total["apart_in_the_middle"], len(total["points_that_pass"]), ", ".join(total["points_that_pass"]) or "none",
+    rep.note("the trial of the whole body, one second a question (%s; asked by %s): %d parts, %d read by both; %d moments read by both; of %d places both gave, %d lie within "
+             "%d of a thousand of each other and %d within %d, in the middle %s apart (across the picture %s, in height %s); points that pass by themselves (nine moments of "
+             "ten): %d of 13 (%s); frames that fit better with left and right changed over: %d; frames no body makes: %s; where an ankle moved, by either reader, both name "
+             "the same ankle at %s of %s pairs of moments; the gate is %s%s%s"
+             % (", ".join(readers), asked_by, len(test["windows"]), len(read_by_two), total["moments_both_read"], total["places_given_by_both"], total["within_near"], D.NEAR,
+                total["within_nearish"], D.NEARISH, total["apart_in_the_middle"], total["apart_across_the_picture_in_the_middle"], total["apart_in_height_in_the_middle"],
+                len(total["points_that_pass"]), ", ".join(total["points_that_pass"]) or "none",
                 total["frames_that_fit_better_with_the_sides_changed_over"], "; ".join("%s %d of %d" % (m, wrong[m][0], wrong[m][1]) for m in readers),
-                "passed" if test["the_gate_is_passed"] else "not passed", "; " + test["stopped"] if gone else ""))
-    return rep.finish()
+                ankles["same_where_an_ankle_moved"], ankles["of_them_an_ankle_moved"], "passed" if test["the_gate_is_passed"] else "not passed",
+                "; over the %d parts these two readers hold (%d moments): %d of 13 points pass and the gate is %s"
+                % (pooled["parts"], pooled["between_two_readers"]["moments_both_read"], len(pooled["between_two_readers"]["points_that_pass"]),
+                   "passed" if pooled["the_gate_is_passed"] else "not passed") if pooled else "",
+                "; " + test["stopped"] if why else ""))

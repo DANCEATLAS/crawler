@@ -158,6 +158,115 @@ class TheBody(unittest.TestCase):
                 B.run(root, llm=WithPointer(readers=("reader-a-lite",)))
             self.assertEqual(set(asked), {"reader-a-lite", "the-pointer"})
 
+    def test_how_far_apart_two_readers_are_is_told_across_the_picture_and_in_height(self):
+        # 30 December 2026, the first trial read by name: the two readers agreed on where a point is across the picture and differed on its height.
+        one = {"frames": [{"t": k * 0.5, "p": standing(x=400 + 10 * k)} for k in range(10)]}
+        two = {"frames": [{"t": k * 0.5, "p": standing(x=403 + 10 * k, shift=40)} for k in range(10)]}
+        pair = B.agree_bodies(one, two)
+        got = B.added_bodies([pair])
+        self.assertEqual((got["apart_across_the_picture_in_the_middle"], got["apart_in_height_in_the_middle"], got["frames_that_fit_better_with_the_sides_changed_over"]), (3, 40, 0))
+        before = {k: v for k, v in pair.items() if k not in ("across", "height")}                # the first trial was counted before the two were told apart
+        self.assertEqual((B.added_bodies([before])["apart_in_height_in_the_middle"], B.added_bodies([before])["places_given_by_both"]), (None, 130))
+
+    def night_world(self, parts, limit):
+        """A model made for pointing with `limit` questions a night, and one lighter watcher that always answers."""
+        class WithPointer(Agent):
+            timeout_fast = 120
+
+            def pointing_models(self):
+                return ["the-pointer"]
+        asked, spent = [], [0]
+
+        def body_moment(llm, yid, second, only, pointing=False):
+            asked.append((yid, second, only, pointing))
+            if only == "the-pointer":
+                spent[0] += 1
+                if spent[0] > limit:
+                    return None, None
+            shift = 0 if only == "the-pointer" else 14
+            return {"facing": "away", "first": standing(x=300 + 40 * (second - 10), shift=shift), "half": standing(x=320 + 40 * (second - 10), shift=shift)}, only
+        return WithPointer(readers=("reader-a-lite",)), asked, spent, body_moment
+
+    def test_the_night_reads_the_part_read_longest_ago_and_the_gate_is_read_over_all_the_parts_two_readers_hold(self):
+        # 30 December 2026: the pointing model's free lane is some twenty questions a day, a third of one gate. The night reads a different part of a
+        # lesson each night, keeps what was read, and reads the gate over every part the same two readers hold; a night fails nothing.
+        with tempfile.TemporaryDirectory() as root:
+            world(root, windows=6)
+            llm, asked, spent, body_moment = self.night_world(6, limit=20)
+            notes = []
+            for night, day in enumerate(("2026-12-30", "2026-12-31", "2027-01-01")):
+                del asked[:]
+                spent[0] = 0
+                rep = D.Report("points")
+                with patch.object(B, "body_moment", side_effect=body_moment):
+                    B.night(rep, day, root, llm)
+                rec = rep.finish()
+                notes.append(" ".join(rec["notes"]))
+                t = json.load(open(os.path.join(root, B.BODY_FILE)))["trials"][-1]
+                self.assertEqual((asked[0], rec["errors"], t["asked_by"], t["on"]), (("film%07d" % (2 * night), 10, "the-pointer", True), [], D.BY_THE_NIGHT, day))
+                self.assertEqual(([w["youtube_id"] for w in t["windows"] if w["compare"]], t["between_two_readers"]["moments_both_read"], t["the_gate_is_passed"]),
+                                 (["film%07d" % (2 * night), "film%07d" % (2 * night + 1)], 40, False))    # twenty seconds by two: forty moments, too few for a gate
+                held = t["over_the_parts_these_two_readers_hold"]
+                self.assertEqual((held["parts"], held["between_two_readers"]["moments_both_read"], held["the_gate_is_passed"]), (2 * night + 2, 40 * night + 40, night == 2))
+                self.assertIn("the-pointer", t["stopped"])
+            self.assertIn("asked by the night itself", notes[0])
+            self.assertIn("over the 6 parts these two readers hold (120 moments): 13 of 13 points pass and the gate is passed", notes[2])
+            self.assertIn("across the picture 0, in height 14", notes[2])
+            points = json.load(open(os.path.join(root, D.POINTS_FILE)))                         # each night's trial is the newest where the daily reading looks
+            newest = points["trials"][-1]
+            self.assertEqual((len(points["trials"]), newest["the_whole_body"]["trial"], newest["asked_by"], newest["the_readers_are"], newest["on"]),
+                             (3, 2, D.BY_THE_NIGHT, B.WHOLE_BODY, "2027-01-01"))
+            self.assertEqual((newest["between_two_readers"]["moments_both_gave"], newest["the_gate_is_passed"], newest["the_whole_body"]["over_the_parts_these_two_readers_hold"]["the_gate_is_passed"]),
+                             (40, False, True))
+            self.assertNotIn("readings", newest["windows"][0])                                     # the frames stay in the trial's own file
+            self.assertTrue(D.moments_due(points, "2027-01-02") and D.points_due(points, "2027-01-02"))     # it is neither of the two trials the night waits for
+            self.assertIsNone(D.earlier_reading(points, {"youtube_id": "film0000000", "start_s": 10, "end_s": 20}, "nobody"))
+            self.assertEqual(llm.timeout_fast, 120)
+
+    def test_the_night_gives_the_whole_body_a_bounded_time_and_a_hand_run_has_none(self):
+        with tempfile.TemporaryDirectory() as root:
+            world(root, windows=3)
+            llm, asked, spent, answer = self.night_world(3, limit=10 ** 6)
+            clock = [1000.0]
+
+            def body_moment(*a, **k):
+                clock[0] += 60                                                                   # every question takes a minute
+                return answer(*a, **k)
+            rep = D.Report("points")
+            with patch.object(B, "body_moment", side_effect=body_moment), patch.object(B.time, "time", side_effect=lambda: clock[0]):
+                B.night(rep, "2026-12-30", root, llm)
+            t = json.load(open(os.path.join(root, B.BODY_FILE)))["trials"][-1]
+            self.assertIn("%d minutes" % B.BODY_MINUTES, t["stopped"])
+            self.assertEqual((len(t["windows"]), t["windows"][0]["seconds_answered"], t["windows"][1]["seconds_answered"]),
+                             (2, {"the-pointer": 10, "reader-a-lite": 10}, {"the-pointer": 2, "reader-a-lite": 2}))                      # what was read is kept; the third part is not begun
+        with tempfile.TemporaryDirectory() as root:
+            world(root, windows=1)
+            clock = [1000.0]
+            with patch.object(B, "today", return_value="2026-12-30"), patch.object(B, "body_moment", side_effect=body_moment), patch.object(B.time, "time", side_effect=lambda: clock[0]):
+                B.run(root, llm=llm, pointing=True)
+            t = json.load(open(os.path.join(root, B.BODY_FILE)))["trials"][-1]
+            self.assertEqual((t["asked_by"], "stopped" in t), (B.BY_HAND, False))
+
+    def test_a_trial_held_from_an_earlier_hand_is_told_where_the_daily_reading_looks_once(self):
+        # 30 December 2026: the first trial was read by hand before the trial wrote anything into the file of the trial of points, and that night the
+        # pointing model's day was already spent. The night that reads nothing tells of the trial that is held.
+        with tempfile.TemporaryDirectory() as root:
+            world(root, windows=2)
+            llm, asked, spent, body_moment = self.night_world(2, limit=10 ** 6)
+            with patch.object(B, "today", return_value="2026-12-30"), patch.object(B, "body_moment", side_effect=body_moment):
+                B.run(root, llm=llm, windows=1, pointing=True)
+            os.remove(os.path.join(root, D.POINTS_FILE))                                         # as it stood that afternoon: the trial held, nothing told
+            for _ in range(2):                                                                   # the second night finds it told and says nothing more of it
+                rep = D.Report("points")
+                with patch.object(B, "body_moment", return_value=(None, None)):
+                    B.night(rep, "2026-12-30", root, llm)
+                rec = rep.finish()
+                points = json.load(open(os.path.join(root, D.POINTS_FILE)))
+                self.assertEqual((len(points["trials"]), points["trials"][-1]["the_whole_body"]["trial"], points["trials"][-1]["asked_by"], rec["errors"]), (1, 0, B.BY_HAND, []))
+                self.assertTrue(any("was not read" in n for n in rec["notes"]))
+                self.assertEqual(sum("held from 2026-12-30 (asked by a session, by hand; 20 moments read by both, the gate not passed)" in n for n in rec["notes"]), 1 - _)
+            self.assertEqual(len(json.load(open(os.path.join(root, B.BODY_FILE)))["trials"]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
