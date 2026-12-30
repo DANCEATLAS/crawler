@@ -247,25 +247,41 @@ class TheBody(unittest.TestCase):
             t = json.load(open(os.path.join(root, B.BODY_FILE)))["trials"][-1]
             self.assertEqual((t["asked_by"], "stopped" in t), (B.BY_HAND, False))
 
-    def test_a_trial_held_from_an_earlier_hand_is_told_where_the_daily_reading_looks_once(self):
+    def test_trials_held_from_an_earlier_hand_are_told_where_the_daily_reading_looks_once_and_a_night_that_reads_nothing_says_what_is_held(self):
         # 30 December 2026: the first trial was read by hand before the trial wrote anything into the file of the trial of points, and that night the
-        # pointing model's day was already spent. The night that reads nothing tells of the trial that is held.
+        # pointing model's day was already spent. An hour later (run 190) a second hand-run read five seconds of the same part: the fuller reading of
+        # twenty-two seconds stays the one that is held, and both trials are told, in the order they were held.
         with tempfile.TemporaryDirectory() as root:
             world(root, windows=2)
             llm, asked, spent, body_moment = self.night_world(2, limit=10 ** 6)
             with patch.object(B, "today", return_value="2026-12-30"), patch.object(B, "body_moment", side_effect=body_moment):
-                B.run(root, llm=llm, windows=1, pointing=True)
-            os.remove(os.path.join(root, D.POINTS_FILE))                                         # as it stood that afternoon: the trial held, nothing told
-            for _ in range(2):                                                                   # the second night finds it told and says nothing more of it
+                B.run(root, llm=llm, windows=1, pointing=True)                                    # ten seconds of the first part by both
+            short_llm, _, _, short = self.night_world(2, limit=3)
+            with patch.object(B, "today", return_value="2026-12-30"), patch.object(B, "body_moment", side_effect=short):
+                B.run(root, llm=short_llm, windows=1, pointing=True)                              # and then three seconds of it
+            doc = json.load(open(os.path.join(root, B.BODY_FILE)))
+            self.assertEqual([t["between_two_readers"]["moments_both_read"] for t in doc["trials"]], [20, 6])
+            held = doc["trials"][-1]["over_the_parts_these_two_readers_hold"]
+            self.assertEqual((held["parts"], held["between_two_readers"]["moments_both_read"]), (1, 20))     # the fuller reading is the one held
+            os.remove(os.path.join(root, D.POINTS_FILE))                                         # as it stood that afternoon: trials held, nothing told
+            for night in range(2):                                                               # the second night finds them told and tells nothing twice
                 rep = D.Report("points")
                 with patch.object(B, "body_moment", return_value=(None, None)):
                     B.night(rep, "2026-12-30", root, llm)
                 rec = rep.finish()
                 points = json.load(open(os.path.join(root, D.POINTS_FILE)))
-                self.assertEqual((len(points["trials"]), points["trials"][-1]["the_whole_body"]["trial"], points["trials"][-1]["asked_by"], rec["errors"]), (1, 0, B.BY_HAND, []))
+                self.assertEqual(([t["the_whole_body"]["trial"] for t in points["trials"]], points["trials"][-1]["asked_by"], rec["errors"]), ([0, 1], B.BY_HAND, []))
+                self.assertEqual(rec["counters"].get("body_trials_told_in_the_points_file"), 2 if night == 0 else None)
                 self.assertTrue(any("was not read" in n for n in rec["notes"]))
-                self.assertEqual(sum("held from 2026-12-30 (asked by a session, by hand; 20 moments read by both, the gate not passed)" in n for n in rec["notes"]), 1 - _)
-            self.assertEqual(len(json.load(open(os.path.join(root, B.BODY_FILE)))["trials"]), 1)
+                self.assertTrue(any("what is held of the whole body from the-pointer and reader-a-lite: 1 parts, 20 moments read by both" in n and "the gate over them is not passed" in n
+                                    for n in rec["notes"]))
+            points["trials"] = [{"on": "2026-12-29", "the_readers_are": D.HEAVIER}, points["trials"][1]]      # the first told entry is gone, and a trial of another kind stands first
+            json.dump(points, open(os.path.join(root, D.POINTS_FILE), "w"))
+            self.assertEqual(B.told_in_the_points_file(root, doc), 1)
+            points = json.load(open(os.path.join(root, D.POINTS_FILE)))
+            self.assertEqual([(t.get("the_whole_body") or {}).get("trial") for t in points["trials"]], [None, 0, 1])     # put back before the one held after it
+            self.assertEqual(len(json.load(open(os.path.join(root, B.BODY_FILE)))["trials"]), 2)
+            self.assertIsNone(B.standing({"trials": []}))
 
     def test_a_fault_of_the_measure_is_a_note_and_never_stops_the_night(self):
         with tempfile.TemporaryDirectory() as root:
