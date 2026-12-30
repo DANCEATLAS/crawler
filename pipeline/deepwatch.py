@@ -834,7 +834,35 @@ def run_moments(root=".", llm=None, windows=None, pointing=False):
     was written before any reading. Nothing here enters a profile or an inner film.
     `pointing` (the word `pointing` beside `moments`): the model made for pointing is one of the two readers. Its free lane is twenty questions a day, a
     third of one trial, so without the word the two readers are lighter watchers of different models."""
-    rep, day = Report("points"), today()
+    rep = Report("points")
+    _moments(rep, today(), root, llm, windows, pointing, "a session, by hand")
+    return rep.finish()
+
+
+MOMENT_WHOLE = 3         # parts read by both readers: a trial by moments with this many is whole
+MOMENT_NIGHTS = 5        # trials the night may take without a whole one; after them, and after a whole one, it asks as often as the feet test
+
+
+def moments_due(doc, day):
+    """Is the night's own trial by moments due: every night until one whole trial with the question as it now stands is held, five trials at most;
+    after that as often as the feet test. A night on which fewer than two readers answer writes no trial and is not counted."""
+    from datetime import date
+    mine = [t for t in (doc or {}).get("trials") or [] if isinstance(t, dict) and t.get("one_second_a_question") and t.get("the_question_was") == MOMENT_QUESTION]
+    whole = [str(t.get("on") or "") for t in mine if (t.get("windows_read_by_two") or 0) >= MOMENT_WHOLE]
+    nights = [str(t.get("on") or "") for t in mine if t.get("asked_by") == BY_THE_NIGHT]
+    last = max(whole) if whole else (max(nights) if len(nights) >= MOMENT_NIGHTS else "")
+    if not last:
+        return True
+    try:
+        return (date.fromisoformat(day) - date.fromisoformat(last)).days >= FEET_EVERY
+    except ValueError:
+        return True
+
+
+def _moments(rep, day, root, llm, windows, pointing, asked_by):
+    """The trial by moments itself, written into a report that is not its own to finish. In the night its counts carry a name of their own, so that
+    they do not run together with the counts of the trial of the heavier watchers that follows it in the same stage."""
+    pre = "by_moments_" if asked_by == BY_THE_NIGHT else ""
     if llm is None:
         from .common import LLM
         llm = LLM()
@@ -852,21 +880,22 @@ def run_moments(root=".", llm=None, windows=None, pointing=False):
                 held[(model, yid, second)] = moment(llm, yid, second, model, pointing)
             except Exception:                               # noqa: BLE001 (an answer that cannot be read is no answer)
                 held[(model, yid, second)] = (None, None)
-            rep.inc("questions")
+            rep.inc(pre + "questions")
         return held[(model, yid, second)]
     # a reader whose free day is spent answers nothing (the model made for pointing has some twenty free questions a day): the two readers are the first
-    # two, the model made for pointing before the lighter watchers, that answer the first second of the first part
+    # two, the model made for pointing before the lighter watchers, that answer the first second of the first part, or the one after it: on 30 December
+    # (run 184) a lighter watcher did not answer the first second within two minutes, once, and the trial was not read for it
     readers = []
-    for model, pointing in ([(m, True) for m in pointer] + [(m, False) for m in lighter]) if todo else []:
-        if ask(model, pointing, todo[0]["youtube_id"], int(todo[0]["start_s"]))[1] == model:
-            readers.append((model, pointing))
+    for model, with_pointing in ([(m, True) for m in pointer] + [(m, False) for m in lighter]) if todo else []:
+        if any(ask(model, with_pointing, todo[0]["youtube_id"], int(todo[0]["start_s"]) + s)[1] == model for s in (0, 1)):
+            readers.append((model, with_pointing))
         if len(readers) == 2:
             break
     if len(readers) < 2:
-        rep.note("the trial by moments was not read: of %d models made for pointing and %d lighter watchers, %d answered the first second; %d parts"
+        rep.note("the trial by moments was not read: of %d models made for pointing and %d lighter watchers, %d answered one of the first two seconds; %d parts"
                  % (len(pointer), len(lighter), len(readers), len(todo)))
-        return rep.finish()
-    test = {"on": day, "readers": [m for m, _ in readers], "the_readers_are": BY_MOMENTS, "asked_by": "a session, by hand", "one_second_a_question": True,
+        return
+    test = {"on": day, "readers": [m for m, _ in readers], "the_readers_are": BY_MOMENTS, "asked_by": asked_by, "one_second_a_question": True,
             "which_person": WHICH_PERSON, "the_question_was": MOMENT_QUESTION, "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}
     silent, gone = {m: 0 for m, _ in readers}, set()
     for w in todo:
@@ -876,12 +905,12 @@ def run_moments(root=".", llm=None, windows=None, pointing=False):
         row = {"slug": w.get("slug"), "youtube_id": w["youtube_id"], "start_s": w.get("start_s"), "end_s": w.get("end_s"), "moments_asked": 2 * seconds, "readings": {}, "seconds_answered": {}}
         wrote, seen = {m: [] for m, _ in readers}, {m: [] for m, _ in readers}
         for s in range(seconds):
-            for model, pointing in readers:                 # the two readers take turns: each waits its own gap, and one's wait is the other's turn
+            for model, with_pointing in readers:            # the two readers take turns: each waits its own gap, and one's wait is the other's turn
                 if model in gone:
                     continue
-                jd, by = ask(model, pointing, w["youtube_id"], int(w["start_s"]) + s)
+                jd, by = ask(model, with_pointing, w["youtube_id"], int(w["start_s"]) + s)
                 if jd is None or by != model:
-                    rep.inc("questions_no_watcher_answered")
+                    rep.inc(pre + "questions_no_watcher_answered")
                     silent[model] += 1
                     if silent[model] >= MOMENT_SILENT:
                         gone.add(model)
@@ -897,9 +926,9 @@ def run_moments(root=".", llm=None, windows=None, pointing=False):
             row["seconds_answered"][model] = len(seen[model])
             if reading:
                 row["readings"][model] = reading
-                rep.inc("readings")
-                rep.inc("moments_with_both_ankles", sum(1 for x in reading["samples"] if x["a"] and x["b"]))
-                rep.inc("moments_asked_of_a_reader", row["moments_asked"])
+                rep.inc(pre + "readings")
+                rep.inc(pre + "moments_with_both_ankles", sum(1 for x in reading["samples"] if x["a"] and x["b"]))
+                rep.inc(pre + "moments_asked_of_a_reader", row["moments_asked"])
         two = list(row["readings"].values())
         row["compare"] = agree_points(*two) if len(two) == 2 else None
         row["beside_an_earlier_reading"] = {}               # each reading beside the fullest reading of the same part held from a question of all its moments
@@ -908,7 +937,7 @@ def run_moments(root=".", llm=None, windows=None, pointing=False):
             if beside:
                 row["beside_an_earlier_reading"][model] = {"by": beside[0], "on": beside[1], "compare": agree_points(reading, beside[2])}
         test["windows"].append(row)
-        rep.inc("windows")
+        rep.inc(pre + "windows")
     read_by_two = [w for w in test["windows"] if w["compare"]]
     test["windows_read_by_two"] = len(read_by_two)
     test["between_two_readers"] = total = added_points([w["compare"] for w in read_by_two])
@@ -922,8 +951,8 @@ def run_moments(root=".", llm=None, windows=None, pointing=False):
     doc["trials"].append(test)
     jsave(os.path.join(root, POINTS_FILE), doc)
     for k in ("moments_both_gave", "within_near", "within_nearish", "pairs_of_moments_compared", "same_moving_ankle", "of_them_an_ankle_moved", "same_where_an_ankle_moved", "leaps"):
-        rep.inc(k, total[k])
-    rep.inc("readings_in_which_no_ankle_ever_moves", test["readings_in_which_no_ankle_ever_moves"])
+        rep.inc(pre + k, total[k])
+    rep.inc(pre + "readings_in_which_no_ankle_ever_moves", test["readings_in_which_no_ankle_ever_moves"])
     rep.note("the trial by moments, one second a question (%s): %d parts, %d read by both; both ankles given by both at %d moments, within %d of a thousand of each other at %d, "
              "within %d at %d, in the middle %s apart; an ankle moved, by either reader, between %d of %d pairs of moments, and both name the same ankle at %d of them; "
              "readings in which no ankle ever moves: %d of %d; the gate is %s%s"
@@ -931,7 +960,6 @@ def run_moments(root=".", llm=None, windows=None, pointing=False):
                 total["apart_in_the_middle"], total["of_them_an_ankle_moved"], total["pairs_of_moments_compared"], total["same_where_an_ankle_moved"],
                 test["readings_in_which_no_ankle_ever_moves"], len(readings), "passed" if test["the_gate_is_passed"] else "not passed",
                 "; " + test["stopped"] if gone else ""))
-    return rep.finish()
 
 
 def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightly=False):
@@ -943,13 +971,22 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightl
     feet test. It waits little, stops when nobody answers, and fails no night: what would be an error by hand is a note."""
     rep, day = Report("points"), today()
     strong = strong or nightly
-    if nightly and not points_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
-        rep.note("the night's own trial of points is not due: a whole trial of the heavier watchers is held, or the night's purse of %d readings is spent; it asks again %d days after" % (NIGHTLY_SPEND, FEET_EVERY))
-        return rep.finish()
     waits = os.environ.get("LLM_WAIT_STAGE_SECONDS")
     if nightly:
         os.environ["LLM_WAIT_STAGE_SECONDS"] = NIGHTLY_WAIT
     try:
+        if nightly:
+            # 30 December 2026: the trial by moments takes the night's turn too. A session can ask it only while the owner's browser is open, and in the
+            # morning hours the watchers' free day is nearly spent; the night begins nine hours after that day begins again. It asks the lighter watchers
+            # only, sixty questions of each, and leaves the heavier watchers' few questions to the trial that follows it.
+            if llm is None:
+                from .common import LLM
+                llm = LLM()
+            if moments_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
+                _moments(rep, day, root, llm, None, False, BY_THE_NIGHT)
+            if not points_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
+                rep.note("the night's own trial of points is not due: a whole trial of the heavier watchers is held, or the night's purse of %d readings is spent; it asks again %d days after" % (NIGHTLY_SPEND, FEET_EVERY))
+                return rep.finish()
         return _points(rep, day, root, llm, pace, windows, strong, nightly)
     finally:
         if nightly:
