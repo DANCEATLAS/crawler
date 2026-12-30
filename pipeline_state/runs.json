@@ -1,52 +1,5 @@
 [
  {
-  "stage": "near",
-  "started": "2026-12-23T04:40:51Z",
-  "finished": "2026-12-23T04:40:53Z",
-  "counters": {
-   "dances_read": 1880,
-   "dances_with_a_page_of_links": 1513,
-   "dances_with_a_near_dance": 1347,
-   "dances_with_no_near_dance": 166,
-   "links": 8085,
-   "links_that_a_profile_names": 3156,
-   "links_to_a_dance_on_the_starting_line": 2684,
-   "dances_with_an_entry_measure": 1070,
-   "names_in_profiles": 2728,
-   "names_that_meet_a_page": 1804,
-   "named_and_never_researched": 60,
-   "named_and_not_on_the_list": 99,
-   "pairs_that_look_like_one_dance": 166,
-   "of_them_both_on_the_starting_line": 6,
-   "file_rewritten": 1
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "survival",
-  "started": "2026-12-23T04:40:54Z",
-  "finished": "2026-12-23T04:40:54Z",
-  "counters": {
-   "things_on_record": 9426,
-   "new_tonight": 0,
-   "lost_tonight": 0,
-   "back_tonight": 0,
-   "dances_with_three_films": 468,
-   "dances_with_no_film": 137,
-   "dances_with_three_lessons": 153,
-   "dances_with_no_lesson": 1231,
-   "dances_with_three_pictures": 505,
-   "dances_with_no_picture": 737,
-   "dances_with_three_recordings": 46,
-   "dances_with_no_recording": 1622
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "dossier",
   "started": "2026-12-23T04:40:54Z",
   "finished": "2026-12-23T04:40:55Z",
@@ -11790,6 +11743,82 @@
    "review_items": 1068
   },
   "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "pedagogy",
+  "started": "2026-12-30T01:08:28Z",
+  "finished": "2026-12-30T01:08:53Z",
+  "counters": {
+   "video_ok": 1,
+   "video_not_a_lesson": 1,
+   "llm_calls": 4,
+   "llm_failures": 1,
+   "llm_requests": 2,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "lessons to study: 2 (budget 12)",
+   "lessons asked for their steps: 0 of 0 dances waiting",
+   "performances to observe: 0",
+   "studied videos to read against their dance's description: 0",
+   "model trouble: overloaded 1",
+   "answered by: gemini-3.1-flash-lite 2",
+   "playbook: 1189 lessons across 635 dances"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-30T01:08:53Z",
+  "finished": "2026-12-30T01:08:53Z",
+  "counters": {
+   "page_read_in_full_characters": 77698,
+   "lines": 1409,
+   "written_by_hand": 636,
+   "proposed_by_the_machine": 24,
+   "moved_in_7_days_better": 54,
+   "moved_in_7_days_worse": 4,
+   "moved_in_7_days_new": 89,
+   "moved_in_7_days_gone": 0,
+   "do_not_work": 793,
+   "work_in_part": 489,
+   "work": 127,
+   "questions_nobody_has_answered": 896,
+   "ties_declared": 1237,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 39,
+   "ties_open": 1186,
+   "never_gone_over_by_a_session": 822,
+   "still_one_line": 412,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 209,
+   "shield_said_and_every_line_at_nothing": 55,
+   "shield_oldest_said_at_nothing_days": 49,
+   "shield_messages_of_the_chat": 97,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 192,
+   "grew_by": 0
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (20 of 21 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (20 of 23 lines do not work)"
+  ],
   "errors": [],
   "version": "v3.3"
  }

@@ -1,6 +1,6 @@
 # THE ULTIMATE TEACHER — how the best online dance teachers teach
 
-*Built by the machine from 1188 tutorial lessons across 635 dances and 8 dance families (studied: 1749 videos; 555 were not lessons; 6 could not be read). Updated 2026-12-29. It grows every day. The chapter scripts in `episodes/` follow it. See `MOVIE_PHASE.md`.*
+*Built by the machine from 1189 tutorial lessons across 635 dances and 8 dance families (studied: 1751 videos; 556 were not lessons; 6 could not be read). Updated 2026-12-30. It grows every day. The chapter scripts in `episodes/` follow it. See `MOVIE_PHASE.md`.*
 
 ## The lesson skeleton the best teachers share
 
@@ -15,7 +15,7 @@
 
 ## How they count
 
-Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (105); 5-6-7-8 (99); 1-2-3 (73); 1-2-3-4-5-6 (22)
+Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (105); 5-6-7-8 (99); 1-2-3 (74); 1-2-3-4-5-6 (22)
 
 ## How they demonstrate
 
@@ -79,8 +79,8 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (105); 5-6-7-8 (99); 1-2-3 (7
 
 - the teacher breaks down the steps into small, manageable parts
 - clear verbal cues
-- clear verbal explanations
 - clear verbal instructions
+- clear verbal explanations
 - repetition of steps
 - clear step-by-step breakdown
 - clear, step-by-step instructions
@@ -114,7 +114,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (105); 5-6-7-8 (99); 1-2-3 (7
 
 ## By dance family
 
-**folk-circle** (531 lessons): counting 1-2-3-4-5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → follow-along with the teacher → practice with the music, full tempo → recap and homework; cues: 1-2-3, 1-2-3-4, 1-2-3-4-5-6-7-8, 1 2 3 4, 5-6-7-8
+**folk-circle** (532 lessons): counting 1-2-3-4-5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → follow-along with the teacher → practice with the music, full tempo → recap and homework; cues: 1-2-3, 1-2-3-4, 1-2-3-4-5-6-7-8, 1 2 3 4, 5-6-7-8
 **street-urban** (217 lessons): counting 5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → adding the next layer (arms, turns, partner) → practice with the music, full tempo → recap and homework; cues: one two three four, cross, let's go, 5-6-7-8, bend your knees
 **african-diaspora** (94 lessons): counting 1-2-3-4-5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → practice with the music, full tempo → follow-along with the teacher → recap and homework; cues: 1-2-3, bend your knees, rock step, 1-2-3-4, 1 2 3 4 5 6 7 8
 **ritual-sacred** (92 lessons): counting 1-2-3-4; order: welcome and what you will learn → where the dance comes from → breakdown, one movement at a time → the whole step at full speed, once → slow practice → follow-along with the teacher → practice with the music, full tempo → recap and homework; cues: 1-2-3, one two three, uno dos, paso uno, deong-ttakki-deongtta-eolssu
@@ -696,7 +696,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (105); 5-6-7-8 (99); 1-2-3 (7
 - **tinikling** — 1 lesson; counting 1-2-3 / 1 and 2 / 5-6-7; steps as taught: Tinikling Step Right (1, 2, 3); Tinikling Step Left (1, 2, 3); Kuradang Step (1 and 2, 3)
 - **tobas** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Paso 1 (8-8-1); Paso 2 (8); Paso 3 (16); Paso de entrada (1-2)
 - **tommy-the-clown** — 1 lesson; counting in-out; steps as taught: bang (in-out); pop (in-out); mistakes: not relaxing muscles
-- **tondero** — 3 lessons; counting 1-2-3 / 1-2 1-2; steps as taught: Postura del cuerpo (1-2); Movimiento de caderas (1-2); El picadito (1-2-3); Picadito con avance (1-2-3); mistakes: hacer joroba, separar mucho los pies, saltar hacia arriba
+- **tondero** — 4 lessons; counting 1-2-3 / 1-2 1-2; steps as taught: Postura del cuerpo (1-2); Movimiento de caderas (1-2); El picadito (1-2-3); Picadito con avance (1-2-3); mistakes: hacer joroba, separar mucho los pies, not maintaining a 'sentadito' (crouched) posture
 - **topeng-cirebon-java** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Jalan Angkat Kaki (1 to 10); Buka Rawis / Boyok (1-2); Maju Tekuk Buka (1-2-3-4); Mundur Banting Kaki (1-2-3-4); mistakes: putting the kain backward, putting the kroong backward
 - **toprock** — 2 lessons; counting 1-and-2-and-3-and-4-and; steps as taught: Basic kick side step; Shuffle variation; Basic hip twists; Emphasized kick step
 - **toyi-toyi-south-africa** — 1 lesson; counting the teacher does not use a formal counting scheme, instead r; steps as taught: Root Position (none); The Jog (none); Arm Positions (none)

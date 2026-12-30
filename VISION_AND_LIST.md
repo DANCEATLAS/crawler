@@ -1,6 +1,6 @@
 # Dance Atlas: what it is for, and the whole list
 
-_The machine wrote this page on 2026-12-29 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
+_The machine wrote this page on 2026-12-30 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
 
 ## What it is for
 
@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 337 | 26 | 99 | 212 |
+| **L0.2** The widest knowledge | partial | 337 | 27 | 98 | 212 |
 | **L0.3** Its behaviour fitted to each person | nothing | 114 | 4 | 28 | 82 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -111,7 +111,9 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 62, worse: 5, new: 101, gone: 0
+better: 54, worse: 4, new: 89, gone: 0
+- better: **A7.2** from partial to nightly (2026-12-30)
+- better: **X10.4** from nothing to paper (2026-12-30)
 - better: **X.chair.privacy_officer** from nothing to partial (2026-12-29)
 - better: **P.need.competitive** from nothing to partial (2026-12-29)
 - better: **A7.2** from paper to partial (2026-12-29)
@@ -120,9 +122,7 @@ better: 62, worse: 5, new: 101, gone: 0
 - worse: **A11.27.11** from paper to nothing (2026-12-29)
 - better: **A11.27.10** from nothing to paper (2026-12-29)
 - better: **F.watch.movement_and_music_together** from nothing to partial (2026-12-29)
-- better: **F.watch.music_that_follows_the_dancer** from nothing to partial (2026-12-29)
-- better: **F.watch.joints_from_one_camera** from nothing to partial (2026-12-29)
-- and 57 more: `CHECKLIST.md` has each
+- and 48 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -583,7 +583,7 @@ better: 62, worse: 5, new: 101, gone: 0
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 …
 
-### A. The library (105 lines: 3 work, 47 in part, 55 do not)
+### A. The library (105 lines: 4 work, 46 in part, 55 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -656,7 +656,7 @@ better: 62, worse: 5, new: 101, gone: 0
 - [~] **A6** The names of each dance in every language
 - [~] **A7** Lessons found in every language a dance is taught in, and by who the lesson is for
   - [ ] **A7.1** The language each lesson is taught in is counted every night: of 910 lessons whose reader named a language, 554 are taught in English, 110 …
-  - [~] **A7.2** A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own …
+  - [x] **A7.2** A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own …
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
@@ -676,4 +676,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 19 lines: 0 work, 12 in part, 7 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 77587 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 77526 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

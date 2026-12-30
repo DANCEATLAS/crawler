@@ -203,6 +203,18 @@
    "do_not_fit": 39,
    "the_owner_said": 199,
    "day": "2026-12-29"
+  },
+  {
+   "lines": 1409,
+   "by_hand": 636,
+   "by_the_machine": 24,
+   "questions": 896,
+   "questions_by_the_machine": 122,
+   "ties": 1237,
+   "hold": 12,
+   "do_not_fit": 39,
+   "the_owner_said": 200,
+   "day": "2026-12-30"
   }
  ],
  "states": {
@@ -387,7 +399,7 @@
   "X10.1": "partial",
   "X10.2": "partial",
   "X10.3": "partial",
-  "X10.4": "nothing",
+  "X10.4": "paper",
   "X10.4.1": "kept",
   "X10.4.2": "kept",
   "X10.4.3": "kept",
@@ -816,7 +828,7 @@
   "A6": "partial",
   "A7": "partial",
   "A7.1": "paper",
-  "A7.2": "partial",
+  "A7.2": "nightly",
   "A9": "partial",
   "A10": "partial",
   "A11": "paper",
@@ -1617,20 +1629,6 @@
   "B1.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-14",
-   "id": "L1.12.8",
-   "how": "better",
-   "from": "nothing",
-   "to": "paper"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "L1.12.8.1",
-   "how": "new",
-   "to": "partial",
-   "by": "a session"
-  },
   {
    "day": "2026-12-14",
    "id": "N.hole.J12",
@@ -5807,6 +5805,20 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-30",
+   "id": "X10.4",
+   "how": "better",
+   "from": "nothing",
+   "to": "paper"
+  },
+  {
+   "day": "2026-12-30",
+   "id": "A7.2",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
   }
  ]
 }
