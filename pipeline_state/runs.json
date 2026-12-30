@@ -1,57 +1,5 @@
 [
  {
-  "stage": "checklist",
-  "started": "2026-12-23T04:40:58Z",
-  "finished": "2026-12-23T04:40:58Z",
-  "counters": {
-   "page_read_in_full_characters": 74323,
-   "lines": 1335,
-   "written_by_hand": 603,
-   "proposed_by_the_machine": 11,
-   "moved_in_7_days_better": 89,
-   "moved_in_7_days_worse": 10,
-   "moved_in_7_days_new": 227,
-   "moved_in_7_days_gone": 7,
-   "do_not_work": 761,
-   "work_in_part": 467,
-   "work": 107,
-   "questions_nobody_has_answered": 803,
-   "ties_declared": 1137,
-   "ties_that_hold": 12,
-   "ties_that_do_not_fit": 38,
-   "ties_open": 1087,
-   "never_gone_over_by_a_session": 796,
-   "still_one_line": 400,
-   "not_reached_from_the_launch": 0,
-   "documents_never_read_for_the_list": 19,
-   "not_on_the_list": 0,
-   "bound_to_something_that_is_gone": 0,
-   "forecasts_due": 0,
-   "faults_of_the_source": 0,
-   "shield_weakest_links": 201,
-   "shield_said_and_every_line_at_nothing": 55,
-   "shield_oldest_said_at_nothing_days": 42,
-   "shield_messages_of_the_chat": 83,
-   "shield_messages_carried_by_no_entry": 0,
-   "shield_messages_compared_long_ago": 0,
-   "shield_asked_of_the_owner_and_open": 5,
-   "shield_decisions_of_his_never_put_to_him": 4,
-   "shield_weak_domains_the_night_feeds_nothing_in": 2,
-   "shield_states_on_the_word_of_a_session": 98,
-   "shield_launch_lines_with_no_measure_of_good_enough": 16,
-   "shield_dances_that_answer_the_whole_scene": 0,
-   "shield_long_lead_items_not_begun": 6,
-   "shield_ties_that_can_be_judged_today": 163,
-   "grew_by": 15
-  },
-  "notes": [
-   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); E3 (6 parts of the launch rest on it)",
-   "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "teaching",
   "started": "2026-12-23T04:51:18Z",
   "finished": "2026-12-23T04:55:02Z",
@@ -11807,6 +11755,28 @@
   "notes": [
    "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
    "weakest domains: B The mentor's body (20 of 21 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (20 of 23 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "points",
+  "started": "2026-12-30T08:30:16Z",
+  "finished": "2026-12-30T08:39:15Z",
+  "counters": {
+   "body_questions": 52,
+   "body_questions_no_watcher_answered": 4,
+   "body_readings": 3,
+   "body_windows": 2,
+   "body_moments_both_read": 44,
+   "body_places_given_by_both": 571,
+   "body_within_near": 289,
+   "body_within_nearish": 471,
+   "body_frames_that_fit_better_with_the_sides_changed_over": 20,
+   "body_points_that_pass": 0
+  },
+  "notes": [
+   "the trial of the whole body, one second a question (gemini-robotics-er-2-preview, gemini-3.5-flash-lite): 2 parts, 1 read by both; 44 moments read by both; of 571 places both gave, 289 lie within 30 of a thousand of each other and 471 within 60, in the middle 30 apart; points that pass by themselves (nine moments of ten): 0 of 13 (none); frames that fit better with left and right changed over: 20; frames no body makes: gemini-robotics-er-2-preview 0 of 44; gemini-3.5-flash-lite 0 of 52; the gate is not passed; gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
   ],
   "errors": [],
   "version": "v3.3"
