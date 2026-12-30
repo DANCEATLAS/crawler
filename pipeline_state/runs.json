@@ -1,36 +1,5 @@
 [
  {
-  "stage": "bundle",
-  "started": "2026-12-23T04:40:56Z",
-  "finished": "2026-12-23T04:40:57Z",
-  "counters": {
-   "written": 10,
-   "bundles": 223,
-   "with_grades": 223,
-   "with_a_subject_two_kinds_of_source_hold": 89,
-   "with_a_subject_on_which_a_second_kind_says_otherwise": 1,
-   "with_a_subject_on_which_two_kinds_agree_in_general_words_only": 34,
-   "with_three_ways_to_open": 215,
-   "with_a_moment_to_show": 222,
-   "with_a_moment_from_the_teachers_chapters": 35,
-   "with_a_lesson_map": 44,
-   "with_a_moment_learners_point_to": 15,
-   "with_counted_steps": 223,
-   "with_what_goes_wrong": 162,
-   "with_what_teachers_say": 223,
-   "with_songs_of_the_style_to_discover": 37,
-   "with_performers_of_the_style": 28,
-   "with_a_recording_to_hear": 85,
-   "with_a_next_dance": 218,
-   "with_a_next_dance_that_is_ready": 176,
-   "largest_bytes": 14071,
-   "average_bytes": 8019
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "experience",
   "started": "2026-12-23T04:40:57Z",
   "finished": "2026-12-23T04:40:57Z",
@@ -11852,6 +11821,33 @@
   },
   "notes": [
    "the trial by moments, one second a question (gemini-robotics-er-2-preview, gemini-3.5-flash-lite): 4 parts, 1 read by both; both ankles given by both at 26 moments, within 30 of a thousand of each other at 6, within 60 at 7, in the middle 204 apart; an ankle moved, by either reader, between 16 of 25 pairs of moments, and both name the same ankle at 2 of them; readings in which no ankle ever moves: 0 of 5; the gate is not passed; gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "points",
+  "started": "2026-12-30T02:44:31Z",
+  "finished": "2026-12-30T02:56:01Z",
+  "counters": {
+   "questions": 65,
+   "questions_no_watcher_answered": 4,
+   "readings": 5,
+   "moments_with_both_ankles": 122,
+   "moments_asked_of_a_reader": 168,
+   "windows": 4,
+   "moments_both_gave": 2,
+   "within_near": 0,
+   "within_nearish": 2,
+   "pairs_of_moments_compared": 1,
+   "same_moving_ankle": 1,
+   "of_them_an_ankle_moved": 1,
+   "same_where_an_ankle_moved": 1,
+   "leaps": 0,
+   "readings_in_which_no_ankle_ever_moves": 0
+  },
+  "notes": [
+   "the trial by moments, one second a question (gemini-robotics-er-2-preview, gemini-3.5-flash-lite): 4 parts, 1 read by both; both ankles given by both at 2 moments, within 30 of a thousand of each other at 0, within 60 at 2, in the middle 55 apart; an ankle moved, by either reader, between 1 of 1 pairs of moments, and both name the same ankle at 1 of them; readings in which no ankle ever moves: 0 of 5; the gate is not passed; gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
   ],
   "errors": [],
   "version": "v3.3"
