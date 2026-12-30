@@ -861,15 +861,30 @@ def moments_due(doc, day):
         return True
 
 
+MOMENT_TIMEOUT = 45      # seconds one question may take: a second of film is a small question, and on 30 December a lighter watcher hung on it for the
+                         # engine's whole two minutes, four times of four
+
+
 def _moments(rep, day, root, llm, windows, pointing, asked_by):
     """The trial by moments itself, written into a report that is not its own to finish. In the night its counts carry a name of their own, so that
-    they do not run together with the counts of the trial of the heavier watchers that follows it in the same stage."""
-    pre = "by_moments_" if asked_by == BY_THE_NIGHT else ""
+    they do not run together with the counts of the trial of the heavier watchers before it in the same stage."""
     if llm is None:
         from .common import LLM
         llm = LLM()
+    was = getattr(llm, "timeout_fast", None)
+    if was is not None:
+        llm.timeout_fast = min(was, MOMENT_TIMEOUT)
+    try:
+        _moments_read(rep, day, root, llm, windows, pointing, asked_by)
+    finally:
+        if was is not None:
+            llm.timeout_fast = was
+
+
+def _moments_read(rep, day, root, llm, windows, pointing, asked_by):
+    pre = "by_moments_" if asked_by == BY_THE_NIGHT else ""
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
-    pointer, lighter = (llm.pointing_models()[:1] if pointing else []), list(llm.askable(video=True, avoid=writers))
+    pointer, lighter = (llm.pointing_models()[:1] if hasattr(llm, "pointing_models") else []), list(llm.askable(video=True, avoid=writers))
     trial = jload(os.path.join(root, FILE), {}) or {}
     todo = [w for w in (trial.get("windows") or []) if isinstance(w, dict) and w.get("youtube_id")][:MOMENT_WINDOWS if windows is None else windows]
     doc = jload(os.path.join(root, POINTS_FILE), {}) or {}
@@ -888,7 +903,10 @@ def _moments(rep, day, root, llm, windows, pointing, asked_by):
     # two, the model made for pointing before the lighter watchers, that answer the first second of the first part, or the one after it: on 30 December
     # (run 184) a lighter watcher did not answer the first second within two minutes, once, and the trial was not read for it
     readers = []
-    for model, with_pointing in ([(m, True) for m in pointer] + [(m, False) for m in lighter]) if todo else []:
+    # with the word `pointing` the model made for pointing is asked first; without it, last, when fewer than two lighter watchers answer (30 December,
+    # afternoon: one answered and one hung, and a trial with one reader reads no gate)
+    first, last = [(m, True) for m in pointer], [(m, False) for m in lighter]
+    for model, with_pointing in ((first + last) if pointing else (last + first)) if todo else []:
         if any(ask(model, with_pointing, todo[0]["youtube_id"], int(todo[0]["start_s"]) + s)[1] == model for s in (0, 1)):
             readers.append((model, with_pointing))
         if len(readers) == 2:
