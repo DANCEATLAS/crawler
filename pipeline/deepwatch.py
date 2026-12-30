@@ -978,15 +978,18 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightl
         if nightly:
             # 30 December 2026: the trial by moments takes the night's turn too. A session can ask it only while the owner's browser is open, and in the
             # morning hours the watchers' free day is nearly spent; the night begins nine hours after that day begins again. It asks the lighter watchers
-            # only, sixty questions of each, and leaves the heavier watchers' few questions to the trial that follows it.
+            # only, sixty questions of each, after the heavier watchers have been asked their few: so the trial by moments is the newest in the file,
+            # which is the one the daily reading tells the owner about.
             if llm is None:
                 from .common import LLM
                 llm = LLM()
+            if points_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
+                _points(rep, day, root, llm, pace, windows, strong, nightly, finish=False)
+            else:
+                rep.note("the night's own trial of points is not due: a whole trial of the heavier watchers is held, or the night's purse of %d readings is spent; it asks again %d days after" % (NIGHTLY_SPEND, FEET_EVERY))
             if moments_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
                 _moments(rep, day, root, llm, None, False, BY_THE_NIGHT)
-            if not points_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
-                rep.note("the night's own trial of points is not due: a whole trial of the heavier watchers is held, or the night's purse of %d readings is spent; it asks again %d days after" % (NIGHTLY_SPEND, FEET_EVERY))
-                return rep.finish()
+            return rep.finish()
         return _points(rep, day, root, llm, pace, windows, strong, nightly)
     finally:
         if nightly:
@@ -996,7 +999,7 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightl
                 os.environ["LLM_WAIT_STAGE_SECONDS"] = waits
 
 
-def _points(rep, day, root, llm, pace, windows, strong, nightly):
+def _points(rep, day, root, llm, pace, windows, strong, nightly, finish=True):
     if llm is None:
         from .common import LLM
         llm = LLM()
@@ -1016,7 +1019,7 @@ def _points(rep, day, root, llm, pace, windows, strong, nightly):
     doc.setdefault("trials", [])
     if len(readers) < 2 or not todo:
         rep.note("the trial of points was not read: %d readers that watch film can be asked now, %d windows" % (len(readers), len(todo)))
-        return rep.finish()
+        return rep.finish() if finish else None
     test, last = {"on": day, "readers": readers, "the_readers_are": HEAVIER if strong else LIGHTER, "asked_by": BY_THE_NIGHT if nightly else "a session, by hand",
                   "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}, 0.0
     silent = 0                                      # questions in a row that no watcher answered at all
@@ -1071,4 +1074,4 @@ def _points(rep, day, root, llm, pace, windows, strong, nightly):
              % (len(test["windows"]), len(read_by_two), ", ".join(readers), total["moments_both_gave"], NEAR, total["within_near"], NEARISH, total["within_nearish"],
                 total["apart_in_the_middle"], total["of_them_an_ankle_moved"], total["pairs_of_moments_compared"], total["same_where_an_ankle_moved"],
                 test["readings_in_which_no_ankle_ever_moves"], len(readings), "passed" if test["the_gate_is_passed"] else "not passed"))
-    return rep.finish()
+    return rep.finish() if finish else None

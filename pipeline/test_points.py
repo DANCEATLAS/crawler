@@ -244,7 +244,7 @@ class TheTrial(unittest.TestCase):
 
     def test_the_night_takes_the_trial_by_moments_too_until_a_whole_one_is_held(self):
         # 30 December 2026: a session can ask the trial by moments only while the owner's browser is open, and in the morning the watchers' free day is nearly
-        # spent. The night asks it at its start, of the lighter watchers only, and keeps its counts apart from the trial of the heavier watchers after it.
+        # spent. The night asks it at its start, of the lighter watchers only, and keeps its counts apart from the trial of the heavier watchers before it.
         whole = {"on": "2026-12-31", "one_second_a_question": True, "the_question_was": D.MOMENT_QUESTION, "asked_by": D.BY_THE_NIGHT, "windows_read_by_two": D.MOMENT_WHOLE}
         part = dict(whole, windows_read_by_two=1)
         older = dict(whole, the_question_was=D.MOMENT_QUESTION - 1)
@@ -269,10 +269,10 @@ class TheTrial(unittest.TestCase):
             with patch.object(D, "today", return_value="2026-12-30"), patch.object(D, "moment", side_effect=moment), patch.object(D, "point", side_effect=point):
                 rec = D.run_points(root, llm=self.agent(), pace=0, nightly=True)
             doc = json.load(open(os.path.join(root, D.POINTS_FILE)))
-            by_moments, heavier = doc["trials"][0], doc["trials"][1]
+            heavier, by_moments = doc["trials"][0], doc["trials"][1]                             # the trial by moments is the newest in the file: the daily reading tells of the newest
             self.assertEqual((by_moments["asked_by"], by_moments["readers"], by_moments["windows_read_by_two"], heavier["the_readers_are"]),
                              (D.BY_THE_NIGHT, ["reader-a-lite", "reader-b-lite"], D.MOMENT_WINDOWS, D.HEAVIER))
-            self.assertEqual((order.index("point"), order.count("moment")), (2 * 10 * D.MOMENT_WINDOWS, 2 * 10 * D.MOMENT_WINDOWS))     # the trial by moments first, whole
+            self.assertEqual((order.index("moment"), order.count("moment")), (12, 2 * 10 * D.MOMENT_WINDOWS))                         # the heavier watchers are asked their few first
             c = rec["counters"]
             self.assertEqual((c["by_moments_questions"], c["by_moments_readings"], c["questions"], c["readings"], rec["errors"]), (80, 8, 12, 12, []))
             self.assertFalse(D.moments_due(doc, "2026-12-31"))                                   # a whole one is held: the next night does not ask again
