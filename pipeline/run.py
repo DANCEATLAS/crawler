@@ -180,7 +180,7 @@ def main(argv=None):
             elif st == "feet":             # 27 December 2026: the night's own turn at the feet test, once in four weeks; on every other night it asks nothing. Early in the night: the test
                 from . import deepwatch; results[st] = deepwatch.run_feet(force=not daily)    # needs two readers with free questions left, and by the night's end one of them has none
             elif st == "points":           # 29 December 2026: the lawful watcher of a film asked for the places of the ankles as numbers. In the night: the heavier watchers, at the night's start,
-                from . import deepwatch; results[st] = deepwatch.run_sounding() if (not daily and "pointing" in (only or [])) else deepwatch.run_points(strong="strong" in (only or []), nightly=daily)   # until one whole trial is read, then every four weeks. By hand: the lighter ones, or `--only strong`
+                from . import deepwatch; results[st] = deepwatch.run_moments() if (not daily and "moments" in (only or [])) else deepwatch.run_sounding() if (not daily and "pointing" in (only or [])) else deepwatch.run_points(strong="strong" in (only or []), nightly=daily)   # until one whole trial is read, then every four weeks. By hand: the lighter ones, or `--only strong`
             elif st == "itself":           # 27 December 2026, by hand only: the feet test asked in the service's other way of watching, in which the model moves along the film itself
                 from . import deepwatch; results[st] = deepwatch.run_itself()
             elif st == "deepwatch":        # 21 December 2026, by hand only: is a step seen when the window of a lesson is watched at eight frames a second and in full detail, by two readers
