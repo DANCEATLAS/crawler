@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "reviewed_on": "2026-11-16",
+  "reviewed_on": "2026-12-30",
   "llm_enabled": true,
   "authorization_reference": "Owner direction, 16 November 2026: keep the automatic updates strong and save tokens on every platform. Free tier only; no paid model use.",
   "expires_on": "2027-12-31",
@@ -8,7 +8,8 @@
   "free_tier_families": {
     "gemini": [
       "flash-lite",
-      "flash"
+      "flash",
+      "robotics-er"
     ]
   },
   "max_http_attempts_per_process": 1500,
@@ -27,5 +28,7 @@
     "max_output_tokens_per_request": 900,
     "reason": "Owner, 19 December 2026: other AI platforms are to say where the work misses. The service this lane was built for had been retired on 30 July 2026: the first run (atlas_daily 137) got a plain 'OK' from every model within a second, and a search then found the retirement notice. Nothing was spent. The lane stays closed until a service of another maker is named here; a free account and its key are the owner's step.",
     "before_it_is_opened_again": "Name the service, read its terms for free use on that day, search for whether it has been retired, and run it once by hand."
-  }
+  },
+  "the_pointing_family": "Added 30 December 2026. The provider's price list of that day gives its model made for pointing (Robotics-ER 1.6, preview) a free lane. It is asked only by the trial of points, by hand, six questions a trial; no other question can reach it. On this unbilled key it cannot be charged.",
+  "the_owner_on_payment": "30 December 2026: 'With a very low payment that solves the question, we can go forward with payment.' Nothing is paid and no paid key exists: this file still authorises the unbilled lane only. Before a paid question is asked: a key of its own project (never this project: when a paid project's credit ends its keys stop, and the night would stop with them), credit paid in advance by the owner himself with no automatic reload, the exact models and a ceiling for a night and for a month written here, and the bottleneck it moves named (LEDGER.md, 'The breakthrough and its bottlenecks')."
 }
