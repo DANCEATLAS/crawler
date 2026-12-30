@@ -1,34 +1,5 @@
 [
  {
-  "stage": "teaching",
-  "started": "2026-12-23T04:51:18Z",
-  "finished": "2026-12-23T04:55:02Z",
-  "counters": {
-   "science_ok": 3,
-   "science_kept": 1,
-   "science_thin": 1,
-   "science_left_for_a_night_the_index_answers": 1,
-   "science_asked_and_did_not_stand_with_an_index_away": 1,
-   "paper_ok": 2,
-   "paper_thin": 2,
-   "llm_calls": 19,
-   "llm_failures": 8,
-   "llm_requests": 10,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "an open index of papers did not answer tonight (arXiv): 1 subject left unread; nothing was written against them and they are asked again tomorrow",
-   "asked about and did not stand while an index was away, nothing written: how_a_figure_moves_when_it_talks (0 of 0 quotes found in 4 sources; the reader said they are not about it)",
-   "teachers ranked: 1009; lessons to study for method: 0 (budget 12, 3 on the basics, 0 of them a teacher's talk; 3 read once more for the practices added since they were read, 70 such lessons waiting); engine on",
-   "model trouble: overloaded 3, day_quota_used_up 3, model_gone 1, unusable_answer 1",
-   "refused for quota: gemini-3.1-flash-lite (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 500, retry in 11306s); gemini-3.8-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 11140s); gemini-3.7-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 11140s)",
-   "answered by: gemini-3.5-flash-lite 7, gemini-3.6-flash 2, gemini-3.1-flash-lite 1",
-   "teaching research: 439 lessons of 405 teachers studied (438 with the mentor look), 138 topic notes and 84 paper notes, 39 practices with two or more kinds of evidence"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "checklist",
   "started": "2026-12-23T04:55:04Z",
   "finished": "2026-12-23T04:55:04Z",
@@ -11777,6 +11748,29 @@
   },
   "notes": [
    "the trial of the whole body, one second a question (gemini-robotics-er-2-preview, gemini-3.5-flash-lite): 2 parts, 1 read by both; 44 moments read by both; of 571 places both gave, 289 lie within 30 of a thousand of each other and 471 within 60, in the middle 30 apart; points that pass by themselves (nine moments of ten): 0 of 13 (none); frames that fit better with left and right changed over: 20; frames no body makes: gemini-robotics-er-2-preview 0 of 44; gemini-3.5-flash-lite 0 of 52; the gate is not passed; gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "points",
+  "started": "2026-12-30T09:07:44Z",
+  "finished": "2026-12-30T09:09:46Z",
+  "counters": {
+   "body_questions": 18,
+   "body_questions_no_watcher_answered": 4,
+   "body_readings": 2,
+   "body_windows": 1,
+   "body_trials_told_in_the_points_file": 1,
+   "body_moments_both_read": 10,
+   "body_places_given_by_both": 130,
+   "body_within_near": 48,
+   "body_within_nearish": 93,
+   "body_frames_that_fit_better_with_the_sides_changed_over": 4,
+   "body_points_that_pass": 0
+  },
+  "notes": [
+   "the trial of the whole body, one second a question (gemini-robotics-er-2-preview, gemini-3.5-flash-lite; asked by a session, by hand): 1 parts, 1 read by both; 10 moments read by both; of 130 places both gave, 48 lie within 30 of a thousand of each other and 93 within 60, in the middle 42 apart (across the picture 8, in height 36); points that pass by themselves (nine moments of ten): 0 of 13 (none); frames that fit better with left and right changed over: 4; frames no body makes: gemini-robotics-er-2-preview 0 of 10; gemini-3.5-flash-lite 0 of 18; where an ankle moved, by either reader, both name the same ankle at 2 of 5 pairs of moments; the gate is not passed; over the 1 parts these two readers hold (10 moments): 0 of 13 points pass and the gate is not passed; gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
   ],
   "errors": [],
   "version": "v3.3"

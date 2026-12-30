@@ -10370,6 +10370,264 @@
     }
    },
    "stopped": "gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
+  },
+  {
+   "on": "2026-12-30",
+   "readers": [
+    "gemini-robotics-er-2-preview",
+    "gemini-3.5-flash-lite"
+   ],
+   "the_readers_are": "one second a question, thirteen points of one body: two readers of different models",
+   "asked_by": "a session, by hand",
+   "one_second_a_question": true,
+   "which_person": "where several people are in the picture: the one furthest to the left whose feet can be seen",
+   "the_question_was": "the whole body, question 1",
+   "windows": [
+    {
+     "slug": "salsa",
+     "youtube_id": "C4MAFLeWY7c",
+     "start_s": 55,
+     "end_s": 79,
+     "seconds_answered": {
+      "gemini-robotics-er-2-preview": 5,
+      "gemini-3.5-flash-lite": 9
+     },
+     "compare": {
+      "moments_both_gave": 10,
+      "within_near": 2,
+      "within_nearish": 2,
+      "apart": [
+       18,
+       21,
+       86,
+       87,
+       89,
+       89,
+       102,
+       106,
+       120,
+       121
+      ],
+      "pairs_of_moments_compared": 9,
+      "same_moving_ankle": 6,
+      "of_them_an_ankle_moved": 5,
+      "same_where_an_ankle_moved": 2,
+      "leaps": 0
+     }
+    }
+   ],
+   "windows_read_by_two": 1,
+   "between_two_readers": {
+    "moments_both_gave": 10,
+    "within_near": 2,
+    "within_nearish": 2,
+    "pairs_of_moments_compared": 9,
+    "same_moving_ankle": 6,
+    "of_them_an_ankle_moved": 5,
+    "same_where_an_ankle_moved": 2,
+    "leaps": 0,
+    "apart_in_the_middle": 89
+   },
+   "the_gate_is_passed": false,
+   "the_whole_body": {
+    "trial": 1,
+    "the_frames_are_in": "pipeline_state/body_trial.json",
+    "the_gate": "two readers of different models, asked one second of film a question: over at least 100 moments read by both, at least 10 of the thirteen points are each put within 30 of a thousand of the picture of each other at nine of ten of the moments at which both gave the point; and of each reader's frames no more than one in 20 is a body no body makes",
+    "between_two_readers": {
+     "moments_both_read": 10,
+     "frames_that_fit_better_with_the_sides_changed_over": 4,
+     "points": {
+      "head": {
+       "both": 10,
+       "near": 3,
+       "nearish": 9
+      },
+      "l_shoulder": {
+       "both": 10,
+       "near": 6,
+       "nearish": 8
+      },
+      "r_shoulder": {
+       "both": 10,
+       "near": 6,
+       "nearish": 8
+      },
+      "l_elbow": {
+       "both": 10,
+       "near": 4,
+       "nearish": 10
+      },
+      "r_elbow": {
+       "both": 10,
+       "near": 1,
+       "nearish": 8
+      },
+      "l_wrist": {
+       "both": 10,
+       "near": 5,
+       "nearish": 7
+      },
+      "r_wrist": {
+       "both": 10,
+       "near": 2,
+       "nearish": 8
+      },
+      "l_hip": {
+       "both": 10,
+       "near": 5,
+       "nearish": 8
+      },
+      "r_hip": {
+       "both": 10,
+       "near": 6,
+       "nearish": 8
+      },
+      "l_knee": {
+       "both": 10,
+       "near": 2,
+       "nearish": 6
+      },
+      "r_knee": {
+       "both": 10,
+       "near": 2,
+       "nearish": 7
+      },
+      "l_ankle": {
+       "both": 10,
+       "near": 2,
+       "nearish": 2
+      },
+      "r_ankle": {
+       "both": 10,
+       "near": 2,
+       "nearish": 3
+      }
+     },
+     "places_given_by_both": 130,
+     "within_near": 48,
+     "within_nearish": 93,
+     "apart_in_the_middle": 42,
+     "apart_across_the_picture_in_the_middle": 8,
+     "apart_in_height_in_the_middle": 36,
+     "points_that_pass": []
+    },
+    "frames_no_body_makes": {
+     "gemini-robotics-er-2-preview": {
+      "of": 10,
+      "no_body": 0
+     },
+     "gemini-3.5-flash-lite": {
+      "of": 18,
+      "no_body": 0
+     }
+    },
+    "the_gate_is_passed": false,
+    "over_the_parts_these_two_readers_hold": {
+     "parts": 1,
+     "between_two_readers": {
+      "moments_both_read": 10,
+      "frames_that_fit_better_with_the_sides_changed_over": 4,
+      "points": {
+       "head": {
+        "both": 10,
+        "near": 3,
+        "nearish": 9
+       },
+       "l_shoulder": {
+        "both": 10,
+        "near": 6,
+        "nearish": 8
+       },
+       "r_shoulder": {
+        "both": 10,
+        "near": 6,
+        "nearish": 8
+       },
+       "l_elbow": {
+        "both": 10,
+        "near": 4,
+        "nearish": 10
+       },
+       "r_elbow": {
+        "both": 10,
+        "near": 1,
+        "nearish": 8
+       },
+       "l_wrist": {
+        "both": 10,
+        "near": 5,
+        "nearish": 7
+       },
+       "r_wrist": {
+        "both": 10,
+        "near": 2,
+        "nearish": 8
+       },
+       "l_hip": {
+        "both": 10,
+        "near": 5,
+        "nearish": 8
+       },
+       "r_hip": {
+        "both": 10,
+        "near": 6,
+        "nearish": 8
+       },
+       "l_knee": {
+        "both": 10,
+        "near": 2,
+        "nearish": 6
+       },
+       "r_knee": {
+        "both": 10,
+        "near": 2,
+        "nearish": 7
+       },
+       "l_ankle": {
+        "both": 10,
+        "near": 2,
+        "nearish": 2
+       },
+       "r_ankle": {
+        "both": 10,
+        "near": 2,
+        "nearish": 3
+       }
+      },
+      "places_given_by_both": 130,
+      "within_near": 48,
+      "within_nearish": 93,
+      "apart_in_the_middle": 42,
+      "apart_across_the_picture_in_the_middle": 8,
+      "apart_in_height_in_the_middle": 36,
+      "points_that_pass": []
+     },
+     "frames_no_body_makes": {
+      "gemini-robotics-er-2-preview": {
+       "of": 10,
+       "no_body": 0
+      },
+      "gemini-3.5-flash-lite": {
+       "of": 18,
+       "no_body": 0
+      }
+     },
+     "the_gate_is_passed": false,
+     "the_ankles_by_the_picture": {
+      "moments_both_gave": 10,
+      "within_near": 2,
+      "within_nearish": 2,
+      "pairs_of_moments_compared": 9,
+      "same_moving_ankle": 6,
+      "of_them_an_ankle_moved": 5,
+      "same_where_an_ankle_moved": 2,
+      "leaps": 0,
+      "apart_in_the_middle": 89
+     },
+     "the_gate_of_points_on_these_ankles": false
+    }
+   },
+   "stopped": "gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
   }
  ],
  "earlier_gates": [
