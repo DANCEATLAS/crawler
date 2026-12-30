@@ -68,7 +68,7 @@
     "do_not": 212,
     "by_hand": 182,
     "by_hand_that_do_not_work": 113,
-    "questions": 305,
+    "questions": 307,
     "weakest": [
      "V3",
      "M1.m1",
@@ -288,7 +288,7 @@
     "do_not": 18,
     "by_hand": 18,
     "by_hand_that_do_not_work": 15,
-    "questions": 9,
+    "questions": 10,
     "weakest": [
      "M12",
      "M6.2",
@@ -332,7 +332,7 @@
     "do_not": 5,
     "by_hand": 5,
     "by_hand_that_do_not_work": 4,
-    "questions": 2,
+    "questions": 3,
     "weakest": [
      "O3",
      "O1",
@@ -467,12 +467,12 @@
   "work": 127,
   "partly": 489,
   "do_not_work": 793,
-  "questions_nobody_has_answered": 896,
+  "questions_nobody_has_answered": 900,
   "questions_asked_by_the_machine": 122,
-  "never_gone_over_by_a_session": 822,
+  "never_gone_over_by_a_session": 821,
   "gone_over_more_than_30_days_ago": 0,
   "still_one_line": 412,
-  "say_nothing_of_what_is_not_understood": 96,
+  "say_nothing_of_what_is_not_understood": 95,
   "ties": {
    "declared": 1237,
    "hold_with_what_made_them_hold": 12,
@@ -489,7 +489,7 @@
    "due": 0,
    "next_due": "2027-02-20"
   },
-  "what_the_owner_said": 200,
+  "what_the_owner_said": 203,
   "documents": {
    "in_the_repository": 37,
    "read_for_this_list": 9,
@@ -526,9 +526,9 @@
   },
   "shield": {
    "weakest_links": 209,
-   "said_and_every_line_at_nothing": 55,
+   "said_and_every_line_at_nothing": 56,
    "oldest_said_at_nothing_days": 49,
-   "messages_of_the_chat": 97,
+   "messages_of_the_chat": 98,
    "messages_carried_by_no_entry": 0,
    "messages_compared_long_ago": 0,
    "asked_of_the_owner_and_open": 5,
@@ -811,9 +811,9 @@
    ]
   },
   "what_he_said": {
-   "said": 200,
-   "every_line_at_nothing": 55,
-   "something_exists_in_part": 144,
+   "said": 203,
+   "every_line_at_nothing": 56,
+   "something_exists_in_part": 146,
    "all_of_it_works": 1,
    "oldest_at_nothing_days": 49,
    "at_nothing": [
@@ -1417,12 +1417,24 @@
       "V16"
      ],
      "days": 9
+    },
+    {
+     "id": "W203",
+     "on": "2026-12-30",
+     "says": "If you solve this, we have a business; if you do not, there is no business here. By business I do not mean profit. The lower the cost is kept, the more this can be given to people all over the world to use for free: access to culture, to music, to health, to connections between places in the world and between people. I hope it can be free.",
+     "lines": [
+      "O3",
+      "L1.9",
+      "O1",
+      "L0.4"
+     ],
+     "days": 0
     }
    ]
   },
   "the_chat": {
-   "messages": 97,
-   "with_words": 69,
+   "messages": 98,
+   "with_words": 70,
    "steps_of_work_only": 24,
    "documents_he_passed_on": 4,
    "carried_by_no_entry": [],
@@ -1430,8 +1442,8 @@
    "entries_said_in_the_chat_that_no_message_names": [
     "W38"
    ],
-   "last_message_on": "2026-12-29",
-   "last_compared_on": "2026-12-29",
+   "last_message_on": "2026-12-30",
+   "last_compared_on": "2026-12-30",
    "compared_more_than_30_days_ago": []
   },
   "asked_of_the_owner": {
@@ -2221,7 +2233,7 @@
    "work": 3,
    "partly": 37,
    "do_not": 55,
-   "questions": 15,
+   "questions": 16,
    "share_that_does_not_work": 0.58,
    "not_reached_from_the_launch": 0
   },
@@ -2235,7 +2247,7 @@
    "work": 18,
    "partly": 49,
    "do_not": 63,
-   "questions": 164,
+   "questions": 166,
    "share_that_does_not_work": 0.48,
    "not_reached_from_the_launch": 0
   },
@@ -2249,7 +2261,7 @@
    "work": 25,
    "partly": 14,
    "do_not": 15,
-   "questions": 43,
+   "questions": 44,
    "share_that_does_not_work": 0.28,
    "not_reached_from_the_launch": 0
   },
@@ -12179,7 +12191,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 822,
+  "never_gone_over_by_a_session": 821,
   "still_one_line": [
    "L1.1.1",
    "L1.1.2",
@@ -12652,7 +12664,6 @@
    "L0.3",
    "L0.4",
    "A3",
-   "M.go.1",
    "M.go.2",
    "M.go.3",
    "M.go.4",
@@ -15252,6 +15263,45 @@
     "L0.4"
    ],
    "says": "I am not sure what you want from me. Your report does not clear my mind that you solved all the needs, or that you are going to. So please ensure this happens."
+  },
+  {
+   "id": "W201",
+   "on": "2026-12-30",
+   "lines": [
+    "O11",
+    "O14",
+    "M.go.1",
+    "A16.2",
+    "F7"
+   ],
+   "says": "With a very low payment that solves the question, we can go forward with payment."
+  },
+  {
+   "id": "W202",
+   "on": "2026-12-30",
+   "lines": [
+    "A11.27",
+    "A7.2",
+    "A11.27.11",
+    "A11.27.1",
+    "A11.27.4",
+    "A11.27.5",
+    "N12",
+    "L0.1",
+    "L0.2"
+   ],
+   "says": "The most important thing for me is to understand your technological developments and to solve this. We have very clear bottlenecks, and they must stand in the ledger very clearly, so that every AI I talk with understands that this is to be solved absolutely. Control of the ability to see all the films of all the dances. Absolute control of understanding what we see. Absolute control of turning it into code that a platform can understand, act on, and represent that knowledge by. The same from the side of the music: absolute control of the music that fits the dance; of making that style of music for the dance itself, original, with no problem of rights, and absolutely authentic to its source; of fitting the music we make to the movements; of slowing and speeding it accordingly; and of teaching simple moves and then making them more complex. This whole process is the breakthrough we need, and it is what I need you to solve now."
+  },
+  {
+   "id": "W203",
+   "on": "2026-12-30",
+   "lines": [
+    "O3",
+    "L1.9",
+    "O1",
+    "L0.4"
+   ],
+   "says": "If you solve this, we have a business; if you do not, there is no business here. By business I do not mean profit. The lower the cost is kept, the more this can be given to people all over the world to use for free: access to culture, to music, to health, to connections between places in the world and between people. I hope it can be free."
   }
  ],
  "lines": [
@@ -24091,13 +24141,14 @@
    "text": "Now: only instruments that cost no money",
    "state": "kept",
    "not_understood": [
-    "What cannot be built for nothing at all? Not listed."
+    "What cannot be built for nothing at all? Not listed.",
+    "30 December, the owner: 'With a very low payment that solves the question, we can go forward with payment.' The rule of no money no longer stands alone: a payment is allowed under the conditions written in `LEDGER.md`, 'The breakthrough and its bottlenecks' (very low, its bottleneck named, a ceiling that cannot be passed, his own act, a key of its own project, written in the spending policy first). Nothing has been paid."
    ],
    "with": [
     "O4"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-30"
   },
   {
    "id": "O12",
@@ -24919,7 +24970,7 @@
    "domain": "N",
    "text": "The night's stage: points",
    "state": "nightly",
-   "figure": "last ran 2026-12-29; no error",
+   "figure": "last ran 2026-12-30; no error",
    "added": "2026-12-29",
    "bound": {
     "kind": "stage",
@@ -25166,7 +25217,7 @@
    "domain": "N",
    "text": "The night's stage: checklist",
    "state": "nightly",
-   "figure": "last ran 2026-12-29; no error",
+   "figure": "last ran 2026-12-30; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -28182,6 +28233,9 @@
    "domain": "M",
    "text": "The owner's go, written in pipeline_state/spending_policy",
    "state": "nothing",
+   "not_understood": [
+    "30 December: the owner allowed a very low payment that solves a bottleneck. It is not yet the go this line asks for: no paid key exists, and the policy still authorises the unbilled lane only. The provider's maker of music would cost about ten US cents a piece through a paid key (public pages, read that day)."
+   ],
    "asked_by_the_machine": [
     "What specific conditions trigger a change in the spending policy state?",
     "How are emergency funds authorized when the policy state is empty?"
@@ -28192,7 +28246,8 @@
    "with_by_the_machine": [
     "O14"
    ],
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "examined": "2026-12-30"
   },
   {
    "id": "M.go.2",
@@ -34608,14 +34663,15 @@
    "state": "nothing",
    "not_understood": [
     "Read 27 December: open makers take a tempo; their licences differ on commercial use and one says the tempo asked is not a guarantee; what a model learned from is its own question. Every right is a licence read to its end, not a yes.",
-    "Read 27 December: the United States Copyright Office holds that purely machine-made material is not protected by copyright; what a person adds can be. The right to use and the right to keep others out are two rights: \"complete legal rights\" must say which. A session's reading, not legal advice."
+    "Read 27 December: the United States Copyright Office holds that purely machine-made material is not protected by copyright; what a person adds can be. The right to use and the right to keep others out are two rights: \"complete legal rights\" must say which. A session's reading, not legal advice.",
+    "30 December, read on public pages, not by a qualified person: the provider's maker of music is reached through a paid key only; its terms say the provider does not claim what is made and may make the same for others; no sentence was found that grants commercial use in so many words. Two other makers are named by a trade source and were not read."
    ],
    "with": [
     "M9",
     "F1.3"
    ],
    "added": "2026-12-27",
-   "examined": "2026-12-27"
+   "examined": "2026-12-30"
   },
   {
    "id": "A11.27.6",
@@ -34708,7 +34764,8 @@
     "29 December: a reader of joints needs the film in its hands and the video service's terms do not let a machine take one. The wall is the door, not the eye: the ability to read a body from a camera exists where the reader holds the film.",
     "The gate as first written could be passed by two still pictures (the register, J67); mended the same day.",
     "One reading of 8 moments with no second reader beside it is a lead and no finding. Whether two heavier watchers agree is what the night's own turn asks, until one whole trial is read.",
-    "The service's model made for pointing is not on the guard of spending's list and was not asked."
+    "The service's model made for pointing is not on the guard of spending's list and was not asked.",
+    "30 December: the provider's model made for pointing (Robotics-ER 1.6, preview), which its price list gives a free lane, can now be asked the trial's own question (`points`, the word `pointing`): one reader, so a sounding and no gate; each reading is set beside the fullest reading of the same part held from another model."
    ],
    "with": [
     "A11.18.7",
@@ -34716,7 +34773,7 @@
     "A11.27.9"
    ],
    "added": "2026-12-29",
-   "examined": "2026-12-29"
+   "examined": "2026-12-30"
   },
   {
    "id": "O14.26",
