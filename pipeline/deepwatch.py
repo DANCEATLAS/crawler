@@ -841,6 +841,8 @@ def run_moments(root=".", llm=None, windows=None, pointing=False):
 
 MOMENT_WHOLE = 3         # parts read by both readers: a trial by moments with this many is whole
 MOMENT_NIGHTS = 5        # trials the night may take without a whole one; after them, and after a whole one, it asks as often as the feet test
+MOMENT_MINUTES = 20      # the night gives the trial by moments this long and keeps what was read: on 30 December a lighter watcher once took two minutes
+                         # over one second of film and gave nothing, and a hundred and twenty such questions would be the night
 
 
 def moments_due(doc, day):
@@ -898,13 +900,17 @@ def _moments(rep, day, root, llm, windows, pointing, asked_by):
     test = {"on": day, "readers": [m for m, _ in readers], "the_readers_are": BY_MOMENTS, "asked_by": asked_by, "one_second_a_question": True,
             "which_person": WHICH_PERSON, "the_question_was": MOMENT_QUESTION, "frames_a_second": POINTS_FPS, "a_moment_every_seconds": POINTS_EVERY, "windows": []}
     silent, gone = {m: 0 for m, _ in readers}, set()
+    until, late = (time.time() + MOMENT_MINUTES * 60 if asked_by == BY_THE_NIGHT else None), False
     for w in todo:
-        if len(gone) == len(readers):
+        if len(gone) == len(readers) or late:
             break
         seconds = int(w["end_s"] - w["start_s"])
         row = {"slug": w.get("slug"), "youtube_id": w["youtube_id"], "start_s": w.get("start_s"), "end_s": w.get("end_s"), "moments_asked": 2 * seconds, "readings": {}, "seconds_answered": {}}
         wrote, seen = {m: [] for m, _ in readers}, {m: [] for m, _ in readers}
         for s in range(seconds):
+            if until is not None and time.time() > until:
+                late = True
+                break
             for model, with_pointing in readers:            # the two readers take turns: each waits its own gap, and one's wait is the other's turn
                 if model in gone:
                     continue
@@ -946,8 +952,10 @@ def _moments(rep, day, root, llm, windows, pointing, asked_by):
     test["readings"], test["readings_in_which_no_ankle_ever_moves"] = len(readings), sum(1 for r in readings if still(r))
     test["each_reader_beside_earlier_readings"] = {m: added_points([w["beside_an_earlier_reading"][m]["compare"] for w in test["windows"] if m in w["beside_an_earlier_reading"]])
                                                    for m, _ in readers}
-    if gone:
-        test["stopped"] = "gave nothing for %d seconds in a row and was not asked again: %s" % (MOMENT_SILENT, ", ".join(sorted(gone)))
+    why = (["gave nothing for %d seconds in a row and was not asked again: %s" % (MOMENT_SILENT, ", ".join(sorted(gone)))] if gone else []) + \
+          (["the night's %d minutes for it were over" % MOMENT_MINUTES] if late else [])
+    if why:
+        test["stopped"] = "; ".join(why)
     doc["trials"].append(test)
     jsave(os.path.join(root, POINTS_FILE), doc)
     for k in ("moments_both_gave", "within_near", "within_nearish", "pairs_of_moments_compared", "same_moving_ankle", "of_them_an_ankle_moved", "same_where_an_ankle_moved", "leaps"):
@@ -959,7 +967,7 @@ def _moments(rep, day, root, llm, windows, pointing, asked_by):
              % (", ".join(m for m, _ in readers), len(test["windows"]), len(read_by_two), total["moments_both_gave"], NEAR, total["within_near"], NEARISH, total["within_nearish"],
                 total["apart_in_the_middle"], total["of_them_an_ankle_moved"], total["pairs_of_moments_compared"], total["same_where_an_ankle_moved"],
                 test["readings_in_which_no_ankle_ever_moves"], len(readings), "passed" if test["the_gate_is_passed"] else "not passed",
-                "; " + test["stopped"] if gone else ""))
+                "; " + test["stopped"] if why else ""))
 
 
 def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightly=False):
