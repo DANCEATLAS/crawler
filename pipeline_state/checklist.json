@@ -2920,6 +2920,18 @@
     "X10.4"
    ],
    "says": "This is the tool we are building: the digital mirror of all these worlds. Our own music and the moves of the dances, both in absolute authenticity, joined absolutely in rhythm and movement; the code of the teaching, of how the moves of a dance work by the rhythm of the music. Two moves at once: the technological side, music and film, and the research side. The databases of music and of films grow all the time and you keep learning what is best, while the technology is developed. To write this into the ledger is critical: it is the most important thing here. Solve it now."
+  },
+  {
+   "id": "W200",
+   "on": "2026-12-29",
+   "lines": [
+    "X10.4",
+    "X15.9",
+    "N1",
+    "A16",
+    "L0.4"
+   ],
+   "says": "I am not sure what you want from me. Your report does not clear my mind that you solved all the needs, or that you are going to. So please ensure this happens."
   }
  ],
  "items": [
@@ -5341,13 +5353,14 @@
    "id": "X10.4",
    "parent": "X10",
    "text": "What only a session can do, and what becomes of it in half a year with no session",
-   "state": "nothing",
+   "state": "paper",
    "not_understood": [
     "The library, the counts, the watch and the machine's own lines go on. The lines written by hand stay as they were on the last day a session worked. Is a stale line written by hand worse than a machine's guess? Not decided.",
     "Code is published only through the owner's browser. With no session nothing in the machine itself can be corrected.",
     "17 December: he asked to know that the assistant is on it all the time. The machine works every night with no session; a session works when he opens a talk; one check of the web opens by itself once a month and changes nothing in the repository. Between talks nothing reads what the night wrote and nothing corrects the code.",
     "19 December: the walls are written (X10.8). The first two are this line: the assistant exists only when he writes, and its hands reach the repository only through his open browser.",
-    "29 December, the owner asked what happens if we stop talking. From the night's own page: it repeats what it was built to do; 24 free places stay unread, 3,680 pairs of kinds of source uncompared, 756 recordings unheard. Nothing in the night closes them."
+    "29 December, the owner asked what happens if we stop talking. From the night's own page: it repeats what it was built to do; 24 free places stay unread, 3,680 pairs of kinds of source uncompared, 756 recordings unheard. Nothing in the night closes them.",
+    "The daily session reads and tells. It cannot build or mend: code reaches the repository only through the owner's browser, in a session with him (Q8, put to him on 19 December and not answered)."
    ],
    "with": [
     "N9",
@@ -5355,7 +5368,8 @@
     "N1.2"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-29"
+   "examined": "2026-12-30",
+   "shown_by": "A scheduled task, created 30 December 2026 on the owner's words of 29 December: every day at 09:07 Asia/Bangkok a session reads the night's own record and writes him at most eight lines; `LEDGER.md`, open item 64. It has not run once."
   },
   {
    "id": "X10.4.1",
@@ -5666,8 +5680,8 @@
    "not_understood": [
     "The rules were read by a session and by a small model's reading of the page; no qualified person has read them.",
     "A further page of the rules lets audited developers with an analytics use apply to compute new figures, a reading of comments among them. The application is the owner's to make and was not made.",
-    "Seen and not judged: the lesson search still leaves a film out by a ratio of likes to views, a figure made inside from the service's data and shown nowhere.",
-    "The short-film platforms are held closed from general knowledge (the map of places, 19 December); their own pages were not read."
+    "The short-film platforms are held closed from general knowledge (the map of places, 19 December); their own pages were not read.",
+    "Judged on 30 December: the lesson search still orders its candidates by likes and the number of comments, and lets a film in by views and a ratio of likes (`crawler.py`, `lesson_eval`). It is against the rule of 22 December and is the first of the next builds; the hero search was not read for the same."
    ]
   },
   {
@@ -9894,16 +9908,15 @@
    "id": "A7.2",
    "parent": "A7",
    "text": "A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own title",
-   "state": "partial",
+   "state": "nightly",
    "added": "2026-12-29",
-   "examined": "2026-12-29",
-   "shown_by": "`pipeline/shelves.py` (rules 2), in the night's order after `films` since 29 December; `pipeline/test_shelves.py`, nine tests. Two runs by hand against the service, both read by name: run 177 (97 candidates; six named a dance by an accident of letters; the rule mended) and run 178 (102 units, 25 of 865 shelves, 2,415 titles, 94 candidates for 44 dances, 6 of them dances with no lesson held; the six accidents gone).",
+   "examined": "2026-12-30",
+   "shown_by": "`pipeline/shelves.py` (rules 2), in the night's order after `films`; `pipeline/test_shelves.py`, ten tests. Two runs by hand read by name (177, 178). The first night, 29 December, read the morning after: 1,073 units, 300 of 868 shelves, 31,800 titles, 1,580 new candidates, 872 waiting for 253 dances (35 with no lesson held); of 32 films from the shelves the watcher judged, 27 teach their dance.",
    "not_understood": [
-    "29 December: the watcher may watch 100 lessons a night and was given about 20; of 1,765 lessons the search holds, 4 waited. The finding was short, not the watching: a search costs a hundred units and finds what the service ranks first.",
-    "A title cannot tell whether a film teaches its dance: of the 548 films the watcher found to be no lesson of their dance, the title rule would still name 453. The watcher's verdict is the measure; of the 1,705 films the search found and the watcher judged, 1,157 teach their dance.",
-    "Not known: what share of the shelves' candidates the watcher finds to teach; no candidate has been watched yet. About nine of the 94 of run 178 carry a dance's name as a word (a song called Salsa, a workout, American country beside the English country dance): left to the watcher.",
-    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet; the library's own doubles (one dance under two entries) send a film to either.",
-    "No night has run the shelves yet (first: the night of 29 December): whether the day's units of the service suffice for 300 shelves after the search and the night's other questions is not known."
+    "A title cannot tell whether a film teaches its dance: of the 548 films the watcher found to be no lesson of their dance, the title rule would still name 453. The watcher's verdict is the measure: on the first night 27 of 32 from the shelves taught; of the search's films over the months, two in three.",
+    "What limits the films now is the provider's free lane at the night's hour: the watcher was given 52 films and about forty were served (30 December). Whether resting and asking again brings a night to its hundred is not known until nights have run.",
+    "Three films of the first night were written as failed readings and left the waiting list (mended 30 December; those three return only when their shelves are read whole again).",
+    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet; the library's own doubles (one dance under two entries) send a film to either."
    ]
   },
   {
@@ -13812,14 +13825,15 @@
    "not_understood": [
     "The nights of 10 to 13 December asked 380 to 446 questions of every kind; about 1,000 cheap ones are free each day (two models, 500 each, measured 24 and 30 November). 444 lessons the crawl had found waited to be watched.",
     "A budget is still a number a session writes into the workflow. When a queue empties the questions are idle again, and nothing moves them to the next weakest place.",
-    "Nothing measures the free day again. A change by the provider is seen only as refusals."
+    "Nothing measures the free day again. A change by the provider is seen only as refusals.",
+    "30 December: for the first time the watcher was given more than it could take: 52 films, 41 watched, the provider overloaded at the night's hour. The hundred is still on paper; what stands in its way is now the free lane and not the finding."
    ],
    "with": [
     "A7",
     "N1"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-14"
+   "examined": "2026-12-30"
   },
   {
    "id": "A16.3",
@@ -15296,7 +15310,8 @@
     "38 stages run every night. On 14 December nine of the eleven automations measured gave little for what they spent, and each had reported no error for weeks (rule 17).",
     "19 December: an instrument was built on a service that no longer existed (J37). The search that would have shown it was made after the build, and a line that said so had been read before it and not followed.",
     "21 December: his question of that day was answered with a study and a list kept by hand, and no stage. The list is to be tried on sources before anything asks it at night.",
-    "27 December: message 171 was again answered by a stage (inner) and two trials by hand. What keeps them from being one more unread instrument: the index's counts stand on the list every night, an agent is examined on the files, and the feet test names the number that changes the work."
+    "27 December: message 171 was again answered by a stage (inner) and two trials by hand. What keeps them from being one more unread instrument: the index's counts stand on the list every night, an agent is examined on the files, and the feet test names the number that changes the work.",
+    "30 December: the first night of a stage built the day before was read by name the next morning and showed two faults of the build (a question nobody answered was written as a failed film; three in a row ended the watching). Both were mended that morning. From that day a daily session reads what the night gave back."
    ],
    "with": [
     "A16",
@@ -15304,7 +15319,7 @@
     "N1"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-27",
+   "examined": "2026-12-30",
    "shown_by": "pipeline_state/returns.json"
   },
   {
@@ -19812,6 +19827,16 @@
    ],
    "compared_on": "2026-12-29",
    "gist": "14:54. A way into YouTube and Instagram is the existential basis; he thought the films could be seen. An evaluator of the best films by the wisdom of the crowd in the comments, and in parallel the analysis of the film itself. Absolute control of making music for every style, our own, authentic, written again so that its moves are controlled and joined to the movement. The digital mirror: music and moves joined in rhythm. Into the ledger; now"
+  },
+  {
+   "n": 179,
+   "on": "2026-12-29",
+   "kind": "says",
+   "carried_by": [
+    "W200"
+   ],
+   "compared_on": "2026-12-29",
+   "gist": "15:54, after the answer to message 178 ended with a word asked of him for a daily check. He does not know what is wanted from him; the report does not show him that the needs are solved or will be; ensure it happens"
   }
  ],
  "asked_of_the_owner": [
