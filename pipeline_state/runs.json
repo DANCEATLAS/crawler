@@ -1,30 +1,5 @@
 [
  {
-  "stage": "fit",
-  "started": "2026-12-23T04:40:56Z",
-  "finished": "2026-12-23T04:40:56Z",
-  "counters": {
-   "kinds_of_person": 22,
-   "spoken_to_by_two_kinds_of_witness_or_more": 19,
-   "spoken_to_by_one_kind_of_witness": 2,
-   "spoken_to_by_nothing": 1,
-   "kinds_with_a_lesson_made_for_them": 18,
-   "kinds_with_such_a_lesson_read": 18,
-   "lessons_made_for_a_kind_of_person": 118,
-   "of_them_read_for_what_is_done_for_them": 56,
-   "minutes_of_them_read": 802,
-   "of_them_read_for_how_they_teach": 80,
-   "things_done_for_them_confirmed_by_a_second_model": 148,
-   "items_of_the_research": 1393,
-   "items_under_a_kind_of_person": 335
-  },
-  "notes": [
-   "the cut by person: of 22 kinds, 19 are spoken to by two kinds of witness, 2 by one, 1 by nothing (hearing_or_sight); 18 have a lesson made for them, 18 have one read; no lesson for: roots, a_teenager, a_heavier_or_unfit_body, hearing_or_sight"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "bundle",
   "started": "2026-12-23T04:40:56Z",
   "finished": "2026-12-23T04:40:57Z",
@@ -11850,6 +11825,33 @@
   "notes": [
    "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
    "weakest domains: B The mentor's body (20 of 21 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (20 of 23 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "points",
+  "started": "2026-12-30T02:31:08Z",
+  "finished": "2026-12-30T02:39:02Z",
+  "counters": {
+   "questions": 77,
+   "questions_no_watcher_answered": 4,
+   "readings": 5,
+   "moments_with_both_ankles": 144,
+   "moments_asked_of_a_reader": 168,
+   "windows": 4,
+   "moments_both_gave": 26,
+   "within_near": 6,
+   "within_nearish": 7,
+   "pairs_of_moments_compared": 25,
+   "same_moving_ankle": 11,
+   "of_them_an_ankle_moved": 16,
+   "same_where_an_ankle_moved": 2,
+   "leaps": 0,
+   "readings_in_which_no_ankle_ever_moves": 0
+  },
+  "notes": [
+   "the trial by moments, one second a question (gemini-robotics-er-2-preview, gemini-3.5-flash-lite): 4 parts, 1 read by both; both ankles given by both at 26 moments, within 30 of a thousand of each other at 6, within 60 at 7, in the middle 204 apart; an ankle moved, by either reader, between 16 of 25 pairs of moments, and both name the same ankle at 2 of them; readings in which no ankle ever moves: 0 of 5; the gate is not passed; gave nothing for 4 seconds in a row and was not asked again: gemini-robotics-er-2-preview"
   ],
   "errors": [],
   "version": "v3.3"
