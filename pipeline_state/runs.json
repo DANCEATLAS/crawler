@@ -1,38 +1,5 @@
 [
  {
-  "stage": "build",
-  "started": "2026-12-24T18:25:33Z",
-  "finished": "2026-12-24T18:26:05Z",
-  "counters": {
-   "cleaned_rows_tutorial_results": 0,
-   "cleaned_rows_hero_results": 0,
-   "cleaned_rows_viral_results": 0,
-   "cleaned_rows_pedagogy": 0,
-   "retired_by_audit": 122,
-   "new_rejected_hidden": 497,
-   "new_publish": 998,
-   "existing_research_rejected": 86,
-   "existing_reject": 86,
-   "existing_publish": 602,
-   "new_review_hidden": 343,
-   "existing_review": 121,
-   "country_corrected": 36,
-   "region_corrected": 24,
-   "deep_profile_teaching_withheld": 437,
-   "ritual_and_sacred_read_as_open": 104,
-   "deep_profile_steps_not_shown": 401,
-   "teaching_held_own": 417,
-   "teaching_held_unread": 19,
-   "teaching_held_family": 8,
-   "teaching_held_same_dance": 36
-  },
-  "notes": [
-   "catalogue built: {'generated_at': '2026-12-24T18:26:04Z', 'count': 1890, 'with_hero': 1757, 'hero_qc_pass': 1518, 'deep_profiles': 1600, 'movie_ready': 644, 'with_albums': 163, 'with_images': 1207, 'with_tutorials': 664, 'content_ready': 1783, 'new_from_pipeline': 998, 'retired': 122, 'counters': {'cleaned_rows_tutorial_results': 0, 'cleaned_rows_hero_results': 0, 'cleaned_rows_viral_results': 0, 'cleaned_rows_pedagogy': 0, 'retired_by_audit': 122, 'new_rejected_hidden': 497, 'new_publish': 998, 'existing_research_rejected': 86, 'existing_reject': 86, 'existing_publish': 602, 'new_review_hidden': 343, 'existing_review': 121, 'country_corrected': 36, 'region_corrected': 24, 'deep_profile_teaching_withheld': 437, 'ritual_and_sacred_read_as_open': 104, 'deep_profile_steps_not_shown': 401, 'teaching_held_own': 417, 'teaching_held_unread': 19, 'teaching_held_family': 8, 'teaching_held_same_dance': 36}, 'pipeline': 'v3.3', 'research_gates': {'publish': 1600, 'unreviewed': 83, 'review': 121, 'reject': 86}}"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "teaching",
   "started": "2026-12-24T18:26:05Z",
   "finished": "2026-12-24T18:31:45Z",
@@ -12016,6 +11983,45 @@
    "the round's clock ended with turns still to take: the watcher of lessons, the question of counted steps, the reader of pairs, the second witness, the catalogue of recordings",
    "model trouble: waited_seconds 62, no_model_available 27, key_refused 11, model_gone 9, overloaded 5, day_quota_used_up 5, timeout_or_network 1",
    "answered by: gemini-3.1-flash-lite 79, gemini-3-flash-preview 2, gemini-3.5-flash-lite 1, gemini-3.6-flash 1, gemini-3.7-flash 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "beat",
+  "started": "2026-12-31T05:47:56Z",
+  "finished": "2026-12-31T05:48:42Z",
+  "counters": {
+   "lessons_with_a_count_and_a_part_with_music": 461,
+   "lessons_of_this_trial": 8,
+   "questions": 16,
+   "lessons_asked": 8,
+   "read_by_both": 8,
+   "both_hear_a_count_over_music": 3,
+   "one_hears_it_and_the_other_does_not": 3,
+   "same_counts_in_a_phrase": 3,
+   "same_length_of_a_count": 3,
+   "same_beats_in_a_bar": 3,
+   "same_word_on_the_strong_beat": 3,
+   "speeds_within_a_tenth": 1,
+   "tied": 3,
+   "dances_held_by_two_teachers": 1,
+   "llm_calls": 17,
+   "llm_failures": 0,
+   "llm_requests": 16,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "the trial of the count on the beat (gemini-3.5-flash-lite, gemini-3.1-flash-lite; asked by a session, by hand): 8 lessons asked, 8 read by both; in 3 both hear a count over music (in 3 one does and the other does not); of those, the same counts in a phrase 3, the same length of a count 3, the same beats in a bar 3, the same word on the strong beat 3, speeds within a tenth 1; tied 3; dances two teachers hold the same: 1; the gate is not passed",
+   "salsa (Social Dance Online, film -oOwdY_CR0M from 2:18; the first study heard: 1-2-3 (hold 4) 5-6-7 (hold 8) / quick-quick-slow): 3.5-flash-lite: hears no music | 3.1-flash-lite: 8 counts (quick quick slow step and turn and back), a count lasts uneven (quick quick slow step and turn and back: 1 1 2 1 1 1 1 1), 4 in a bar, 'quick' on the strong beat, 116 a minute, sure: yes",
+   "salsa (Passion4dancing, film C4MAFLeWY7c from 4:37; the first study heard: 1-2-3-pause-5-6-7-pause): 3.5-flash-lite: hears music and no count over it | 3.1-flash-lite: 8 counts (one two three five six seven), a count lasts one beat (1 1 2 1 1 2), 4 in a bar, 'one' on the strong beat, 176 a minute, sure: yes",
+   "bachata-dance (Alfonso Y Monica Oficial, film DcgSb1aYUO0 from 4:58; the first study heard: 1-2-3-mark-5-6-7-mark): 3.5-flash-lite: 8 counts (un dos tres marca cinco seis siete marca), a count lasts one beat, 4 in a bar, 'un' on the strong beat, 134 a minute, sure: yes | 3.1-flash-lite: 8 counts (un dos tres marca cinco seis siete marca), a count lasts one beat, 4 in a bar, 'un' on the strong beat, 108 a minute, sure: yes | tied",
+   "bachata-dance (Howcast, film dhHGdBBF7Xk from 0:59; the first study heard: 5-6-7-8 / 1-2-3-tap): 3.5-flash-lite: 8 counts (1 2 3 tap 5 6 7 tap), a count lasts one beat, 4 in a bar, '1' on the strong beat, 136 a minute, sure: yes | 3.1-flash-lite: 8 counts (one two three tap five six seven tap), a count lasts one beat, 4 in a bar, 'one' on the strong beat, 108 a minute, sure: yes | tied",
+   "viennese-waltz (Egils Smagris, film NDenZ1rH6GU from 2:51; the first study heard: 1-2-3-2-2-3 / 1-2-3-3-2-3 / 1-2-3-4-2-3): 3.5-flash-lite: hears no music | 3.1-flash-lite: 12 counts (one two three two two three three two three four two three), a count lasts one beat, 4 in a bar, 'one' on the strong beat, 116 a minute, sure: yes",
+   "viennese-waltz (Dance Spirit Club, film n4E5eggBwUg from 1:12; the first study heard: 1-2-3 / 4-5-6): 3.5-flash-lite: 6 counts (1 2 3 4 5 6), a count lasts one beat, 6 in a bar, '1' on the strong beat, 112 a minute, sure: yes | 3.1-flash-lite: 6 counts (one two three four five six), a count lasts one beat, 6 in a bar, 'one' on the strong beat, 116 a minute, sure: yes | tied",
+   "kalamatianos (Alexandra S, film Yq1kxg1Jii0 from 1:42; the first study heard: 1-2-3-4-5-6): 3.5-flash-lite: hears music and no count over it | 3.1-flash-lite: hears music and no count over it",
+   "kalamatianos (George Stellas, film ryWGbu7Ubr8 from 5:30; the first study heard: 1-2-3-4-5-6-7-8-9-10-11-12): 3.5-flash-lite: hears music and no count over it | 3.1-flash-lite: hears music and no count over it",
+   "answered by: gemini-3.1-flash-lite 8, gemini-3.5-flash-lite 8"
   ],
   "errors": [],
   "version": "v3.3"

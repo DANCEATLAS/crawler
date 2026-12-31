@@ -1,0 +1,492 @@
+{
+ "contract": "da_beat_trial_v1",
+ "what_this_is": "Trials of the count on the beat (pipeline/beat.py): two readers of different models hear the part of a lesson in which the teacher practises with music and say how the count sits on it. A trial is read by name by a session; nothing here reaches a dance's file or a learner.",
+ "the_gate": "A count is tied to a beat for a lesson when two readers of different models both hear a count spoken over music and give the same number of counts in a phrase, the same length of a count against the pulse and the same beats in a bar. It is held for a dance when two lessons of different teachers are tied and say the same. A trial passes when that holds for nine lessons of ten in which both readers hear a count over music; and before the night takes the question, a session reads a trial by name against what is known of each dance.",
+ "trials": [
+  {
+   "on": "2026-12-31",
+   "at": "2026-12-31T05:48:42Z",
+   "asked_by": "a session, by hand",
+   "the_readers_are": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ],
+   "seconds_heard": 45,
+   "stopped": null,
+   "said": {
+    "lessons_asked": 8,
+    "read_by_both": 8,
+    "both_hear_a_count_over_music": 3,
+    "one_hears_it_and_the_other_does_not": 3,
+    "same_counts_in_a_phrase": 3,
+    "same_length_of_a_count": 3,
+    "same_beats_in_a_bar": 3,
+    "same_word_on_the_strong_beat": 3,
+    "speeds_within_a_tenth": 1,
+    "tied": 3,
+    "dances_held_by_two_teachers": 1,
+    "the_gate_is_passed": false
+   },
+   "dances_held_by_two_teachers": [
+    "bachata-dance"
+   ],
+   "windows": [
+    {
+     "slug": "salsa",
+     "youtube_id": "-oOwdY_CR0M",
+     "teacher": "Social Dance Online",
+     "start_s": 138,
+     "the_first_study_heard": "1-2-3 (hold 4) 5-6-7 (hold 8) / quick-quick-slow",
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": false,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "quick",
+        "quick",
+        "slow",
+        "step",
+        "and",
+        "turn",
+        "and",
+        "back"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "uneven",
+       "uneven_pattern": "quick quick slow step and turn and back: 1 1 2 1 1 1 1 1",
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "quick",
+       "beats_a_minute": 116,
+       "heard_at": "2:36",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": true,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "salsa",
+     "youtube_id": "C4MAFLeWY7c",
+     "teacher": "Passion4dancing",
+     "start_s": 277,
+     "the_first_study_heard": "1-2-3-pause-5-6-7-pause",
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "one",
+        "two",
+        "three",
+        "five",
+        "six",
+        "seven"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": "1 1 2 1 1 2",
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 176,
+       "heard_at": "4:44",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": true,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "bachata-dance",
+     "youtube_id": "DcgSb1aYUO0",
+     "teacher": "Alfonso Y Monica Oficial",
+     "start_s": 298,
+     "the_first_study_heard": "1-2-3-mark-5-6-7-mark",
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "un",
+        "dos",
+        "tres",
+        "marca",
+        "cinco",
+        "seis",
+        "siete",
+        "marca"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "un",
+       "beats_a_minute": 134,
+       "heard_at": "5:02",
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "un",
+        "dos",
+        "tres",
+        "marca",
+        "cinco",
+        "seis",
+        "siete",
+        "marca"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "un",
+       "beats_a_minute": 108,
+       "heard_at": "5:02",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": true,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": true,
+      "same_length_of_a_count": true,
+      "same_beats_in_a_bar": true,
+      "same_word_on_the_strong_beat": true,
+      "speeds_within_a_tenth": false,
+      "one_speed_is_twice_the_other": false,
+      "tied": true
+     }
+    },
+    {
+     "slug": "bachata-dance",
+     "youtube_id": "dhHGdBBF7Xk",
+     "teacher": "Howcast",
+     "start_s": 59,
+     "the_first_study_heard": "5-6-7-8 / 1-2-3-tap",
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "1",
+        "2",
+        "3",
+        "tap",
+        "5",
+        "6",
+        "7",
+        "tap"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "1",
+       "beats_a_minute": 136,
+       "heard_at": "1:29",
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "one",
+        "two",
+        "three",
+        "tap",
+        "five",
+        "six",
+        "seven",
+        "tap"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 108,
+       "heard_at": "1:29",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": true,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": true,
+      "same_length_of_a_count": true,
+      "same_beats_in_a_bar": true,
+      "same_word_on_the_strong_beat": true,
+      "speeds_within_a_tenth": false,
+      "one_speed_is_twice_the_other": false,
+      "tied": true
+     }
+    },
+    {
+     "slug": "viennese-waltz",
+     "youtube_id": "NDenZ1rH6GU",
+     "teacher": "Egils Smagris",
+     "start_s": 171,
+     "the_first_study_heard": "1-2-3-2-2-3 / 1-2-3-3-2-3 / 1-2-3-4-2-3",
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": false,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "one",
+        "two",
+        "three",
+        "two",
+        "two",
+        "three",
+        "three",
+        "two",
+        "three",
+        "four",
+        "two",
+        "three"
+       ],
+       "counts_in_a_phrase": 12,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 116,
+       "heard_at": "3:00",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": true,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "viennese-waltz",
+     "youtube_id": "n4E5eggBwUg",
+     "teacher": "Dance Spirit Club",
+     "start_s": 72,
+     "the_first_study_heard": "1-2-3 / 4-5-6",
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "counts_in_a_phrase": 6,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 6,
+       "word_on_the_strong_beat": "1",
+       "beats_a_minute": 112,
+       "heard_at": "1:14",
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six"
+       ],
+       "counts_in_a_phrase": 6,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 6,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 116,
+       "heard_at": "1:14",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": true,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": true,
+      "same_length_of_a_count": true,
+      "same_beats_in_a_bar": true,
+      "same_word_on_the_strong_beat": true,
+      "speeds_within_a_tenth": true,
+      "one_speed_is_twice_the_other": false,
+      "tied": true
+     }
+    },
+    {
+     "slug": "kalamatianos",
+     "youtube_id": "Yq1kxg1Jii0",
+     "teacher": "Alexandra S",
+     "start_s": 102,
+     "the_first_study_heard": "1-2-3-4-5-6",
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "kalamatianos",
+     "youtube_id": "ryWGbu7Ubr8",
+     "teacher": "George Stellas",
+     "start_s": 330,
+     "the_first_study_heard": "1-2-3-4-5-6-7-8-9-10-11-12",
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    }
+   ]
+  }
+ ]
+}
