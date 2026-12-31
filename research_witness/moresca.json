@@ -1,0 +1,176 @@
+{
+ "slug": "moresca",
+ "version": 4,
+ "fingerprint": "6ac367c15ac53764",
+ "asked_at": "2026-12-31T03:31:23Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Moresca",
+   "kind": "encyclopedia",
+   "chars": 3366
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Moresca",
+   "kind": "encyclopedia",
+   "chars": 2316
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Morisca",
+   "kind": "encyclopedia",
+   "chars": 2848
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Moresque",
+   "kind": "encyclopedia",
+   "chars": 4363
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Moriskentanz",
+   "kind": "encyclopedia",
+   "chars": 5990
+  },
+  {
+   "url": "https://doi.org/10.5965/2175234615362023e0006",
+   "kind": "study",
+   "chars": 1674,
+   "index": "doaj",
+   "title": "O grotesco na Prancha 32 do Atlas Mnemosyne"
+  },
+  {
+   "url": "https://hal.science/hal-05636956v1",
+   "kind": "study",
+   "chars": 2584,
+   "index": "hal",
+   "title": "La moresca dans les arts du spectacle du Paris de la Belle Époque"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-01582616v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Le fou dansant et le mundus inversus / The dancing Fool and the Mundus inversus"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The moresca is an ancient dance of uncertain origin characterized by grotesque movement in duple or triple time.",
+   "stands_on": "https://it.wikipedia.org/wiki/Moresca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest documented record of the moresca occurred in Lleida in 1150.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Moresque",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the 15th century the moresca was the most frequently cited dance type in written literature.",
+   "stands_on": "https://en.wikipedia.org/wiki/Moresca",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Morisca",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Es al siglo XV que la morisca es el baile el más mencionado en las fuentes"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers arranged themselves into two opposing lines armed with swords to simulate battle to martial drum rhythms.",
+   "stands_on": "https://it.wikipedia.org/wiki/Moresca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performers wore bells on their wrists and ankles and darkened their faces to emulate the noise of weapons and depict Moors.",
+   "stands_on": "https://it.wikipedia.org/wiki/Moresca",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Morisca",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los bailadores en dos ordenadas oscurecen su cara y llevaban campanitas en las muñecas y a los tobillos para simular el ruido de las armas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The moresca survives as a traditional folk dance today, such as in Contigliano in Sabina.",
+   "stands_on": "https://it.wikipedia.org/wiki/Moresca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A celebrated moresca serves as the finale to Claudio Monteverdi's 1607 opera L'Orfeo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Moresca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance required acrobatic skill and was danced by jesters and grotesque performers.",
+   "stands_on": "https://de.wikipedia.org/wiki/Moriskentanz",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Morisca",
+   "quote": "un baile en pareja o grupo de bailadores, en lo cual éstos miman un combate de espada entre cristianos y musulmanes, acompasada de uno o varios tambores.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Moriskentanz",
+   "quote": "Der Moriskentanz wird vielerorts heute noch gepflegt, und unter anderem von Gruppen in München, Kaltenberg, Korčula und während der Landshuter Hochzeit.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Morisca",
+   "quote": "Una morisca termina la obra Orfeo de Monteverdi.",
+   "why": "part"
+  },
+  {
+   "statement": 7,
+   "source": "https://it.wikipedia.org/wiki/Moresca",
+   "quote": "Veniva comunque rappresentata nelle corti gentilizie da compagnie di danzatori professionisti o da giullari.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 2,
+  "eric": 0
+ }
+}

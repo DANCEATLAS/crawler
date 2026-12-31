@@ -162,5 +162,109 @@
   ],
   "distinctive_method": "The teacher uses a purely visual, non-verbal approach, breaking down the dance into numbered exercises and demonstrating them from multiple angles without any spoken instruction."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T03:07:40Z",
+  "window": {
+   "start_s": 39,
+   "end_s": 519,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:02",
+      "name": "Ejercicio 1",
+      "counts": "",
+      "feet": "Right foot steps back, left foot kicks back, alternate feet in a rapid tapping motion",
+      "body": "Straight torso facing forward"
+     },
+     {
+      "t": "1:44",
+      "name": "Ejercicio 2",
+      "counts": "",
+      "feet": "Right foot steps forward, left foot taps in place, alternate steps",
+      "body": "Straight torso facing forward"
+     },
+     {
+      "t": "2:18",
+      "name": "Ejercicio 3",
+      "counts": "",
+      "feet": "Left foot steps to the side, right foot taps behind, alternate feet",
+      "body": "Straight torso facing forward"
+     },
+     {
+      "t": "2:54",
+      "name": "Ejercicio 4",
+      "counts": "",
+      "feet": "Right foot extends forward and taps, left foot taps in place",
+      "body": "Straight torso facing forward"
+     },
+     {
+      "t": "3:34",
+      "name": "Ejercicio 5",
+      "counts": "",
+      "feet": "Right foot steps forward, heel-toe taps, alternate feet",
+      "body": "Straight torso facing forward"
+     }
+    ],
+    "pattern": "Five individual exercises are shown sequentially, demonstrating steps of mudanza 5 at different tempos, followed by an ensemble combination and demonstrations at 70 BPM and 90 BPM.",
+    "cannot_tell": "The exact musical counts as the teacher does not count aloud.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:39",
+      "name": "Ejercicio 1",
+      "counts": "",
+      "feet": "The dancer performs a series of quick, rhythmic taps and stamps, alternating feet and shifting weight.",
+      "body": "The dancer's upper body remains relatively still, with arms at their sides."
+     },
+     {
+      "t": "1:43",
+      "name": "Ejercicio 2",
+      "counts": "",
+      "feet": "The dancer performs a series of quick, rhythmic taps and stamps, alternating feet and shifting weight.",
+      "body": "The dancer's upper body remains relatively still, with arms at their sides."
+     },
+     {
+      "t": "2:18",
+      "name": "Ejercicio 3",
+      "counts": "",
+      "feet": "The dancer performs a series of quick, rhythmic taps and stamps, alternating feet and shifting weight.",
+      "body": "The dancer's upper body remains relatively still, with arms at their sides."
+     },
+     {
+      "t": "2:54",
+      "name": "Ejercicio 4",
+      "counts": "",
+      "feet": "The dancer performs a series of quick, rhythmic taps and stamps, alternating feet and shifting weight.",
+      "body": "The dancer's upper body remains relatively still, with arms at their sides."
+     },
+     {
+      "t": "3:34",
+      "name": "Ejercicio 5",
+      "counts": "",
+      "feet": "The dancer performs a series of quick, rhythmic taps and stamps, alternating feet and shifting weight.",
+      "body": "The dancer's upper body remains relatively still, with arms at their sides."
+     }
+    ],
+    "pattern": "The dance is composed of five distinct exercises that are performed in sequence, with each exercise being repeated.",
+    "cannot_tell": "The video does not include any audio of the teacher counting or naming the steps, and the speed of the dance is only indicated by the BPM text on the screen.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

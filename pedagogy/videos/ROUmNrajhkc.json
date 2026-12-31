@@ -1,0 +1,122 @@
+{
+ "youtube_id": "ROUmNrajhkc",
+ "slug": "irish-set-dance",
+ "dance": "Irish set dance",
+ "title": "Traditional Irish Set Dance Slow Tutorial: Three Sea Captains",
+ "channel": "Fly with Crane",
+ "analysed_at": "2026-12-31T03:45:57Z",
+ "url": "https://www.youtube.com/watch?v=ROUmNrajhkc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down traditional Irish set dance steps methodically with slow demonstrations and verbal prompts. She focuses on technique, posture, and common pitfalls.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:25",
+    "segment": "full_demo",
+    "note": "Full demonstration of step lilt front"
+   },
+   {
+    "t": "1:32",
+    "segment": "follow_along",
+    "note": "Follow along demonstration facing back"
+   },
+   {
+    "t": "5:07",
+    "segment": "breakdown",
+    "note": "Detailed breakdown and tips for the set"
+   }
+  ],
+  "counting_scheme": "1-2-3-4 / lilt counts",
+  "cues": [
+   "Tip hop down",
+   "Double treble up",
+   "Hop back",
+   "Switch your feet",
+   "Lift rock 2 3",
+   "And rock 2 3"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Slamming all weight down on the wrong foot during slow rocks",
+   "Failing to lift high on the lifted pieces",
+   "Kicking too high and losing traditional elegance"
+  ],
+  "safety": [
+   "Please be careful with balance especially for rocks at this slow speed"
+  ],
+  "steps_taught": [
+   {
+    "name": "Step Lilt Front",
+    "counts": "1-2-3-4",
+    "description": "Traditional set dance step starting with tip hop down and double treble up."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "On-screen text guides displaying steps clearly",
+    "Slow tempo practice with back view for easy mirroring"
+   ],
+   "what_hinders": [
+    "Fast transitions without verbal warnings between repetitions"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "5:09",
+    "text": "Overall remember when you're going slowly that it's harder to balance up off your heels."
+   },
+   {
+    "t": "5:33",
+    "text": "This set has a lot of low pieces and a lot of lifted pieces."
+   },
+   {
+    "t": "5:52",
+    "text": "We want to keep it beautiful and elegant and traditional."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 25,
+    "end_s": 55,
+    "topic": "movement",
+    "observation": "Teacher demonstrates footwork facing forward in a practice room",
+    "viewpoint": "front, unknown mirror status",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 138,
+    "end_s": 149,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates with back to camera, accompanied by on-screen text cues",
+    "viewpoint": "back, unknown mirror status",
+    "cannot_infer": "foot pressure",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining on-screen text overlays matching real-time footwork cues with verbal breakdown."
+ },
+ "attempts": 1
+}

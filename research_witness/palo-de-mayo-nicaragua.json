@@ -1,0 +1,152 @@
+{
+ "slug": "palo-de-mayo-nicaragua",
+ "version": 4,
+ "fingerprint": "f0bfd1628d6fe071",
+ "asked_at": "2026-12-31T03:32:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Palo_de_Mayo",
+   "kind": "encyclopedia",
+   "chars": 4327
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Palo_de_Mayo",
+   "kind": "encyclopedia",
+   "chars": 5010
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance originated in Bluefields, Nicaragua in the 17th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Palo_de_Mayo",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Gran Parte de la música tradicional del Palo de Mayo afro-caribeña que se originó en la ciudad de Bluefields en el siglo XVIII."
+    }
+   ]
+  },
+  {
+   "text": "The music is an electric reworking of Creole acoustic folk music called mento.",
+   "stands_on": "https://en.wikipedia.org/wiki/Palo_de_Mayo",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Durante el baile, se toca música del ritmo musical ahora conocido como Palo de Mayo que es una reelaboración eléctrica del ritmo musical criollo llamado mento (acústico folk)."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Palo_de_Mayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Palo de Mayo-Musik ist eine elektrische Umarbeitung kreolischer akustischer Volksmusik, die als Mento bezeichnet wird."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A unique feature is women rejecting men's advances with their hands.",
+   "stands_on": "https://en.wikipedia.org/wiki/Palo_de_Mayo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was historically an elegant polka with hand-holding.",
+   "stands_on": "https://en.wikipedia.org/wiki/Palo_de_Mayo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Tulululu involves a parade where people pass under arches of arms.",
+   "stands_on": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Modern instruments include electric guitar, bass, and portable organ.",
+   "stands_on": "https://en.wikipedia.org/wiki/Palo_de_Mayo",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En la actualidad, un típico conjunto musical de Palo de Mayo se incluyen instrumentos musicales como tambores tap, secciones de cuerno, guitarra eléctrica, bajo eléctrico y el órgano eléctrico portátil."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Palo_de_Mayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Zu den Instrumenten eines Palo de Mayo-Ensembles gehören Stepptanz-Trommeln (englisch tap drums), Bläsersektion, E-Gitarre, E-Bass und tragbare elektrische Orgel."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 4,
+  "otherwise": 1,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+   "quote": "La única diferencia en el Palo de Mayo de Nicaragua de Belice, y las Islas de la Bahía de Honduras, es la danza que se originó durante un festival en el que las mujeres bailaban alrededor de la \"Cruz de mayo\" y luego los hombres se les acer",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Palo_de_Mayo",
+   "quote": "Der einzige Unterschied zwischen dem Palo de Mayo in Nicaragua von dem in Belize und den Bay-Inseln von Honduras ist der Tanz, der während eines Festivals entstand, bei dem die Frauen um den Maibaum tanzten und dann zwei Männer auf sie zuka",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+   "quote": "En Bluefields, la gente baila para obtener premios. Se baila alrededor de un árbol para pedir la lluvia y para que ese mes sea fructífero, es la fertilidad de la tierra y de las mujeres, son creencias y mitos que la juventud presente, tal v",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Palo_de_Mayo",
+   "quote": "In Bluefields war der Maibaum eine elegante Polka, bei der sich elegant gekleidete Frauen an den Händen hielten und zweimal um einen mit Früchten beladenen Baum klatschten.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}

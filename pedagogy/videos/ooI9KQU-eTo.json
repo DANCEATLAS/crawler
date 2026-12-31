@@ -113,15 +113,107 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-30T18:41:32Z",
+  "asked_at": "2026-12-31T03:04:28Z",
   "window": {
    "start_s": 21,
    "end_s": 501,
    "resolution": "low"
   },
   "human_verified": false,
-  "readings": [],
-  "status": "failed"
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+    "steps": [
+     {
+      "t": "02:11",
+      "name": "Footwork and arm movement 1",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "weight shifting, tapping feet and turning",
+      "body": "arms moving from waist to chest and overhead"
+     },
+     {
+      "t": "02:40",
+      "name": "Footwork and arm movement 2",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "tapping feet and shifting weight",
+      "body": "hands on hips, arms crossing in front"
+     },
+     {
+      "t": "03:30",
+      "name": "Arm variations 1",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "stepping and shifting weight",
+      "body": "arms overhead, opening and closing"
+     },
+     {
+      "t": "05:32",
+      "name": "Skirt holding and arm movement",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "stepping side to side, shifting weight",
+      "body": "holding skirt, one hand on hip, alternating arms"
+     },
+     {
+      "t": "07:25",
+      "name": "Two arms movement",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "stepping and weight shifting",
+      "body": "both arms moving overhead and out"
+     }
+    ],
+    "pattern": "The basic 12-count flamencale-compás cycle is repeated with different footwork and arm combinations.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8-9-10-11-12",
+    "steps": [
+     {
+      "t": "1:31",
+      "name": "Footwork",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10",
+      "feet": "alternating foot taps",
+      "body": "clapping hands"
+     },
+     {
+      "t": "2:05",
+      "name": "Footwork",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "alternating foot taps",
+      "body": "hands on hips"
+     },
+     {
+      "t": "3:27",
+      "name": "Combination",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "alternating foot taps",
+      "body": "arms moving in a circular motion"
+     },
+     {
+      "t": "5:06",
+      "name": "Combination",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "alternating foot taps",
+      "body": "one hand on hip, one hand moving in a circular motion"
+     },
+     {
+      "t": "7:18",
+      "name": "Combination",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "alternating foot taps",
+      "body": "both arms moving in a circular motion"
+     }
+    ],
+    "pattern": "The steps are combined into a sequence that repeats with variations in arm movements.",
+    "cannot_tell": "The exact rhythm of the music is not audible, and the speed of the steps is determined by the teacher's counting.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.82
  },
  "identity": {
   "version": 1,

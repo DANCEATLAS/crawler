@@ -1,0 +1,160 @@
+{
+ "youtube_id": "CMQH-u_LKBg",
+ "slug": "gato",
+ "dance": "Gato",
+ "title": "CÓMO BAILAR EL GATO- DANZA PARA EL 9 DE JULIO",
+ "channel": "Maro Folk",
+ "analysed_at": "2026-12-31T03:01:13Z",
+ "url": "https://www.youtube.com/watch?v=CMQH-u_LKBg",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down traditional Argentine folk dances step by step with a partner, explaining trajectories and footwork clearly. He demonstrates alongside his partner while verbally guiding viewers through each figure.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:06",
+    "segment": "intro",
+    "note": "Teacher greets viewers and introduces the channel"
+   },
+   {
+    "t": "0:21",
+    "segment": "breakdown",
+    "note": "Breaks down the first figure: Vuelta Entera"
+   },
+   {
+    "t": "0:55",
+    "segment": "breakdown",
+    "note": "Breaks down the second figure: Giro"
+   },
+   {
+    "t": "1:42",
+    "segment": "breakdown",
+    "note": "Breaks down the third figure: Zapateo y Zarandeo"
+   },
+   {
+    "t": "2:04",
+    "segment": "breakdown",
+    "note": "Breaks down the fourth figure: Media Vuelta"
+   },
+   {
+    "t": "2:36",
+    "segment": "breakdown",
+    "note": "Breaks down the fifth figure: Zapateo y Zarandeo option B"
+   },
+   {
+    "t": "2:57",
+    "segment": "breakdown",
+    "note": "Breaks down the sixth figure: Giro Final"
+   },
+   {
+    "t": "3:47",
+    "segment": "music_practice",
+    "note": "Demonstrates the full dance with music for the first part"
+   },
+   {
+    "t": "4:41",
+    "segment": "music_practice",
+    "note": "Performs the second part of the dance with music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Preparados, va",
+   "Uno, dos, tres, cuatro"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 8
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Vuelta Entera",
+    "counts": "8 counts",
+    "description": "Full turn exchanging places with partner and returning"
+   },
+   {
+    "name": "Giro",
+    "counts": "4 counts",
+    "description": "Circular turn moving toward left shoulder"
+   },
+   {
+    "name": "Zapateo y Zarandeo",
+    "counts": "8 counts",
+    "description": "Male footwork combined with female skirt swaying"
+   },
+   {
+    "name": "Media Vuelta",
+    "counts": "4 counts",
+    "description": "Half turn moving to partner's base"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counts given for every movement",
+    "Demonstration with a partner makes spatial paths obvious"
+   ],
+   "what_hinders": [
+    "No close-up footwork angles"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:21",
+    "text": "Comencemos con la primer figura que es la vuelta entera."
+   },
+   {
+    "t": "1:42",
+    "text": "Y ahora viene zapateo y zarandeo."
+   },
+   {
+    "t": "3:25",
+    "text": "Lo hacemos con música."
+   },
+   {
+    "t": "4:41",
+    "text": "Segunda."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 21,
+    "end_s": 54,
+    "topic": "teaching",
+    "observation": "Teacher stands next to partner explaining the first turn figure with arm positions",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "exact foot placement during turns",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 149,
+    "end_s": 200,
+    "topic": "movement",
+    "observation": "Partner demonstrates zarandeo while teacher demonstrates zapateo",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaches Argentine folk dances by systematically breaking down each figure's trajectory with numbered counts before running the routine to music."
+ },
+ "attempts": 1
+}

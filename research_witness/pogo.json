@@ -1,0 +1,177 @@
+{
+ "slug": "pogo",
+ "version": 4,
+ "fingerprint": "2786cdc2e4a03b3c",
+ "asked_at": "2026-12-31T03:33:38Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pogo_(dance)",
+   "kind": "encyclopedia",
+   "chars": 1817
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Pogo_(baile)",
+   "kind": "encyclopedia",
+   "chars": 4332
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pogo_(danse)",
+   "kind": "encyclopedia",
+   "chars": 5810
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Pogo",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Pogo_(danza)",
+   "kind": "encyclopedia",
+   "chars": 2443
+  },
+  {
+   "url": "https://hal.science/tel-05219894v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "« Si on continue comme ça, on n'y arrivera jamais ! » La fabrique des corps punks en scène franc-comtoise / ”If we go on like this, we’ll never make it !” The making of punk bodies in the Franche-Comt"
+  },
+  {
+   "url": "https://hal.science/hal-05882981v1",
+   "kind": "study",
+   "chars": 2138,
+   "index": "hal",
+   "title": "Des interactions à fleur de peau Approche comparée de la proxémie entre le pogo et le roller derby"
+  },
+  {
+   "url": "https://hal.science/hal-05175943v1",
+   "kind": "study",
+   "chars": 1282,
+   "index": "hal",
+   "title": "Fun with friends in the pogodrome: Dancing the disorder in French punk culture"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-02538342v1",
+   "kind": "study",
+   "chars": 563,
+   "index": "hal",
+   "title": "Pogoter n'est pas jouer?"
+  },
+  {
+   "url": "https://hal.science/hal-05598259v1",
+   "kind": "study",
+   "chars": 1982,
+   "index": "hal",
+   "title": "« I don’t want your love, I just want to fight », le concert indie rock entre hégémonie et transgression des normes de genre"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The pogo is a dance in which the dancers jump up and down, while either remaining on the spot or moving around.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pogo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sid Vicious claimed that he invented the pogo sometime around 1976 at punk shows in the early days of London's punk scene.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pogo_(dance)",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Pogo_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Nel documentario The Filth and the Fury, il bassista dei Sex Pistols, Sid Vicious, sostenne di aver inventato il pogo intorno al 1976, all'alba della nascita della scena punk londinese."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Vicious supposedly invented the dance as a way of mocking people who came to see Sex Pistols' performances, but who were not part of the punk movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pogo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The pogo is not a manifestation of violence, and the accidents or the injuries are rare. If one of them falls to the ground, he is generally immediately helped up.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pogo_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The pogo, created around 1976, is originally an anti-disco dance of the alternative punk movement.",
+   "stands_on": "https://de.wikipedia.org/wiki/Pogo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The pogo is considered a precursor and first form of moshing.",
+   "stands_on": "https://it.wikipedia.org/wiki/Pogo_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Pogo_(danse)",
+   "quote": "Sid Vicious, le bassiste des fameux Sex Pistols, s'attribue l'invention de la danse pendant les premiers concerts, au cours de l'année 1976.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Pogo_(danse)",
+   "quote": "Il s'agissait d'un moyen de se moquer des gens venus voir les Sex Pistols, mais qui ne faisaient pas partie du mouvement punk.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Pogo_(baile)",
+   "quote": "Cuando uno cae, le ayudan a levantarse inmediatamente o se fuerza un perímetro alrededor, incluso se puede parar (ocasionalmente) el pogo hasta que se levante, evitando que pueda ser pisoteado o lastimado.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Pogo_(danse)",
+   "quote": "Le pogo est la danse du mouvement punk.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Pogo_(danse)",
+   "quote": "Le pogo est associé au punk rock et est précurseur du mosh.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 6,
+  "eric": 0
+ }
+}

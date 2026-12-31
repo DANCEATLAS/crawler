@@ -129,5 +129,37 @@
   ],
   "distinctive_method": "The teacher uses a purely observational, follow-along approach without verbal breakdown or counting."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T03:07:52Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group dancing in a studio setting without any step-by-step breakdown or instruction.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video shows a group of people performing a choreographed dance, but there is no breakdown or teaching of the steps.",
+    "cannot_tell": "The video is a performance of a dance, not a tutorial. The steps are not broken down or explained.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

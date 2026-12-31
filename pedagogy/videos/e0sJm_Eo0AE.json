@@ -1,0 +1,282 @@
+{
+ "youtube_id": "e0sJm_Eo0AE",
+ "slug": "classical-ballet",
+ "dance": "Classical Ballet",
+ "title": "Frosty the Snowman - Classical Ballet - Ballet Folklorico DFW",
+ "channel": "Ballet Folklorico DFW Academy",
+ "analysed_at": "2026-12-31T02:56:20Z",
+ "url": "https://www.youtube.com/watch?v=e0sJm_Eo0AE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads the young students through a structured classical ballet routine, demonstrating each movement alongside them. She provides continuous verbal counts and instructions while maintaining an encouraging, upbeat tone.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Teacher stands with children and sets position"
+   },
+   {
+    "t": "0:12",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates point and passé exercise"
+   },
+   {
+    "t": "0:24",
+    "segment": "music_practice",
+    "note": "Group practices swishing steps with music"
+   },
+   {
+    "t": "0:37",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates first position and turns"
+   },
+   {
+    "t": "0:51",
+    "segment": "music_practice",
+    "note": "Marching in place to music"
+   },
+   {
+    "t": "1:53",
+    "segment": "breakdown",
+    "note": "Demonstrating toe touches and arm positions"
+   },
+   {
+    "t": "2:24",
+    "segment": "recap",
+    "note": "Final curtsey and finish"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8 and plie",
+  "cues": [
+   "Point and passé",
+   "First position",
+   "Now we swish",
+   "Marching",
+   "Hands to your hips"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Point and Passé",
+    "counts": "1-8",
+    "description": "Pointing the foot and bringing it to the knee"
+   },
+   {
+    "name": "Swish",
+    "counts": "1-8",
+    "description": "Swishing foot outward and around"
+   },
+   {
+    "name": "March",
+    "counts": "1-8",
+    "description": "Marching in place with high knees"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration",
+    "Use of floor markers for positioning",
+    "Music accompaniment matching the counts"
+   ],
+   "what_hinders": [
+    "Very young children may struggle with precise alignment"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:12",
+    "text": "Ready, go. Point and passé and point"
+   },
+   {
+    "t": "0:51",
+    "text": "Now we have our marches, march"
+   },
+   {
+    "t": "2:24",
+    "text": "And curtsey. Good job!"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 12,
+    "end_s": 23,
+    "topic": "movement",
+    "observation": "Teacher demonstrates pointing the foot and lifting to passé while children imitate on floor spots.",
+    "viewpoint": "front",
+    "cannot_infer": "exact muscular engagement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using colored floor mats/spots for each child to maintain spacing and orientation."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T03:05:17Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8 / and-1-and-2",
+    "steps": [
+     {
+      "t": "0:12",
+      "name": "point and close",
+      "counts": "point and close",
+      "feet": "point foot and close",
+      "body": "arms raised overhead"
+     },
+     {
+      "t": "0:25",
+      "name": "swish",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "point and step in place",
+      "body": "arms extended to the sides"
+     },
+     {
+      "t": "0:38",
+      "name": "toe turn",
+      "counts": "",
+      "feet": "on toes, turning",
+      "body": "arms overhead"
+     },
+     {
+      "t": "0:51",
+      "name": "march",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "march in place",
+      "body": "arms at sides"
+     }
+    ],
+    "pattern": "Steps are taught progressively to build a short routine, starting with points and closes, then swishes, turns, and marches.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:12",
+      "name": "point and close",
+      "counts": "1-2-3-4",
+      "feet": "point one foot to the side, then close it back to the other foot",
+      "body": "arms move from first to second position and back"
+     },
+     {
+      "t": "0:24",
+      "name": "sways",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "step to the side and tap the other foot behind",
+      "body": "arms move side to side"
+     },
+     {
+      "t": "0:36",
+      "name": "turn",
+      "counts": "1-2-3-4",
+      "feet": "rise on toes and turn",
+      "body": "arms in high position"
+     },
+     {
+      "t": "0:51",
+      "name": "marches",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "lift knees high while walking in a circle",
+      "body": "arms swing"
+     },
+     {
+      "t": "1:04",
+      "name": "plie",
+      "counts": "1-2-3-4",
+      "feet": "bend knees",
+      "body": "arms in first position"
+     },
+     {
+      "t": "1:15",
+      "name": "point and close",
+      "counts": "1-2-3-4",
+      "feet": "point one foot to the side, then close it back to the other foot",
+      "body": "arms move from first to second position and back"
+     },
+     {
+      "t": "1:28",
+      "name": "plie and jump",
+      "counts": "1-2-3-4",
+      "feet": "bend knees and jump",
+      "body": "arms in first position"
+     },
+     {
+      "t": "1:40",
+      "name": "turn",
+      "counts": "1-2-3-4",
+      "feet": "rise on toes and turn",
+      "body": "arms in high position"
+     },
+     {
+      "t": "1:53",
+      "name": "point and close",
+      "counts": "1-2-3-4",
+      "feet": "point one foot to the side, then close it back to the other foot",
+      "body": "arms in second position"
+     },
+     {
+      "t": "2:06",
+      "name": "sways",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "step to the side and tap the other foot behind",
+      "body": "arms move side to side"
+     },
+     {
+      "t": "2:19",
+      "name": "turn",
+      "counts": "1-2-3-4",
+      "feet": "rise on toes and turn",
+      "body": "arms in high position"
+     },
+     {
+      "t": "2:24",
+      "name": "curtsy",
+      "counts": "",
+      "feet": "step back and bend knees",
+      "body": "arms open to the side"
+     }
+    ],
+    "pattern": "The steps are taught in a sequence that repeats with variations.",
+    "cannot_tell": "The speed of the music and the specific terminology for some steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.44
+ }
+}

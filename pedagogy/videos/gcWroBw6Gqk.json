@@ -1,0 +1,133 @@
+{
+ "youtube_id": "gcWroBw6Gqk",
+ "slug": "plena",
+ "dance": "Plena",
+ "title": "Tutorial de paso cruzado de plena!",
+ "channel": "Uru Plena",
+ "analysed_at": "2026-12-31T02:58:07Z",
+ "url": "https://www.youtube.com/watch?v=gcWroBw6Gqk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is informal and conversational, frequently addressing the audience directly to build rapport. He emphasizes simplicity and encourages viewers to develop their own personal style.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces himself and the topic of the video."
+   },
+   {
+    "t": "1:29",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the basic step for men and women."
+   },
+   {
+    "t": "3:47",
+    "segment": "other",
+    "note": "The teacher demonstrates the steps from an overhead angle."
+   },
+   {
+    "t": "5:10",
+    "segment": "other",
+    "note": "The teacher discusses his teaching philosophy and encourages viewer engagement."
+   }
+  ],
+  "counting_scheme": "1-1-1-2",
+  "cues": [
+   "1-1-1-2",
+   "1-1-cruce"
+  ],
+  "metaphors": [
+   "The teacher compares learning to dance to learning to drive a car, where you must look at the gear shift until you learn"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "overhead"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [
+   "The teacher advises beginners to use a basic step in between to avoid mistakes."
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Paso cruzado",
+    "counts": "1-1-1-2",
+    "description": "A basic step with a cross-over movement on the second count."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher uses multiple angles to demonstrate the steps.",
+    "The teacher breaks down the steps for both men and women."
+   ],
+   "what_hinders": [
+    "The teacher's explanations are somewhat repetitive."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:52",
+    "text": "Voy a intentar hacerlo lo más sencillo posible."
+   },
+   {
+    "t": "1:30",
+    "text": "Recordemos que la plena se baila dos para un lado, uno para el otro."
+   },
+   {
+    "t": "3:25",
+    "text": "Si sos principiante y vas a aprender, te recomiendo de que primero utilices un básico por medio."
+   },
+   {
+    "t": "6:53",
+    "text": "Vos tenés que contar, tenés que contar para dentro tuyo, al principio, contar para afuera."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 129,
+    "end_s": 135,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic step, moving his feet in a 2/4 rhythm.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 210,
+    "end_s": 215,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the cross-over step, crossing his right foot over his left.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 347,
+    "end_s": 355,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the steps from an overhead angle, showing the footwork clearly.",
+    "viewpoint": "overhead, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a car driving analogy to explain the importance of practice and internalizing movements."
+ },
+ "attempts": 1
+}

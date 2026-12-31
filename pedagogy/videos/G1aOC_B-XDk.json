@@ -1,0 +1,142 @@
+{
+ "youtube_id": "G1aOC_B-XDk",
+ "slug": "irish-set-dance",
+ "dance": "Irish set dance",
+ "title": "Traditional Irish Set Dance Slow Tutorial: Jockey to the Fair",
+ "channel": "Fly with Crane",
+ "analysed_at": "2026-12-31T03:26:43Z",
+ "url": "https://www.youtube.com/watch?v=G1aOC_B-XDk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down traditional Irish set dance steps with detailed verbal explanations and counts. She demonstrates variations and offers posture and weight distribution tips.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:04",
+    "segment": "intro",
+    "note": "Title screen and outline of video contents"
+   },
+   {
+    "t": "0:09",
+    "segment": "full_demo",
+    "note": "Demonstration of the dance front view"
+   },
+   {
+    "t": "1:34",
+    "segment": "full_demo",
+    "note": "Demonstration of the dance back view"
+   },
+   {
+    "t": "4:44",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of the steps with tips"
+   }
+  ],
+  "counting_scheme": "5-6-7-8 and 1-2-3-4",
+  "cues": [
+   "Tip hop 1",
+   "Switch stamp stamp",
+   "Double hop 23 hop back",
+   "Tip and 1234"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Putting weight on the stamp foot",
+   "Leaning to the side or forward/backward instead of finding balance"
+  ],
+  "safety": [
+   "Do not put your weight on the stamp or you will get confused"
+  ],
+  "steps_taught": [
+   {
+    "name": "Tip hop",
+    "counts": "5-6-7-8",
+    "description": "Tip and hop sequence"
+   },
+   {
+    "name": "Switch",
+    "counts": "1-2",
+    "description": "Switch feet with stamps"
+   },
+   {
+    "name": "Double hop 23 hop back",
+    "counts": "1-2-3-4",
+    "description": "Double hop followed by 23 and hop back"
+   },
+   {
+    "name": "Tip and a box to the back",
+    "counts": "1-2-3-4",
+    "description": "Tip and box step moving backward"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of individual steps",
+    "Back view demonstration matching the learner's perspective"
+   ],
+   "what_hinders": [
+    "Fuzzy video quality at times"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "4:46",
+    "text": "The stamps, you can do them as heels."
+   },
+   {
+    "t": "4:54",
+    "text": "Remember, you're not putting your weight on it."
+   },
+   {
+    "t": "5:41",
+    "text": "It's trickier to do slowly, but try not to have this space between your heels."
+   },
+   {
+    "t": "5:58",
+    "text": "Try not to lean to either side or forward or back."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 10,
+    "end_s": 53,
+    "topic": "movement",
+    "observation": "Teacher demonstrates set dance facing front on a practice floor",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 135,
+    "end_s": 145,
+    "topic": "movement",
+    "observation": "Teacher demonstrates set dance facing away from camera",
+    "viewpoint": "back, unknown mirror",
+    "cannot_infer": "foot pressure",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining self-demonstrated front and back views with detailed verbal reminders about weight placement."
+ },
+ "attempts": 1
+}

@@ -1,0 +1,80 @@
+{
+ "youtube_id": "HSgx7tBsVOU",
+ "slug": "baroque-dance",
+ "dance": "Baroque dance",
+ "title": "Présentation du cours de danse baroque",
+ "channel": "Les Jardins Chorégraphiques",
+ "analysed_at": "2026-12-31T03:03:16Z",
+ "url": "https://www.youtube.com/watch?v=HSgx7tBsVOU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher presents the course structure clearly and methodically in French, detailing the four-week program. She speaks in a warm and encouraging tone while explaining the weekly modules.",
+  "language": "fr",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Teacher introduces herself and the Baroque dance course."
+   },
+   {
+    "t": "0:36",
+    "segment": "context",
+    "note": "Teacher explains the four parts of each course: warmup, learning, history, and meeting."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of course weeks and module structure"
+   ],
+   "what_hinders": [
+    "No physical demonstration of steps in this presentation video"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:09",
+    "text": "Je m'appelle Marina Telvilapoursière, je suis metteur en scène, danseuse et chorégraphe baroque."
+   },
+   {
+    "t": "0:36",
+    "text": "1, l'échauffement; 2, l'apprentissage; 3, l'histoire; et 4, la rencontre."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 44,
+    "topic": "teaching",
+    "observation": "Teacher stands in front of a painting explaining the curriculum using hand gestures to count points.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "any dance steps or physical technique",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Structuring a dance course around four distinct online components including historical context and a live Zoom meeting."
+ },
+ "attempts": 1
+}

@@ -145,5 +145,74 @@
   ],
   "distinctive_method": "The teacher focuses on building the dance from a simple, foundational step-touch, gradually adding complexity."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T04:01:50Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:20",
+      "name": "Step touch",
+      "counts": "",
+      "feet": "Feet wider than hips; weight transfers to the right as left toe taps, then weight transfers to left as right toe taps",
+      "body": "Relaxed stance facing forward"
+     },
+     {
+      "t": "0:37",
+      "name": "Lean",
+      "counts": "",
+      "feet": "Continue step touch with wide feet and alternating toe taps",
+      "body": "Lean back while arms swing casually and right hand touches left shoulder on the tap"
+     },
+     {
+      "t": "1:11",
+      "name": "Dab",
+      "counts": "",
+      "feet": "Bend right knee on the dab",
+      "body": "Forehead to elbow, left arm straight out to the side"
+     }
+    ],
+    "pattern": "Alternate step touches while leaning back, then transition into a dab.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "tap-tap",
+    "steps": [
+     {
+      "t": "0:18",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step right, tap left toe; step left, tap right toe",
+      "body": "arms swing casually, leaning back"
+     },
+     {
+      "t": "0:58",
+      "name": "dab",
+      "counts": "",
+      "feet": "step right, bend right knee",
+      "body": "right arm across chest, left arm straight out, head to right elbow"
+     }
+    ],
+    "pattern": "The dance consists of a step-touch pattern that transitions into a dab.",
+    "cannot_tell": "The video does not specify the tempo or the music.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

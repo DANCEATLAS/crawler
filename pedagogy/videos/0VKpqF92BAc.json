@@ -1,0 +1,132 @@
+{
+ "youtube_id": "0VKpqF92BAc",
+ "slug": "locking",
+ "dance": "Locking",
+ "title": "ロックダンスの基本｜スニークのやり方 - Basic Movement of Locking | How to Sneak",
+ "channel": "Locking - BS",
+ "analysed_at": "2026-12-31T03:17:45Z",
+ "url": "https://www.youtube.com/watch?v=0VKpqF92BAc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor provides detailed, step-by-step breakdowns of locking fundamentals with a focus on common beginner mistakes and body isolation. He speaks calmly and methodically, demonstrating each component from different angles and emphasizing proper form.",
+  "language": "Japanese",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction to the tutorial on how to do the Sneak in locking."
+   },
+   {
+    "t": "0:24",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of the hip isolation and rhythm for the Sneak."
+   },
+   {
+    "t": "1:19",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of the arm movements and coordination."
+   },
+   {
+    "t": "2:02",
+    "segment": "full_demo",
+    "note": "Demonstrating the full movement with counts."
+   },
+   {
+    "t": "2:16",
+    "segment": "mistakes",
+    "note": "Discussing three key points and common mistakes regarding hips and arms."
+   },
+   {
+    "t": "5:10",
+    "segment": "music_practice",
+    "note": "Practicing the Sneak movement with music."
+   }
+  ],
+  "counting_scheme": "5-6-7-8 / 1-and-2-3-4-5-6-7-8",
+  "cues": [
+   "腰のアイソレでリズムを取る",
+   "体方向に向けて体を回転させる",
+   "額に当てた手を真下に下ろす"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Moving the upper body along with the hips instead of using strict hip isolation",
+   "Rotating the arms outward instead of inward toward the body",
+   "Failing to bring the hand directly to the forehead due to improper arm path"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Sneak",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A challenging locking movement combining hip isolation and inward arm rotations ending with hand on forehead."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Breaking down the movement into separate lower body and upper body components",
+    "Clearly highlighting common beginner mistakes and how to fix them"
+   ],
+   "what_hinders": [
+    "The high level of difficulty required for hip isolation before attempting the step"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:05",
+    "text": "腰のアイソレを使う難易度が高い動きになっています"
+   },
+   {
+    "t": "2:16",
+    "text": "注意点が3つあります"
+   },
+   {
+    "t": "4:23",
+    "text": "ダンスは自然な感じっていうのがすごく大事になるので"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 47,
+    "end_s": 55,
+    "topic": "movement",
+    "observation": "Teacher demonstrates hip rhythm and isolation while standing with feet shoulder-width apart.",
+    "viewpoint": "front view, mirror reflection visible behind instructor",
+    "cannot_infer": "exact weight distribution between feet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 121,
+    "end_s": 129,
+    "topic": "movement",
+    "observation": "Teacher shows arm rotation inward toward the body from a side angle view.",
+    "viewpoint": "side view, mirror visible",
+    "cannot_infer": "muscle tension in shoulders",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Comparing the Sneak directly against the Breakdown step to contrast upper body movement versus stillness during hip isolation."
+ },
+ "attempts": 1
+}

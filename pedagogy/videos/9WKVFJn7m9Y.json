@@ -137,5 +137,94 @@
   ],
   "distinctive_method": "The teacher uses a follow-along approach, performing the dance with the students rather than breaking down the steps individually."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T04:02:48Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:14",
+      "name": "low squat",
+      "counts": "1-2-3-4",
+      "feet": "feet wide apart, knees bent in a deep squat",
+      "body": "arms extended to the sides, hands in a specific mudra, torso tilted"
+     },
+     {
+      "t": "0:22",
+      "name": "side-to-side sway",
+      "counts": "1-2-3-4",
+      "feet": "shifting weight from one leg to the other",
+      "body": "arms move in a fluid, wave-like motion, torso follows the movement"
+     },
+     {
+      "t": "0:43",
+      "name": "crouch and turn",
+      "counts": "1-2-3-4",
+      "feet": "crouching down while turning the body",
+      "body": "arms held in a fixed position, head turns with the body"
+     },
+     {
+      "t": "1:07",
+      "name": "forward step and pose",
+      "counts": "1-2-3-4",
+      "feet": "stepping forward with one foot, weight on the back leg",
+      "body": "arms extended, one hand pointing forward, the other back"
+     },
+     {
+      "t": "1:36",
+      "name": "crouch and reach",
+      "counts": "1-2-3-4",
+      "feet": "deep crouch, weight on both feet",
+      "body": "one arm reaches forward, the other is bent at the elbow"
+     },
+     {
+      "t": "1:50",
+      "name": "crouch and lift",
+      "counts": "1-2-3-4",
+      "feet": "crouching, weight on both feet",
+      "body": "arms lift and lower in a rhythmic motion"
+     },
+     {
+      "t": "2:03",
+      "name": "crouch and hold",
+      "counts": "1-2-3-4",
+      "feet": "deep crouch, weight on both feet",
+      "body": "arms held in a static pose, head tilted"
+     },
+     {
+      "t": "2:20",
+      "name": "side step and turn",
+      "counts": "1-2-3-4",
+      "feet": "stepping to the side, turning the body",
+      "body": "arms move in a circular motion, torso follows the turn"
+     }
+    ],
+    "pattern": "The dance consists of a series of low-crouch movements, side-to-side sways, and turns, which are repeated in a sequence.",
+    "cannot_tell": "The specific names of the mudras and the exact meaning of the counts in the context of the traditional dance are not provided.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a dance practice session where dancers practice together, not a tutorial breaking down steps with names and details.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

@@ -155,5 +155,123 @@
   ],
   "distinctive_method": "The teacher uses vocal counts (tattikina tom) to guide the student through the dance steps."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T04:01:56Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:06",
+      "name": "Footwork",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Half-seated posture, double jump on toes, open right foot, shift balance to right foot, place left foot on right knee. Repeat on other side.",
+      "body": "Hands held near waist, back straight."
+     },
+     {
+      "t": "0:42",
+      "name": "Hand movements",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Half-seated posture, keeping feet in place.",
+      "body": "Katakamukha hastas, open them and place one hand on the other making alapadma. Wrist of alapadma placed above wrist of katakamukha."
+     },
+     {
+      "t": "1:00",
+      "name": "1st Speed",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Half-seated posture, feet in place.",
+      "body": "Combining hand and eye movements slowly from 1 to 8 counts."
+     },
+     {
+      "t": "1:13",
+      "name": "2nd Speed",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Half-seated posture, feet in place.",
+      "body": "Combining hand and eye movements at a faster speed."
+     },
+     {
+      "t": "1:24",
+      "name": "3rd Speed",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Half-seated posture, feet in place.",
+      "body": "Combining hand and eye movements at the fastest speed."
+     },
+     {
+      "t": "1:52",
+      "name": "Final Step",
+      "counts": "",
+      "feet": "Half-seated posture, jumping, opening feet, placing one foot on the opposite knee alternately.",
+      "body": "Combining hand hastas, posture, eye movements, and footwork together."
+     }
+    ],
+    "pattern": "The steps are taught individually (footwork, hand movements, speeds 1-3, and final step) and then practiced together.",
+    "cannot_tell": "None",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "ta-di-ki-na-tom / di-ki-di-ki-ta / ti-ta-ka-ta-th / di-ki-di",
+    "steps": [
+     {
+      "t": "0:06",
+      "name": "half-seated posture",
+      "counts": "",
+      "feet": "feet apart, knees bent, weight on both feet",
+      "body": "back straight, hands held at waist"
+     },
+     {
+      "t": "0:09",
+      "name": "double jump",
+      "counts": "",
+      "feet": "jump on toes without standing",
+      "body": "back straight"
+     },
+     {
+      "t": "0:13",
+      "name": "open right foot",
+      "counts": "",
+      "feet": "open right foot to the side",
+      "body": "back straight"
+     },
+     {
+      "t": "0:15",
+      "name": "shift weight",
+      "counts": "",
+      "feet": "shift weight to right foot, left foot placed on right knee",
+      "body": "back straight, hands in alapadma"
+     },
+     {
+      "t": "0:22",
+      "name": "double jump left",
+      "counts": "",
+      "feet": "jump on toes, open left foot",
+      "body": "back straight"
+     },
+     {
+      "t": "0:25",
+      "name": "shift weight left",
+      "counts": "",
+      "feet": "shift weight to left foot, right foot placed on left knee",
+      "body": "back straight, hands in alapadma"
+     }
+    ],
+    "pattern": "The steps are performed by alternating the weight shift between the right and left foot, with a double jump in between each shift.",
+    "cannot_tell": "The exact speed of the dance in the final demonstration is too fast to follow the counts precisely.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

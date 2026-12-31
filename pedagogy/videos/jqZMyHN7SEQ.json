@@ -1,0 +1,101 @@
+{
+ "youtube_id": "jqZMyHN7SEQ",
+ "slug": "barn-dance",
+ "dance": "Barn dance",
+ "title": "The Barn Dance, Dance Lesson,  1 31 13",
+ "channel": "DJ COWBOY JAMES",
+ "analysed_at": "2026-12-31T03:30:26Z",
+ "url": "https://www.youtube.com/watch?v=jqZMyHN7SEQ",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads the group through social barn dance steps using continuous spoken callouts and count-ins. He instructs participants while the music plays in the background.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "breakdown",
+    "note": "Teacher explains and demonstrates the step-together patterns with voice counts."
+   },
+   {
+    "t": "0:30",
+    "segment": "count_in",
+    "note": "Teacher gives a 5-6-7-8 count-in before the step sequence."
+   },
+   {
+    "t": "0:56",
+    "segment": "music_practice",
+    "note": "Dancers practice the barn dance routine to country music."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "Step together step touch",
+   "Turn lady out turn lady in",
+   "Step on the outside step on the inside"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Step together step touch",
+    "counts": "1-2-3-4",
+    "description": "Step side together side and touch"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Continuous verbal calling guides participants through the movements."
+   ],
+   "what_hinders": [
+    "Distant camera angle makes it difficult to see footwork clearly."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:07",
+    "text": "Step together, step touch, step together, step touch."
+   },
+   {
+    "t": "0:13",
+    "text": "Turn lady out, turn lady in."
+   },
+   {
+    "t": "0:33",
+    "text": "And 5 6 7 go."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 30,
+    "topic": "teaching",
+    "observation": "Instructor speaks into a microphone while participants dance in a dimly lit hall.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact footwork due to distance and lighting",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The lesson is delivered entirely as live calling over a music track during a social dance event."
+ },
+ "attempts": 1
+}

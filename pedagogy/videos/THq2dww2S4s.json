@@ -68,9 +68,28 @@
   ],
   "steps_taught": [
    {
-    "name": "Letkiss Basic Step",
-    "counts": "1-8 and jumps",
-    "description": "Tapping feet left and right followed by small forward and backward jumps in a line."
+    "name": "Basic step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Step left, right, left, right, left, right, left, right in place; Arms are relaxed at sides",
+    "t": "0:47"
+   },
+   {
+    "name": "Forward and backward jumps",
+    "counts": "1-2-3 / 1-2-3",
+    "description": "Jump forward on 1-2-3, jump backward on 1-2-3; Arms are extended forward, palms facing forward",
+    "t": "1:05"
+   },
+   {
+    "name": "Crossed step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Step left, right, left, right, left, right, left, right, crossing feet; Arms are relaxed at sides",
+    "t": "1:38"
+   },
+   {
+    "name": "Crossed step jumps",
+    "counts": "1-2-3",
+    "description": "Jump forward on 1-2-3; Arms are extended forward, palms facing forward",
+    "t": "1:42"
    }
   ],
   "absorbability": {
@@ -147,7 +166,98 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Emphasizing small, gentle jumps instead of high leaps to maintain comfort and synchronization in a long conga-style line."
+  "distinctive_method": "Emphasizing small, gentle jumps instead of high leaps to maintain comfort and synchronization in a long conga-style line.",
+  "steps_first_study": [
+   {
+    "name": "Letkiss Basic Step",
+    "counts": "1-8 and jumps",
+    "description": "Tapping feet left and right followed by small forward and backward jumps in a line."
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T03:07:11Z",
+  "window": {
+   "start_s": 23,
+   "end_s": 503,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8 / 1-2 / 1-2-3",
+    "steps": [
+     {
+      "t": "0:47",
+      "name": "basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step on left, right, left, right, left, right, left, right",
+      "body": "Hands clasped in front"
+     },
+     {
+      "t": "1:05",
+      "name": "hop step",
+      "counts": "1-2-3",
+      "feet": "Small hop forward, small hop backward, step",
+      "body": "Arms extended forward"
+     },
+     {
+      "t": "1:37",
+      "name": "crossed variant",
+      "counts": "1-2-3-4-5-6-7-8 and 1-2-3",
+      "feet": "Crossed step variations on counts",
+      "body": "Arms relaxed"
+     }
+    ],
+    "pattern": "8 counts of marching steps followed by 3 counts of hops, repeated in a line or chain.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8 / 1-2-3",
+    "steps": [
+     {
+      "t": "0:47",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step left, right, left, right, left, right, left, right in place",
+      "body": "Arms are relaxed at sides"
+     },
+     {
+      "t": "1:05",
+      "name": "Forward and backward jumps",
+      "counts": "1-2-3 / 1-2-3",
+      "feet": "Jump forward on 1-2-3, jump backward on 1-2-3",
+      "body": "Arms are extended forward, palms facing forward"
+     },
+     {
+      "t": "1:38",
+      "name": "Crossed step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step left, right, left, right, left, right, left, right, crossing feet",
+      "body": "Arms are relaxed at sides"
+     },
+     {
+      "t": "1:42",
+      "name": "Crossed step jumps",
+      "counts": "1-2-3",
+      "feet": "Jump forward on 1-2-3",
+      "body": "Arms are extended forward, palms facing forward"
+     }
+    ],
+    "pattern": "The basic step is repeated, followed by forward and backward jumps, and then the crossed step variation.",
+    "cannot_tell": "The video is in French, but the steps are clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.92,
+  "agree": "same_counts"
+ }
 }

@@ -1,0 +1,147 @@
+{
+ "youtube_id": "pDT1RrbqTsE",
+ "slug": "foxtrot",
+ "dance": "Foxtrot",
+ "title": "Фокстрот. Урок 1.",
+ "channel": "Нам подходит",
+ "analysed_at": "2026-12-31T03:15:37Z",
+ "url": "https://www.youtube.com/watch?v=pDT1RrbqTsE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor calmly explains posture and movement principles before demonstrating. He breaks down the steps into slow and fast components and shows both individual and partner execution.",
+  "language": "Russian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:17",
+    "segment": "intro",
+    "note": "Introduction to the foxtrot lesson"
+   },
+   {
+    "t": "1:01",
+    "segment": "warmup",
+    "note": "Posture and stance preparation"
+   },
+   {
+    "t": "1:37",
+    "segment": "breakdown",
+    "note": "Explanation of slow and quick steps for the leader"
+   },
+   {
+    "t": "2:44",
+    "segment": "breakdown",
+    "note": "Explanation of steps for the follower"
+   },
+   {
+    "t": "3:13",
+    "segment": "slow_practice",
+    "note": "Demonstration with a partner"
+   },
+   {
+    "t": "4:35",
+    "segment": "breakdown",
+    "note": "Explanation of movement along the line of dance (imaginary circle)"
+   },
+   {
+    "t": "5:51",
+    "segment": "breakdown",
+    "note": "Breakdown of the four-segment path with a curve"
+   }
+  ],
+  "counting_scheme": "медленно-медленно-быстро-быстро",
+  "cues": [
+   "медленно-медленно-быстро-быстро",
+   "вперед и назад"
+  ],
+  "metaphors": [
+   "воображаемая линия танца — окружность в зале"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Шаги фокстрота вперед и назад (партнер)",
+    "counts": "медленно-медленно-быстро-быстро",
+    "description": "Leader steps forward and backward starting with the left foot using slow and quick steps."
+   },
+   {
+    "name": "Шаги фокстрота вперед и назад (партнерша)",
+    "counts": "медленно-медленно-быстро-быстро",
+    "description": "Follower steps backward and forward starting with the right foot using slow and quick steps."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal distinction between leader and follower roles",
+    "Step-by-step breakdown of timing (slow vs quick)"
+   ],
+   "what_hinders": [
+    "Lack of close-up footwork shots"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:24",
+    "text": "Это танец фокстрот."
+   },
+   {
+    "t": "1:08",
+    "text": "Для этого мы ставим ноги в шестую позицию."
+   },
+   {
+    "t": "1:37",
+    "text": "Шаги танца фокстрот состоят из медленных и быстрых шагов."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 18,
+    "end_s": 47,
+    "topic": "teaching",
+    "observation": "Teacher speaks to the camera in a studio setting, explaining the history and context of the dance.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 101,
+    "end_s": 136,
+    "topic": "movement",
+    "observation": "Teacher demonstrates posture adjustment, pulling the core and lowering shoulders.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 198,
+    "end_s": 208,
+    "topic": "movement",
+    "observation": "Teacher demonstrates solo steps forward with verbal counting.",
+    "viewpoint": "front",
+    "cannot_infer": "weight transfer specifics",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Explaining the trajectory of movement using the concept of an imaginary circular line of dance in the room."
+ },
+ "attempts": 1
+}

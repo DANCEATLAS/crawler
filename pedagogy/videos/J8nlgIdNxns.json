@@ -1,0 +1,179 @@
+{
+ "youtube_id": "J8nlgIdNxns",
+ "slug": "dance-in-thailand",
+ "dance": "Dance in Thailand",
+ "title": "นาฏศิลป์ไทย style ครูเฬ “มาทำท่ารำ เพลงนาฏยศัพท์ กันค่ะ”",
+ "channel": "Rayya Saranya",
+ "analysed_at": "2026-12-31T03:15:07Z",
+ "url": "https://www.youtube.com/watch?v=J8nlgIdNxns",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher introduces the lesson in a polite, welcoming manner and demonstrates hand gestures while singing the instructional lyrics. She guides students through the movements step-by-step with continuous demonstration.",
+  "language": "Thai",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "intro",
+    "note": "Teacher greets students and introduces the topic of Thai classical dance terminology song."
+   },
+   {
+    "t": "0:43",
+    "segment": "follow_along",
+    "note": "Teacher demonstrates hand movements accompanied by singing."
+   },
+   {
+    "t": "2:06",
+    "segment": "recap",
+    "note": "Teacher concludes the lesson and encourages students to practice and share videos."
+   }
+  ],
+  "counting_scheme": "singing-based rhythm",
+  "cues": [
+   "นาฏยศัพท์คืออะไร",
+   "รำรำรำ"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "ท่ารำเพลงนาฏยศัพท์",
+    "counts": "singing lyrics",
+    "description": "Thai classical dance hand gestures and poses taught through song."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The use of a song helps students memorize the movements easily."
+   ],
+   "what_hinders": [
+    "Lack of verbal breakdown of footwork or detailed hand placement counts."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:07",
+    "text": "สวัสดีค่ะนักเรียนทุกคน"
+   },
+   {
+    "t": "0:43",
+    "text": "นาฏยศัพท์นาฏยศัพท์คืออะไร"
+   },
+   {
+    "t": "2:11",
+    "text": "คุณครูหวังว่ามันคงไม่ยากเกินไป"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 6,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Teacher speaks to the camera in a dance studio setting.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact footwork",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 43,
+    "end_s": 55,
+    "topic": "movement",
+    "observation": "Teacher demonstrates hand gestures while swaying her torso and pointing.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 55,
+    "end_s": 65,
+    "topic": "movement",
+    "observation": "Teacher performs sweeping arm and hand extension movements.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact finger articulation details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching dance terminology entirely through a structured instructional song with accompanying gestures."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T03:58:39Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "feet are out of frame",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:54",
+      "name": "Jieb",
+      "counts": "",
+      "feet": "feet are together, knees bent",
+      "body": "arms are bent at elbows, hands are held at chest level, palms facing forward, fingers spread"
+     },
+     {
+      "t": "1:15",
+      "name": "Jieb",
+      "counts": "",
+      "feet": "feet are together, knees bent",
+      "body": "arms are bent at elbows, hands are held at chest level, palms facing forward, fingers spread"
+     },
+     {
+      "t": "1:35",
+      "name": "Jieb",
+      "counts": "",
+      "feet": "feet are together, knees bent",
+      "body": "arms are bent at elbows, hands are held at chest level, palms facing forward, fingers spread"
+     },
+     {
+      "t": "1:55",
+      "name": "Jieb",
+      "counts": "",
+      "feet": "feet are together, knees bent",
+      "body": "arms are bent at elbows, hands are held at chest level, palms facing forward, fingers spread"
+     }
+    ],
+    "pattern": "The teacher demonstrates the same hand gesture, 'Jieb', in different positions, repeating the sequence.",
+    "cannot_tell": "The teacher does not count the steps aloud, and the feet are not clearly visible throughout the video.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

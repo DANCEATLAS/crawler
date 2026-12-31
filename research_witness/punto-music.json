@@ -1,0 +1,124 @@
+{
+ "slug": "punto-music",
+ "version": 4,
+ "fingerprint": "5538b712ac1ff4d3",
+ "asked_at": "2026-12-31T03:34:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Punto_music",
+   "kind": "encyclopedia",
+   "chars": 3452
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Punto_panameño",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Panamanian punto is a Hispanic musical genre which includes melodic and choreographic form.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punto_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El punto es un baile y género musical autóctono de Panamá que incluye en su estructura la forma melódica y la coreográfica."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is performed as an intermission between other dances or music at a party or event.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punto_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Se baila más bien como una demostración atractiva entre los minutos de descanso de un baile, para regalo de los ojos y goce del espíritu de la concurrencia a una fiesta."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance begins with the male kneeling with his left knee on the floor.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punto_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Al iniciar el baile el hombre debe estar inclinado en el piso con la rodilla izquierda en el piso y la rodilla derecha arriba y agarrándole la mano a la mujer."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The punto's characteristic 6/8 time corresponds, in terms of classical rhythms, to an iambic dipodia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punto_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Su compás característico es el de 6/8, que corresponde, en términos de rítmica clásica, a una dipodia yámbica."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the Punto de Mejorana, men move outside the circle, which is a striking difference from other dances of this type.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punto_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Llama también la atención el hecho de que los varones son los que van por fuera del círculo y no las mujeres, posición que no se observa en los otros bailes de este tipo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The punto is considered the most beautiful and elegant dance genre in Panama.",
+   "stands_on": "https://es.wikipedia.org/wiki/Punto_panameño",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 5,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}

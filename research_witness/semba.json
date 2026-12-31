@@ -2,7 +2,7 @@
  "slug": "semba",
  "version": 4,
  "fingerprint": "4f8a71147e01099b",
- "asked_at": "2026-12-30T18:54:52Z",
+ "asked_at": "2026-12-31T03:30:56Z",
  "human_verified": false,
  "read_against": [
   {
@@ -34,18 +34,99 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Semba derives its name from massemba, meaning a touch of belly buttons.",
+   "stands_on": "https://en.wikipedia.org/wiki/Semba",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Semba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El nombre de Semba viene del idioma kimbundu y significa 'ombligo’, “La danza del ombligo\"."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Semba was popularized in the 1950s by the group N'gola Ritmos in Luanda.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Semba_(musique)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Barceló de Carvalho, known as Bonga, is a successful international artist who popularized semba.",
+   "stands_on": "https://en.wikipedia.org/wiki/Semba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves the man holding the woman by the waist and pulling her to touch bellies.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Semba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The woman walks quickly while the man executes playful steps and complicated caprioles.",
+   "stands_on": "https://es.wikipedia.org/wiki/Semba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Semba is the direct predecessor to kizomba and kuduro.",
+   "stands_on": "https://en.wikipedia.org/wiki/Semba",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Semba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O semba é um antecessor direto da kizomba e do kuduro."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 8,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Semba",
+   "quote": "A palavra semba significa umbigada em língua quimbundo.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Semba",
+   "quote": "O semba é um estilo musical e de dança típico de Angola, considerado um dos pilares da Música de Angola, que se tornou muito popular a partir da década de 1950.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Semba_(musique)",
+   "quote": "Le chanteur de semba le plus connu internationalement est Bonga Kuenda.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

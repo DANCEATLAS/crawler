@@ -193,5 +193,137 @@
   ],
   "distinctive_method": "The teacher uses a 'grab and pull' visualization to help students isolate the ribcage movement from the arms."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T03:05:28Z",
+  "window": {
+   "start_s": 2,
+   "end_s": 482,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "right-front-left-neutral",
+    "steps": [
+     {
+      "t": "0:49",
+      "name": "Ribcage slide",
+      "counts": "",
+      "feet": "feet flat, knees soft, weight centered",
+      "body": "ribcage slides side to side, isolating from shoulders"
+     },
+     {
+      "t": "1:09",
+      "name": "Ribcage lift",
+      "counts": "",
+      "feet": "feet flat, knees soft, weight centered",
+      "body": "ribcage lifts up and drops to neutral, avoiding arching the back"
+     },
+     {
+      "t": "2:33",
+      "name": "Ribcage rotation",
+      "counts": "",
+      "feet": "feet flat, knees soft, weight centered, toes pointed to 11 o'clock",
+      "body": "ribcage rotates in a small circle, arms framed to the side"
+     },
+     {
+      "t": "5:11",
+      "name": "Ribcage rotation with turn",
+      "counts": "",
+      "feet": "feet flat, knees soft, weight centered, toes pointed to 11 o'clock",
+      "body": "ribcage rotates in a small circle, arms framed to the side, head turns to cue the turn"
+     },
+     {
+      "t": "6:07",
+      "name": "Ribcage rotation with level change",
+      "counts": "",
+      "feet": "feet flat, knees soft, weight centered, toes pointed to 11 o'clock",
+      "body": "ribcage rotates in a small circle, arms framed to the side, body lowers and rises"
+     },
+     {
+      "t": "6:46",
+      "name": "Ribcage rotation from left hip",
+      "counts": "",
+      "feet": "feet flat, knees soft, weight centered, toes pointed to 1 o'clock",
+      "body": "ribcage rotates in a small circle, arms framed to the side"
+     }
+    ],
+    "pattern": "The steps are performed in a continuous, fluid motion, repeating the rotation pattern while incorporating turns and level changes.",
+    "cannot_tell": "The exact speed of the movement is not specified, and the video does not show the full body in all shots.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:51",
+      "name": "Ribcage rotation drill: sliding right-left",
+      "counts": "",
+      "feet": "Feet flat on the floor, soft knees, neutral pelvis.",
+      "body": "Isolate ribs from shoulders; slide ribs right and left."
+     },
+     {
+      "t": "1:09",
+      "name": "Ribcage rotation drill: lifting",
+      "counts": "",
+      "feet": "Feet flat, knees soft.",
+      "body": "Lift solar plexus up then return to neutral, without arching the back."
+     },
+     {
+      "t": "2:34",
+      "name": "Ribcage rotation points",
+      "counts": "",
+      "feet": "Angled to 11 o'clock with soft knees and flat feet.",
+      "body": "Slide ribs right, lift to front, slide to left, and back to neutral."
+     },
+     {
+      "t": "2:49",
+      "name": "Ribcage rotation smooth",
+      "counts": "",
+      "feet": "Angled to 11 o'clock.",
+      "body": "Smoothly slide ribs right, front, left, neutral, creating an illusion of a large movement."
+     },
+     {
+      "t": "3:25",
+      "name": "Ribcage rotation with arm framing",
+      "counts": "",
+      "feet": "Angled to 11 o'clock.",
+      "body": "Bring arms up and slightly closer in to frame the ribcage; overlay hand florios."
+     },
+     {
+      "t": "5:37",
+      "name": "Ribcage rotation with a turn",
+      "counts": "",
+      "feet": "Turning while maintaining the basic ribcage rotation points.",
+      "body": "Add a turn using body wave cues, turning on the head turn cue."
+     },
+     {
+      "t": "6:19",
+      "name": "Ribcage rotation with a level change",
+      "counts": "",
+      "feet": "Knees bend into a level change while turning.",
+      "body": "Maintain arm framing, get taller, and lower down as comfortable without tipping over."
+     },
+     {
+      "t": "7:03",
+      "name": "Ribcage rotation starting to the left",
+      "counts": "",
+      "feet": "Body angled towards the right, toes at 1 o'clock.",
+      "body": "Start ribcage rotation to the left, front, right, neutral, incorporating turns and level changes."
+     }
+    ],
+    "pattern": "Ribcage rotation points (right, front, left, neutral) are practiced facing an angle, then smoothed out, combined with arm florios, and performed while executing turns and level changes.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

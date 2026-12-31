@@ -1,0 +1,111 @@
+{
+ "youtube_id": "gJUeC7k0Wz4",
+ "slug": "strathspey-scotland",
+ "dance": "Strathspey",
+ "title": "Lady Louisa Macdonald's Strathspey-Beginner's Scottish Country Dance 2014",
+ "channel": "Jessie D. Chan",
+ "analysed_at": "2026-12-31T03:42:49Z",
+ "url": "https://www.youtube.com/watch?v=gJUeC7k0Wz4",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, concise instructions while the class is in motion. She focuses on guiding the dancers through the sequence of figures.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the dance and sets the formation."
+   },
+   {
+    "t": "0:20",
+    "segment": "music_practice",
+    "note": "The class performs the dance to music."
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Set to this corner",
+   "Set to the second corner",
+   "Dance and turn"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "overhead"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Setting",
+    "counts": "1-2-3-4",
+    "description": "A step performed in place, often involving a hop or a spring."
+   },
+   {
+    "name": "Reel of four",
+    "counts": "1-2-3-4",
+    "description": "A figure where four dancers move in a pattern of interlocking loops."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The overhead view allows for a clear understanding of the formation and movement patterns.",
+    "The teacher's verbal cues are well-timed with the music."
+   ],
+   "what_hinders": [
+    "The lack of a slow-motion breakdown makes it difficult to learn the specific footwork."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "Set to this corner, set to the second corner."
+   },
+   {
+    "t": "0:15",
+    "text": "Enjoy, Lady Louisa, make it all."
+   },
+   {
+    "t": "0:20",
+    "text": "And off you go."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher is standing at the front of the room, giving instructions to the class.",
+    "viewpoint": "overhead",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 20,
+    "end_s": 30,
+    "topic": "movement",
+    "observation": "The dancers are performing a set dance, moving in a coordinated pattern.",
+    "viewpoint": "overhead",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a 'call and response' style of instruction, where she calls out the next figure just before it happens."
+ },
+ "attempts": 1
+}

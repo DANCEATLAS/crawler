@@ -1,0 +1,143 @@
+{
+ "slug": "murga",
+ "version": 4,
+ "fingerprint": "2dafd9bb0100ce92",
+ "asked_at": "2026-12-31T03:31:31Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Murga",
+   "kind": "encyclopedia",
+   "chars": 4163
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Murga",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Murga_(musique)",
+   "kind": "encyclopedia",
+   "chars": 3213
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Murga",
+   "kind": "encyclopedia",
+   "chars": 2022
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Murga",
+   "kind": "encyclopedia",
+   "chars": 4628
+  },
+  {
+   "url": "https://hal.science/hal-01717470v1",
+   "kind": "study",
+   "chars": 2265,
+   "index": "hal",
+   "title": "RITMO DE MURGA PORTEÑA EN LA CIUDAD ETERNA:¿MURGA ROMANA O MURGA ARGENTINA? / THE RHYTHM OF THE MURGA PORTEÑA IN THE ETERNAL CITY: ROMAN MURGA ORARGENTINIAN MURGA?"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Murga is a popular musical theatre genre performed in Argentina, Panama, Spain, and Uruguay during Carnival season.",
+   "stands_on": "https://en.wikipedia.org/wiki/Murga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Argentine murga focuses heavily on dance and instrumentals, performing parades called corsos across Buenos Aires neighborhoods.",
+   "stands_on": "https://en.wikipedia.org/wiki/Murga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Uruguayan murga ensembles feature up to 17 performers, traditionally men, performing on community stages known as tablados.",
+   "stands_on": "https://en.wikipedia.org/wiki/Murga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional murga percussion trio includes the bombo, snare drum (redoblante), and clash cymbals (platillos).",
+   "stands_on": "https://en.wikipedia.org/wiki/Murga",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Murga",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A murga é executada basicamente com instrumentos de percussão (bombo, redoblante  e platillos de entrechoque)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1906, a Spanish zarzuela troupe named La Gaditana marched through Montevideo streets, inspiring the parody formation of South American murga.",
+   "stands_on": "https://es.wikipedia.org/wiki/Murga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "José 'Pepino' Ministeri introduced the director's dress of tailcoat and sneakers, and helped formalize the percussion trio.",
+   "stands_on": "https://es.wikipedia.org/wiki/Murga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Murga was banned under dictatorial regimes in Argentina, including Governor Rosas in 1840 and the Videla military dictatorship between 1976 and 1983.",
+   "stands_on": "https://de.wikipedia.org/wiki/Murga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The matanza represents the final sequence in murga dancing where the dancer executes energetic aerial leaps accompanied by drums and cymbals.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Murga_(musique)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Murga",
+   "quote": "Es muy popular en Argentina, Badajoz, Canarias, Chile, Colombia, Huelva, Panamá y Uruguay",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Murga",
+   "quote": "Die Murgas setzen sich aus einem (hauptsächlich männlichen) Chor und einer musikalischen Begleitung zusammen.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

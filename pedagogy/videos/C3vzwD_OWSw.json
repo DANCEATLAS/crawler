@@ -69,9 +69,22 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Piva",
-    "counts": "1-2-3",
-    "description": "Skippy step alternating feet starting with the left foot"
+    "name": "Dancer 2 walks away",
+    "counts": "1-2-3-pause",
+    "description": "dancer 2 walks away with three steps and a pause, starting with the left foot; hands held in setup",
+    "t": "04:54"
+   },
+   {
+    "name": "Backwards and forwards",
+    "counts": "1-2-3-pause",
+    "description": "three steps backwards and a pause, then three steps forwards and a pause; hands in setup",
+    "t": "05:28"
+   },
+   {
+    "name": "Set and turn",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "step to your own left, then right; drop hands with partners and turn over left shoulder",
+    "t": "05:40"
    }
   ],
   "absorbability": {
@@ -112,7 +125,154 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Using stuffed animals on a table to represent dancers and demonstrate spatial arrangements"
+  "distinctive_method": "Using stuffed animals on a table to represent dancers and demonstrate spatial arrangements",
+  "steps_first_study": [
+   {
+    "name": "Piva",
+    "counts": "1-2-3",
+    "description": "Skippy step alternating feet starting with the left foot"
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T04:03:42Z",
+  "window": {
+   "start_s": 116,
+   "end_s": 596,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "02:37",
+      "name": "Piva",
+      "counts": "",
+      "feet": "alternating feet, starting with the left: step together step, then right foot step together step, walking",
+      "body": "arms holding hands in setup"
+     },
+     {
+      "t": "03:43",
+      "name": "Dancer 1 Pivas away",
+      "counts": "",
+      "feet": "dancer 1 does four pivas away, while dancers 2 and 3 watch",
+      "body": "hands held in setup"
+     },
+     {
+      "t": "04:12",
+      "name": "Dancer 2 Pivas",
+      "counts": "1-2-3-4",
+      "feet": "dancer 2 does four pivas to catch up",
+      "body": "hands held in setup"
+     },
+     {
+      "t": "04:26",
+      "name": "Dancer 3 Pivas",
+      "counts": "1-2-3-4",
+      "feet": "dancer 3 does four pivas to catch up",
+      "body": "hands held in setup"
+     },
+     {
+      "t": "04:37",
+      "name": "Dancer 1 walks away",
+      "counts": "1-2-3-pause",
+      "feet": "dancer 1 walks away with three steps and a pause, starting with the left foot",
+      "body": "hands held in setup"
+     },
+     {
+      "t": "04:54",
+      "name": "Dancer 2 walks away",
+      "counts": "1-2-3-pause",
+      "feet": "dancer 2 walks away with three steps and a pause, starting with the left foot",
+      "body": "hands held in setup"
+     },
+     {
+      "t": "04:59",
+      "name": "Dancer 3 walks away",
+      "counts": "1-2-3-pause",
+      "feet": "dancer 3 walks away with three steps and a pause, starting with the left foot",
+      "body": "hands held in setup"
+     },
+     {
+      "t": "05:07",
+      "name": "Bows",
+      "counts": "",
+      "feet": "reverence: dancers 1 & 2 bow, then 2 & 3, then all",
+      "body": "bowing"
+     },
+     {
+      "t": "05:28",
+      "name": "Backwards and forwards",
+      "counts": "1-2-3-pause",
+      "feet": "three steps backwards and a pause, then three steps forwards and a pause",
+      "body": "hands in setup"
+     },
+     {
+      "t": "05:40",
+      "name": "Set and turn",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "step to your own left, then right",
+      "body": "drop hands with partners and turn over left shoulder"
+     }
+    ],
+    "pattern": "16 pivas, dancer 1 skips away while 2 & 3 watch, then 2 & 3 catch up with 4 pivas each. Dancer 1 walks away with three steps and a pause, then 2 & 3 do the same. Bows, three steps back, three steps forward, set and turn.",
+    "cannot_tell": "speed",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 1-2-3-pause",
+    "steps": [
+     {
+      "t": "03:09",
+      "name": "Piva",
+      "counts": "1-2-3",
+      "feet": "Step-together-step, alternating feet",
+      "body": "Skippy, syncopated"
+     },
+     {
+      "t": "04:46",
+      "name": "Walk away",
+      "counts": "1-2-3-pause",
+      "feet": "Three steps and a pause",
+      "body": "Walking away from the partner"
+     },
+     {
+      "t": "05:28",
+      "name": "Backwards",
+      "counts": "1-2-3-pause",
+      "feet": "Three steps back and a pause",
+      "body": "Moving backwards"
+     },
+     {
+      "t": "05:33",
+      "name": "Forwards",
+      "counts": "1-2-3-pause",
+      "feet": "Three steps forward and a pause",
+      "body": "Moving forward"
+     },
+     {
+      "t": "05:41",
+      "name": "Set and turn",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step left, step right, turn over left shoulder",
+      "body": "Drop hands with partner"
+     }
+    ],
+    "pattern": "The dance consists of five parts (A-E) that repeat three times.",
+    "cannot_tell": "The speed of the dance is not specified, and the feet are sometimes partially out of frame.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.6,
+  "agree": "same_moments"
+ }
 }

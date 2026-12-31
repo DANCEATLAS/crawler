@@ -1,0 +1,181 @@
+{
+ "youtube_id": "-W9aGsVOTlI",
+ "slug": "ballet",
+ "dance": "Ballet",
+ "title": "Beginner Ballet Class 9 || Online Ballet Lesson",
+ "channel": "Ballet Misfit",
+ "analysed_at": "2026-12-31T03:00:24Z",
+ "url": "https://www.youtube.com/watch?v=-W9aGsVOTlI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates combinations clearly while facing the camera with a ballet barre for support. She provides verbal counts and detailed posture and alignment corrections throughout.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the beginner ballet session at the barre."
+   },
+   {
+    "t": "0:06",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the first combination involving demi pliés and grand plié in first, second, and third positions."
+   },
+   {
+    "t": "1:09",
+    "segment": "breakdown",
+    "note": "The teacher breaks down port de bras stretches forward, back, and to the side."
+   },
+   {
+    "t": "1:27",
+    "segment": "breakdown",
+    "note": "The teacher explains plié and relevé combinations in first position."
+   },
+   {
+    "t": "1:59",
+    "segment": "follow_along",
+    "note": "The teacher performs the right-side barre combination with music."
+   },
+   {
+    "t": "3:50",
+    "segment": "follow_along",
+    "note": "The teacher performs the left-side barre combination with music."
+   },
+   {
+    "t": "5:38",
+    "segment": "breakdown",
+    "note": "The teacher introduces the second combination focusing on tandus front, back, and side."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "Demi and straight",
+   "Two demis, one grand",
+   "Equal weight between both feet",
+   "Lengthen your waist"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Tilting forward during pliés",
+   "Dropping heels too quickly",
+   "Hitting the leg of the bar"
+  ],
+  "safety": [
+   "Control your lowering",
+   "Watch out that you're not hitting anything next to you"
+  ],
+  "steps_taught": [
+   {
+    "name": "Demi plié",
+    "counts": "1-2",
+    "description": "Half knee bend keeping heels on the floor."
+   },
+   {
+    "name": "Grand plié",
+    "counts": "3-4",
+    "description": "Full knee bend allowing heels to rise in certain positions."
+   },
+   {
+    "name": "Port de bras",
+    "counts": "1-8",
+    "description": "Carriage of the arms including forward and backward stretches."
+   },
+   {
+    "name": "Relevé",
+    "counts": "1-8",
+    "description": "Rising onto the balls of the feet or toes from plié."
+   },
+   {
+    "name": "Tandu",
+    "counts": "1-8",
+    "description": "Stretching the foot along the floor until only the toes touch."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal explanations before performing with music",
+    "Repetition of combinations on both the right and left sides"
+   ],
+   "what_hinders": [
+    "Limited alternate camera angles for footwork details"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "Let's just get straight into our first combination."
+   },
+   {
+    "t": "1:07",
+    "text": "After that, we are going to go back to first position."
+   },
+   {
+    "t": "1:47",
+    "text": "You have to control your lowering also."
+   },
+   {
+    "t": "3:53",
+    "text": "I really want you to focus on moving with the music."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Teacher stands in front of a ballet barre speaking directly to the camera.",
+    "viewpoint": "front view, unknown if mirrored",
+    "cannot_infer": "audio context",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 15,
+    "end_s": 25,
+    "topic": "movement",
+    "observation": "Teacher demonstrates demi and grand pliés in first position holding the barre with one hand.",
+    "viewpoint": "front view, unknown if mirrored",
+    "cannot_infer": "weight distribution details on feet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 111,
+    "end_s": 117,
+    "topic": "movement",
+    "observation": "Teacher demonstrates forward and backward torso bends (port de bras).",
+    "viewpoint": "front view, unknown if mirrored",
+    "cannot_infer": "spine alignment from side angle",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 199,
+    "end_s": 252,
+    "topic": "movement",
+    "observation": "Teacher executes the full plié combination to piano music on the right side.",
+    "viewpoint": "front view, unknown if mirrored",
+    "cannot_infer": "exact muscular engagement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining detailed verbal breakdowns with immediate musical integration for each barre exercise."
+ },
+ "attempts": 1
+}

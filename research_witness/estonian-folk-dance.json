@@ -2,7 +2,7 @@
  "slug": "estonian-folk-dance",
  "version": 4,
  "fingerprint": "f24953fb8fd695c7",
- "asked_at": "2026-12-30T19:08:53Z",
+ "asked_at": "2026-12-31T03:31:05Z",
  "human_verified": false,
  "read_against": [
   {
@@ -28,18 +28,73 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Estonian Dance Festival is held every five years at the Kalevi Keskstaadion in Tallinn.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estonian_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition was recognized by UNESCO in 2003.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estonian_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first precursor to the modern festival occurred in 1934.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estonian_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The festival is managed by a specific national foundation.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estonian_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Estonian folk dance is a subclass of European folk dance.",
+   "stands_on": "https://www.wikidata.org/wiki/Q65260156",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is practiced both in Estonia and by the Estonian diaspora.",
+   "stands_on": "https://www.wikidata.org/wiki/Q65260156",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 5,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 5,
+   "source": "http://www.folklore.ee/tagused/nr41/pagulus.pdf",
+   "quote": "The current article is based on the research carried out among expatriate Estonians living in Germany.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

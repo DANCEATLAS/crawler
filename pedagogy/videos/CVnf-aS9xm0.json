@@ -1,0 +1,164 @@
+{
+ "youtube_id": "CVnf-aS9xm0",
+ "slug": "gato",
+ "dance": "Gato",
+ "title": "\"EL GATO\" ( DANZA TRADICIONAL ARGENTINA ) \"APRENDAMOS A BAILARLO\" FOLKLORE PARA CHICOS",
+ "channel": "Maro Folk",
+ "analysed_at": "2026-12-31T03:26:24Z",
+ "url": "https://www.youtube.com/watch?v=CVnf-aS9xm0",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down traditional Argentine folk dance into clear, numbered figures with upbeat explanations. He uses visual props like a doormat to represent spatial positioning and demonstrates steps at a steady tempo.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:34",
+    "segment": "intro",
+    "note": "Introduction of the 6 figures of El Gato"
+   },
+   {
+    "t": "0:46",
+    "segment": "breakdown",
+    "note": "Explanation of Vuelta Entera using a doormat for spatial reference"
+   },
+   {
+    "t": "1:54",
+    "segment": "breakdown",
+    "note": "Explanation of Giro"
+   },
+   {
+    "t": "2:20",
+    "segment": "breakdown",
+    "note": "Explanation of Zapateo y Zarandeo"
+   },
+   {
+    "t": "3:30",
+    "segment": "breakdown",
+    "note": "Explanation of Media Vuelta"
+   },
+   {
+    "t": "4:00",
+    "segment": "breakdown",
+    "note": "Explanation of Giro Final"
+   },
+   {
+    "t": "4:35",
+    "segment": "music_practice",
+    "note": "Full dance practice with music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Voy y regreso",
+   "Adentro",
+   "A bailar"
+  ],
+  "metaphors": [
+   "Dibujar un pequeño círculo alrededor de nuestra base",
+   "Cuadro imaginario"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 8
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Vuelta Entera",
+    "counts": "8 counts",
+    "description": "Traveling to the partner's base and returning using basic dance steps."
+   },
+   {
+    "name": "Giro",
+    "counts": "4 counts",
+    "description": "A small circular path around the dancer's base."
+   },
+   {
+    "name": "Zapateo y Zarandeo",
+    "counts": "8 counts",
+    "description": "Male footwork combined with a simplified female swaying movement."
+   },
+   {
+    "name": "Media Vuelta",
+    "counts": "4 counts",
+    "description": "Traveling halfway to the partner's base."
+   },
+   {
+    "name": "Giro Final",
+    "counts": "4 counts",
+    "description": "Final circular movement ending in the center of the imaginary square."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Numbered step-by-step list visible on screen",
+    "Use of physical props to mark spatial positions"
+   ],
+   "what_hinders": [
+    "Solo instruction without a real partner makes couple spacing harder to visualize"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:39",
+    "text": "Te lo voy a explicar en pocos pasos"
+   },
+   {
+    "t": "0:53",
+    "text": "Ir hasta la base de mi compañero y regresar"
+   },
+   {
+    "t": "2:46",
+    "text": "Más sencillo para los más pequeños"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 111,
+    "end_s": 116,
+    "topic": "teaching",
+    "observation": "Teacher places a small mat on the floor to indicate the partner's base position.",
+    "viewpoint": "front",
+    "cannot_infer": "exact foot pressure",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 133,
+    "end_s": 142,
+    "topic": "movement",
+    "observation": "Teacher demonstrates traveling steps in an arc counting out loud to eight.",
+    "viewpoint": "front",
+    "cannot_infer": "partner interaction",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 226,
+    "end_s": 233,
+    "topic": "movement",
+    "observation": "Teacher demonstrates jumping zapateo footwork.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using a physical household object (a doormat) as a spatial anchor on the floor to represent the partner's home position during solo instruction."
+ },
+ "attempts": 1
+}

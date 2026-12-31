@@ -1,0 +1,117 @@
+{
+ "slug": "noh",
+ "version": 4,
+ "fingerprint": "5e8375e3ccf5a3a1",
+ "asked_at": "2026-12-31T03:32:35Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Noh",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Nō",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Nô",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Noh",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Nō",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Noh has been performed since the 14th century and is Japan's oldest major theater art still regularly performed.",
+   "stands_on": "https://en.wikipedia.org/wiki/Noh",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The masks are carved from Japanese cypress and use light to convey different emotions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Noh",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The concept of jo-ha-kyū dictates the rhythm and structure of Noh performances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Noh",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The shite is the main protagonist and is usually the only one to wear a mask.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Noh",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The stage is made of polished cypress and features a painted pine tree.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Noh",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Noh was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2008.",
+   "stands_on": "https://en.wikipedia.org/wiki/Noh",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 2,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Nô",
+   "quote": "Le nô fut une des premières formes d'art dramatique inscrites en 2008 (originellement proclamé en 2001) sur la liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Nō",
+   "quote": "Nō und Kyōgen wurden im Jahr 2001 unter dem Sammelbegriff Nōgaku gemeinsam in die UNESCO-Liste der Meisterwerke des mündlichen und immateriellen Erbes der Menschheit aufgenommen und 2008 in die Repräsentative Liste des immateriellen Kulture",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: the dance's name is too short to ask an index by",
+  "doaj": "not asked: the dance's name is too short to ask an index by",
+  "hal": "not asked: the dance's name is too short to ask an index by",
+  "eric": "not asked: the dance's name is too short to ask an index by"
+ }
+}

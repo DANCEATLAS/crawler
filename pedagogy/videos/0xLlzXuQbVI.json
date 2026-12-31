@@ -1,0 +1,96 @@
+{
+ "youtube_id": "0xLlzXuQbVI",
+ "slug": "reel-scotland",
+ "dance": "Reel",
+ "title": "The Reel of the Royal Scots-Beginners Scottish Country Dance Oct 2014",
+ "channel": "Jessie D. Chan",
+ "analysed_at": "2026-12-31T02:57:08Z",
+ "url": "https://www.youtube.com/watch?v=0xLlzXuQbVI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher introduces the dance name and background details before letting the group dance to live music. She does not provide a step-by-step breakdown within the video clip.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces the dance name and context"
+   },
+   {
+    "t": "0:16",
+    "segment": "music_practice",
+    "note": "Dancers perform the Reel of the Royal Scots with live music accompaniment"
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "first nine",
+   "shoulder-to-shoulder"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Reel of the Royal Scots",
+    "counts": "",
+    "description": "Group Scottish country dance performed in sets to live music."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Live music provides clear rhythm for the group dancing."
+   ],
+   "what_hinders": [
+    "No close-up demonstration or step breakdown is provided in the clip."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "We're doing that, which is the Reel of the Royal Scots."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "topic": "teaching",
+    "observation": "Teacher stands at the front speaking into a microphone to introduce the dance.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "specific footwork details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 16,
+    "end_s": 30,
+    "topic": "movement",
+    "observation": "Dancers in rows begin moving in formation as live music plays.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight transfer of individuals due to distance",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Group social dance session led via verbal introduction with live band accompaniment rather than instructional breakdown."
+ },
+ "attempts": 1
+}

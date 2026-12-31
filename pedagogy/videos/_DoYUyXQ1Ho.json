@@ -171,5 +171,95 @@
   ],
   "distinctive_method": "The teacher uses a split-screen view to show both the full body and a close-up of the feet, which helps the student see the details of the movement."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T04:03:57Z",
+  "window": {
+   "start_s": 14,
+   "end_s": 494,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "down-up / 5-6-7-8",
+    "steps": [
+     {
+      "t": "0:36",
+      "name": "hip rocking",
+      "counts": "",
+      "feet": "feet together, weight shifting between feet with slight knee bounces",
+      "body": "rocking the hips side to side with arms down"
+     },
+     {
+      "t": "1:03",
+      "name": "arms and hips",
+      "counts": "",
+      "feet": "feet together, knees bending",
+      "body": "arms crossing in front of the body as knees bend down and up"
+     },
+     {
+      "t": "1:25",
+      "name": "step touch",
+      "counts": "",
+      "feet": "stepping side to side, touching the other foot",
+      "body": "arms down, upper body following the steps"
+     },
+     {
+      "t": "1:46",
+      "name": "full funky chicken combination",
+      "counts": "",
+      "feet": "stepping side to side with foot touches",
+      "body": "arms bent and moving like chicken wings while stepping"
+     }
+    ],
+    "pattern": "Combine the hip rock, arm-hip coordination, and step touch into a continuous groovy motion to the music.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8",
+    "steps": [
+     {
+      "t": "0:34",
+      "name": "The Groove",
+      "counts": "",
+      "feet": "feet flat on the floor, knees bend and straighten",
+      "body": "hands on hips, rocking the hips side to side"
+     },
+     {
+      "t": "0:58",
+      "name": "The Arm Cross",
+      "counts": "",
+      "feet": "feet flat on the floor, knees bend and straighten",
+      "body": "arms cross in front of the chest and then open out to the sides"
+     },
+     {
+      "t": "1:22",
+      "name": "The Foot Step",
+      "counts": "",
+      "feet": "step to the side with the right foot, then step with the left foot, alternating",
+      "body": "arms at sides, moving with the rhythm"
+     },
+     {
+      "t": "1:40",
+      "name": "The Full Chicken",
+      "counts": "5-6-7-8",
+      "feet": "step to the side with the right foot, then step with the left foot, alternating",
+      "body": "arms cross in front of the chest and then open out to the sides, while rocking the hips"
+     }
+    ],
+    "pattern": "The steps are combined into a single sequence that repeats to the rhythm of the music.",
+    "cannot_tell": "The speed of the music is not specified, and the full body is not always in frame.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

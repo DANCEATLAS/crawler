@@ -117,7 +117,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-11-30T03:08:17Z",
+  "asked_at": "2026-12-31T03:06:31Z",
   "window": {
    "start_s": 9,
    "end_s": 489,
@@ -128,124 +128,75 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
-    "counting": "je-je-ndeng / sir / ngkapak-ngpak",
+    "counting": "janger-janger / jeng-jeng / ce-t-sur-ra-ro-ra",
     "steps": [
      {
       "t": "0:20",
-      "name": "Ngegol and ngkapak ngpak",
+      "name": "janger basic sequence",
       "counts": "",
-      "feet": "Kneeling on the floor, shifting weight side to side",
-      "body": "Holding fan in right hand, arms sweeping low side to side"
-     },
-     {
-      "t": "0:47",
-      "name": "Ngkapak ngpak",
-      "counts": "",
-      "feet": "Kneeling, quick foot weight shifts",
-      "body": "Upper body tilting, arms moving dynamically with fan"
+      "feet": "sitting on knees, shifting weight side to side or turning",
+      "body": "holding a fan in one hand, gesturing and striking poses with arms and wrists"
      }
     ],
-    "pattern": "Repeating sequence of kneeling floor movements with fan and cloth manipulation, emphasizing precise head and hand coordination.",
-    "cannot_tell": "Exact footwork details when obscured by the dancer's cloth or low camera angle.",
+    "pattern": "a sequence of seated and kneeling movements with fan work, transitioning between poses to traditional vocalized counts",
+    "cannot_tell": "the exact foot placements while seated/kneeling and the precise music tempo",
     "model": "gemini-3.5-flash-lite"
    },
    {
     "teaches_steps": true,
     "counts_aloud": true,
-    "counting": "1-2-3-4 / 1-2-3-4-5-6-7-8",
+    "counting": "1-2-3-4 / 5-6-7-8",
     "steps": [
      {
       "t": "0:09",
       "name": "Duduk",
       "counts": "1-2-3-4",
       "feet": "kneeling on the floor, weight on both knees",
-      "body": "holding a fan in one hand, torso tilted forward, arms extended to the side"
+      "body": "torso tilted forward, one arm extended to the side with a fan, the other arm bent at the elbow"
      },
      {
       "t": "0:20",
       "name": "Fan movement",
-      "counts": "1-2-3-4",
+      "counts": "5-6-7-8",
       "feet": "kneeling on the floor",
-      "body": "moving the fan in a circular motion, torso swaying"
+      "body": "the fan is moved in a circular motion, then brought to the chest"
      },
      {
       "t": "0:30",
       "name": "Side reach",
       "counts": "1-2-3-4",
       "feet": "kneeling on the floor",
-      "body": "reaching with the fan to the side, torso leaning"
+      "body": "torso tilted to the side, one arm extended with a fan, the other arm extended to the opposite side"
      },
      {
       "t": "0:47",
       "name": "Fan flick",
-      "counts": "1-2-3-4",
+      "counts": "5-6-7-8",
       "feet": "kneeling on the floor",
-      "body": "flicking the fan open and closed, arms moving in a rhythmic pattern"
-     },
-     {
-      "t": "0:52",
-      "name": "Turn",
-      "counts": "1-2-3-4",
-      "feet": "kneeling on the floor, shifting weight",
-      "body": "rotating the torso, fan held high"
+      "body": "the fan is flicked open and closed in a quick motion"
      },
      {
       "t": "1:11",
-      "name": "Low reach",
+      "name": "Turn",
       "counts": "1-2-3-4",
-      "feet": "kneeling on the floor",
-      "body": "reaching low with the fan, torso bent forward"
-     },
-     {
-      "t": "1:19",
-      "name": "Jump",
-      "counts": "1-2-3-4",
-      "feet": "kneeling on the floor, quick shift",
-      "body": "quick movement of the fan, torso upright"
-     },
-     {
-      "t": "1:26",
-      "name": "Fan pose",
-      "counts": "1-2-3-4",
-      "feet": "kneeling on the floor",
-      "body": "holding the fan in a static pose, arms extended"
+      "feet": "kneeling on the floor, shifting weight",
+      "body": "the torso is turned to the side, the fan is held high"
      },
      {
       "t": "1:41",
-      "name": "Rhythmic fan",
-      "counts": "1-2-3-4",
+      "name": "Fan wave",
+      "counts": "5-6-7-8",
       "feet": "kneeling on the floor",
-      "body": "moving the fan in a rhythmic pattern, torso swaying"
-     },
-     {
-      "t": "2:04",
-      "name": "Side to side",
-      "counts": "1-2-3-4",
-      "feet": "kneeling on the floor",
-      "body": "moving the fan from side to side, torso leaning"
-     },
-     {
-      "t": "2:14",
-      "name": "Forward reach",
-      "counts": "1-2-3-4",
-      "feet": "kneeling on the floor",
-      "body": "reaching forward with the fan, torso bent forward"
-     },
-     {
-      "t": "2:37",
-      "name": "Final pose",
-      "counts": "1-2-3-4",
-      "feet": "kneeling on the floor",
-      "body": "holding the fan in a final pose, arms extended"
+      "body": "the fan is waved in a slow, rhythmic motion"
      }
     ],
-    "pattern": "The dance consists of a series of rhythmic movements performed while kneeling, with the fan being the primary focus of the movement.",
-    "cannot_tell": "The exact meaning of the counts and the specific names of the steps in the local language.",
+    "pattern": "The steps are performed in a seated position, with the dancer moving their torso and arms in a fluid, rhythmic motion, often repeating the same sequence of movements.",
+    "cannot_tell": "The exact speed of the music and the specific names of the steps in the local language.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "likeness": 0.0,
-  "status": "differ"
+  "status": "differ",
+  "likeness": 0.0
  },
  "identity": {
   "version": 1,

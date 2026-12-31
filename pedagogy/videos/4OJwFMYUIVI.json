@@ -162,5 +162,74 @@
   ],
   "distinctive_method": "the teacher emphasizes exploring all angles and variations of a basic step to deepen understanding and creativity"
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T03:04:51Z",
+  "window": {
+   "start_s": 93,
+   "end_s": 573,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "step / hook / step / back",
+    "steps": [
+     {
+      "t": "02:29",
+      "name": "Back Hook Footwork Combination",
+      "counts": "",
+      "feet": "Start on hands and knees, step one foot out, hook the other leg behind, step back to start",
+      "body": "Support on hands, twist torso as legs move"
+     }
+    ],
+    "pattern": "Repeat the 4-count sequence (step, hook, step, back) in continuous sets.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5",
+    "steps": [
+     {
+      "t": "03:04",
+      "name": "Back Hook Footwork",
+      "counts": "1-2-3-4-5",
+      "feet": "The teacher starts in a crouch, then steps one foot out to the side, hooks the other foot behind the knee, steps back to the starting position, and repeats on the other side.",
+      "body": "The teacher keeps his hands on the floor for support and maintains a low, crouched position throughout the movement."
+     },
+     {
+      "t": "04:47",
+      "name": "Back Hook Footwork",
+      "counts": "1-2-3-4-5",
+      "feet": "The teacher repeats the same footwork, focusing on keeping the feet on the toes and the hands on the inner knuckles.",
+      "body": "The teacher emphasizes keeping the hook high and the movement precise."
+     },
+     {
+      "t": "07:14",
+      "name": "Back Hook Footwork",
+      "counts": "1-2-3-4-5",
+      "feet": "The teacher repeats the same footwork, focusing on avoiding dragging the feet.",
+      "body": "The teacher maintains a steady rhythm and keeps the movement controlled."
+     },
+     {
+      "t": "08:22",
+      "name": "Back Hook Footwork",
+      "counts": "1-2-3-4-5",
+      "feet": "The teacher repeats the same footwork, adding a kick to the movement.",
+      "body": "The teacher focuses on the flow of the movement."
+     }
+    ],
+    "pattern": "The steps are performed in a sequence of five repetitions, with the teacher focusing on different aspects of the movement in each set.",
+    "cannot_tell": "The exact tempo of the music is not audible, and the teacher's feet are sometimes partially obscured by his body position.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

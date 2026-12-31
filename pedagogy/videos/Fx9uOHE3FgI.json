@@ -1,0 +1,121 @@
+{
+ "youtube_id": "Fx9uOHE3FgI",
+ "slug": "dance-in-thailand",
+ "dance": "Dance in Thailand",
+ "title": "นาฏศิลป์ไทย style ครูเฬ “มาฝึกร้องเพลง นาฏยศัพท์ กันค่ะ”",
+ "channel": "Rayya Saranya",
+ "analysed_at": "2026-12-31T02:55:48Z",
+ "url": "https://www.youtube.com/watch?v=Fx9uOHE3FgI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher presents slides with song lyrics and sings along, guiding students through a vocal tutorial on Thai dance terminology. She maintains a friendly, encouraging classroom tone throughout the presentation.",
+  "language": "Thai",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:02",
+    "segment": "intro",
+    "note": "Teacher greets students and introduces the Thai dance lesson."
+   },
+   {
+    "t": "0:12",
+    "segment": "other",
+    "note": "Teacher introduces the Nattayasap song lyrics on screen and sings along."
+   },
+   {
+    "t": "1:43",
+    "segment": "recap",
+    "note": "Teacher reviews expectations for students to practice singing and clapping along."
+   }
+  ],
+  "counting_scheme": "lyrics-based",
+  "cues": [
+   "กลม กลม กลม"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [],
+   "tempo_progression": [],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Lyrics displayed on screen with song playing"
+   ],
+   "what_hinders": [
+    "No physical demonstration of the dance movements yet"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:02",
+    "text": "สวัสดีค่ะนักเรียนทุกคนนะคะ วันนี้มาเรียนวิชานาฏศิลป์นะคะ"
+   },
+   {
+    "t": "0:12",
+    "text": "วันนี้คุณครูเลย์เนี่ยจะมาสอนให้นักเรียนร้องเพลง"
+   },
+   {
+    "t": "1:43",
+    "text": "เดี๋ยวถ้านักเรียนร้องเพลงนาฏยศัพท์ได้แล้วนะคะ"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "topic": "teaching",
+    "observation": "Title slide with teacher's video feed in upper right corner",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "dance movement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching dance terminology entirely through a dedicated song before teaching physical steps"
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T03:05:22Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "the teacher only speaks and sings without showing any dance steps or breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a song performance with no step-by-step breakdown.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

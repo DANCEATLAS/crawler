@@ -1,0 +1,123 @@
+{
+ "slug": "pop-goes-the-weasel",
+ "version": 4,
+ "fingerprint": "f21040169b8e9f34",
+ "asked_at": "2026-12-31T03:33:45Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "kind": "encyclopedia",
+   "chars": 1011
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Pop!_Goes_the_Weasel",
+   "kind": "encyclopedia",
+   "chars": 7604
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Pop!_Goes_the_Weasel",
+   "kind": "encyclopedia",
+   "chars": 1996
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "kind": "encyclopedia",
+   "chars": 3318
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Pop! Goes the Weasel (Roud 5249) is a traditional old English song, a country dance, nursery rhyme, and singing game that emerged in the mid-19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "By December 1852, Pop Goes The Weasel was a popular social dance in the United Kingdom.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Originally, the dance was an instrumental jig except for the refrain pop goes the weasel which was sung or shouted as one pair of dancers moved under the arms of the other dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Since at least the late 19th century, the nursery rhyme was used with a British children's game similar to musical chairs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A ball held in Ipswich on 13 December 1852 ended with a country dance, entitled 'Pop Goes the Weasel', one of the most mirth inspiring dances which can well be imagined.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Eugène Coulon described Pop goes the Weasel as a very old and a very animated English dance that has lately been revived among the higher classes of society",
+   "stands_on": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "quote": "Pop Goes the Weasel o Pop! Goes the Weasel è una filastrocca inglese risalente alla metà dell'Ottocento.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "quote": "La canzone Pop Goes The Weasel divenne popolare in Inghilterra verso la fine del 1852.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+   "quote": "Il 13 dicembre di quell'anno, gli abitanti di Ipswich parteciparono a un ballo al termine del quale danzarono sulle note di Pop Goes The Weasel che, stando ai resoconti dell'evento, sarebbe un \"ballo di campagna fra i più allegri che si pos",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}

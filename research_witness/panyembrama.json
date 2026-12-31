@@ -1,0 +1,134 @@
+{
+ "slug": "panyembrama",
+ "version": 4,
+ "fingerprint": "c44da292c04600e5",
+ "asked_at": "2026-12-31T03:33:05Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Panyembrama",
+   "kind": "encyclopedia",
+   "chars": 2872
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Panyembrama",
+   "kind": "encyclopedia",
+   "chars": 3011
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Panyembrama was created by I Wayan Berata and first performed in 1971.",
+   "stands_on": "https://en.wikipedia.org/wiki/Panyembrama",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Panyembrama",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Panyembrama est une forme de danse balinaise laïque chorégraphiée par I Wayan Berata et représentée pour la première fois en 1971."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was created to replace sacred dances in performances for tourists.",
+   "stands_on": "https://en.wikipedia.org/wiki/Panyembrama",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Choreographer I Wayan Beratha combined moves from legong, condong, and pendet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Panyembrama",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance begins with dancers kneeling as if praying.",
+   "stands_on": "https://en.wikipedia.org/wiki/Panyembrama",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Panyembrama",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Pour ouvrir la danse panyembrama, les interprètes s'agenouillent, comme pour prier."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers wear layered clothing with golden prada motifs and frangipani blossoms.",
+   "stands_on": "https://en.wikipedia.org/wiki/Panyembrama",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance has been taught in dance schools and performed in temples for gods.",
+   "stands_on": "https://en.wikipedia.org/wiki/Panyembrama",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Panyembrama is currently a living dance form taught and performed in Bali.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Panyembrama",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 2,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Panyembrama",
+   "quote": "Comprenant des mouvements de danse sacrée, elle est destinée à être représentée devant des touristes.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Panyembrama",
+   "quote": "Pour créer ce qui allait devenir le panyembrama, Beratha s'inspire du legong, du condong et du pendet, danses traditionnelles .",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Panyembrama",
+   "quote": "Elles sont plusieurs à réaliser cette danse, et portent des vêtements superposés, décorés d'un motif doré appelé prada . Elles portent le kamben (sarong), ainsi qu'un tissu étroitement enveloppé qui les couvre de la poitrine à la taille. Su",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Panyembrama",
+   "quote": "Cette forme de danse s'enseigne dans les écoles de danse balinaises  et peut se pratiquer dans les temples lors de cérémonies religieuses, comme une danse de bienvenue pour les dieux.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}
