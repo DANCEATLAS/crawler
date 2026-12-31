@@ -171,8 +171,9 @@ def run(night_began=None, minutes=None, root="."):
     try:
         if "body" in order:                                     # once, first: its second reader has some twenty questions a day and no other stage's
             order = [k for k in order if k != "body"]
-            try:
-                if not body_read_tonight(root, day) and (until - time.time()) / 60 >= LEAST:
+            try:                                                # in the night only: by hand the whole body has a word of its own (stage points), and a trial a
+                                                                # session started is not written down as the night's
+                if night_began and not body_read_tonight(root, day) and (until - time.time()) / 60 >= LEAST:
                     from . import body
                     body.night(rep, day, root)
                     rep.inc("turns_body")
