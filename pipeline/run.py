@@ -31,7 +31,7 @@ def _env_int(k, d):
 
 DAILY = ["bootstrap", "health", "feet", "points", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "shelves", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "again", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
-BY_HAND = ("deepwatch", "joints", "itself", "examine")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
+BY_HAND = ("deepwatch", "joints", "itself", "examine", "beat")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
 
 
 def stages_of(stage):
@@ -176,6 +176,9 @@ def main(argv=None):
                 from . import sync; results[st] = sync.run(only=only)
             elif st == "report":
                 from . import report; results[st] = report.run()
+            elif st == "beat":             # 31 December 2026, by hand only: the count on the beat. Two readers hear the part of a lesson in which the teacher practises with music and say
+                                           # how the count sits on it; a session reads the trial by name. Its words: a number of lessons, and the dances to keep to (--only 8,salsa,waltz)
+                from . import beat; results[st] = beat.run(lessons=next((int(w) for w in (only or []) if w.isdigit()), None), only=[w for w in (only or []) if not w.isdigit()] or None)
             elif st == "joints":           # 27 December 2026, by hand only: the joints of a few films under an open licence, read on this machine, and what they say by rule
                 from . import joints; results[st] = joints.run()
             elif st == "inner":            # 27 December 2026: the inner film, one file for a dance that a mentor enters: the count, the steps, the rows count by count and the frames
