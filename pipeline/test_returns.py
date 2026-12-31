@@ -76,6 +76,57 @@ class ReturnsTests(TemporaryProject):
         m = returns.measure(".", today="2026-12-18")["stages"]["teaching"]
         self.assertEqual((m["weak"], m["figures"]["about_the_person_that_stand"], m["says"].endswith("; 2 were left unread because an index of papers did not answer")), (False, 20, True))
 
+    def test_every_pile_of_waiting_work_is_said_with_its_pace_and_whose_it_is(self):
+        # 31 December 2026: read by hand from the night of 30 December, 133 of 310 minutes were used and 262 of a thousand cheap questions were asked while
+        # eleven hundred films of lessons waited; and the count of lessons waiting said 2, because it did not hold the films found on the teachers' shelves.
+        def at(stage, started, finished, notes=(), **counters):
+            return {"stage": stage, "started": started, "finished": finished, "counters": counters, "notes": list(notes), "errors": []}
+        night = [at("health", "2026-12-30T17:00:00Z", "2026-12-30T17:01:00Z"),
+                 at("pairs", "2026-12-30T17:01:00Z", "2026-12-30T17:06:00Z", ["answered by: gemini-3.5-flash-lite 4, gemini-3.1-flash-lite 4"], tonight_read=4, pairs_waiting=3793),
+                 at("pedagogy", "2026-12-30T17:10:00Z", "2026-12-30T18:06:00Z", ["model trouble: overloaded 9", "answered by: gemini-3.5-flash-lite 46, gemini-3.1-flash-lite 39, gemini-3.6-flash 5"], video_ok=3, video_not_a_lesson=1),
+                 at("shelves", "2026-12-30T18:06:00Z", "2026-12-30T18:16:00Z", shelves_due=732, shelves_read=299, candidates_waiting_for_the_study=3),
+                 at("music", "2026-12-30T18:16:00Z", "2026-12-30T18:17:00Z", asked=1, waiting_for_another_night=269),
+                 at("witness", "2026-12-30T18:17:00Z", "2026-12-30T18:29:00Z", verdict_read=48, dances_waiting_to_be_read=456),
+                 at("free_music", "2026-12-30T18:29:00Z", "2026-12-30T18:30:00Z", candidates_so_far=756, candidates_read_so_far=0),
+                 at("inner", "2026-12-30T18:30:00Z", "2026-12-30T18:31:00Z", with_a_count=501, with_a_count_tied_to_a_beat_of_the_music=0),
+                 at("pairs", "2026-12-30T18:31:00Z", "2026-12-30T18:36:00Z", tonight_read=14, pairs_waiting=3813),
+                 at("redteam", "2026-12-30T18:36:00Z", "2026-12-30T18:37:00Z", candidates_waiting_for_a_judgement=70),
+                 # the round that goes back to what waits: what its turns counted stands under the stage's name, and a total counted again stands over the earlier one
+                 at("again", "2026-12-30T18:37:00Z", "2026-12-30T19:37:00Z", ["answered by: gemini-3.1-flash-lite 100"], watch_video_ok=30, watch_video_not_a_lesson=10, pairs_tonight_read=40,
+                    pairs_pairs_waiting=3773, music_asked=59, music_waiting_for_another_night=210, witness_verdict_read=24, witness_dances_waiting_to_be_read=432)]
+        self.world(runs=[at("places", "2026-12-29T19:00:00Z", "2026-12-29T19:01:00Z", places_open=25, places_unknown=16)] + night)     # a stage the night did not run: its newest record
+        self.save("pipeline_state/shelves.json", {"waiting": {"shelf%d" % i: {"slugs": ["waltz"]} for i in range(3)} | {"w0": {"slugs": ["waltz"]}}})    # one of them was watched since
+        self.save("pipeline_state/returns.json", {"history": [{"night": "2026-12-29", "piles": {"lessons_to_watch": 30, "pairs_to_compare": 3700, "recordings_to_look_up": 269}}, {"night": "2026-12-28"}]})
+        m = returns.measure(".", today="2026-12-30")
+        p = {x["key"]: x for x in m["the_piles"]}
+        self.assertEqual(m["stages"]["pedagogy"]["figures"]["lessons_waiting"], 11)                  # eight of the search's own finds and three from the shelves
+        self.assertEqual((p["lessons_to_watch"]["waits"], p["lessons_to_watch"]["worked_last_night"], p["lessons_to_watch"]["arrived_last_night"], p["lessons_to_watch"]["nights_at_this_pace"]), (11, 44, 25, 1))
+        self.assertEqual((p["pairs_to_compare"]["waits"], p["pairs_to_compare"]["worked_last_night"], p["pairs_to_compare"]["arrived_last_night"], p["pairs_to_compare"]["nights_at_this_pace"]), (3773, 58, 131, 66))
+        self.assertIn("as many arrive as are worked, and the pile does not shrink", p["pairs_to_compare"]["says"])
+        self.assertEqual(p["recordings_to_look_up"]["says"], "dances whose named recordings wait to be looked up in the catalogue: 210 wait; the night worked 60 and 1 arrived; at this pace and with no more arriving, 4 nights")
+        self.assertEqual((p["dances_for_the_second_witness"]["waits"], p["dances_for_the_second_witness"]["worked_last_night"], p["dances_for_the_second_witness"]["arrived_last_night"]), (432, 72, None))   # no night before kept it
+        self.assertEqual((p["shelves_to_read"]["waits"], p["shelves_to_read"]["nights_at_this_pace"]), (433, 2))
+        for key, waits, why in (("free_recordings_to_read", 756, "no reader of a recording is built"), ("counts_to_tie_to_a_beat", 501, "nothing ties a count to a beat"),
+                                ("places_to_read", 41, "a place is read only after a session reads its terms and writes its reader"), ("candidates_to_judge", 70, "only a session judges a candidate")):
+            self.assertEqual((p[key]["waits"], p[key]["whose"], p[key]["worked_last_night"], p[key]["says"].endswith("nothing works them: " + why)), (waits, returns.SESSION, None, True))
+        self.assertNotIn("pictures_to_find", p)                                                      # no record counts it: it is left out, not written as none
+        self.assertEqual((m["the_night"]["minutes_in_stages"], m["the_night"]["answers_of_the_cheap_readers"]), (153, 193))
+        self.assertEqual(m["the_night"]["says"], "the night's stages took 153 of the 310 minutes the night may take, and its cheap readers answered 193 of about 1000 questions free each day")
+        rec = returns.run(".", today="2026-12-30")
+        doc = jload("pipeline_state/returns.json", {})
+        self.assertEqual(([x["key"] for x in doc["the_piles"]], doc["the_night"]["minutes_in_stages"]), ([x["key"] for x in m["the_piles"]], 153))
+        self.assertEqual((doc["history"][-1]["piles"]["pairs_to_compare"], doc["history"][-1]["minutes"], doc["history"][-1]["cheap_answers"], [h["night"] for h in doc["history"]]), (3773, 153, 193, ["2026-12-29", "2026-12-28", "2026-12-30"]))
+        self.assertEqual((rec["counters"]["piles_of_waiting_work"], rec["counters"]["piles_nothing_works"], rec["counters"]["piles_that_do_not_shrink"]), (9, 4, 1))
+        for said in (m["the_night"]["says"], p["pairs_to_compare"]["says"], p["free_recordings_to_read"]["says"]):
+            self.assertIn(said, rec["notes"])                                                        # in the record itself: whoever reads the night's newest records reads it
+        # a pile the night worked none of is said so, and the limit of the night's step stands as the workflow has it
+        self.world(runs=[at("health", "2026-12-31T17:00:00Z", "2026-12-31T17:01:00Z"), at("music", "2026-12-31T17:01:00Z", "2026-12-31T17:02:00Z", waiting_for_another_night=269)])
+        m = returns.measure(".", today="2026-12-31")
+        self.assertEqual([x["says"] for x in m["the_piles"] if x["key"] == "recordings_to_look_up"], ["dances whose named recordings wait to be looked up in the catalogue: 269 wait; the night worked none of them"])
+        import os
+        workflow = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(returns.__file__))), ".github", "workflows", "atlas_daily.yml")
+        self.assertIn("timeout-minutes: %d" % returns.NIGHT_MAY_TAKE, open(workflow, encoding="utf-8").read())
+
     def test_the_file_is_written_with_a_history_and_the_checklist_calls_a_weak_stage_working_in_part(self):
         self.world()
         with patch("builtins.print"):

@@ -282,6 +282,8 @@ def pick_hero(dance,keys,native=None):
                         **({"own_language_names":list(dict.fromkeys(native.values()))[:6]} if native else {}))   # the check that looks at the film reads its title against these too (pipeline/hero_qc.py)
     return {"status":"blank","reason":"failed" if cands else "all_filtered","left_out":left,"asked":asked[:6]}
 
+LEVEL_FIRST={"beginner":0,"general":1,"intermediate":2,"advanced":3}   # for one dance a lesson for beginners first (the same order as pipeline/shelves.py; a test holds the two together)
+LESSONS_A_SEARCH=3   # candidates one search of a dance may bring: the study watches each before anything is shown
 def lesson_eval(dance,keys,skip=(),native=None):
     """skip: videos the study already watched for this dance and found not to teach it; they are not offered again.
     native: the dance's name in other languages, {"ko": "검무"} (other_names); None when it was not asked for."""
@@ -303,44 +305,27 @@ def lesson_eval(dance,keys,skip=(),native=None):
     own=[i for i in dict.fromkeys(own) if i not in skip][:25]
     ids=[i for i in dict.fromkeys(own+ids) if i not in skip][:50]   # the own-language finds first: one question to the video service takes fifty
     if not found: raise LookupError("no search gave any video")   # three plain searches with nothing at all: the search did not answer (blocked, timed out, the day's cap); that is not "this dance has no lesson"
+    # 31 December 2026: nothing here is made from likes, views or the number of comments any more. No comment is read since 22 December (the owner's rule,
+    # and the video service's rules for developers: no figure is derived from what its interface gives, and a score of likes is the example those rules
+    # give); yet a film was still left out by a ratio of likes to views, let in by the number of its comments, and put in order by comments and likes.
+    # A film is a candidate by what its own title says and by what kind of film it is; the study that watches it decides whether it teaches the dance,
+    # and nothing is shown to a learner before that (pipeline/build_catalog.py). The order is the searches' own, the dance's own-language finds first;
+    # for one dance a lesson for beginners first, as on the teachers' shelves (pipeline/shelves.py).
+    place={i:n for n,i in enumerate(ids)}
     cands=[]
     for it in videos(ids,keys):
-        sn=it.get("snippet",{}); st=it.get("statistics",{}); cd=it.get("contentDetails",{})
-        t=sn.get("title",""); desc=sn.get("description",""); ch=sn.get("channelTitle",""); cat=str(sn.get("categoryId",""))
-        D=isodur(cd.get("duration")); emb=bool(it.get("status",{}).get("embeddable")); hd=(cd.get("definition")=="hd")
-        likes=int(st.get("likeCount",0) or 0); ncom=int(st.get("commentCount",0) or 0); views=int(st.get("viewCount",0) or 0)
-        lvr=(likes/views) if views>0 else 0.0; healthy=(views<3000) or (lvr>=0.004)
-        nt=norm(t); nd=norm(desc)
-        relevant=name_in(nt,names) or name_in(nd,names)
-        is_tut=bool(TUT_WORD.search(t)) or bool(TUT_WORD.search(desc[:200]))
-        clean=cat!="10" and not SONGHARD.search(t+" "+ch) and not MOVIE.search(t+" "+ch) and emb and healthy
-        titled=name_in(nt,names) and bool(TUT_WORD.search(t)) and 120<=D<=3600   # the title itself names the dance and a lesson
-        ok=relevant and is_tut and clean and 60<=D<=4800 and ncom>0
-        if ok or (titled and clean): cands.append({"id":it["id"],"title":t,"channel":ch,"likes":likes,"ncom":ncom,"hd":hd,"strong":titled and views>=1500 and lvr>=0.008,"titled":titled})
-    cands.sort(key=lambda c:-((c["ncom"]*5+c["likes"])*(1.2 if c.get("hd") else 1.0)))
-    lessons=[]
-    for c in cands[:6]:
-        cs=comments(c["id"],keys,100) if c["ncom"]>0 else []   # nothing to read: the question is not asked (rule 2 lets a lesson in by its title, with or without comments)
-        low=" \n ".join(cs).lower()
-        if sum(low.count(s) for s in TUT_HARD)>=2: continue
-        pos=sum(low.count(s) for s in TUT_POS); neg=sum(low.count(s) for s in TUT_NEG)
-        ratio=pos/(neg+1.0)
+        sn=it.get("snippet",{}); cd=it.get("contentDetails",{})
+        t=sn.get("title",""); ch=sn.get("channelTitle",""); cat=str(sn.get("categoryId",""))
+        D=isodur(cd.get("duration")); emb=bool(it.get("status",{}).get("embeddable"))
+        clean=cat!="10" and not SONGHARD.search(t+" "+ch) and not MOVIE.search(t+" "+ch) and emb
+        titled=name_in(norm(t),names) and bool(TUT_WORD.search(t)) and 120<=D<=3600   # the title itself names the dance and a lesson
+        if not (titled and clean): continue
         lvl="general"
         for nm,rx in LEVELS:
-            if rx.search(c["title"].lower()): lvl=nm; break
-        if pos>=2 and ratio>1.0:
-            lessons.append({"youtube_id":c["id"],"title":no_contact(c["title"])[:140],"channel":c["channel"],"level":lvl,"pos":pos,"neg":neg,"ratio":round(ratio,2),"lesson_status":"in_review"})
-        elif c.get("strong") and neg<=pos+1 and sum(1 for l in lessons if l["lesson_status"]=="candidate")<2:
-            # no praise in the listed (English) phrases, but the title names the dance and a lesson, and viewers engage:
-            # a candidate. The video-study stage watches it and keeps it only when it really teaches this dance.
-            lessons.append({"youtube_id":c["id"],"title":no_contact(c["title"])[:140],"channel":c["channel"],"level":lvl,"pos":pos,"neg":neg,"ratio":0.5,"lesson_status":"candidate"})
-        elif c.get("titled") and neg<=pos and sum(1 for l in lessons if l["lesson_status"]=="candidate")<2:
-            # a small teacher of a small dance: nobody praised it in the listed phrases and few watched, but its title names
-            # the dance and a lesson. A candidate, last in line: the video study decides whether it teaches this dance.
-            lessons.append({"youtube_id":c["id"],"title":no_contact(c["title"])[:140],"channel":c["channel"],"level":lvl,"pos":pos,"neg":neg,"ratio":0.25,"lesson_status":"candidate"})
-        if len(lessons)>=3: break
-    lessons.sort(key=lambda l:-l["ratio"])
-    return lessons
+            if rx.search(t.lower()): lvl=nm; break
+        cands.append({"id":it["id"],"title":t,"channel":ch,"level":lvl})
+    cands.sort(key=lambda c:(LEVEL_FIRST.get(c["level"],1),place.get(c["id"],len(place))))
+    return [{"youtube_id":c["id"],"title":no_contact(c["title"])[:140],"channel":c["channel"],"level":c["level"],"lesson_status":"candidate"} for c in cands[:LESSONS_A_SEARCH]]
 
 def viral_eval(seed,keys):
     name=seed.get("name") or seed.get("slug"); song=seed.get("song") or ""

@@ -21,7 +21,7 @@
   python -m pipeline.run selftest     # offline checks, no network
   python -m pipeline.run build,episodes,readiness,activation,door   # several stages in one run, in the order given: it stops at the first that fails
 """
-import sys, os, argparse, json, traceback
+import sys, os, argparse, json, time, traceback
 
 def _env_int(k, d):
     try:
@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "feet", "points", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "shelves", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
+DAILY = ["bootstrap", "health", "feet", "points", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "shelves", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "again", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
 BY_HAND = ("deepwatch", "joints", "itself", "examine")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
 
@@ -57,6 +57,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     only = [s.strip() for s in a.only.split(",") if s.strip()] or None
     results = {}
+    began = time.time()        # the night's own clock: the round of further turns (pipeline/again.py) ends by it
     stages = stages_of(a.stage)
     if stages is None:
         print("unknown stage", a.stage); return 2
@@ -167,6 +168,10 @@ def main(argv=None):
                 from . import experience; results[st] = experience.run()
             elif st == "choices":    # 16 December 2026: the choices a mentor can put before a person (a part of the world, what the body does, what mood) and what of each ready dance can be shown for it; decides nothing. No model
                 from . import choices; results[st] = choices.run()
+            elif st == "again":      # 31 December 2026: when the night's own stages are done it goes back to what waits (films of lessons, pairs, the second witness, the catalogue of
+                                     # recordings, the whole body), by turns, until its clock or the day's free questions end. Before the night's last stages, which count and write
+                                     # what the night made. By hand: twenty minutes, or the number given as its word (--only 45).
+                from . import again; results[st] = again.run(night_began=began if daily else None, minutes=next((int(w) for w in (only or []) if w.isdigit()), None))
             elif st == "sync":
                 from . import sync; results[st] = sync.run(only=only)
             elif st == "report":

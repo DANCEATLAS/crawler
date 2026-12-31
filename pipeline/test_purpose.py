@@ -11,12 +11,18 @@ class Purpose(unittest.TestCase):
     def test_the_purpose_says_what_bdf_is_and_what_it_is_not(self):
         self.assertEqual(SAID_ON, "2026-12-16")
         self.assertEqual(list(PURPOSE), ["said_by", "it_is_not", "the_time_it_is_made_for", "what_bdf_is", "what_one_process_does", "why_dance", "what_dancing_does_in_his_words",
-                                         "how_bdf_comes_to_know_a_person", "how_bdf_is_with_a_person", "the_feed", "how_it_is_worked_on", "what_comes_first", "the_breakthrough", "what_this_asks", "read_more"])
+                                         "how_bdf_comes_to_know_a_person", "how_bdf_is_with_a_person", "the_feed", "how_it_is_worked_on", "what_comes_first", "the_breakthrough", "the_machine_finished", "what_this_asks", "read_more"])
         # 30 December 2026: the bottlenecks stand where every AI reads first, in his words: the films seen, understood and turned into code; music of our own fitted to the
-        # moves; a very low payment allowed where it solves; not for profit
+        # moves; not for profit. Money as he set it at 14:30 that day: only what solves a named bottleneck on the day it is paid, the how, the confidence and the sum first
         through = " ".join(PURPOSE["the_breakthrough"])
         self.assertTrue(all(words in through for words in ("there is no business here", "see all the films of all the dances", "understand what is seen", "code that a platform can understand",
-                                                           "original, with no problem of rights", "authentic to its source", "slowed and sped", "A very low payment", "free for people everywhere")))
+                                                           "original, with no problem of rights", "authentic to its source", "slowed and sped", "solves a named bottleneck on the day it is paid", "the confidence and the sum said first", "free for people everywhere")))
+        self.assertNotIn("very low payment", through)
+        # 31 December 2026: what the machine finished is, in his words and as five things that can each be checked, stands where every AI reads first
+        done = " ".join(PURPOSE["the_machine_finished"])
+        self.assertTrue(all(words in done for words in ("what the machine finished would look like", "tell me ready", "highest IQ of resource allocation", "I need the machine to work",
+                                                        "runs alone and whole", "spends all its free questions and minutes on what waits, by itself", "a wall with a name",
+                                                        "says the day one falls", "written in order", "ready, or what is next", "LEDGER.md, 'The machine, finished'")))
         # 19 December 2026, 12:18: BDF leads, as one reel passes to the next, and passes to something else when the person moves; control of the whole road from crumbs to
         # the agent; other minds say where the work misses; an answer he can steer by. And what his words ask: the pull of a reel without what in a reel harms
         feed = " ".join(PURPOSE["the_feed"])

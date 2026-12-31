@@ -80,8 +80,15 @@ PURPOSE = OrderedDict((
         "Every AI here is to understand that it is to be solved absolutely.",
         "The films: to see all the films of all the dances, to understand what is seen, and to turn it into code that a platform can understand and act on.",
         "The music: made for each dance, original, with no problem of rights, authentic to its source; fitted to the moves, slowed and sped with them; simple moves first, then more complex.",
-        "A very low payment that solves a bottleneck is allowed. Not for profit: the lower the cost, the more it can be free for people everywhere.",
+        "Money (his words of 14:30 the same day): a payment is put to him only when it solves a named bottleneck on the day it is paid, with the how, the confidence and the "
+        "sum said first. Not for profit: the lower the cost, the more it can be free for people everywhere.",
         "Where each stands and what counts as solved: LEDGER.md, 'The breakthrough and its bottlenecks'."]),
+    ("the_machine_finished", [
+        "The owner, 31 December 2026: 'what matters is you learning what I need fully, what the machine finished would look like, and then do it completely, and tell me ready. "
+        "If not ready yet, tell yourself what needs to be done, in priorities and highest IQ of resource allocation. I need the machine to work: less update, more about what is next.'",
+        "Finished means: the night runs alone and whole; it spends all its free questions and minutes on what waits, by itself; every pile of waiting work has a stage that works it "
+        "and a number of nights to its end, or a wall with a name; it measures the walls and says the day one falls; and what only a session can build is written in order.",
+        "Where each part stands, its finish line and the order of work: LEDGER.md, 'The machine, finished'. A session works from that order and tells the owner one of two things: ready, or what is next."]),
     ("what_this_asks", [
         "That BDF cannot harm is not given by dancing being good: it is built into what a visit does and shown. The body moves, the visit ends, the person is led to other people.",
         "Time spent is not the measure of success (the owner, 13 December 2026): what happened to the person is.",

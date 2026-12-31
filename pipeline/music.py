@@ -145,8 +145,9 @@ def performer_pages(aid, ask):
     return {"name": d.get("name"), "pages": pages}
 
 
-def check(records, out, line, ask, budget, day, rep):
-    """records: slug -> research record. out: what earlier nights found (changed in place and returned). ask(path, params) -> the catalogue's answer."""
+def check(records, out, line, ask, budget, day, rep, until=None):
+    """records: slug -> research record. out: what earlier nights found (changed in place and returned). ask(path, params) -> the catalogue's answer.
+    until: the clock's time after which nothing more is asked (none: the budget alone bounds it)."""
     spent, silent = [0], 0
 
     def asked(path, params):
@@ -170,7 +171,7 @@ def check(records, out, line, ask, budget, day, rep):
                 row["named"] = nm                                  # who names it, and with how many witnesses, is today's answer
                 rows.append(row)                                   # known already; a "not found" waits a month
                 continue
-            if spent[0] >= budget or silent >= 3:
+            if spent[0] >= budget or silent >= 3 or (until is not None and time.time() > until):
                 if row:
                     rows.append(row)
                 rep.inc("waiting_for_another_night")
@@ -226,7 +227,25 @@ def check(records, out, line, ask, budget, day, rep):
     return out
 
 
-def run(budget=120, only=None):
+BUSY_WAITS = (5, 15, 40)    # seconds. 31 December 2026: for a week the catalogue answered "busy" (503) to the night's shared address and the stage, which took
+                            # three of those in a row for an absence, asked 0 to 21 recordings a night while 237 and then 269 dances waited. Busy is
+                            # asked again after a wait, as the catalogue itself asks; only what stays busy through these waits counts as not answered.
+MAX_MINUTES = 15            # the stage's own clock
+
+
+def patient(get, sleep=time.sleep):
+    """get() asked again after each wait while the catalogue says it is busy; any other failure, and a busy that outlasts the waits, is the caller's."""
+    from .common import HttpError
+    for wait in BUSY_WAITS + (None,):
+        try:
+            return get()
+        except HttpError as e:
+            if e.code != 503 or wait is None:
+                raise
+            sleep(wait)
+
+
+def run(budget=120, only=None, minutes=None):
     from .common import Report, get_json, jload, jsave, load_state, today
     from .research import RESULTS_DIR
     rep = Report("music")
@@ -243,8 +262,8 @@ def run(budget=120, only=None):
 
     def ask(pathname, params):
         time.sleep(1.1)                                            # the catalogue asks for at most one request a second
-        return get_json(MB + pathname + "?" + urllib.parse.urlencode(dict(params, fmt="json")), timeout=30, retries=2)
+        return patient(lambda: get_json(MB + pathname + "?" + urllib.parse.urlencode(dict(params, fmt="json")), timeout=30, retries=0))
 
-    check(records, out, line, ask, budget, today(), rep)
+    check(records, out, line, ask, budget, today(), rep, until=time.time() + 60 * int(minutes or os.environ.get("MUSIC_MAX_MINUTES", "") or MAX_MINUTES))
     jsave(path, out)
     return rep.finish()

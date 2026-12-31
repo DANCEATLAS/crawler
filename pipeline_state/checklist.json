@@ -3010,6 +3010,42 @@
     "C4"
    ],
    "says": "I trust that music without rights can be made now; that already sounds reasonable enough. I still want proof, of course, that it stands at the same standard of originality, quality and authenticity, one that would be accepted also by the people who guard each style the most, who would take it as legitimate music. How all of this sits together, including slowing the music down as it goes: the music is music in notes that runs, and the notes and the rhythm are tied to the movements."
+  },
+  {
+   "id": "W207",
+   "on": "2026-12-31",
+   "lines": [
+    "A16.2",
+    "A16.10",
+    "L6.1",
+    "A16",
+    "N1"
+   ],
+   "says": "open - pls solve all my needs - update all parameters of machine doing so to work better, faster, deeper. develop all needs to mature."
+  },
+  {
+   "id": "W208",
+   "on": "2026-12-31",
+   "lines": [
+    "X10.7",
+    "X10.7.1",
+    "X15.7",
+    "X10.4",
+    "X10.8"
+   ],
+   "says": "your result matter less to me, what matters is you learning what i need fully - what the machine finsihed would look like - and then do it completely - and tell me ready. if not ready yet - tell yourself what needs to be done, in priorties and highest iq of resource allocation."
+  },
+  {
+   "id": "W209",
+   "on": "2026-12-31",
+   "lines": [
+    "O5",
+    "O5.5",
+    "X15.9",
+    "N1",
+    "X10.7.1"
+   ],
+   "says": "i need need machine to work, less update, more about what is next and a big deep understanding what needs to happen to complete the machine"
   }
  ],
  "items": [
@@ -5754,13 +5790,14 @@
    "text": "The lawful doors into the video services, each with what it gives and what it forbids, read on a day that is written",
    "state": "partial",
    "added": "2026-12-29",
-   "examined": "2026-12-29",
+   "examined": "2026-12-31",
    "shown_by": "`LEDGER.md`, open item 64, read 29 December. The service's own model given a public film by its address: sees and hears it; 1,708 films watched. The service's interface: lists, titles, a film's own facts; a copy for thirty days; nothing new derived; no scraping. The player: shows a film and lets its speed be set. The short-film platforms: no door for a machine.",
    "not_understood": [
     "The rules were read by a session and by a small model's reading of the page; no qualified person has read them.",
     "A further page of the rules lets audited developers with an analytics use apply to compute new figures, a reading of comments among them. The application is the owner's to make and was not made.",
     "The short-film platforms are held closed from general knowledge (the map of places, 19 December); their own pages were not read.",
-    "Judged on 30 December: the lesson search still orders its candidates by likes and the number of comments, and lets a film in by views and a ratio of likes (`crawler.py`, `lesson_eval`). It is against the rule of 22 December and is the first of the next builds; the hero search was not read for the same."
+    "Judged on 30 December: the lesson search still orders its candidates by likes and the number of comments, and lets a film in by views and a ratio of likes (`crawler.py`, `lesson_eval`). It is against the rule of 22 December and is the first of the next builds; the hero search was not read for the same.",
+    "31 December: mended in the lesson search and in the watcher's order (`crawler.py`, `lesson_eval`; `pipeline/pedagogy.py`, `pick_targets`); a new study copies no figure of the viewers. Still standing, by the same rule: the search for a dance's own film and the search for short films let a film in by likes and views (`crawler.py`, `evaluate`, `viral_eval`). What leaving those gates opens has to be read by name first."
    ]
   },
   {
@@ -6032,7 +6069,8 @@
     "21 December: the limit was held by a test the night runs before anything else, and two parts of the page grew every night by the machine's own hand: a few more proposed lines would have stopped every night (J40). Those parts are bounded now and lines that work side by side are given on one line: 76,070 characters. Only a session's own lines make the page longer. At about twenty lines a session it is at its limit again in a few sessions.",
     "21 December, noon: 77,417 characters after the eleven lines his second message of that day brought. What the page holds has to be decided again before the next such day.",
     "21 December, the second reader: 'the records have outgrown every reader, including the one they are written for', and a list that grows within itself has no way to die back. Its proposal: for the owner ten questions that only experience answers, for a session two pages, the long records to an archive. Not decided. After this day's lines the page stands at 79,168 characters of 80,000: the next session's lines do not fit, and the decision cannot be put off again.",
-    "22 December: the decision put off three times was taken. The page still gives every line kept by hand, and the vision in full. What it no longer gives is the whole sentence of a line of which nothing exists: its first words stand for it. At about twenty lines a session this holds for some six sessions; after that the lines on paper (71) can be given the same way, and after that the page has to become a map of the domains."
+    "22 December: the decision put off three times was taken. The page still gives every line kept by hand, and the vision in full. What it no longer gives is the whole sentence of a line of which nothing exists: its first words stand for it. At about twenty lines a session this holds for some six sessions; after that the lines on paper (71) can be given the same way, and after that the page has to become a map of the domains.",
+    "31 December: the page stood at 79,340 of its 80,000 after six lines of the day. A not-made line is now given by 30 characters (34 before), which leaves room for some eight lines more. Shortening has ended as a way: two characters off every such line give 330. What stands on the page has to change, and that is not done."
    ],
    "with": [
     "O7",
@@ -6041,7 +6079,7 @@
     "N11.3"
    ],
    "added": "2026-12-16",
-   "examined": "2026-12-22"
+   "examined": "2026-12-31"
   },
   {
    "id": "N12",
@@ -9989,13 +10027,14 @@
    "text": "A teacher's whole shelf is read through the service's own interface: every film of a teacher whose lesson is held, a candidate by its own title",
    "state": "nightly",
    "added": "2026-12-29",
-   "examined": "2026-12-30",
+   "examined": "2026-12-31",
    "shown_by": "`pipeline/shelves.py` (rules 2), in the night's order after `films`; `pipeline/test_shelves.py`, ten tests. Two runs by hand read by name (177, 178). The first night, 29 December, read the morning after: 1,073 units, 300 of 868 shelves, 31,800 titles, 1,580 new candidates, 872 waiting for 253 dances (35 with no lesson held); of 32 films from the shelves the watcher judged, 27 teach their dance.",
    "not_understood": [
     "A title cannot tell whether a film teaches its dance: of the 548 films the watcher found to be no lesson of their dance, the title rule would still name 453. The watcher's verdict is the measure: on the first night 27 of 32 from the shelves taught; of the search's films over the months, two in three.",
     "What limits the films now is the provider's free lane at the night's hour: the watcher was given 52 films and about forty were served (30 December). Whether resting and asking again brings a night to its hundred is not known until nights have run.",
     "Three films of the first night were written as failed readings and left the waiting list (mended 30 December; those three return only when their shelves are read whole again).",
-    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet; the library's own doubles (one dance under two entries) send a film to either."
+    "Not done: the shelf of a teacher of a film that shows a dance (a performance); the shelves of teachers nobody has found yet; the library's own doubles (one dance under two entries) send a film to either.",
+    "31 December, read by name: a name too general among a dance's other names ('Circle dance', of one dance of Korea) brings four films of other dances to that dance as candidates. The rule of common names counts only the titles of lessons held; the watcher's verdict is what stands between such a film and the library."
    ]
   },
   {
@@ -10881,6 +10920,15 @@
     "ref": "shelves"
    },
    "added": "2026-12-29"
+  },
+  {
+   "id": "N.stage.again",
+   "parent": "N1",
+   "bound": {
+    "kind": "stage",
+    "ref": "again"
+   },
+   "added": "2026-12-31"
   },
   {
    "id": "N.stage.moves",
@@ -13913,14 +13961,15 @@
     "The nights of 10 to 13 December asked 380 to 446 questions of every kind; about 1,000 cheap ones are free each day (two models, 500 each, measured 24 and 30 November). 444 lessons the crawl had found waited to be watched.",
     "A budget is still a number a session writes into the workflow. When a queue empties the questions are idle again, and nothing moves them to the next weakest place.",
     "Nothing measures the free day again. A change by the provider is seen only as refusals.",
-    "30 December: for the first time the watcher was given more than it could take: 52 films, 41 watched, the provider overloaded at the night's hour. The hundred is still on paper; what stands in its way is now the free lane and not the finding."
+    "30 December: for the first time the watcher was given more than it could take: 52 films, 41 watched, the provider overloaded at the night's hour. The hundred is still on paper; what stands in its way is now the free lane and not the finding.",
+    "31 December: the night of 30 December watched its hundred for the first time and still used 133 of 310 minutes and 262 of about 1,000 cheap answers. The count of lessons waiting had said 2 since 29 December, because it did not hold the films found on the teachers' shelves (1,101); mended, and every pile is now said each night (X10.7.1). The round that goes back to what waits is A16.10."
    ],
    "with": [
     "A7",
     "N1"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-30"
+   "examined": "2026-12-31"
   },
   {
    "id": "A16.3",
@@ -13983,14 +14032,15 @@
    "state": "nothing",
    "not_understood": [
     "No editor exists and the owner asked for automation only (2 December). A pile that waits for a person waits for ever, and each night adds to it.",
-    "21 December: 706 free recordings gathered for 194 dances; none read. They are door A of the music (MUSIC_STRATEGY.md) and come before any music of our own."
+    "21 December: 706 free recordings gathered for 194 dances; none read. They are door A of the music (MUSIC_STRATEGY.md) and come before any music of our own.",
+    "31 December: counted every night as piles nothing works (`returns.json`, `the_piles`): 756 free recordings read by nothing, 501 counts tied to no beat, 41 places free or never asked and not read, 70 candidates of the red team not judged."
    ],
    "with": [
     "A2",
     "C4"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-21"
+   "examined": "2026-12-31"
   },
   {
    "id": "A16.7",
@@ -14988,6 +15038,24 @@
    "examined": "2026-12-14"
   },
   {
+   "id": "A16.10",
+   "parent": "A16",
+   "text": "The night goes back to what waits: when its own stages are done, turns of the watcher, the reader of pairs, the second witness and the catalogue of recordings, until its clock or the day's free questions end (the owner, 31 December: 'better, faster, deeper')",
+   "state": "paper",
+   "not_understood": [
+    "Read from the night of 30 December: 133 of 310 minutes used and 262 of about 1,000 cheap answers, while 1,103 films of lessons, 3,813 pairs and 269 dances' recordings waited. Every budget and every rule of stopping was a number a session typed for a scarcer day, and a stage cut short did not come back.",
+    "Built on 31 December (`pipeline/again.py`, the stage `again`) and tried offline only: that day the owner's browser could not reach the repository's site. Its order and the size of a turn are a session's, from one night's record; nothing yet moves a turn to the weakest pile by itself.",
+    "A turn gives nothing when the provider is busy or when nothing waits, and the round cannot tell the two apart: it rests the stage twelve minutes and leaves it after three such turns."
+   ],
+   "with": [
+    "A16.2",
+    "L6.1",
+    "N1"
+   ],
+   "added": "2026-12-31",
+   "examined": "2026-12-31"
+  },
+  {
    "id": "O14.23",
    "parent": "O14",
    "text": "Before an action that cannot be undone, it is certain that nothing breaks as a result (the owner, 17 November)",
@@ -15171,7 +15239,8 @@
    "state": "nothing",
    "not_understood": [
     "On 14 December two of eighteen carry one, both in his own words: the test of the gate (13 December) and 'many thousands of active profiles' (16 November). For the other sixteen nothing says when the work is good enough.",
-    "Without a written level, work goes to what can be counted (X15.1), and nobody can say that an element functions 'at the level desired'."
+    "Without a written level, work goes to what can be counted (X15.1), and nobody can say that an element functions 'at the level desired'.",
+    "31 December: the machine's own finish line is written (X10.7.1). The parts of the product still carry none but the two of 14 December."
    ],
    "with": [
     "L1.12",
@@ -15179,7 +15248,26 @@
     "T12"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-14"
+   "examined": "2026-12-31"
+  },
+  {
+   "id": "X10.7.1",
+   "parent": "X10.7",
+   "text": "The machine, finished: what finished means for the night that runs alone, every pile of waiting work with its pace and the nights to its end or its wall, and the order of work for a session (the owner, 31 December)",
+   "state": "partial",
+   "shown_by": "LEDGER.md, 'The machine, finished'; pipeline_state/returns.json, `the_piles` and `the_night` (stage returns, every night)",
+   "not_understood": [
+    "It is the finish line of the machine, not of the product: sixteen of the eighteen parts and conditions of the gate still carry no written level (X10.7).",
+    "The piles are counted every night from the stages' own records; a pile no stage counts is not there. The order of work is a session's judgement of one night and is not recounted by anything.",
+    "'Ready' is a session's word to the owner. Nothing in the machine says it, and no night has yet met the five conditions."
+   ],
+   "with": [
+    "X15.7",
+    "A16.10",
+    "X10.4"
+   ],
+   "added": "2026-12-31",
+   "examined": "2026-12-31"
   },
   {
    "id": "L6.1",
@@ -15194,7 +15282,8 @@
     "21 December, counted from the run records: the nights of 16 to 20 December asked 531 to 767 questions in all (this list said 770 to 950). After the night of 767 the model that stands first had fewer than 25 of its 500 left; the other is asked far less. A reading by two needs both: the first model's day is the wall, and the other stages use it first. From this day each stage's record says which model answered. The schedule says 09:20 UTC; the nights began between 15:02 and 19:30 UTC.",
     "The reader's batches are counted by the day of the free questions (it begins at 08:00 UTC), the examination is not counted against them, and it asks no faster than twelve batches a minute. Before this a sitting by hand in the morning used up the batches of the night to come.",
     "21 December, the first record that says who answered (atlas_daily 144, the reader of pairs alone): 36 by one model and 34 by the other. Two runs by hand that morning asked 130 questions before the day's questions returned, and neither model refused for the day: the night of 20 December had left that much of both.",
-    "21 December, 04:16 UTC, measured: the first model refused for the day after the night of 20 December (531 questions) and 141 questions by hand, 68 of them its own. That night took some 430 of its 500; the second model stayed far from its limit. A reading by two needs one question of each: about 70 double readings are left in a day after a light night, none after a heavy one. Not tried: ten pairs to a question; letting single readings ask the second model first."
+    "21 December, 04:16 UTC, measured: the first model refused for the day after the night of 20 December (531 questions) and 141 questions by hand, 68 of them its own. That night took some 430 of its 500; the second model stayed far from its limit. A reading by two needs one question of each: about 70 double readings are left in a day after a light night, none after a heavy one. Not tried: ten pairs to a question; letting single readings ask the second model first.",
+    "31 December: not the number of questions but the hour and the rules of stopping. The reader of pairs read 18 pairs on 30 December: twice the second reader was busy and the sitting stopped for the night. A stage now comes back later in the same night (A16.10)."
    ],
    "with": [
     "O4",
@@ -15202,7 +15291,7 @@
     "X10.5"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-21"
+   "examined": "2026-12-31"
   },
   {
    "id": "L7.1",
@@ -15437,7 +15526,8 @@
     "He asked for the maverick teachers. A teacher few people watch is found by nothing here.",
     "No measure.",
     "29 December, the owner: films chosen by the community around them, the most authentic and the most correct. Nothing reads who answers a film or which teachers name which.",
-    "29 December: a first thing that does not follow popularity is written: a teacher's whole shelf, where a film nobody watched stands beside the famous one (A7.2). An order of films by what the film itself shows is not made."
+    "29 December: a first thing that does not follow popularity is written: a teacher's whole shelf, where a film nobody watched stands beside the famous one (A7.2). An order of films by what the film itself shows is not made.",
+    "31 December: the lesson search lets a film in, keeps one out and orders them by nothing viewers gave (its title, its kind, the searches' own order, a lesson for beginners first), and the watcher's order is made of what the library holds: the dance with fewer lessons held first. Tried on the real files, not yet read from a crawl. The order of the searches is still the platform's, and an order by what a teacher's films showed is not made."
    ],
    "with": [
     "T1",
@@ -15445,7 +15535,7 @@
     "K7"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-29"
+   "examined": "2026-12-31"
   },
   {
    "id": "X15.12",
@@ -16075,14 +16165,15 @@
    "shown_by": "pipeline/run.py returns a failure when a stage raises; atlas_daily 127 (16 December) ended green with an error in one stage's record",
    "not_understood": [
     "Seen on the night of 16 December (atlas_daily 127): the run ended green with one error written in the teaching stage's record. GitHub writes to the owner only for a run that failed, so nobody was told.",
-    "That error was an outside index of papers that did not answer; since 17 December that is a note and not an error. An error of our own written in a record would still pass in a green run."
+    "That error was an outside index of papers that did not answer; since 17 December that is a note and not an error. An error of our own written in a record would still pass in a green run.",
+    "31 December: the night of 30 December ended green with an error of our own in one stage's record (a pack of one dance: a model's answer named a scene by no code). Seen because a session read the record; mended that day."
    ],
    "with": [
     "O14.16",
     "N1"
    ],
    "added": "2026-12-17",
-   "examined": "2026-12-17"
+   "examined": "2026-12-31"
   },
   {
    "id": "N.open.45",
@@ -17501,6 +17592,22 @@
    "added": "2026-12-23",
    "examined": "2026-12-23",
    "shown_by": "LEDGER.md, rule 7 as amended on 23 December; Q11 decided from his briefs and told to him in the chat the same morning; nothing was asked of him on 23 December."
+  },
+  {
+   "id": "O5.5",
+   "parent": "O5",
+   "text": "The owner is told one of two things: 'ready', or what is next; not an account of what was done (the owner, 31 December: 'less update, more about what is next')",
+   "state": "paper",
+   "not_understood": [
+    "Said by him in other words on 13 December (an answer never opens with what was done) and on 19 December (an answer he can steer by). Each time the form held for some days.",
+    "What is next is said from the order written in the ledger ('The machine, finished'); nothing checks an answer against it."
+   ],
+   "with": [
+    "O5.1",
+    "X15.9"
+   ],
+   "added": "2026-12-31",
+   "examined": "2026-12-31"
   },
   {
    "id": "X15.23",
@@ -18945,6 +19052,15 @@
     "ref": "open 65"
    },
    "added": "2026-12-30"
+  },
+  {
+   "id": "N.open.66",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 66"
+   },
+   "added": "2026-12-31"
   }
  ],
  "how_it_grows_by_itself": [
@@ -20009,6 +20125,27 @@
    ],
    "compared_on": "2026-12-30",
    "gist": "14:30. No money on this unless it solves the problems today: then how, briefly, with what confidence and for how much; or unless the sum is nominal. He wants more to know that the solutions are possible. Can a film be read and a movement turned into a perfect imitation and into code for the agent, identical to a source built from several authentic sources, the whole body in every joint and direction, joined to the rhythm of the music. He trusts music without rights can be made and wants proof it would be accepted by those who guard each style. How it all sits together: music in notes that runs, tied to the movements, slowed as it goes"
+  },
+  {
+   "n": 182,
+   "on": "2026-12-31",
+   "kind": "says",
+   "carried_by": [
+    "W207"
+   ],
+   "compared_on": "2026-12-31",
+   "gist": "08:52. The browser is open. Solve all his needs; update all the parameters of the machine so that it works better, faster, deeper; develop all needs to maturity"
+  },
+  {
+   "n": 183,
+   "on": "2026-12-31",
+   "kind": "says",
+   "carried_by": [
+    "W208",
+    "W209"
+   ],
+   "compared_on": "2026-12-31",
+   "gist": "08:57, sent while the session worked. The result matters less to him than that the session learns fully what he needs: what the machine, finished, would look like; then does it completely and tells him 'ready'. If not ready, the session tells itself what is to be done, in priorities, with the most intelligent allocation of what there is. He needs the machine to work: fewer updates, more of what is next, and a deep understanding of what must happen to complete the machine"
   }
  ],
  "asked_of_the_owner": [
