@@ -71,7 +71,8 @@ TUT_HARD=["cultural appropriation","misrepresents","inappropriate","disrespectfu
 # a Korean one titled "검무 배우기" could neither be asked for nor recognised. A lesson was found for 70 in 100 dances of
 # English- and Spanish-speaking countries, 33 in 100 of Greece, 31 of Turkey, 1 of Georgia's 14, none of Nepal's 18. The
 # name comes from the title of the dance's Wikipedia article in the languages of its country (other_names).
-TUT_RULE=3
+TUT_RULE=4   # 4 (31 December 2026): the searches in a dance's own language are asked through the video service's own interface (search_own); an outside downloader asked them until 21 December and nothing since. 3 (30 November): the dance's name in the languages of its country
+WIDER_RULE=3   # the rule under which a wider article's names were once taken for a dance's own (see _wider)
 HERO_RULE=2   # the film search: 1 until 14 December 2026 (the atlas's names, English words, 50 likes and a comment); 2 adds the dance's own-language name and the small film whose title names the dance
 LEVELS=[("advanced",re.compile(r"\badvanced\b|\bpro\b|\bexpert\b",re.I)),("intermediate",re.compile(r"intermediate|level\s*2|improver",re.I)),("beginner",re.compile(r"beginner|basics|for\s*beginners|level\s*1|\bintro\b|\beasy\b|first\s*lesson",re.I))]
 
@@ -175,7 +176,19 @@ def _ytdlp_search(q,n=20):
     # 21 December 2026: closed. A second reader of the project found that the machine searched YouTube with an outside downloader so as to spend no search quota. YouTube's terms allow automated access only through its own interface, and the owner's limit is that nothing is scraped against a platform's terms (VULNERABILITIES.md, J43). Nothing here reaches YouTube any more: every search goes through the API below, inside its cap.
     return []
 
-API_SEARCHES=[0]; API_SEARCH_MAX=int(os.environ.get("API_SEARCH_MAX","80"))
+# 70, not 80, since 31 December 2026: a search costs 100 of the service's 10,000 units a day, and the night after the crawl reads the teachers' shelves
+# through the same key (about 1,000 units, pipeline/shelves.py). Until that day the crawl asked a handful of its eighty.
+API_SEARCHES=[0]; API_SEARCH_MAX=int(os.environ.get("API_SEARCH_MAX","70"))
+class SearchesUsed(LookupError):
+    """The day's searches of the video service are used: what was not asked waits for tomorrow."""
+def search_own(q,keys,n=20):
+    """A search in a dance's own language, asked through the video service's own interface and counted against the day's searches. An empty list is
+    the service's own answer: nothing by these words. A search that was not asked (SearchesUsed) or that did not answer raises, so that 'nobody was
+    asked' is never kept as 'no lesson exists': the dance is looked for again tomorrow."""
+    if API_SEARCHES[0]>=API_SEARCH_MAX: raise SearchesUsed("the day's searches of the video service are used")
+    API_SEARCHES[0]+=1
+    sj=api("search",{"part":"snippet","type":"video","videoEmbeddable":"true","maxResults":str(min(n,50)),"q":q},keys)
+    return [it["id"]["videoId"] for it in sj.get("items",[]) if it.get("id",{}).get("videoId")]
 def search_ids(q,keys,n=14):
     ids=_ytdlp_search(q,n=max(n,20))
     if ids: return ids[:max(n,20)]
@@ -284,27 +297,35 @@ def pick_hero(dance,keys,native=None):
 
 LEVEL_FIRST={"beginner":0,"general":1,"intermediate":2,"advanced":3}   # for one dance a lesson for beginners first (the same order as pipeline/shelves.py; a test holds the two together)
 LESSONS_A_SEARCH=3   # candidates one search of a dance may bring: the study watches each before anything is shown
-def lesson_eval(dance,keys,skip=(),native=None):
+def own_queries(dance,native=None):
+    """The searches for a dance's lessons in its own language: its name in the languages of its country, with those languages' words for a lesson;
+    or, when no such name is known, the words of its country's language with the name the atlas has. None when that language has no words here."""
+    name=dance.get("name") or dance.get("slug"); native=native or {}
+    langs=lesson_languages(dance.get("country"),native)
+    if langs: qs=[t.replace("{n}",native[l]) for l in langs for t in TUT_LOCAL.get(l,[])[:2]+["{n} tutorial"]]
+    else: qs=[t.replace("{n}",name) for t in TUT_LOCAL.get(TUT_LANG.get(re.sub(r"\s*\([^)]*\)","",norm((dance.get("country") or "").split(",")[0])).strip()),[])]
+    return list(dict.fromkeys(qs))   # one name in two languages asks "<name> tutorial" once: a search is a hundredth of the day's units
+
+def lesson_eval(dance,keys,skip=(),native=None,plain=True):
     """skip: videos the study already watched for this dance and found not to teach it; they are not offered again.
-    native: the dance's name in other languages, {"ko": "검무"} (other_names); None when it was not asked for."""
+    native: the dance's name in other languages, {"ko": "검무"} (other_names); None when it was not asked for.
+    plain: the three searches in English words are asked too. Not for a dance that was asked them lately and found nothing: its own language is all
+    that is new to ask (rule 4)."""
     name=dance.get("name") or dance.get("slug")
     native=native or {}
     names=[norm(name)]+[norm(a) for a in dance.get("aliases",[])]+[norm(v) for v in native.values()]
     names=list(dict.fromkeys(x for x in names if x and (len(x)>=3 or UNSPACED.search(x))))
     ids=[]; own=[]
-    for q in [name+" dance tutorial", name+" dance for beginners", "learn "+name+" dance"]:
-        ids+=search_ids(q,keys,12)
-    langs=lesson_languages(dance.get("country"),native)
-    for l in langs:   # the dance's own name, in the languages of its country
-        for t in TUT_LOCAL.get(l,[])[:2]+["{n} tutorial"]:
-            own+=_ytdlp_search(t.replace("{n}",native[l]),20)
-    if not langs:     # no name in a language of its country is known: that language's searches with the name the atlas has
-        for t in TUT_LOCAL.get(TUT_LANG.get(re.sub(r"\s*\([^)]*\)","",norm((dance.get("country") or "").split(",")[0])).strip()),[]):
-            own+=_ytdlp_search(t.replace("{n}",name),20)   # own-language searches: closed since 21 December 2026 (see _ytdlp_search)
+    if plain:
+        for q in [name+" dance tutorial", name+" dance for beginners", "learn "+name+" dance"]:
+            ids+=search_ids(q,keys,12)
+    for q in own_queries(dance,native):   # in the dance's own language, through the service's own interface since 31 December 2026 (search_own)
+        own+=search_own(q,keys,20)
     found=bool(ids or own)
     own=[i for i in dict.fromkeys(own) if i not in skip][:25]
     ids=[i for i in dict.fromkeys(own+ids) if i not in skip][:50]   # the own-language finds first: one question to the video service takes fifty
-    if not found: raise LookupError("no search gave any video")   # three plain searches with nothing at all: the search did not answer (blocked, timed out, the day's cap); that is not "this dance has no lesson"
+    if plain and not found: raise LookupError("no search gave any video")   # three plain searches with nothing at all: the search did not answer (blocked, timed out, the day's cap); that is not "this dance has no lesson"
+    if not found: return []   # asked in its own language only, and the service answered each time: nothing by these words
     # 31 December 2026: nothing here is made from likes, views or the number of comments any more. No comment is read since 22 December (the owner's rule,
     # and the video service's rules for developers: no figure is derived from what its interface gives, and a score of likes is the example those rules
     # give); yet a film was still left out by a ratio of likes to views, let in by the number of its comments, and put in order by comments and likes.
@@ -366,6 +387,9 @@ def stopped(part,why):
     print(part+" stop: "+why); REPORT["stops"].append(part+" stop: "+str(why)[:140])
 def report_saved():
     REPORT["at"]=time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()); REPORT["mode"]=MODE
+    # 31 December 2026: the searches asked of the video service against those the crawl may ask. Read that day: the crawl asked a handful of its
+    # eighty a day (its waves were spent) while lessons in a dance's own language had not been looked for since 21 December. Nothing counted it.
+    REPORT["searches"]={"asked":API_SEARCHES[0],"it_may_ask":API_SEARCH_MAX}
     os.makedirs("pipeline_state",exist_ok=True); jsave(os.path.join("pipeline_state","crawl_report.json"),REPORT)
 
 def fetch_viral_targets():
@@ -441,7 +465,7 @@ def main():
     if MODE in ("all","tutorial"):
         tcache=jload("tutorial_cache.json",{}); tout=jload("tutorial_results.json",{}); done=0; wrote=0; skipped=0
         TUT_RETRY=int(os.environ.get("TUT_RETRY_DAYS","45")); tday=time.strftime("%Y-%m-%d")
-        TUT_WAVE=int(os.environ.get("TUT_WAVE","100")); TUT_MINUTES=int(os.environ.get("TUT_MAX_MINUTES","100")); t_start=time.time(); redo=0; broke=0; again=0; unwidened=0
+        TUT_WAVE=int(os.environ.get("TUT_WAVE","100")); TUT_MINUTES=int(os.environ.get("TUT_MAX_MINUTES","100")); t_start=time.time(); redo=0; broke=0; again=0; unwidened=0; own_only=0
         line=(jload(os.path.join("pipeline_state","active_ready.json"),{}) or {}).get("profiles") or {}
         # What the video study said about each lesson it watched. A dance whose every lesson was rejected (not a lesson, or a
         # lesson for another thing of the same name) has no lesson, yet until 30 November 2026 it counted as "found" and was
@@ -482,7 +506,7 @@ def main():
             """Looked for under this rule before 30 November's correction, with the names of a wider article taken for
             the dance's own: it is looked for once more without them."""
             c=tcache.get(slug); nc=ncache.get(slug)
-            return (isinstance(c,dict) and c.get("v")==TUT_RULE and not c.get("na") and isinstance(nc,dict) and bool(nc.get("names"))
+            return (isinstance(c,dict) and c.get("v")==WIDER_RULE and not c.get("na") and isinstance(nc,dict) and bool(nc.get("names"))
                     and slug in bys and not own_article(bys[slug],nc.get("names")))
         def _none_left(slug):
             ls=[l.get("youtube_id") for l in ((tout.get(slug) or {}).get("lessons") or []) if isinstance(l,dict)]
@@ -500,6 +524,11 @@ def main():
             return lacks!={"footwork_counts"} or all(i in uncounted.get(slug,()) or i in rejected.get(slug,()) for i in ls)
         def _old_rule(slug):
             c=tcache.get(slug); return isinstance(c,dict) and not c.get("n") and c.get("v")!=TUT_RULE
+        def _asked_lately(slug):
+            """Asked the English words within TUT_RETRY days: they are not asked again so soon."""
+            c=tcache.get(slug)
+            try: return isinstance(c,dict) and (time.mktime(time.strptime(tday,"%Y-%m-%d"))-time.mktime(time.strptime(c.get("at") or "","%Y-%m-%d")))/86400.0<TUT_RETRY
+            except Exception: return False
         def _need(slug):
             """0 for a published dance on the way to the starting line that lacks what only a lesson gives; then the fewest items missing."""
             v=line.get(slug) or {}; miss=v.get("missing") or []
@@ -531,8 +560,11 @@ def main():
             more=_wants_more(d.get("slug"))   # it has lessons, and none of them gave what it lacks: one more is looked for
             wider=_wider(d.get("slug"))        # it was looked for with a wider article's names: once more without them
             brought=wider and bool((tcache.get(d.get("slug")) or {}).get("n"))   # and that look kept lessons
-            try: lessons=lesson_eval(d,keys,set(rejected.get(d.get("slug"),()))|(watched.get(d.get("slug"),set()) if more else set()),_own(d)); done+=1; broke=0
+            # rule 4: a dance that found nothing under an older rule and was asked the English words lately is asked in its own language only
+            plain=not (_old_rule(d.get("slug")) and _asked_lately(d.get("slug")) and not more and not wider)
+            try: lessons=lesson_eval(d,keys,set(rejected.get(d.get("slug"),()))|(watched.get(d.get("slug"),set()) if more else set()),_own(d),plain); done+=1; broke=0; own_only+=0 if plain else 1
             except RuntimeError as e: stopped("tut",str(e)); break
+            except SearchesUsed as e: stopped("tut",str(e)+"; the rest wait for tomorrow"); break
             except Exception as e:   # a search that broke or gave nothing at all is not "no lesson exists": the dance is looked for again tomorrow
                 print("tut err "+d["slug"]+" "+str(e)[:60]); broke+=1
                 if broke>=5: stopped("tut","five searches in a row broke or gave nothing; the rest wait for tomorrow"); break
@@ -559,7 +591,7 @@ def main():
             else: print("TUT -- "+d["slug"]+" none")
             jsave("tutorial_cache.json",tcache); jsave("tutorial_results.json",tout)
         print("tutorial: +"+str(wrote)+" ("+str(len(tout))+" total); looked for again under rule "+str(TUT_RULE)+": "+str(redo)+"; sacred auto-skipped")
-        REPORT["lessons"]={"due":len(elig),"looked_at":done,"found":wrote,"second_looks":redo,"one_more_lesson":again,"without_a_wider_articles_names":unwidened}
+        REPORT["lessons"]={"due":len(elig),"looked_at":done,"found":wrote,"second_looks":redo,"one_more_lesson":again,"without_a_wider_articles_names":unwidened,"asked_in_their_own_language_only":own_only}
 
     if MODE in ("all","viral"):
         vcache=jload("viral_cache.json",{}); vout=jload("viral_results.json",{}); done=0; wrote=0

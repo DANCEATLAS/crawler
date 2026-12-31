@@ -327,7 +327,7 @@ def measure(root=".", today=None):
     if "health" in last:
         put("health", "the night asked %d questions of all kinds; about %d cheap ones are free each day%s" % (asked, FREE_CHEAP_A_DAY, "; %d lessons found wait to be watched" % waiting if waiting else ""),
             asked * 2 < FREE_CHEAP_A_DAY and waiting > 100, **free)
-    the_piles, the_night = piles(runs, last, waiting, before)
+    the_piles, the_night = piles(runs, last, waiting, before, _j(root, "pipeline_state", "crawl_report.json", default=None))
     return {"stages": out, "the_line": the_line, "the_free_day": free, "the_piles": the_piles, "the_night": the_night}
 
 
@@ -348,7 +348,7 @@ def _minutes(r):
         return 0.0
 
 
-def piles(runs, last, lessons_waiting, before=None):
+def piles(runs, last, lessons_waiting, before=None, crawl=None):
     """(the piles, the night). before: {key: what waited} as the night before wrote it, from which what arrived is counted; None when none is kept."""
     start = (last.get("health") or {}).get("started") or ""
     night = [r for r in runs if isinstance(r, dict) and start and str(r.get("started") or "") >= start]
@@ -414,7 +414,35 @@ def piles(runs, last, lessons_waiting, before=None):
     spent = int(round(sum(_minutes(r) for r in night)))
     the_night = OrderedDict([("minutes_in_stages", spent), ("minutes_the_night_may_take", NIGHT_MAY_TAKE), ("answers_of_the_cheap_readers", cheap), ("cheap_answers_free_a_day", FREE_CHEAP_A_DAY),
                              ("says", "the night's stages took %d of the %d minutes the night may take, and its cheap readers answered %d of about %d questions free each day" % (spent, NIGHT_MAY_TAKE, cheap, FREE_CHEAP_A_DAY))])
+    asked = ((crawl or {}).get("searches") or {}) if isinstance(crawl, dict) else {}
+    if isinstance(asked.get("asked"), int) and isinstance(asked.get("it_may_ask"), int):                   # the crawl before the night: what it asked of the video service
+        the_night["searches_the_crawl_asked"], the_night["searches_the_crawl_may_ask"] = asked["asked"], asked["it_may_ask"]
+        the_night["says"] += "; the crawl before it asked %d of the %d searches of the video service it may ask" % (asked["asked"], asked["it_may_ask"])
     return rows, the_night
+
+
+PACE_NIGHTS = 14            # the pace of the line is read over so many nights at most: one night says little
+
+
+def line_moves(history, line):
+    """What the piles are for, said as a pace: how many dances reached the line of late, and the nights the dances on the way would take at that pace.
+    It is arithmetic on the nights kept, not a promise: a dance reaches the line when its last missing item is found, and the items are not alike."""
+    counted = [(h.get("night"), h.get("ready")) for h in history if isinstance(h, dict) and isinstance(h.get("ready"), int)]
+    out = OrderedDict([("ready", line.get("ready")), ("on_the_way", line.get("on_the_way")), ("since_the_night_before", None), ("a_night_of_late", None), ("nights_read", 0),
+                       ("nights_at_this_pace", None)])
+    if len(counted) >= 2:
+        out["since_the_night_before"] = counted[-1][1] - counted[-2][1]
+        first = counted[-(PACE_NIGHTS + 1):][0]
+        nights = len(counted[-(PACE_NIGHTS + 1):]) - 1
+        pace = (counted[-1][1] - first[1]) / float(nights)
+        out["a_night_of_late"], out["nights_read"] = round(pace, 1), nights
+        if pace > 0 and isinstance(line.get("on_the_way"), int):
+            out["nights_at_this_pace"] = int(-(-line["on_the_way"] // pace))
+    out["says"] = "the line: %s dances are ready and %s are on the way" % (line.get("ready"), line.get("on_the_way"))
+    if out["since_the_night_before"] is not None:
+        out["says"] += "; %+d since the night before, %s a night over the last %d nights" % (out["since_the_night_before"], out["a_night_of_late"], out["nights_read"])
+        out["says"] += "; at that pace the dances on the way take %d nights" % out["nights_at_this_pace"] if out["nights_at_this_pace"] else "; at that pace the dances on the way do not reach it"
+    return out
 
 
 def run(root=".", today=None):
@@ -430,6 +458,7 @@ def run(root=".", today=None):
              "without_a_film": ((m["stages"].get("hero_qc") or {}).get("figures") or {}).get("without_a_film"),
              "piles": {p["key"]: p["waits"] for p in m["the_piles"]}, "minutes": m["the_night"]["minutes_in_stages"], "cheap_answers": m["the_night"]["answers_of_the_cheap_readers"]}
     history = [h for h in prev.get("history") or [] if isinstance(h, dict) and h.get("night") != night["night"]] + [night]
+    m["the_line"]["moves"] = line_moves(history, m["the_line"])
     doc = OrderedDict([("contract", "da_returns_v1"),
                        ("what_this_is", "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error "
                                         "and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage."),
@@ -443,6 +472,7 @@ def run(root=".", today=None):
     for s in night["weak"]:
         rep.note("%s: %s" % (s, m["stages"][s]["says"]))
     # every pile of waiting work, in the record itself: whoever reads the night's newest records reads where the machine stands against its end
+    rep.note(m["the_line"]["moves"]["says"])
     rep.note(m["the_night"]["says"])
     for p in m["the_piles"]:
         rep.note(p["says"])
