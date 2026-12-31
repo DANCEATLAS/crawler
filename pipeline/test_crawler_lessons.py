@@ -26,7 +26,7 @@ class LessonRuleTests(unittest.TestCase):
     DANCE = {"slug": "odzemek", "name": "Odzemek", "country": "Slovakia", "aliases": ["Odzemok"]}
 
     def find(self, items, said=None):
-        with patch.object(crawler, "search_ids", return_value=[i["id"] for i in items]), patch.object(crawler, "_ytdlp_search", return_value=[]), \
+        with patch.object(crawler, "search_ids", return_value=[i["id"] for i in items]), patch.object(crawler, "search_own", return_value=[]), \
                 patch.object(crawler, "videos", return_value=items), patch.object(crawler, "comments", side_effect=lambda vid, keys, n=100: (said or {}).get(vid, [])):
             return crawler.lesson_eval(self.DANCE, None)
 
@@ -37,7 +37,7 @@ class LessonRuleTests(unittest.TestCase):
     def test_no_comment_is_asked_for_whatever_a_film_has(self):
         asked = []
         items = [video("a", "Odzemek dance tutorial - basic steps"), video("b", "Odzemek dance tutorial for beginners", comments=7)]
-        with patch.object(crawler, "search_ids", return_value=["a", "b"]), patch.object(crawler, "_ytdlp_search", return_value=[]), \
+        with patch.object(crawler, "search_ids", return_value=["a", "b"]), patch.object(crawler, "search_own", return_value=[]), \
                 patch.object(crawler, "videos", return_value=items), patch.object(crawler, "comments", side_effect=lambda vid, keys, n=100: asked.append(vid) or []):
             out = crawler.lesson_eval(self.DANCE, None)
         self.assertEqual(asked, [])                                                        # 22 December 2026: the question is closed; 31 December: this search no longer calls it
@@ -119,7 +119,7 @@ class OwnLanguageTests(unittest.TestCase):
         def ytdlp(q, n=20):
             asked.append(q)
             return list(by_query.get(q, []))
-        with patch.object(crawler, "search_ids", side_effect=lambda q, keys, n=14: asked.append(q) or list(by_query.get(q, []))), patch.object(crawler, "_ytdlp_search", side_effect=ytdlp), \
+        with patch.object(crawler, "search_ids", side_effect=lambda q, keys, n=14: asked.append(q) or list(by_query.get(q, []))), patch.object(crawler, "search_own", side_effect=lambda q, keys, n=20: ytdlp(q, n)), \
                 patch.object(crawler, "videos", side_effect=lambda ids, keys: [i for i in items if i["id"] in ids]), patch.object(crawler, "comments", return_value=[]):
             return crawler.lesson_eval(dance, None, native=native), asked
 
@@ -138,11 +138,49 @@ class OwnLanguageTests(unittest.TestCase):
         self.assertEqual(([l["youtube_id"] for l in lessons], asked[3:]), (["ko"], ["검무 배우기", "검무 강좌", "검무 tutorial"]))
         self.assertEqual((crawler.name_in("전통검무배우기", ["검무"]), crawler.name_in("a polka for you", ["olka"]), crawler.name_in("the hora step", ["hora"])), (True, False, True))
 
+    def test_a_search_in_a_dances_own_language_is_asked_through_the_services_own_interface_and_counted(self):
+        asked = []
+
+        def api(path, params, keys):
+            asked.append((path, params.get("q"), params.get("type"), params.get("maxResults")))
+            if params.get("q") == "broken":
+                raise RuntimeError("all keys exhausted (quota)")
+            return {"items": [{"id": {"videoId": "g1"}}, {"id": {}}, {"id": {"videoId": "g2"}}]} if params.get("q") != "nothing" else {"items": []}
+        with patch.object(crawler, "api", side_effect=api), patch.object(crawler, "API_SEARCHES", [0]), patch.object(crawler, "API_SEARCH_MAX", 3), \
+                patch.object(crawler, "_ytdlp_search", side_effect=AssertionError("the outside downloader stays closed")):
+            self.assertEqual((crawler.search_own("Καλαματιανός βήματα", None), crawler.search_own("nothing", None)), (["g1", "g2"], []))    # an empty list is the service's answer
+            self.assertEqual((asked[0], crawler.API_SEARCHES[0]), (("search", "Καλαματιανός βήματα", "video", "20"), 2))
+            with self.assertRaises(RuntimeError):                                              # a key that is spent is not 'nothing found'
+                crawler.search_own("broken", None)
+            with self.assertRaises(crawler.SearchesUsed):                                      # nor is a search that was not asked
+                crawler.search_own("Καλαματιανός tutorial", None)
+            self.assertEqual((len(asked), crawler.API_SEARCHES[0]), (3, 3))
+        self.assertTrue(issubclass(crawler.SearchesUsed, LookupError) and 0 < crawler.API_SEARCH_MAX <= 80)
+        # the words asked: the dance's name in the languages of its country; with no such name, the words of its country's language around the atlas's name
+        greek = {"slug": "kalamatianos", "name": "Kalamatianos", "country": "Greece"}
+        self.assertEqual(crawler.own_queries(greek, {"el": "Καλαματιανός"}), ["Καλαματιανός χορός μάθημα", "Καλαματιανός βήματα", "Καλαματιανός tutorial"])
+        self.assertEqual(crawler.own_queries(greek), ["Kalamatianos χορός μάθημα", "Kalamatianos βήματα"])
+        self.assertEqual(crawler.own_queries({"slug": "x", "name": "X", "country": "Atlantis"}), [])
+        twice = crawler.own_queries({"slug": "dangdut", "name": "Dangdut", "country": "Indonesia"}, {"id": "Dangdut", "ms": "Dangdut"})
+        self.assertEqual((twice.count("Dangdut tutorial"), len(twice), len(set(twice))), (1, 5, 5))       # one name in two languages: the shared words are asked once
+        # asked in its own language only: the English words are not asked, and an answer of nothing is 'nothing by these words', not a search that broke
+        items = [video("gr", "Καλαματιανός βήματα για αρχάριους")]
+        said = []
+        with patch.object(crawler, "search_ids", side_effect=AssertionError("the English words are not asked")), patch.object(crawler, "search_own", side_effect=lambda q, keys, n=20: said.append(q) or ["gr"]), \
+                patch.object(crawler, "videos", side_effect=lambda ids, keys: [i for i in items if i["id"] in ids]):
+            self.assertEqual([l["youtube_id"] for l in crawler.lesson_eval(greek, None, native={"el": "Καλαματιανός"}, plain=False)], ["gr"])
+        self.assertEqual(said, crawler.own_queries(greek, {"el": "Καλαματιανός"}))
+        with patch.object(crawler, "search_ids", side_effect=AssertionError("the English words are not asked")), patch.object(crawler, "search_own", return_value=[]), patch.object(crawler, "videos", return_value=[]):
+            self.assertEqual(crawler.lesson_eval(greek, None, native={"el": "Καλαματιανός"}, plain=False), [])
+            self.assertEqual(crawler.lesson_eval({"slug": "x", "name": "X", "country": "Atlantis"}, None, plain=False), [])      # nothing to ask: nothing asked, nothing found
+        with patch.object(crawler, "search_ids", return_value=[]), patch.object(crawler, "search_own", return_value=[]), self.assertRaises(LookupError):
+            crawler.lesson_eval(greek, None, native={"el": "Καλαματιανός"})                    # with the English words asked, nothing at all is still a search that did not answer
+
     def test_the_own_language_finds_go_first_and_one_question_carries_fifty_videos(self):
         dance = {"slug": "kalamatianos", "name": "Kalamatianos", "country": "Greece"}
         english, own = ["e%d" % i for i in range(60)], ["g%d" % i for i in range(40)]
         seen = []
-        with patch.object(crawler, "search_ids", return_value=english), patch.object(crawler, "_ytdlp_search", return_value=own), \
+        with patch.object(crawler, "search_ids", return_value=english), patch.object(crawler, "search_own", return_value=own), \
                 patch.object(crawler, "videos", side_effect=lambda ids, keys: seen.extend(ids) or []), patch.object(crawler, "comments", return_value=[]):
             crawler.lesson_eval(dance, None, skip={"g0"}, native={"el": "Καλαματιανός"})
         self.assertEqual((len(seen), seen[:2], seen[24:26], "g0" in seen), (50, ["g1", "g2"], ["g25", "e0"], False))
@@ -213,10 +251,13 @@ class LookedForAgainTests(TemporaryProject):
 
         self.named = {}
 
-        def lesson_eval(d, keys, skip=(), native=None):
+        self.plain = {}
+
+        def lesson_eval(d, keys, skip=(), native=None, plain=True):
             tried.append(d["slug"])
             self.skipped[d["slug"]] = set(skip)
             self.named[d["slug"]] = native
+            self.plain[d["slug"]] = plain
             answer = (found or {}).get(d["slug"], [])
             if isinstance(answer, Exception):
                 raise answer
@@ -256,7 +297,7 @@ class LookedForAgainTests(TemporaryProject):
         self.assertEqual((tried, sorted(cache)), (["a", "b"], ["b"]))                     # "a" is looked for again tomorrow
 
     def test_searches_that_gave_no_video_at_all_are_not_no_lesson_and_five_in_a_row_stop_the_day(self):
-        with patch.object(crawler, "search_ids", return_value=[]), patch.object(crawler, "_ytdlp_search", return_value=[]), patch.object(crawler, "videos", return_value=[]):
+        with patch.object(crawler, "search_ids", return_value=[]), patch.object(crawler, "search_own", return_value=[]), patch.object(crawler, "videos", return_value=[]):
             with self.assertRaises(LookupError):                                          # blocked, timed out or over the day's cap: nothing was looked at
                 crawler.lesson_eval({"slug": "x", "name": "Xdance"}, ["k"])
         silent = LookupError("no search gave any video")
@@ -326,7 +367,7 @@ class LookedForAgainTests(TemporaryProject):
 
     def test_videos_the_study_rejected_are_left_out_of_a_new_search(self):
         items = [video("old", "Odzemek dance tutorial for beginners"), video("new", "Learn Odzemek - lesson 1")]
-        with patch.object(crawler, "search_ids", return_value=["old", "new"]), patch.object(crawler, "_ytdlp_search", return_value=[]), \
+        with patch.object(crawler, "search_ids", return_value=["old", "new"]), patch.object(crawler, "search_own", return_value=[]), \
                 patch.object(crawler, "videos", side_effect=lambda ids, keys: [i for i in items if i["id"] in ids]), patch.object(crawler, "comments", return_value=[]):
             self.assertEqual([l["youtube_id"] for l in crawler.lesson_eval(LessonRuleTests.DANCE, None, skip={"old"})], ["new"])
             self.assertEqual(crawler.lesson_eval(LessonRuleTests.DANCE, None, skip={"old", "new"}), [])      # the search answered; everything it gave was already rejected
@@ -371,7 +412,7 @@ class LookedForAgainTests(TemporaryProject):
         # the wider article's names are not handed to the search; the dance's own are
         today = crawler.time.strftime("%Y-%m-%d")
         tried, cache, _ = self.crawl(["khevsuruli", "a"], {}, {}, names={"fr": "Danse traditionnelle géorgienne"}, articles={"khevsuruli": "Georgian_dance"})
-        self.assertEqual((self.named, cache["khevsuruli"]), ({"khevsuruli": {}, "a": {"fr": "Danse traditionnelle géorgienne"}}, {"n": 0, "at": today, "v": 3, "na": 1}))
+        self.assertEqual((self.named, cache["khevsuruli"]), ({"khevsuruli": {}, "a": {"fr": "Danse traditionnelle géorgienne"}}, {"n": 0, "at": today, "v": crawler.TUT_RULE, "na": 1}))
         # a dance looked for before the correction with a wider article's names is looked for once more without them: what
         # those names brought leaves, a lesson the study watched and accepted stays, and nobody is looked for a third time
         self.save("native_names.json", {"town-halay": {"at": today, "names": {"tr": "Halay"}}, "kolo": {"at": today, "names": {"sr": "Српска народна кола"}},
@@ -391,20 +432,39 @@ class LookedForAgainTests(TemporaryProject):
         self.assertEqual((sorted(tried), "town-halay" in out, [l["youtube_id"] for l in out["kolo"]["lessons"]], out["own"], out["none"], out["earlier"]),
                          (["earlier", "kolo", "town-halay"], False, ["new", "good", "named"], results["own"], results["none"], results["earlier"]))
         self.assertEqual((cache["town-halay"], cache["kolo"], cache["own"], jload("pipeline_state/crawl_report.json")["lessons"]["without_a_wider_articles_names"]),
-                         ({"n": 0, "at": today, "v": 3, "na": 1}, {"n": 3, "at": today, "v": 3, "na": 1}, before["own"], 3))
+                         ({"n": 0, "at": today, "v": crawler.TUT_RULE, "na": 1}, {"n": 3, "at": today, "v": crawler.TUT_RULE, "na": 1}, before["own"], 3))
+        self.assertEqual((crawler.WIDER_RULE, self.plain), (3, {"town-halay": True, "kolo": True, "earlier": True}))     # a look without the wider names asks every search, the English words too
         again, _, _ = self.crawl(["town-halay", "kolo", "own", "none", "earlier"], cache, out, articles=wide)
         self.assertEqual(again, [])
 
-    def test_the_dances_that_found_nothing_under_rule_two_are_looked_for_again_under_rule_three(self):
+    def test_the_dances_that_found_nothing_under_an_older_rule_are_looked_for_again_under_the_newest(self):
         tried, cache, _ = self.crawl(["was-empty", "has"], {"was-empty": {"n": 0, "at": crawler.time.strftime("%Y-%m-%d"), "v": 2}, "has": {"n": 1, "v": 2}}, {"has": {"lessons": [{"youtube_id": "v"}]}})
-        self.assertEqual((crawler.TUT_RULE, tried, cache["was-empty"]["v"]), (3, ["was-empty"], 3))
+        self.assertEqual((crawler.TUT_RULE, tried, cache["was-empty"]["v"]), (4, ["was-empty"], 4))
+
+    def test_a_dance_asked_the_english_words_lately_is_asked_in_its_own_language_only_and_the_days_searches_end_the_part(self):
+        # Rule 4, 31 December 2026. The searches in a dance's own language were asked by an outside downloader until 21 December and by nothing since;
+        # the owner had called lessons in every language critical. Read that day: the crawl asked 3 of the 80 searches it may ask of the video service.
+        today = crawler.time.strftime("%Y-%m-%d")
+        long_ago = crawler.time.strftime("%Y-%m-%d", crawler.time.gmtime(crawler.time.time() - 90 * 86400))
+        before = {"lately": {"n": 0, "at": today, "v": 3, "na": 1}, "long-ago": {"n": 0, "at": long_ago, "v": 3, "na": 1}, "has": {"n": 2, "at": today, "v": 3, "na": 1}}
+        tried, cache, _ = self.crawl(["never", "lately", "long-ago", "has"], before, {"has": {"lessons": [{"youtube_id": "v"}]}})
+        self.assertEqual((sorted(tried), self.plain), (["lately", "long-ago", "never"], {"never": True, "lately": False, "long-ago": True}))
+        self.assertEqual((cache["lately"], jload("pipeline_state/crawl_report.json")["lessons"]["asked_in_their_own_language_only"]), ({"n": 0, "at": today, "v": 4, "na": 1}, 1))
+        again, _, _ = self.crawl(["never", "lately", "long-ago", "has"], cache, {"has": {"lessons": [{"youtube_id": "v"}]}})
+        self.assertEqual(again, [])                                                        # asked under the newest rule: not again before its forty-five days
+        # the day's searches are used: the part ends with its own words, and the dance that was not asked is kept as due, not as 'nothing found'
+        tried, cache, _ = self.crawl(["a", "b", "c"], {"a": {"n": 0, "at": today, "v": 3, "na": 1}, "b": {"n": 0, "at": today, "v": 3, "na": 1}}, {},
+                                     found={"b": crawler.SearchesUsed("the day's searches of the video service are used")})
+        report = jload("pipeline_state/crawl_report.json")
+        self.assertEqual((tried, cache["a"]["v"], cache["b"]["v"], report["stops"]), (["c", "a", "b"], 4, 3, ["tut stop: the day's searches of the video service are used; the rest wait for tomorrow"]))
 
     def test_the_crawl_writes_down_what_it_did_and_every_part_that_ended_early(self):
         lesson = [{"youtube_id": "v", "lesson_status": "candidate"}]
         self.crawl(["a", "b", "c"], {"c": {"n": 0, "at": "2026-01-01"}}, {}, found={"a": lesson})
         report = jload("pipeline_state/crawl_report.json")
-        self.assertEqual((report["lessons"], report["stops"], report["mode"]), ({"due": 3, "looked_at": 3, "found": 1, "second_looks": 1, "one_more_lesson": 0, "without_a_wider_articles_names": 0}, [], "tutorial"))
+        self.assertEqual((report["lessons"], report["stops"], report["mode"]), ({"due": 3, "looked_at": 3, "found": 1, "second_looks": 1, "one_more_lesson": 0, "without_a_wider_articles_names": 0, "asked_in_their_own_language_only": 0}, [], "tutorial"))
         self.assertRegex(report["at"], r"^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ$")
+        self.assertEqual(report["searches"], {"asked": crawler.API_SEARCHES[0], "it_may_ask": crawler.API_SEARCH_MAX})   # 31 December 2026: counted against what the crawl may ask
         self.crawl(["a", "b", "c"], {}, {}, found={"b": RuntimeError("all keys exhausted (quota)")})
         report = jload("pipeline_state/crawl_report.json")                                 # the crawl of 24 November 2026, as it would have been written
         self.assertEqual((report["lessons"]["looked_at"], report["stops"]), (1, ["tut stop: all keys exhausted (quota)"]))
@@ -443,7 +503,7 @@ class HeroRuleTests(TemporaryProject):
     def test_a_small_film_is_offered_only_when_no_film_passes_the_popular_rule(self):
         small, known = video("small", "Geommu at the village feast", likes=12), video("known", "Geommu, the national troupe", likes=900, comments=40)
         def pick(items):
-            with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_ids", return_value=[i["id"] for i in items]), patch.object(crawler, "_ytdlp_search", return_value=[]), \
+            with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_ids", return_value=[i["id"] for i in items]), patch.object(crawler, "search_own", return_value=[]), \
                     patch.object(crawler, "videos", return_value=items), patch.object(crawler, "comments", return_value=[]):
                 return crawler.pick_hero(self.DANCE, None)
         self.assertEqual((pick([small, known])["hero_video_youtube_id"], pick([small, known])["status"]), ("known", "crowd_wisdom_confident"))

@@ -117,8 +117,24 @@ class ReturnsTests(TemporaryProject):
         self.assertEqual(([x["key"] for x in doc["the_piles"]], doc["the_night"]["minutes_in_stages"]), ([x["key"] for x in m["the_piles"]], 153))
         self.assertEqual((doc["history"][-1]["piles"]["pairs_to_compare"], doc["history"][-1]["minutes"], doc["history"][-1]["cheap_answers"], [h["night"] for h in doc["history"]]), (3773, 153, 193, ["2026-12-29", "2026-12-28", "2026-12-30"]))
         self.assertEqual((rec["counters"]["piles_of_waiting_work"], rec["counters"]["piles_nothing_works"], rec["counters"]["piles_that_do_not_shrink"]), (9, 4, 1))
+        # what the piles are for, as a pace: the dances that reached the line of late
+        moves = doc["the_line"]["moves"]
+        self.assertEqual((moves["ready"], moves["on_the_way"], moves["since_the_night_before"], moves["nights_read"]), (1, 2, None, 0))    # one night counted the line: no pace is said from it
+        self.assertEqual(moves["says"], "the line: 1 dances are ready and 2 are on the way")
+        kept = [{"night": "2026-12-%02d" % (10 + n), "ready": 180 + 6 * n} for n in range(20)]                # twenty nights, six dances a night
+        got = returns.line_moves(kept + [{"night": "2026-12-30", "ready": 300}], {"ready": 300, "on_the_way": 901})
+        self.assertEqual((got["since_the_night_before"], got["a_night_of_late"], got["nights_read"], got["nights_at_this_pace"]), (6, 6.0, returns.PACE_NIGHTS, 151))
+        self.assertEqual(got["says"], "the line: 300 dances are ready and 901 are on the way; +6 since the night before, 6.0 a night over the last 14 nights; at that pace the dances on the way take 151 nights")
+        self.assertIn("do not reach it", returns.line_moves([{"night": "a", "ready": 300}, {"night": "b", "ready": 298}], {"ready": 298, "on_the_way": 901})["says"])
+        self.assertIn(moves["says"], rec["notes"])
         for said in (m["the_night"]["says"], p["pairs_to_compare"]["says"], p["free_recordings_to_read"]["says"]):
             self.assertIn(said, rec["notes"])                                                        # in the record itself: whoever reads the night's newest records reads it
+        # the crawl before the night: the searches it asked of those it may, when its own report counts them
+        self.save("pipeline_state/crawl_report.json", {"stops": [], "searches": {"asked": 3, "it_may_ask": 80}})
+        said = returns.measure(".", today="2026-12-30")["the_night"]
+        self.assertEqual((said["searches_the_crawl_asked"], said["searches_the_crawl_may_ask"], said["says"].endswith("; the crawl before it asked 3 of the 80 searches of the video service it may ask")), (3, 80, True))
+        self.save("pipeline_state/crawl_report.json", {"stops": []})                                  # a report that does not count them: nothing is said
+        self.assertNotIn("searches_the_crawl_asked", returns.measure(".", today="2026-12-30")["the_night"])
         # a pile the night worked none of is said so, and the limit of the night's step stands as the workflow has it
         self.world(runs=[at("health", "2026-12-31T17:00:00Z", "2026-12-31T17:01:00Z"), at("music", "2026-12-31T17:01:00Z", "2026-12-31T17:02:00Z", waiting_for_another_night=269)])
         m = returns.measure(".", today="2026-12-31")
