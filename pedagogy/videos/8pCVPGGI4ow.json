@@ -1,0 +1,216 @@
+{
+ "youtube_id": "8pCVPGGI4ow",
+ "slug": "reel-scotland",
+ "dance": "Reel",
+ "title": "How to Dance the Cumberland Reel",
+ "channel": "Dancing for Dunces",
+ "analysed_at": "2026-12-31T05:06:06Z",
+ "url": "https://www.youtube.com/watch?v=8pCVPGGI4ow",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, concise instructions while demonstrating the steps with a group of dancers. She focuses on the structure and flow of the dance, ensuring each movement is explained before the group performs it.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the Cumberland Reel as a four-couple dance."
+   },
+   {
+    "t": "0:10",
+    "segment": "context",
+    "note": "The teacher explains the formation and orientation of the dancers."
+   },
+   {
+    "t": "0:37",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the right arm turn for the top couple."
+   },
+   {
+    "t": "0:44",
+    "segment": "breakdown",
+    "note": "The teacher explains the right-hand star for the first and second couples."
+   },
+   {
+    "t": "1:01",
+    "segment": "breakdown",
+    "note": "The teacher explains the circle right and left for all couples."
+   },
+   {
+    "t": "1:21",
+    "segment": "breakdown",
+    "note": "The teacher explains the long lines forward and back."
+   },
+   {
+    "t": "1:50",
+    "segment": "breakdown",
+    "note": "The teacher explains the sachet and the peel the banana figure."
+   },
+   {
+    "t": "2:17",
+    "segment": "full_demo",
+    "note": "The group performs the full dance three times."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Extend your right arm",
+   "Right arm round for eight counts",
+   "Right hand star for eight counts",
+   "Circle right for eight counts",
+   "Circle left for eight counts",
+   "Long lines forward and back",
+   "Sachet to the bottom",
+   "Peel the banana"
+  ],
+  "metaphors": [
+   "Right-hand star",
+   "Peel the banana"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "overhead"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Not counting the steps, which can lead to being off-beat."
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Right arm turn",
+    "counts": "8",
+    "description": "The top couple extends their right arms and turns around each other."
+   },
+   {
+    "name": "Right-hand star",
+    "counts": "8",
+    "description": "The first and second couples place their right hands in the center and rotate clockwise."
+   },
+   {
+    "name": "Circle",
+    "counts": "8",
+    "description": "All couples join hands in a circle and move right, then left."
+   },
+   {
+    "name": "Long lines forward and back",
+    "counts": "8",
+    "description": "All dancers hold hands in a line and move forward for four counts and back for four counts."
+   },
+   {
+    "name": "Sachet",
+    "counts": "none",
+    "description": "The top couple moves to the bottom of the set and back up."
+   },
+   {
+    "name": "Peel the banana",
+    "counts": "none",
+    "description": "The top couple turns and walks behind the other dancers, who follow them."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The use of overhead shots provides a clear view of the formation and movement patterns.",
+    "The teacher's verbal cues are simple and direct."
+   ],
+   "what_hinders": [
+    "The lack of slow-motion demonstrations for the more complex figures might make them harder to learn for beginners."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:17",
+    "text": "Looking down the set, so your back will be to the music."
+   },
+   {
+    "t": "1:01",
+    "text": "You may see a pattern here."
+   },
+   {
+    "t": "1:40",
+    "text": "It is important to count this."
+   },
+   {
+    "t": "1:44",
+    "text": "Else you will end up as one serpy off-beat group."
+   },
+   {
+    "t": "1:46",
+    "text": "And nobody wants to watch or dance that."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 10,
+    "end_s": 20,
+    "topic": "movement",
+    "observation": "The dancers are standing in two parallel lines, facing each other.",
+    "viewpoint": "overhead",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 37,
+    "end_s": 42,
+    "topic": "movement",
+    "observation": "The top couple is holding right hands and turning around each other.",
+    "viewpoint": "overhead",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 52,
+    "end_s": 56,
+    "topic": "movement",
+    "observation": "The first and second couples are holding right hands in the center, forming a star shape.",
+    "viewpoint": "overhead",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 105,
+    "end_s": 110,
+    "topic": "movement",
+    "observation": "All dancers are holding hands in a circle and moving clockwise.",
+    "viewpoint": "overhead",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 131,
+    "end_s": 135,
+    "topic": "movement",
+    "observation": "All dancers are holding hands in a line and moving forward.",
+    "viewpoint": "overhead",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 208,
+    "end_s": 212,
+    "topic": "movement",
+    "observation": "The top couple is forming an arch with their hands, and the other dancers are walking through it.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses an overhead camera angle to show the formation and movement patterns, which is helpful for understanding the spatial relationships between the dancers."
+ },
+ "attempts": 1
+}

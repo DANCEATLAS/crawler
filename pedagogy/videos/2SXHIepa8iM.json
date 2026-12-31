@@ -130,5 +130,27 @@
   ],
   "distinctive_method": "The teacher uses existing performance videos as a primary tool for analysis and review, rather than demonstrating the steps herself."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T05:04:50Z",
+  "window": {
+   "start_s": 179,
+   "end_s": 659,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The dance is based on a basic step pattern and rhythm that is repeated throughout the dance, with variations in choreography and formations.",
+    "cannot_tell": "The video does not break down the steps, but rather shows performances of the dance and discusses its characteristics.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

@@ -144,5 +144,42 @@
   ],
   "distinctive_method": "The teacher emphasizes the 'coolness' factor of the move, contrasting it with a basic, non-stylized hand swap to motivate the student."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T05:04:46Z",
+  "window": {
+   "start_s": 24,
+   "end_s": 504,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:45",
+      "name": "Hand change",
+      "counts": "",
+      "feet": "The leader steps across the front of the follower, then back to the original position.",
+      "body": "The leader lifts their arm over the follower's head, and the follower slides around the leader's back."
+     },
+     {
+      "t": "1:19",
+      "name": "Return hand change",
+      "counts": "",
+      "feet": "The leader steps across the front of the follower, then back to the original position.",
+      "body": "The leader extends their arm to catch the follower's hand, and the follower slides around the leader's back."
+     }
+    ],
+    "pattern": "The hand change is a single move that transitions the dancers from a right-to-right hand hold to a left-to-left hand hold, and vice versa.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the speed of the dance is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

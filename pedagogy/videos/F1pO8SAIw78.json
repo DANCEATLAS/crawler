@@ -1,0 +1,179 @@
+{
+ "youtube_id": "F1pO8SAIw78",
+ "slug": "baroque-dance",
+ "dance": "Baroque dance",
+ "title": "Baroque dance arms tutorial",
+ "channel": "Kitty Deluxe",
+ "analysed_at": "2026-12-31T04:50:44Z",
+ "url": "https://www.youtube.com/watch?v=F1pO8SAIw78",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technical precision. She demonstrates movements from multiple angles to ensure the viewer understands the correct form.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the basic Baroque dance arm positions."
+   },
+   {
+    "t": "0:20",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the arm movements for a pirouette."
+   },
+   {
+    "t": "1:00",
+    "segment": "breakdown",
+    "note": "The teacher combines the arm movements with the footwork for a pirouette."
+   },
+   {
+    "t": "1:32",
+    "segment": "slow_practice",
+    "note": "The teacher demonstrates the full sequence of steps slowly."
+   },
+   {
+    "t": "1:58",
+    "segment": "full_demo",
+    "note": "The teacher performs the sequence from a different angle."
+   }
+  ],
+  "counting_scheme": "the teacher does not use a formal counting scheme, but descr",
+  "cues": [
+   "Keep your elbows and upper arm lifted",
+   "Don't let the elbow drop",
+   "Don't practice until you have the footwork down"
+  ],
+  "metaphors": [
+   "gentle curve"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 3
+  },
+  "common_mistakes": [
+   "Dropping the elbow during the arm movement"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Pirouette",
+    "counts": "none",
+    "description": "A turn performed with specific arm movements."
+   },
+   {
+    "name": "Contretemps",
+    "counts": "none",
+    "description": "A step that transitions back to the starting position."
+   },
+   {
+    "name": "Jeté",
+    "counts": "none",
+    "description": "A jump with a flick of the wrist at the end."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal instructions",
+    "Demonstrations from multiple angles",
+    "Breaking down complex movements into smaller parts"
+   ],
+   "what_hinders": [
+    "Lack of formal counting"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "You have a gentle curve."
+   },
+   {
+    "t": "0:10",
+    "text": "You want to make sure that your elbows and upper arm are lifted."
+   },
+   {
+    "t": "0:50",
+    "text": "You don't want to go like this."
+   },
+   {
+    "t": "1:04",
+    "text": "Don't practice this until you have the footwork down."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic arm position with a gentle curve and lifted elbows.",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 20,
+    "end_s": 30,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the arm movement for a pirouette, bringing one arm up in front of the sternum.",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 100,
+    "end_s": 110,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the footwork for a pirouette.",
+    "viewpoint": "back",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 132,
+    "end_s": 142,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the full sequence of steps, including the pirouette, contretemps, and jeté.",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 158,
+    "end_s": 168,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the sequence from the side.",
+    "viewpoint": "side",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 200,
+    "end_s": 210,
+    "topic": "movement",
+    "observation": "The teacher performs the full sequence again.",
+    "viewpoint": "back",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher emphasizes the importance of mastering the footwork before adding the arm movements."
+ },
+ "attempts": 1
+}

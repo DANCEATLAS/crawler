@@ -107,7 +107,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-11-30T03:41:48Z",
+  "asked_at": "2026-12-31T05:04:40Z",
   "window": {
    "start_s": 14,
    "end_s": 494,
@@ -116,48 +116,66 @@
   "human_verified": false,
   "readings": [
    {
-    "teaches_steps": false,
+    "teaches_steps": true,
     "counts_aloud": false,
     "counting": "",
-    "steps": [],
-    "pattern": "",
-    "cannot_tell": "The video shows performances and practice footage of dancers rather than step-by-step instruction or breakdown.",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "teaches_steps": true,
-    "counts_aloud": true,
-    "counting": "1-2-3-4",
     "steps": [
      {
-      "t": "0:33",
-      "name": "pas de bourree",
-      "counts": "1-2-3-4",
-      "feet": "step back, step side, step front",
-      "body": "arms move from low to high"
+      "t": "0:14",
+      "name": "pirouette",
+      "counts": "",
+      "feet": "starts in fourth position, turns on one leg with the other in retire",
+      "body": "arms in first position, turns to the side"
+     },
+     {
+      "t": "0:28",
+      "name": "pirouette to knee",
+      "counts": "",
+      "feet": "turns on one leg, ends by lowering to one knee",
+      "body": "arms move from first to open position"
      },
      {
       "t": "1:14",
-      "name": "glissade",
-      "counts": "1-2",
-      "feet": "slide one foot out, transfer weight, close the other foot",
-      "body": "arms move side to side"
+      "name": "pirouette with arm change",
+      "counts": "",
+      "feet": "turns on one leg, ends in fourth position",
+      "body": "arms move from first to high fifth position"
      },
      {
-      "t": "1:18",
-      "name": "assemble",
-      "counts": "3-4",
-      "feet": "brush one foot out, jump and land with both feet together",
-      "body": "arms move from side to high"
+      "t": "1:33",
+      "name": "arabesque turn",
+      "counts": "",
+      "feet": "turns on one leg with the other extended behind",
+      "body": "arms in open position"
+     },
+     {
+      "t": "1:45",
+      "name": "chasse",
+      "counts": "",
+      "feet": "slides one foot forward, brings the other to meet it",
+      "body": "arms in open position"
+     },
+     {
+      "t": "2:16",
+      "name": "pirouette",
+      "counts": "",
+      "feet": "turns on one leg with the other in retire",
+      "body": "arms in first position"
+     },
+     {
+      "t": "2:34",
+      "name": "arabesque turn",
+      "counts": "",
+      "feet": "turns on one leg with the other extended behind",
+      "body": "arms in open position"
      }
     ],
-    "pattern": "The steps are performed in a sequence of glissade, assemble, and pas de bourree, repeating across the floor.",
-    "cannot_tell": "The video does not show the full sequence of the dance, only isolated steps.",
+    "pattern": "The steps are a sequence of turns and movements that repeat in a set order.",
+    "cannot_tell": "The exact counts are not spoken or written, and the speed of the music is not provided.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "differ",
-  "likeness": 0.0
+  "status": "no_counts"
  },
  "identity": {
   "version": 1,

@@ -161,5 +161,56 @@
   ],
   "distinctive_method": "The teacher uses a purely visual, non-verbal approach, relying on the repetition of the entire sequence and its constituent parts from multiple angles to facilitate learning."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T05:04:11Z",
+  "window": {
+   "start_s": 9,
+   "end_s": 489,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:09",
+      "name": "Ejercicio 1",
+      "counts": "",
+      "feet": "The dancer performs a series of taps and stamps with both feet, alternating weight between them.",
+      "body": "The dancer is standing upright, arms at their sides, and the camera is focused on their feet."
+     },
+     {
+      "t": "1:13",
+      "name": "Ejercicio 2",
+      "counts": "",
+      "feet": "The dancer performs a series of taps and stamps, with a focus on the heel and toe movements.",
+      "body": "The dancer is standing upright, arms at their sides, and the camera is focused on their feet."
+     },
+     {
+      "t": "1:48",
+      "name": "Ejercicio 3",
+      "counts": "",
+      "feet": "The dancer performs a series of taps and stamps, with a focus on the heel and toe movements.",
+      "body": "The dancer is standing upright, arms at their sides, and the camera is focused on their feet."
+     },
+     {
+      "t": "2:26",
+      "name": "Ejercicio 4",
+      "counts": "",
+      "feet": "The dancer performs a series of taps and stamps, with a focus on the heel and toe movements.",
+      "body": "The dancer is standing upright, arms at their sides, and the camera is focused on their feet."
+     }
+    ],
+    "pattern": "The dance is a series of four exercises that are combined into a single sequence.",
+    "cannot_tell": "The video does not include any audio of the teacher counting or naming the steps, and the language spoken is not clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

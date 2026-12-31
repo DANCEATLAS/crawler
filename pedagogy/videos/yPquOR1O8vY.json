@@ -1,0 +1,188 @@
+{
+ "youtube_id": "yPquOR1O8vY",
+ "slug": "reel-scotland",
+ "dance": "Reel",
+ "title": "First Beginner Reel - Switch 234",
+ "channel": "Fly with Crane",
+ "analysed_at": "2026-12-31T04:49:19Z",
+ "url": "https://www.youtube.com/watch?v=yPquOR1O8vY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher uses a structured, repetitive approach, breaking down the steps into small, manageable segments. She provides clear, on-screen text cues and demonstrates the movements from a back-facing perspective to facilitate mirroring.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher outlines the lesson plan: echo, slow practice without music, slow practice with music, and fast practice with music."
+   },
+   {
+    "t": "0:12",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the first part of the reel, counting aloud and providing on-screen text for each step."
+   },
+   {
+    "t": "1:24",
+    "segment": "slow_practice",
+    "note": "The teacher practices the steps slowly with the student, counting aloud."
+   },
+   {
+    "t": "2:03",
+    "segment": "music_practice",
+    "note": "The teacher performs the steps three times with slow music."
+   },
+   {
+    "t": "3:40",
+    "segment": "music_practice",
+    "note": "The teacher performs the steps three times with fast music."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "1 2 3 4 5 point on 6",
+   "7 up on 8",
+   "Switch 2 3 4",
+   "Cut little step little step little step",
+   "Hop rise heel",
+   "And a point kick back"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [
+   "Green sock is right foot, white is left"
+  ],
+  "steps_taught": [
+   {
+    "name": "Point",
+    "counts": "6",
+    "description": "Point the foot on count 6."
+   },
+   {
+    "name": "Switch",
+    "counts": "2-3-4",
+    "description": "Switch the feet on counts 2, 3, and 4."
+   },
+   {
+    "name": "Cut",
+    "counts": "2-3-4-5-6-7",
+    "description": "A series of small steps."
+   },
+   {
+    "name": "Hop rise heel",
+    "counts": "1",
+    "description": "A hop followed by a rise and a heel tap."
+   },
+   {
+    "name": "Point kick back",
+    "counts": "and",
+    "description": "A point followed by a kick back."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "On-screen text cues",
+    "Repetitive structure",
+    "Clear counting"
+   ],
+   "what_hinders": [
+    "Limited camera angles"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:09",
+    "text": "Echo after me!"
+   },
+   {
+    "t": "0:48",
+    "text": "Make sure left foot is in front before continuing!"
+   },
+   {
+    "t": "1:24",
+    "text": "Slowly together with me!"
+   },
+   {
+    "t": "5:01",
+    "text": "Thank you for practicing!"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher displays the lesson plan on screen.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 12,
+    "end_s": 25,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the first sequence of steps while counting aloud.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 28,
+    "end_s": 35,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the 'cut' step.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 35,
+    "end_s": 42,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the 'hop rise heel' step.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 43,
+    "end_s": 47,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the 'point kick back' step.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 205,
+    "end_s": 236,
+    "topic": "movement",
+    "observation": "The teacher performs the full sequence with slow music.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses on-screen text to provide real-time cues and instructions, which helps beginners follow along with the steps and counts."
+ },
+ "attempts": 1
+}

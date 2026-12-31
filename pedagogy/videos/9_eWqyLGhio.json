@@ -126,5 +126,77 @@
   ],
   "distinctive_method": "The teacher acts as a caller, providing continuous verbal cues for the figures while the dancers perform the routine in real-time."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T05:04:31Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:18",
+      "name": "Advance and retire",
+      "counts": "1-2-3-4",
+      "feet": "step forward on right, left, right, hop; step back on left, right, left, hop",
+      "body": "arms swing forward and back"
+     },
+     {
+      "t": "0:26",
+      "name": "Circle round and back",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "skip change of step",
+      "body": "join hands in a circle, move clockwise then counter-clockwise"
+     },
+     {
+      "t": "0:37",
+      "name": "Right hands across",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "skip change of step",
+      "body": "join right hands in the center, move clockwise"
+     },
+     {
+      "t": "0:45",
+      "name": "Left hands across",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "skip change of step",
+      "body": "join left hands in the center, move counter-clockwise"
+     },
+     {
+      "t": "0:53",
+      "name": "Set and turn",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "set to partner, then turn partner",
+      "body": "arms at sides for setting, join hands for turning"
+     },
+     {
+      "t": "1:01",
+      "name": "Down the middle and up",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "skip change of step",
+      "body": "travel down the center of the set and back"
+     },
+     {
+      "t": "1:09",
+      "name": "Poussette",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "skip change of step",
+      "body": "partners hold hands and move in a rectangular pattern"
+     }
+    ],
+    "pattern": "The dance is a sequence of figures performed by couples in a longwise set, repeating the pattern for each couple.",
+    "cannot_tell": "The video is filmed from a high angle, so some footwork details are obscured. The speed is consistent with standard Scottish country dance music.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
 }

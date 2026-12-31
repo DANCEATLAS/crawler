@@ -1,0 +1,170 @@
+{
+ "youtube_id": "_-OW--MibwE",
+ "slug": "bele",
+ "dance": "Bèlè",
+ "title": "A Creole Day Special: How to Dance Bele with Julie Roberts & Mickael Ferrol",
+ "channel": "DBS Radio",
+ "analysed_at": "2026-12-31T04:45:35Z",
+ "url": "https://www.youtube.com/watch?v=_-OW--MibwE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is encouraging and patient, using a conversational tone to explain the cultural context of the dance. He breaks down the steps into simple, manageable parts, focusing on rhythm and the connection between the dancers.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:07",
+    "segment": "intro",
+    "note": "The teacher introduces the importance of the pulse in Bèlè."
+   },
+   {
+    "t": "0:11",
+    "segment": "breakdown",
+    "note": "The teacher demonstrates the basic step, focusing on the heel-toe movement."
+   },
+   {
+    "t": "0:20",
+    "segment": "other",
+    "note": "The teacher and student play the drums together."
+   },
+   {
+    "t": "0:30",
+    "segment": "context",
+    "note": "The student introduces the location and the goal of the lesson."
+   },
+   {
+    "t": "3:48",
+    "segment": "context",
+    "note": "The teacher explains the difference between Bèlè Piché and Bèlè Sauté."
+   },
+   {
+    "t": "5:26",
+    "segment": "breakdown",
+    "note": "The teacher explains the importance of the pulse and the basic step without the drum."
+   },
+   {
+    "t": "7:33",
+    "segment": "music_practice",
+    "note": "The teacher and student practice the steps with the drum."
+   }
+  ],
+  "counting_scheme": "5-6-7-8 / 1-2-3-4-5-6-7",
+  "cues": [
+   "It's all about the pulse",
+   "Watch my foot",
+   "Heels in, toes out",
+   "Keep the rhythm"
+  ],
+  "metaphors": [
+   "The drum is the pulse of everything",
+   "Like you have a tea"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Not keeping the rhythm",
+   "Not using the skirt correctly"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Step",
+    "counts": "1-2",
+    "description": "A heel-toe movement that establishes the pulse of the dance."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher breaks down the steps into simple, manageable parts.",
+    "The teacher uses clear, repetitive verbal cues."
+   ],
+   "what_hinders": [
+    "The video includes a lot of conversational filler that is not directly related to the dance steps."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:07",
+    "text": "It's all about the pulse, all about the pulse."
+   },
+   {
+    "t": "3:35",
+    "text": "Trust the drum and the rhythm."
+   },
+   {
+    "t": "5:50",
+    "text": "Heels in, toes out."
+   },
+   {
+    "t": "6:43",
+    "text": "It's all about the pulse, all about the pulse."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher demonstrates the basic step by tapping his heel and toe in a rhythmic pattern.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher emphasizes the 'pulse' as the foundation of the dance, rather than just focusing on the steps themselves."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T05:03:59Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "6:03",
+      "name": "Heel tap",
+      "counts": "1-2",
+      "feet": "Tap heel to the floor, then step on the same foot",
+      "body": "Clap hands to the rhythm"
+     },
+     {
+      "t": "7:37",
+      "name": "Basic step",
+      "counts": "1-8",
+      "feet": "Step in place, alternating feet",
+      "body": "Hold the skirt with both hands and move it to the rhythm"
+     }
+    ],
+    "pattern": "The basic step is a continuous, alternating foot movement in place, accompanied by rhythmic skirt manipulation.",
+    "cannot_tell": "The exact speed of the dance as the music is not clearly audible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

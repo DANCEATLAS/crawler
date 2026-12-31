@@ -135,5 +135,63 @@
   ],
   "distinctive_method": "Treating the base partner as a low furniture structure (table) and exploring various entry angles and contact points across their body."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T05:04:35Z",
+  "window": {
+   "start_s": 9,
+   "end_s": 489,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:31",
+      "name": "Hands first",
+      "counts": "",
+      "feet": "The person on top places their hands on the floor and swings their legs over the person on the bottom.",
+      "body": "The person on top has their belly against the person on the bottom, who supports them."
+     },
+     {
+      "t": "1:05",
+      "name": "Back first",
+      "counts": "",
+      "feet": "The person on top places their back against the person on the bottom and swings their legs over.",
+      "body": "The person on top arches their back."
+     },
+     {
+      "t": "2:12",
+      "name": "Feet first",
+      "counts": "",
+      "feet": "The person on top places their feet on the floor and swings their legs over the person on the bottom.",
+      "body": "The person on top arches their back."
+     },
+     {
+      "t": "2:51",
+      "name": "Side first",
+      "counts": "",
+      "feet": "The person on top places their side against the person on the bottom and swings their legs over.",
+      "body": "The person on top extends their arm."
+     },
+     {
+      "t": "4:16",
+      "name": "Back to back",
+      "counts": "",
+      "feet": "The person on top places their back against the person on the bottom and swings their legs over.",
+      "body": "The person on top goes into a headstand."
+     }
+    ],
+    "pattern": "The person on the bottom stays in a table position on their hands and knees, while the person on top moves over them in different ways.",
+    "cannot_tell": "The video does not show any counts.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

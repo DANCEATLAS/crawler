@@ -1,0 +1,69 @@
+{
+ "slug": "cachua",
+ "version": 4,
+ "fingerprint": "a2f957ee0e8fb507",
+ "asked_at": "2026-12-31T05:27:18Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cachua",
+   "kind": "encyclopedia",
+   "chars": 501
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Cachua",
+   "kind": "encyclopedia",
+   "chars": 800
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Cachua",
+   "kind": "encyclopedia",
+   "chars": 2490
+  },
+  {
+   "url": "http://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0716-27902011000200002",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "Tupamaro de Caxamarca: tonadas sobre la muerte del Inca Atahualpa contenidas en el códice Martínez Compañón (1782-85) Tupamaro de Caxamarca: Tunes about the Death of the Inca Atahualpa contained in th"
+  },
+  {
+   "url": "http://revistas.pucp.edu.pe/index.php/lexis/article/view/1733",
+   "kind": "study",
+   "chars": 748,
+   "index": "doaj",
+   "title": "Reflexiones para la historia del quechuismo cachua"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not asked about"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite"
+ ],
+ "statements": [],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Cachua",
+   "quote": "Cachua (...) ist ein traditioneller Tanz, der in den zentralen und südlichen Anden Perus und Boliviens verbreitet ist.",
+   "why": "not in the source word for word"
+  }
+ ],
+ "verdict": "one_reading",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

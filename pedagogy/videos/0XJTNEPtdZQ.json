@@ -1,0 +1,168 @@
+{
+ "youtube_id": "0XJTNEPtdZQ",
+ "slug": "alegras",
+ "dance": "Alegrías",
+ "title": "Learn flamenco dance online studio 【Let’s begin with Alegrías #1 Intro & Compás 】",
+ "channel": "ASAMI",
+ "analysed_at": "2026-12-31T04:45:48Z",
+ "url": "https://www.youtube.com/watch?v=0XJTNEPtdZQ",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is highly energetic and uses a conversational, encouraging tone to explain the cultural context of the dance. She frequently uses a whiteboard to visually break down the rhythmic structure, making complex concepts more accessible.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces herself and the topic of the lesson."
+   },
+   {
+    "t": "0:42",
+    "segment": "context",
+    "note": "The teacher explains the cultural significance of Alegrías and its connection to Cádiz."
+   },
+   {
+    "t": "3:15",
+    "segment": "breakdown",
+    "note": "The teacher explains the 12-beat rhythmic cycle using a whiteboard."
+   },
+   {
+    "t": "4:42",
+    "segment": "music_practice",
+    "note": "The teacher leads a practice session of the 12-beat cycle."
+   },
+   {
+    "t": "5:15",
+    "segment": "other",
+    "note": "The teacher discusses the importance of the 6th beat and the 7-8 beats in the cycle."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8-9-10-11-12",
+  "cues": [
+   "1-2-3-4-5-6-7-8-9-10-11-12",
+   "1-2-3-4-5-6-7-8-9-10-1-2"
+  ],
+  "metaphors": [
+   "Flamenco is like wine or beer, it has a region.",
+   "The rhythm is like breathing."
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Confusing the 11-12 count with 1-2."
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "12-beat cycle",
+    "counts": "1-12",
+    "description": "A rhythmic cycle with emphasis on specific beats."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The use of a whiteboard to visualize the counts.",
+    "The teacher's clear and enthusiastic explanation."
+   ],
+   "what_hinders": [
+    "The teacher's rapid speech can make it difficult to follow at times."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:31",
+    "text": "By Alegrías, it's happiness, it's joy."
+   },
+   {
+    "t": "1:45",
+    "text": "In flamenco, it's like a vino or cerveza, like wine or beers, that it's got the region."
+   },
+   {
+    "t": "3:56",
+    "text": "This part actually has a lot to play in flamenco and authentically because we improvise."
+   },
+   {
+    "t": "5:44",
+    "text": "It's more like a breathing. It's not like, okay, we're going to do this and that."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 43,
+    "end_s": 50,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of a whiteboard with the 12-beat cycle written on it, pointing to the numbers as she speaks.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 315,
+    "end_s": 328,
+    "topic": "teaching",
+    "observation": "The teacher points to the numbers on the whiteboard while counting aloud to demonstrate the rhythm.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 442,
+    "end_s": 448,
+    "topic": "movement",
+    "observation": "The teacher claps her hands in a specific rhythm while counting aloud.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a whiteboard to visually map out the 12-beat cycle, contrasting the 'academic' way of counting with the 'flamenco' way."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T05:03:49Z",
+  "window": {
+   "start_s": 175,
+   "end_s": 655,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8-9-10-11-12",
+    "steps": [
+     {
+      "t": "08:49",
+      "name": "Compás with footwork",
+      "counts": "7-8-9-10-1-2-3-4-5-6-7-8-9-10-1-2",
+      "feet": "Right foot taps on the floor",
+      "body": "Hands clap in a specific rhythm"
+     }
+    ],
+    "pattern": "The basic pattern is a 12-count cycle, which is repeated.",
+    "cannot_tell": "The feet are not visible in the video, so the specific footwork cannot be described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

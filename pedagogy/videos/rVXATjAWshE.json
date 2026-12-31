@@ -164,7 +164,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-01T00:26:16Z",
+  "asked_at": "2026-12-31T05:04:58Z",
   "window": {
    "start_s": 25,
    "end_s": 505,
@@ -175,53 +175,35 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
-    "counting": "1-2-poskok / 1-2-drugi-2-poskok... / 1-2-drugi-2-treći-2",
+    "counting": "1-2 / 2-2 / poskok-poskok-poskok",
     "steps": [
      {
       "t": "0:59",
-      "name": "basic step to the right",
-      "counts": "1-2-drugi-2-poskok-poskok-poskok",
-      "feet": "right foot steps right, left foot steps behind right, then right, left, right, left, right take weight with hops",
-      "body": "hands on hips, moving to the right"
+      "name": "Basic step to the right",
+      "counts": "1-2 / 2-2 / poskok-poskok-poskok",
+      "feet": "Step right, step left behind right, then three hops on the right foot while lifting the left knee",
+      "body": "Hands on hips, facing forward"
      },
      {
       "t": "2:06",
-      "name": "complete step right and left",
-      "counts": "1-2-drugi-2-treći-2-četvrti-2-peti-2-šesti-2-sedmi-2-osmi-2",
-      "feet": "8 steps to the right and 2 hops, then 8 steps to the left and 2 hops",
-      "body": "hands on hips, moving right then left"
+      "name": "Basic step to the right and left",
+      "counts": "1-2 / 2-2 / 3-2 / 4-2 / 5-2 / 6-2 / 7-2 / 8-2",
+      "feet": "Step right, step left behind, then repeat the sequence of steps and hops to the right and left",
+      "body": "Hands on hips, facing forward"
      },
      {
-      "t": "3:42",
-      "name": "demonstration of the full dance",
-      "counts": "",
-      "feet": "continuing the pattern of steps right and left",
-      "body": "hands on hips, moving right and left"
-     }
-    ],
-    "pattern": "8 steps right with hops, then 8 steps left with hops, repeating in a circle.",
-    "cannot_tell": "",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "teaches_steps": true,
-    "counts_aloud": true,
-    "counting": "1-2 / 2-2 / 3-2 / 4-2 / 5-2 / 6-2 / 7-2 / 8-2 / 9-2 / 10-2",
-    "steps": [
-     {
-      "t": "0:59",
-      "name": "Basic Cacak step",
-      "counts": "1-2 / 2-2 / 3-2 / 4-2 / 5-2",
-      "feet": "Step right, step left, step right, step left, step right, then hop on right foot three times",
+      "t": "2:32",
+      "name": "Step to the left",
+      "counts": "1-2 / poskok",
+      "feet": "Step left, step right behind, then one hop on the left foot",
       "body": "Hands on hips, facing forward"
      }
     ],
-    "pattern": "The basic pattern consists of two steps to the right followed by three hops, then two steps to the left followed by two hops, repeating the sequence.",
-    "cannot_tell": "The video is in Serbian, which I cannot translate. The speed of the dance is not specified.",
+    "pattern": "The dance consists of a sequence of steps to the right and left, repeated throughout the music.",
+    "cannot_tell": "The exact rhythm of the music is not provided, and the teacher's counting is descriptive rather than strictly musical.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "differ",
-  "likeness": 0.0
+  "status": "one_reading"
  }
 }
