@@ -344,15 +344,19 @@ def verify_polish(pack, new, rec):
     def okay(lines):
         y, n, c = _facts(" ".join(lines))
         return y <= cy and n <= (cn | {"1", "2", "3", "4", "5", "6", "7", "8"}) and all(w in cc or w.lower() in corpus.lower() for w in c)
-    out_e = {s["code"]: s["narration"] for s in (new.get("episode_1") or []) if isinstance(s, dict) and isinstance(s.get("narration"), list)}
+    # 31 December 2026 (the night of the 30th, one dance): a model's answer held a scene with no code, and the whole pack of that dance was an error of the
+    # night. A scene the answer does not name by its code is a scene it did not polish: the pack keeps its own words for it.
+    named = lambda scenes: {s["code"]: s["narration"] for s in (scenes if isinstance(scenes, list) else [])
+                            if isinstance(s, dict) and isinstance(s.get("code"), str) and isinstance(s.get("narration"), list)}
+    out_e = named(new.get("episode_1"))
     kept = 0
     for s in pack["episode_1"]["scenes"]:
         lines = [l for l in (out_e.get(s["code"]) or []) if isinstance(l, str) and l.strip()]
         if lines and okay(lines):
             s["narration"] = lines; kept += 1
     for ch in pack["chapters"]:
-        nc = next((c for c in (new.get("chapters") or []) if isinstance(c, dict) and c.get("chapter") == ch["chapter"]), None) or {}
-        out_c = {s["code"]: s["narration"] for s in (nc.get("scenes") or []) if isinstance(s, dict) and isinstance(s.get("narration"), list)}
+        nc = next((c for c in (new.get("chapters") if isinstance(new.get("chapters"), list) else []) if isinstance(c, dict) and c.get("chapter") == ch["chapter"]), None) or {}
+        out_c = named(nc.get("scenes"))
         for s in ch["scenes"]:
             lines = [l for l in (out_c.get(s["code"]) or []) if isinstance(l, str) and l.strip()]
             if lines and okay(lines):
@@ -363,7 +367,7 @@ def polish(pack, rec, llm):
     user = json.dumps({"name": pack["name"], "episode_1": [{"code": s["code"], "title": s["title"], "narration": s["narration"]} for s in pack["episode_1"]["scenes"]],
                        "chapters": [{"chapter": c["chapter"], "scenes": [{"code": s["code"], "title": s["title"], "narration": s["narration"]} for s in c["scenes"]]} for c in pack["chapters"]]}, ensure_ascii=False)[:30000]
     jd = llm.json(POLISH_SYSTEM, user, strong=False, temperature=0.4, max_tokens=6000)
-    if not jd:
+    if not isinstance(jd, dict) or not jd:
         return 0
     kept = verify_polish(pack, jd, rec)
     pack["polished"] = kept > 0

@@ -1007,8 +1007,7 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightl
             # 30 December 2026: the trial by moments takes the night's turn too. A session can ask it only while the owner's browser is open, and in the
             # morning hours the watchers' free day is nearly spent; the night begins nine hours after that day begins again. It asks the lighter watchers
             # only, sixty questions of each, after the heavier watchers have been asked their few. The same afternoon the trial of the whole body
-            # (pipeline/body.py) took the turn after it, with the model made for pointing as one reader: it is the newest in the file, which is the one
-            # the daily reading tells the owner about.
+            # (pipeline/body.py) took the night's turn too, with the model made for pointing as one reader.
             if llm is None:
                 from .common import LLM
                 llm = LLM()
@@ -1016,10 +1015,13 @@ def run_points(root=".", llm=None, pace=None, windows=None, strong=False, nightl
                 _points(rep, day, root, llm, pace, windows, strong, nightly, finish=False)
             else:
                 rep.note("the night's own trial of points is not due: a whole trial of the heavier watchers is held, or the night's purse of %d readings is spent; it asks again %d days after" % (NIGHTLY_SPEND, FEET_EVERY))
-            if moments_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
-                _moments(rep, day, root, llm, None, False, BY_THE_NIGHT)
+            # 31 December 2026, from the night of the 30th: the trial by moments went first, both lighter watchers fell silent at its fourteenth second, and
+            # the whole body, asked a minute later, found one reader and was not read. The whole body holds the two ankles too: it is asked first. What
+            # either leaves unread the night comes back to in its round of further turns (pipeline/again.py).
             from . import body
             body.night(rep, day, root, llm)
+            if moments_due(jload(os.path.join(root, POINTS_FILE), {}) or {}, day):
+                _moments(rep, day, root, llm, None, False, BY_THE_NIGHT)
             return rep.finish()
         return _points(rep, day, root, llm, pace, windows, strong, nightly)
     finally:

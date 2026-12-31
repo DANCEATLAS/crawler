@@ -40,6 +40,29 @@ def lesson(yid, slug):
             "extraction": {"counting_scheme": "1-2-3", "cues": ["step, together"], "steps_taught": [{"name": "step to the side", "counts": "1-2"}, {"name": "close", "counts": "3"}]}}
 
 
+class APolishThatDoesNotNameItsScenes(unittest.TestCase):
+    def test_a_scene_the_answer_does_not_name_by_its_code_keeps_the_packs_own_words(self):
+        # 31 December 2026: on the night of the 30th a model's answer held a scene with no code and the pack of one dance was an error of the night.
+        pack = {"name": "Alegrias", "music_brief": {}, "voice": {"pronunciation": []},
+                "episode_1": {"scenes": [{"code": "welcome", "title": "Welcome", "narration": ["Welcome."]}, {"code": "body", "title": "The body", "narration": ["Stand tall."]}]},
+                "chapters": [{"chapter": 1, "scenes": [{"code": "count", "title": "The count", "narration": ["Count to twelve."]}]}]}
+        rec = {"profile": {"summary": "Alegrias is danced in Cadiz. Stand tall and count to twelve."}}
+        answer = {"episode_1": [{"narration": ["A scene with no code."]}, {"code": 7, "narration": ["A code that is not a word."]}, "not a scene",
+                                {"code": "body", "narration": ["Stand tall, count to twelve."]}],
+                  "chapters": [{"chapter": 1, "scenes": [{"title": "no code here", "narration": ["Count."]}]}, "not a chapter"]}
+        self.assertEqual(episodes.verify_polish(pack, answer, rec), 1)
+        self.assertEqual(([s["narration"] for s in pack["episode_1"]["scenes"]], pack["chapters"][0]["scenes"][0]["narration"]), ([["Welcome."], ["Stand tall, count to twelve."]], ["Count to twelve."]))
+        self.assertEqual(episodes.verify_polish(pack, {"episode_1": "words", "chapters": {"1": []}}, rec), 0)
+
+        class Says:
+            def __init__(self, answer):
+                self.answer = answer
+
+            def json(self, *a, **k):
+                return self.answer
+        self.assertEqual([episodes.polish(pack, rec, Says(a)) for a in (None, [], ["a list"], "words")], [0, 0, 0, 0])   # an answer that is not a record polishes nothing
+
+
 class AWithheldDanceCarriesNoTeaching(TemporaryProject):
     def test_its_pack_has_no_formula_and_no_instructor(self):
         pack = episodes.build_pack(record("a"), {}, dict(HELD), episodes.patterns_for("a", "fam", OWN))

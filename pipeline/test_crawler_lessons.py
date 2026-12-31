@@ -32,16 +32,16 @@ class LessonRuleTests(unittest.TestCase):
 
     def test_a_lesson_named_in_its_title_is_a_candidate_though_few_watched_and_nobody_commented(self):
         out = self.find([video("a", "Odzemek dance tutorial - basic steps")])
-        self.assertEqual([(l["youtube_id"], l["lesson_status"], l["ratio"]) for l in out], [("a", "candidate", 0.25)])
+        self.assertEqual(out, [{"youtube_id": "a", "title": "Odzemek dance tutorial - basic steps", "channel": "A teacher", "level": "general", "lesson_status": "candidate"}])
 
-    def test_comments_are_not_asked_for_when_the_video_has_none(self):
+    def test_no_comment_is_asked_for_whatever_a_film_has(self):
         asked = []
         items = [video("a", "Odzemek dance tutorial - basic steps"), video("b", "Odzemek dance tutorial for beginners", comments=7)]
         with patch.object(crawler, "search_ids", return_value=["a", "b"]), patch.object(crawler, "_ytdlp_search", return_value=[]), \
                 patch.object(crawler, "videos", return_value=items), patch.object(crawler, "comments", side_effect=lambda vid, keys, n=100: asked.append(vid) or []):
             out = crawler.lesson_eval(self.DANCE, None)
-        self.assertEqual(asked, ["b"])                                                     # "a" has no comments, or has them turned off
-        self.assertEqual(sorted(l["youtube_id"] for l in out), ["a", "b"])                 # and is a candidate all the same
+        self.assertEqual(asked, [])                                                        # 22 December 2026: the question is closed; 31 December: this search no longer calls it
+        self.assertEqual([l["youtube_id"] for l in out], ["b", "a"])                       # both are candidates; the lesson for beginners first
 
     def test_the_title_has_to_name_both_the_dance_and_a_lesson(self):
         self.assertEqual(self.find([video("a", "Folk dance tutorial", description="We learn the Odzemek today")]), [])      # the dance only in the description
@@ -50,20 +50,31 @@ class LessonRuleTests(unittest.TestCase):
 
     def test_music_films_clips_that_cannot_be_embedded_and_snippets_stay_out(self):
         for item in (video("a", "Odzemek tutorial", category="10"), video("b", "Odzemek tutorial (official video)"), video("c", "Odzemek tutorial - movie scene"),
-                     video("d", "Odzemek tutorial", embeddable=False), video("e", "Odzemek tutorial", seconds=45), video("f", "Odzemek tutorial", seconds=2 * 3600),
-                     video("g", "Odzemek tutorial", views=50000, likes=10)):                                               # widely watched and hardly liked
+                     video("d", "Odzemek tutorial", embeddable=False), video("e", "Odzemek tutorial", seconds=45), video("f", "Odzemek tutorial", seconds=2 * 3600)):
             self.assertEqual(self.find([item]), [], item["snippet"]["title"])
 
-    def test_a_praised_lesson_comes_first_and_at_most_two_candidates_follow(self):
-        praise = ["Finally clicked, thank you so much!", "Best teacher, so clear and easy to follow"]
-        items = [video("small1", "Odzemek tutorial part 1"), video("small2", "Odzemek tutorial part 2"), video("small3", "Odzemek tutorial part 3"),
-                 video("loved", "Learn the Odzemek", views=9000, likes=400, comments=30)]
-        out = self.find(items, {"loved": praise})
-        self.assertEqual([(l["youtube_id"], l["lesson_status"]) for l in out], [("loved", "in_review"), ("small1", "candidate"), ("small2", "candidate")])
-        self.assertTrue(out[0]["ratio"] > out[1]["ratio"])
-
-    def test_viewers_who_say_it_is_wrong_keep_a_small_candidate_out(self):
-        self.assertEqual(self.find([video("a", "Odzemek tutorial", comments=3)], {"a": ["this is wrong", "confusing and too fast"]}), [])
+    def test_nothing_the_viewers_gave_lets_a_film_in_keeps_it_out_or_puts_it_in_order(self):
+        # 31 December 2026. The owner's rule of 22 December and the video service's rules for developers: no figure is made from likes, views or comments.
+        # Until this day a film widely watched and hardly liked was left out, a film was let in by the number of its comments, the candidates stood in
+        # the order of comments and likes, and what viewers wrote decided between them (that last question has been closed since 22 December).
+        said = {"loved": ["Finally clicked, thank you so much!", "Best teacher, so clear and easy to follow"], "scolded": ["this is wrong", "confusing and too fast"]}
+        items = [video("unloved", "Odzemek tutorial part 1", views=50000, likes=10), video("scolded", "Odzemek tutorial part 2", comments=3),
+                 video("advanced", "Odzemek tutorial for advanced dancers", views=90000, likes=9000, comments=400), video("loved", "Learn the Odzemek", views=9000, likes=400, comments=30),
+                 video("first", "Odzemek for beginners, lesson 1"), video("described", "A folk dance class", description="Odzemek tutorial, step by step", views=9000, likes=400, comments=30)]
+        out = self.find(items, said)
+        # a lesson for beginners first, then the searches' own order; three at most; the film that names the dance only in its description is none of them
+        self.assertEqual([(l["youtube_id"], l["level"], l["lesson_status"]) for l in out], [("first", "beginner", "candidate"), ("unloved", "general", "candidate"), ("scolded", "general", "candidate")])
+        self.assertEqual(len(out), crawler.LESSONS_A_SEARCH)
+        for l in out:
+            self.assertEqual(sorted(l), ["channel", "lesson_status", "level", "title", "youtube_id"])        # no praise, no complaint, no ratio comes with a film
+        figures = lambda views, likes, comments: [video(v, "Odzemek tutorial %s" % v, views=views, likes=likes, comments=comments) for v in ("x", "y", "z", "w")]
+        self.assertEqual(self.find(figures(0, 0, 0)), self.find(figures(10 ** 7, 3, 10 ** 5)))               # the same films with other figures: the same answer
+        import inspect
+        body = inspect.getsource(crawler.lesson_eval)
+        for word in ("likeCount", "viewCount", "commentCount", "statistics", "comments("):
+            self.assertNotIn(word, body)
+        from . import shelves
+        self.assertEqual(crawler.LEVEL_FIRST, shelves.LEVEL_FIRST)                                           # one order of levels, in the search and on the shelves
 
 
 class OwnLanguageTests(unittest.TestCase):

@@ -239,6 +239,40 @@ class TheShelf(unittest.TestCase):
             row = next(l for s, y, l in got if y == "f-beg")
             self.assertEqual((row["title"], row["channel"], row.get("ratio")), ("Verbunk for beginners", "A teacher", None))   # no figure of the viewers comes with it
 
+    def test_the_watcher_s_order_is_made_of_what_the_library_holds_and_of_nothing_viewers_gave(self):
+        # 31 December 2026: until this day a dance's own finds stood in the order of a figure made from comments, likes and views, the first four of a
+        # dance's list were the only ones ever looked at, and a film from a teacher's shelf came after every find of the search.
+        from . import pedagogy as PED
+        before = os.getcwd()
+        with tempfile.TemporaryDirectory() as root:
+            P = world(root)
+            json.dump({"odzemek": {"lessons": [{"youtube_id": "o-praised", "title": "Odzemek tutorial for advanced dancers", "level": "advanced", "pos": 40, "neg": 0, "ratio": 40.0},
+                                               {"youtube_id": "o-held", "title": "Odzemek lesson", "level": "general", "ratio": 9.0},
+                                               {"youtube_id": "o-plain", "title": "Odzemek lesson 2", "level": "general", "ratio": 0.25},
+                                               {"youtube_id": "o-b", "title": "Odzemek lesson 3", "level": "general"}, {"youtube_id": "o-c", "title": "Odzemek lesson 4", "level": "general"},
+                                               {"youtube_id": "o-first", "title": "Odzemek for beginners", "level": "beginner"}]},      # the sixth in the list: once never looked at
+                       "karicka": {"lessons": [{"youtube_id": "k-praised", "title": "Karicka tutorial", "level": "general", "pos": 90, "neg": 1, "ratio": 45.0}]},
+                       "verbunk": {"lessons": []}}, open(P("tutorial_results.json"), "w"))
+            json.dump({"rules": 2, "waiting": {"v-shelf": {"slugs": ["verbunk"], "title": "Verbunk tutorial", "channel": "A teacher", "level": "general"},
+                                              "k-shelf": {"slugs": ["karicka"], "title": "Karicka for beginners", "channel": "A teacher", "level": "beginner"}}},
+                      open(P("pipeline_state", "shelves.json"), "w"))
+            os.makedirs(P("pedagogy", "videos"), exist_ok=True)
+            for yid, slug in (("o-held", "odzemek"), ("k-held1", "karicka"), ("k-held2", "karicka")):                      # lessons the library already holds that teach
+                json.dump({"youtube_id": yid, "slug": slug, "status": "ok", "evidence_version": 2}, open(P("pedagogy", "videos", yid + ".json"), "w"))
+            os.chdir(root)
+            try:
+                got = [(s, y) for s, y, _ in PED.pick_targets(100)]
+                one = [(s, y) for s, y, _ in PED.pick_targets(1)]
+            finally:
+                os.chdir(before)
+        # the dance that holds no lesson first, though its film is a shelf's and nobody praised it; then the dance that holds one; then the dance that holds two.
+        # For one dance: the search's own find before the shelf's, and a lesson for beginners before any other, wherever it stood in the list.
+        self.assertEqual(got, [("verbunk", "v-shelf"), ("odzemek", "o-first"), ("karicka", "k-praised")])
+        self.assertEqual(one, [("verbunk", "v-shelf")])
+        import inspect
+        for word in ('"ratio"', "viewer_ratio", '"pos"', '"neg"'):
+            self.assertNotIn(word, inspect.getsource(PED.pick_targets) + inspect.getsource(PED.analyse))                    # and a new study copies no such figure
+
     def test_a_film_no_watcher_answered_about_is_not_written_down_and_three_in_a_row_are_a_rest(self):
         # The first night the shelves fed the watcher (29 December 2026): the provider was overloaded for some minutes, three films in a row got no
         # answer, the stage stopped with 11 unwatched, and the three were recorded as failed readings.

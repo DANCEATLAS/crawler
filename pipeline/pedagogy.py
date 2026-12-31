@@ -416,7 +416,8 @@ def pick_step_targets(budget, only=None):
             if age < (1 if st.get("status") in ("one_reading", "failed") else RETRY_DAYS):     # no second reader that day: the next day has one
                 continue
         e = r.get("extraction") or {}
-        cands.append((len(p.get("missing") or []), 0 if _given(e.get("counting_scheme")) else 1, -(float(r.get("viewer_ratio") or 0)), slug, f, r))
+        # 31 December 2026: until this day the third place in this order was the figure the lesson search once made from viewers' comments
+        cands.append((len(p.get("missing") or []), 0 if _given(e.get("counting_scheme")) else 1, 0.0, slug, f, r))
     cands.sort(key=lambda c: c[:4])
     out, seen = [], set()
     for c in cands:
@@ -448,6 +449,8 @@ def shelf_candidates(only=None):
 
 
 def pick_targets(budget, only=None):
+    if budget <= 0:                                         # a sitting that watches no film (the round's turn for the steps question alone) takes none
+        return []
     tut = jload("tutorial_results.json", {}) or {}
     qidx = load_state("qc_index.json", {}) or {}
     ridx = load_state("research_index.json", {}) or {}
@@ -467,29 +470,31 @@ def pick_targets(budget, only=None):
         movie = bool((ridx.get(slug) or {}).get("movie_ready"))
         short = len((line.get(slug) or {}).get("missing") or []) or 99   # how far the page is from active-ready (99 = not measured)
         return (0 if pub else 1), short, (0 if movie else 1)
-    cands = []
+    # 31 December 2026: the order is made of what the library itself holds, and of nothing viewers gave. Until this day a dance's own finds stood in the
+    # order of a figure the lesson search made from comments, likes and views (closed for new films on 22 December, kept in the order here), and a film
+    # found on a teacher's shelf came after every one of them. Now, among dances that stand alike: the dance that holds fewer lessons first, so that a
+    # first lesson for a dance comes before a fourth for another; then the search's own find before a shelf's; for one dance, a lesson for beginners first.
+    from .shelves import LEVEL_FIRST
+    holds = Counter(v.get("slug") for v in done.values() if v.get("status") == "ok")
+    cands = []                                              # (what it is ordered by, dance, film, row)
     for slug, v in tut.items():
         if only and slug not in only:
             continue
-        for i, l in enumerate((v.get("lessons") or [])[:4]):
+        for l in v.get("lessons") or []:
             yid = l.get("youtube_id")
             if not yid or (yid in done and not retry_ok(done[yid])):
                 continue
-            # published dances first, then the pages closest to active-ready, the lesson viewers liked most, one video per dance per day
-            cands.append(place(slug) + (i, -(float(l.get("ratio") or 0)), slug, yid, l))
-    # after the search's own finds for a dance: the films found on the shelves of the teachers the library holds; among dances that
-    # stand alike, the dance with fewer lessons held first; for one dance, a lesson for beginners first
-    taken = {c[6] for c in cands}
-    holds = Counter(v.get("slug") for v in done.values() if v.get("status") == "ok")
+            cands.append((place(slug) + (min(holds[slug], 5), 0, float(LEVEL_FIRST.get(l.get("level"), 1)), yid), slug, yid, l))
+    taken = {c[2] for c in cands}
     for slug, yid, level, l in shelf_candidates(only):
         if yid not in taken and not (yid in done and not retry_ok(done[yid])):
-            cands.append(place(slug) + (4 + min(holds[slug], 5), float(level), slug, yid, l))
-    cands.sort(key=lambda c: c[:5])
+            cands.append((place(slug) + (min(holds[slug], 5), 1, float(level), yid), slug, yid, l))
+    cands.sort(key=lambda c: c[0])
     out, seen, films = [], set(), set()
-    for c in cands:
-        if c[5] in seen or c[6] in films:           # one film a dance a night; and one study a film: a title that names two dances is watched for the first of them
+    for _, slug, yid, l in cands:
+        if slug in seen or yid in films:            # one film a dance a sitting; and one study a film: a title that names two dances is watched for the first of them
             continue
-        seen.add(c[5]); films.add(c[6]); out.append((c[5], c[6], c[7]))
+        seen.add(slug); films.add(yid); out.append((slug, yid, l))
         if len(out) >= budget:
             break
     return out
@@ -561,7 +566,7 @@ def analyse(slug, yid, lesson, dance_name, llm, about=""):
     user = ((about if identity.tells(about) else f"DANCE: {dance_name}") + f"\nVIDEO TITLE: {lesson.get('title')}\nCHANNEL: {lesson.get('channel')}\n"
             f"Watch the video (first minutes) and extract how the teacher teaches, as specified.")
     jd = llm.json(EXTRACT_SYSTEM, user, strong=False, temperature=0.1, max_tokens=3000, video_url=url, video_seconds=480)
-    rec = {"youtube_id": yid, "slug": slug, "dance": dance_name, "title": lesson.get("title"), "channel": lesson.get("channel"), "viewer_ratio": lesson.get("ratio"),
+    rec = {"youtube_id": yid, "slug": slug, "dance": dance_name, "title": lesson.get("title"), "channel": lesson.get("channel"),
            "analysed_at": now_iso(), "url": url, "evidence_version": 2, "identity_card": identity.tells(about),
            "observation_window": {"start_s": 0, "end_s": 480, "resolution": "low",
                                   "sampling": "provider default; not continuous motion capture",
@@ -790,6 +795,7 @@ def run(budget=6, only=None, performances=None, steps=None, checks=None):
     waiting = pick_step_targets(10 ** 6, only=only)       # one lesson a dance: how long the queue is tells whether STEPS_BUDGET keeps pace
     asks = waiting[:max(0, (scaled("STEPS_BUDGET", 0) if steps is None else steps) if (llm.gemini_key and not llm.dry and misses < 3) else 0)]
     rep.note(f"lessons asked for their steps: {len(asks)} of {len(waiting)} dances waiting")
+    rep.inc("dances_waiting_for_the_steps_question", len(waiting))      # counted, not only said: the night's own reading of what waits takes it (pipeline/returns.py)
     for slug, path, rec in asks:
         if time.time() > deadline or misses >= 3:
             rep.inc("stopped_early"); break

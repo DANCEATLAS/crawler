@@ -280,10 +280,11 @@ class TheTrial(unittest.TestCase):
             with patch.object(D, "today", return_value="2026-12-31"), patch.object(D, "moment", side_effect=AssertionError("asked again")), patch.object(D, "point", side_effect=point):
                 D.run_points(root, llm=self.agent(), pace=0, nightly=True)
 
-    def test_the_night_asks_the_whole_body_last_and_keeps_the_model_made_for_pointing_for_it(self):
+    def test_the_night_asks_the_whole_body_before_the_trial_by_moments_and_keeps_the_model_made_for_pointing_for_it(self):
         # 30 December 2026, afternoon: the model made for pointing has some twenty free questions a day. In the night they belong to the trial of the whole
-        # body (pipeline/body.py), asked after the two trials before it so that it is the newest in the file; by hand that model is the trial by moments'
-        # last resort when fewer than two lighter watchers answer.
+        # body (pipeline/body.py); by hand that model is the trial by moments' last resort when fewer than two lighter watchers answer.
+        # 31 December: on its first night the whole body was asked after the trial by moments, at whose fourteenth second both lighter watchers had fallen
+        # silent, and it found one reader. It holds the two ankles too: it is asked first, after the heavier watchers' few questions.
         from . import body as B
         with tempfile.TemporaryDirectory() as root:
             self.world(root)
@@ -307,7 +308,10 @@ class TheTrial(unittest.TestCase):
             with patch.object(D, "today", return_value="2026-12-30"), patch.object(D, "moment", side_effect=moment), patch.object(D, "point", side_effect=point), \
                     patch.object(B, "night", side_effect=night):
                 rec = D.run_points(root, llm=L(), pace=0, nightly=True)
-            self.assertEqual((order[-1], order.count(("body", "2026-12-30")), rec["errors"]), (("body", "2026-12-30"), 1, []))
+            at = order.index(("body", "2026-12-30"))
+            self.assertEqual((order.count(("body", "2026-12-30")), rec["errors"]), (1, []))
+            self.assertTrue(all(kind == "point" for kind, _ in order[:at]) and at > 0)               # after the heavier watchers
+            self.assertTrue(all(kind == "moment" for kind, _ in order[at + 1:]) and len(order) > at + 1)   # and before the trial by moments
             self.assertNotIn(("moment", "the-pointer"), order)
             self.assertTrue(any("the trial by moments was not read" in n for n in rec["notes"]))    # one lighter watcher: no second reader in the night
             del order[:]

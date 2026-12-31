@@ -52,7 +52,7 @@ MOVED_ON_THE_PAGE = 10                                   # lines of "what moved"
 PROPOSED_ON_THE_PAGE = 5                                 # lines the machine proposed that the page writes out; the rest are counted
 FOLD_FROM = 3                                            # so many lines that work, side by side under one line with nothing beneath them, are given on one line by what they are called
 NOT_MADE = ("nothing", "unknown")                        # 22 December 2026: lines of which nothing exists, or nothing is known, are given the same way, each by its first words
-FIRST_WORDS = 34                                         # characters of a not-made line on that page. The page stood at 79,056 of its 80,000 and the day's lines did not fit: what stands on the
+FIRST_WORDS = 30                                         # characters of a not-made line on that page (34 until 31 December 2026, when the page stood at 79,340). The page stood at 79,056 of its 80,000 and the day's lines did not fit: what stands on the
                                                          # page had to change (the list, N10.1). A session reads in CHECKLIST.md, in full, the domain it is about to work in (how_to_use)
 # 21 December 2026: the night runs the self-test before anything else, and the self-test holds this page under WHOLE_LIMIT. The page stood at
 # 78,587 characters, and two of its parts grew by themselves every night: the lines the machine proposes (up to forty were written out) and what
@@ -897,14 +897,14 @@ def whole(doc, lines, pic, detail, day):
             while folds(l) and k + len(run_) < len(theirs) and folds(theirs[k + len(run_)]) and theirs[k + len(run_)].get("parent") == l.get("parent"):
                 run_.append(theirs[k + len(run_)])
             if len(run_) >= FOLD_FROM:
-                add("%s- [x] %s (%d lines that work; `CHECKLIST.md` has each)" % (indent, " ".join("**%s**" % x["id"] for x in run_), len(run_)))
+                add("%s- [x] %s (%d lines that work)" % (indent, " ".join("**%s**" % x["id"] for x in run_), len(run_)))
                 k += len(run_)
                 continue
             run_ = [l]
             while blank(l) and k + len(run_) < len(theirs) and blank(theirs[k + len(run_)]) and theirs[k + len(run_)].get("parent") == l.get("parent"):
                 run_.append(theirs[k + len(run_)])
             if len(run_) >= FOLD_FROM:
-                add("%s- [ ] %s (%d lines of which nothing exists or is known; `CHECKLIST.md` has each)" % (indent, "; ".join("**%s** %s" % (x["id"], first_words(x["text"])) for x in run_), len(run_)))
+                add("%s- [ ] %s (%d lines of which nothing exists or is known)" % (indent, "; ".join("**%s** %s" % (x["id"], first_words(x["text"])) for x in run_), len(run_)))
                 k += len(run_)
                 continue
             add("%s- %s **%s** %s" % (indent, box(l), l["id"], headline(l["text"])))

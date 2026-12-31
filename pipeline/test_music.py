@@ -1,5 +1,6 @@
 """The music stage: a named recording is looked up, never invented, and only what was found gets a place to hear it."""
 import unittest
+from unittest.mock import patch
 
 from . import music
 
@@ -110,6 +111,32 @@ class MusicStage(unittest.TestCase):
         calls4 = []
         music.check(recs, out, {}, catalogue(calls4), 20, "2027-01-05", Rep())
         self.assertEqual([p for p, _ in calls4], ["recording", "artist"])
+
+    def test_a_busy_catalogue_is_asked_again_after_a_wait_and_the_stage_has_a_clock(self):
+        # 31 December 2026: for a week the catalogue said "busy" to the night's shared address, the stage took three of those in a row for an absence, and it
+        # asked 0 to 21 recordings a night while 269 dances waited.
+        from .common import HttpError
+        busy = lambda: HttpError(503, "The MusicBrainz web server is currently busy.", "https://musicbrainz.org/ws/2/recording?query=x")
+        waits, answers = [], [busy(), busy(), {"recordings": []}]
+
+        def get():
+            a = answers.pop(0)
+            if isinstance(a, Exception):
+                raise a
+            return a
+        self.assertEqual((music.patient(get, sleep=waits.append), waits), ({"recordings": []}, list(music.BUSY_WAITS[:2])))
+        waits, answers = [], [busy() for _ in range(9)]
+        self.assertRaises(HttpError, music.patient, get, waits.append)                              # a busy that outlasts the waits is the caller's: it counts as not answered
+        self.assertEqual((waits, len(answers)), (list(music.BUSY_WAITS), 9 - len(music.BUSY_WAITS) - 1))
+        waits, answers = [], [HttpError(400, "bad query", "https://musicbrainz.org/ws/2/recording?query=x")]
+        self.assertRaises(HttpError, music.patient, get, waits.append)                              # any other refusal is not waited on
+        self.assertEqual(waits, [])
+        calls, rep = [], Rep()
+        records = {"bachata": record([{"title": "Bachata Rosa", "artist": "Juan Luis Guerra"}]), "sirtaki": record([{"title": "Zorba's Dance", "artist": "Mikis Theodorakis"}])}
+        with patch.object(music.time, "time", return_value=1000.0):
+            out = music.check(records, {}, {}, catalogue(calls), 120, "2026-12-31", rep, until=999.0)   # the stage's clock is over: nothing is asked, and what waits is counted
+        self.assertEqual((calls, rep.c.get("waiting_for_another_night"), rep.c.get("asked")), ([], 2, None))
+        self.assertNotIn("bachata", out)
 
     def test_a_query_cannot_be_broken_by_a_title(self):
         self.assertEqual(music.quoted('What "is" this? (live) [a/b]'), '"What \\"is\\" this\\? \\(live\\) \\[a\\/b\\]"')

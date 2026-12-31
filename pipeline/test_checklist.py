@@ -259,7 +259,7 @@ class TheRealList(Base):
     def test_lines_that_work_side_by_side_are_given_on_one_line_and_none_is_lost(self):
         page = C.whole(self.doc, self.lines, self.pic, self.detail, "2026-12-16")
         row = next(r for r in page.split("\n") if "**O14.1** **O14.2**" in r)
-        self.assertTrue(row.strip().startswith("- [x] **O14.1**") and "lines that work; `CHECKLIST.md` has each" in row)
+        self.assertTrue(row.strip().startswith("- [x] **O14.1**") and "lines that work)" in row)
         self.assertIn("**O14.23** ", page)                                               # the one of them that does not work is written out
         self.assertNotIn("**O14.2** No", page)                                            # a folded line is not written out a second time
         self.assertNotIn(C.WHOLE, C.World(ROOT).documents)
@@ -271,7 +271,9 @@ class TheRealList(Base):
     def test_lines_of_which_nothing_exists_are_given_together_by_their_first_words_and_none_is_lost(self):
         # 22 December 2026: the page stood at 79,056 of 80,000 characters and the day's lines did not fit. What stands on the page changed, not the limit.
         page = C.whole(self.doc, self.lines, self.pic, self.detail, "2026-12-22")
-        rows = [r for r in page.split("\n") if "lines of which nothing exists or is known; `CHECKLIST.md` has each" in r]
+        # 31 December 2026: the same again (78,813). Each folded row ended by saying where the lines are written out; the page's head says it once, and the rows no longer do.
+        rows = [r for r in page.split("\n") if "lines of which nothing exists or is known)" in r]
+        self.assertNotIn("known; `CHECKLIST.md` has each", page)
         self.assertGreater(len(rows), 15)
         for r in rows:
             self.assertTrue(r.strip().startswith("- [ ] **"))
@@ -285,7 +287,7 @@ class TheRealList(Base):
         # a line that exists on paper or works in part is written out, as before
         some = next(l for l in self.lines.values() if l["state"] == "partial" and not l.get("bound") and not l.get("machine"))
         self.assertIn("**%s** %s" % (some["id"], C.headline(some["text"])), page)
-        self.assertEqual((C.first_words("A short line."), C.first_words("The beat for a learner who does not hear the beat at all")), ("A short line", "The beat for a learner who does …"))
+        self.assertEqual((C.first_words("A short line."), C.first_words("The beat for a learner who does not hear the beat at all")), ("A short line", "The beat for a learner who …"))
         self.assertIn("read the domain in `CHECKLIST.md`, in full, before working in it", page)
 
     def test_everything_the_owner_said_is_carried_by_a_line_and_the_protocol_is_there(self):

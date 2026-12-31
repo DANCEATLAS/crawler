@@ -750,6 +750,9 @@ class LLM:
 
 # ----------------------------------------------------------------- run report
 class Report:
+    HOLD = None    # a list while the night takes further turns of its stages (pipeline/again.py): a turn's record is handed to the round, which folds it into its
+                   # own, and is not written beside the stage's record of the night. Readers of "the newest record of a stage" go on reading the night's own.
+
     def __init__(self, stage):
         self.stage = stage
         self.started = now_iso()
@@ -771,6 +774,10 @@ class Report:
     def finish(self):
         rec = {"stage": self.stage, "started": self.started, "finished": now_iso(), "counters": self.counters,
                "notes": self.notes[:50], "errors": self.errors[:50], "version": PIPELINE_VERSION}
+        if Report.HOLD is not None:
+            Report.HOLD.append(rec)
+            log("TURN", json.dumps(rec, ensure_ascii=False))
+            return rec
         hist = load_state("runs.json", [])
         hist.append(rec)
         save_state("runs.json", hist[-400:])
