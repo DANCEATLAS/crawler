@@ -1,0 +1,189 @@
+{
+ "youtube_id": "gj9_WoQkrBQ",
+ "slug": "dance-in-thailand",
+ "dance": "Dance in Thailand",
+ "title": "Virtually Thailand - Traditional Thai Dance \"Ram Wong\" Tutorial",
+ "channel": "Hala Thailand",
+ "analysed_at": "2026-12-31T18:45:20Z",
+ "url": "https://www.youtube.com/watch?v=gj9_WoQkrBQ",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains traditional Thai dance steps clearly with a warm, encouraging demeanor. She breaks down the arm and hand movements step-by-step outdoors.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:09",
+    "segment": "intro",
+    "note": "Instructor introduces herself and the class topic."
+   },
+   {
+    "t": "0:32",
+    "segment": "full_demo",
+    "note": "Demonstrates the three postures: Sod Soi Ma La, Ram Sai, and Ram Yua."
+   },
+   {
+    "t": "1:09",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of Jeeb and Tang Wong hand positions and alternating sides."
+   },
+   {
+    "t": "2:52",
+    "segment": "layering",
+    "note": "Combines the three postures together with footwork."
+   },
+   {
+    "t": "3:23",
+    "segment": "music_practice",
+    "note": "Practices the full routine along with traditional music."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "Jeeb",
+   "Tang Wong",
+   "Sod Soi Ma La",
+   "Ram Sai",
+   "Ram Yua"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [
+   "Please remember to stay safe at home"
+  ],
+  "steps_taught": [
+   {
+    "name": "Sod Soi Ma La",
+    "counts": "",
+    "description": "Flowing arm and hand movement pattern"
+   },
+   {
+    "name": "Ram Sai",
+    "counts": "",
+    "description": "Straight arm movement with alternating up and down hand positions"
+   },
+   {
+    "name": "Ram Yua",
+    "counts": "",
+    "description": "Stylized posture combining Jeeb and Tang Wong hand gestures"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal naming of each hand gesture",
+    "Repetition of sequences at a slow pace before music"
+   ],
+   "what_hinders": [
+    "Lack of verbal counts or rhythmic breakdown"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:34",
+    "text": "This one is Sod Soi Ma La."
+   },
+   {
+    "t": "0:45",
+    "text": "The second one is Ram Sai."
+   },
+   {
+    "t": "0:54",
+    "text": "And the last one is Ram Yua."
+   },
+   {
+    "t": "1:14",
+    "text": "This one is Jeeb."
+   },
+   {
+    "t": "1:22",
+    "text": "And this one called Tang Wong."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 32,
+    "end_s": 62,
+    "topic": "movement",
+    "observation": "Instructor demonstrates three distinct hand and arm postures facing forward outdoors",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution on grass",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching traditional Thai classical hand gestures (Jeeb and Tang Wong) step by step outside of a formal studio setting."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T19:49:19Z",
+  "window": {
+   "start_s": 49,
+   "end_s": 529,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:13",
+      "name": "Jeeb",
+      "counts": "",
+      "feet": "standing on both feet",
+      "body": "one arm straight out to the side with fingers straight"
+     },
+     {
+      "t": "1:22",
+      "name": "Tang Wong",
+      "counts": "",
+      "feet": "standing on both feet",
+      "body": "one arm curved out to the side"
+     },
+     {
+      "t": "1:49",
+      "name": "Ram Sai",
+      "counts": "",
+      "feet": "standing on both feet",
+      "body": "arms straight out to the sides, alternating up and down"
+     }
+    ],
+    "pattern": "The three hand and arm positions Jeeb, Tang Wong, and Ram Sai are combined with foot taps to the song.",
+    "cannot_tell": "musical tempo and counts",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The dance consists of three distinct hand movements performed while the feet remain in a simple, repetitive step.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the feet are not clearly visible during the entire tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

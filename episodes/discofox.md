@@ -1,6 +1,6 @@
 # Discofox — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
 
@@ -322,10 +322,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 5-6-7-8 / schritt-schritt-tap
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 2
-Cues: schritt-schritt-tap; brezel; platzwechsel; schn die knie benutzen; fe schn anheben; nicht zu laut stampfen; immer schn entspannt; immer schn weitermachen
+Cues: schritt-schritt-tap; schn die knie benutzen; fe schn anheben; nicht zu laut stampfen; immer schn entspannt; immer schn weitermachen; weg zwei tap ran holen tap; fnf sechs sieben und; brezel; platzwechsel
 Common mistakes the studied teachers name: the follower not turning in the right direction; loud stomping; follower leaning on the leader
 
 Sources (4): https://en.wikipedia.org/wiki/Discofox; https://www.wikidata.org/wiki/Q1228530; https://de.wikipedia.org/wiki/Discofox; https://fr.wikipedia.org/wiki/Discofox

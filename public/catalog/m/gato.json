@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "gato",
  "name": "Gato",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
@@ -85,6 +85,18 @@
      "counts": "1 to 8",
      "teacher": "Maro Folk",
      "lesson": "2FWOcjyRE4s"
+    },
+    {
+     "step": "Vuelta Entera",
+     "counts": "8 counts",
+     "teacher": "Maro Folk",
+     "lesson": "CMQH-u_LKBg"
+    },
+    {
+     "step": "Giro",
+     "counts": "4 counts",
+     "teacher": "Maro Folk",
+     "lesson": "CMQH-u_LKBg"
     }
    ],
    "witnesses": [
@@ -164,15 +176,43 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "1-2-3-4-5-6-7-8",
+     "teachers": 1
+    },
+    {
+     "call": "A bailar",
+     "teachers": 1
+    },
+    {
+     "call": "Adentro",
+     "teachers": 1
+    },
+    {
+     "call": "Aura",
+     "teachers": 1
+    },
+    {
+     "call": "Contragiro",
+     "teachers": 1
+    },
+    {
      "call": "Giro",
      "teachers": 1
     },
     {
-     "call": "Zapateo",
+     "call": "Golpe de planta",
      "teachers": 1
     },
     {
-     "call": "Zarandeo",
+     "call": "Preparados, va",
+     "teachers": 1
+    },
+    {
+     "call": "Voy y regreso",
      "teachers": 1
     }
    ],
@@ -202,5 +242,5 @@
   "the_tradition_is_named": "Argentina, pampas",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

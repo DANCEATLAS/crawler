@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "polonaise",
  "name": "Polonaise",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
-  "one_witness": 12,
-  "missing": 15
+  "held": 4,
+  "one_witness": 11,
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -63,9 +63,10 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to three or six",
    "witnesses": [
+    "the teacher ZESPÓŁ HARNAM, in a filmed lesson",
     "the teacher Нам подходит, in a filmed lesson"
    ],
    "count": 3,
@@ -82,8 +83,32 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "kroki poloneza",
+     "counts": "1-2-3",
+     "teacher": "ZESPÓŁ HARNAM",
+     "lesson": "NHSAXnBOIK8"
+    },
+    {
+     "step": "kłeączek krokiem poloneza",
+     "counts": "1-2-3",
+     "teacher": "ZESPÓŁ HARNAM",
+     "lesson": "NHSAXnBOIK8"
+    },
+    {
+     "step": "ukłony polonezowe",
+     "counts": "1-2-3",
+     "teacher": "ZESPÓŁ HARNAM",
+     "lesson": "NHSAXnBOIK8"
+    },
+    {
+     "step": "ukłon damski",
+     "counts": "1-2-3",
+     "teacher": "ZESPÓŁ HARNAM",
+     "lesson": "NHSAXnBOIK8"
+    },
     {
      "step": "Basic step",
      "counts": "1-2-3",
@@ -95,15 +120,10 @@
      "counts": "1-2-3",
      "teacher": "Нам подходит",
      "lesson": "iJuZAITH4oc"
-    },
-    {
-     "step": "Bowing",
-     "counts": "1-2-3-4-5-6-7-8",
-     "teacher": "Нам подходит",
-     "lesson": "iJuZAITH4oc"
     }
    ],
    "witnesses": [
+    "the teacher ZESPÓŁ HARNAM, in a filmed lesson",
     "the teacher Нам подходит, in a filmed lesson"
    ]
   },
@@ -360,6 +380,14 @@
     {
      "call": "1-2-3",
      "teachers": 1
+    },
+    {
+     "call": "I",
+     "teachers": 1
+    },
+    {
+     "call": "raz, dwa, trzy",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -375,7 +403,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -388,5 +422,5 @@
   "the_tradition_is_named": "Poland, Eastern Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-31"
 }

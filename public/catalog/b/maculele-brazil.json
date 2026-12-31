@@ -199,7 +199,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -209,47 +209,63 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "skirts made of dried grass",
+     "second": "straw skirts"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Low athletic stance",
+     "second": "athletic, energetic posture with bent knees"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "grips a grima stick",
+     "second": "holding wooden sticks"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Free athletic steps and lunges",
+     "second": "frequent lunges, low stepping"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -274,11 +290,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Atabaque",
+     "second": "percussion"
+    }
    },
    "mistakes": {
     "grade": "one",
@@ -292,14 +312,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 3,
+   "not_compared": 1,
    "one": 3
   }
  },
  "more": "d/maculele-brazil.json",
- "updated": "2026-12-28"
+ "updated": "2026-12-31"
 }

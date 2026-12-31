@@ -1,6 +1,6 @@
 # Gato (artform) — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Vuelta entera (full circle around partner space in 8 bars)
 NARRATION: Giro (small individual turn in 4 bars)
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: 1-2-3 / 1-2-3-4-5.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 3/4 or 6/8 syncopated folk meter.
+NARRATION: Count: 1-2-3 / 1-2-3-4-5. The meter is 3/4 or 6/8 syncopated folk meter.
 NARRATION: Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,14 +123,14 @@ NARRATION: Footwork from the sources: Rhythmic strikes and pirouettes (zapateo) 
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo (man's percussive footwork) and Zarandeo (woman's skirt swaying) over 8 bars
 NARRATION: Step 4: Media vuelta (half circle to switch places in 4 bars)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +148,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3 / 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 3/4 or 6/8 syncopated folk meter.
+NARRATION: Count: 1-2-3 / 1-2-3-4-5. The meter is 3/4 or 6/8 syncopated folk meter.
 NARRATION: Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +191,7 @@ NARRATION: Step 1: Giro final (concluding turn into final position in 4 bars)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vuelta entera: An 8-bar full circular path danced around partner.
@@ -199,7 +199,7 @@ NARRATION: Zapateo y Zarandeo: An 8-bar section featuring the man's rhythmic sho
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,7 +217,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3 / 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Loose couples executing facing floor patterns including full circles (vuelta entera), half turns (media vuelta), and small turns (giro)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 3/4 or 6/8 syncopated folk meter.
+NARRATION: Count: 1-2-3 / 1-2-3-4-5. The meter is 3/4 or 6/8 syncopated folk meter.
 NARRATION: Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -260,7 +260,7 @@ NARRATION: Step 2: Giro final (concluding turn into final position in 4 bars)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Media vuelta: A 4-bar half-circle path that changes spatial positions.
@@ -268,7 +268,7 @@ NARRATION: Giro final: A 4-bar closing turn executed upon the call of Aura.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -286,7 +286,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3 / 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Loose couples executing facing floor patterns including full circles (vuelta entera), half turns (media vuelta), and small turns (giro)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3
+Counting: 1-2-3 / 1-2-3-4-5
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 5
-Cues: 1-2-3; punta y quiebra; adentro; aura; paso bsico; zapateo; zarandeo
+Cues: adentro; aura; paso bsico; zapateo; zarandeo; 1-2-3; punta y quiebra
 Common mistakes the studied teachers name: incorrect weight transfer during the basic step; improper foot placement during the zapateo
 
 Sources (5): https://en.wikipedia.org/wiki/Gato_(artform); https://www.wikidata.org/wiki/Q2494949; https://es.wikipedia.org/wiki/Gato_(danza); https://fr.wikipedia.org/wiki/Gato_(danse); https://pt.wikipedia.org/wiki/Gato_(dança)

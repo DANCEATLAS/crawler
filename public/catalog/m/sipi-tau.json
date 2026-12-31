@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "sipi-tau",
  "name": "Sipi Tau",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 5,
-  "missing": 24
+  "one_witness": 9,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -30,7 +30,11 @@
    ]
   },
   "described": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Unaccompanied male choral chanting characterized by a piercing solo call answered by explosive, guttural group shouts and rhythmic unisons.",
+   "witnesses": [
+    "the dance's research"
+   ]
   }
  },
  "time": {
@@ -93,10 +97,23 @@
  },
  "sound": {
   "instruments": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "unaccompanied voice",
+    "slit drum (in ancestral Kailao)",
+    "tin box percussive container (in ancestral Kailao)"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Antiphonal spoken and shouted chant, featuring call-and-response between lead soloist and choir",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -110,7 +127,11 @@
  },
  "form": {
   "form": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Call-and-response strophic chant",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "length": {
    "state": "missing"
@@ -177,5 +198,5 @@
   "the_tradition_is_named": "Tonga, Oceania",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-31"
 }

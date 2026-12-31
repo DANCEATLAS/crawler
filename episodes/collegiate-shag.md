@@ -1,6 +1,6 @@
 # Collegiate Shag — episode pack
 
-*Status: draft · built 2026-12-30 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); the costume & setting section
 
@@ -76,7 +76,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step onto left foot
 NARRATION: Hop on left foot
-NARRATION: Count it: slow-slow-quick-quick.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: slow-slow-quick-quick. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Constant pulse matching every beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -115,17 +115,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step onto left foot
 NARRATION: Step 2: Hop on left foot
 NARRATION: Footwork from the sources: 6-count basic: step-hop, step-hop, step, step
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: slow-slow-quick-quick · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step onto right foot
 NARRATION: Step 4: Hop on right foot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: slow-slow-quick-quick · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -136,12 +136,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: kicking from knees or feet instead of hips
 NARRATION: Teachers of this dance warn against: the follow stepping into the leader on rotations
+NARRATION: Teachers of this dance warn against: excessive arm movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: slow-slow-quick-quick.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 217 bpm
@@ -171,7 +173,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: slow-slow-quick-quick. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Constant pulse matching every beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -181,10 +183,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step onto left foot
 NARRATION: Step 2: Step onto right foot
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: slow-slow-quick-quick · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cross Kicks: Non-planted foot kicks on each slow beat, quicks done in tandem
@@ -192,7 +194,7 @@ NARRATION: Shag Dips: Step and hold with non-planted leg extended and planted le
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: slow-slow-quick-quick · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -203,12 +205,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: kicking from knees or feet instead of hips
 NARRATION: Teachers of this dance warn against: the follow stepping into the leader on rotations
+NARRATION: Teachers of this dance warn against: excessive arm movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: slow-slow-quick-quick.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Closed, offset partner position
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 217 bpm
@@ -238,7 +242,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: slow-slow-quick-quick. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Constant pulse matching every beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -248,10 +252,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step onto left foot
 NARRATION: Step 2: Step onto right foot
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: slow-slow-quick-quick · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cross Kicks: Non-planted foot kicks on each slow beat, quicks done in tandem
@@ -259,7 +263,7 @@ NARRATION: Shag Dips: Step and hold with non-planted leg extended and planted le
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: slow-slow-quick-quick · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -270,12 +274,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: kicking from knees or feet instead of hips
 NARRATION: Teachers of this dance warn against: the follow stepping into the leader on rotations
+NARRATION: Teachers of this dance warn against: excessive arm movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: slow-slow-quick-quick.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Closed, offset partner position
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 217 bpm
@@ -314,10 +320,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: slow-slow-quick-quick
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: slow-slow-quick-quick; 1 and 2 3 and 4 5 and 6; slow slow quick quick; single kick basic; double kick basic; step step step; rock step
-Common mistakes the studied teachers name: the follow stepping into the leader on rotations
+Basis: this dance. 8 tutorial(s) of this dance studied · videos studied: 8
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: triple step kick; keep bouncing; kick from your hips; slow slow quick quick; single kick basic; double kick basic; slow-slow-quick-quick; step-hop; step-tap; step-stomp; scissors; oompa-loompas
+Common mistakes the studied teachers name: kicking from knees or feet instead of hips; the follow stepping into the leader on rotations; excessive arm movement; not staying grounded; not leaning into the kick; not putting weight on the standing leg
 
 Sources (4): https://en.wikipedia.org/wiki/Collegiate_shag; https://www.wikidata.org/wiki/Q9302770; https://pt.wikipedia.org/wiki/Collegiate_shag; https://de.wikipedia.org/wiki/Shag_(Tanz)

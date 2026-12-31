@@ -216,7 +216,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -226,25 +226,37 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "festive Punjabi clothing",
+     "second": "traditional Punjabi women's attire consisting of bright salwar kameez suits"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Circles, pairs, or groups",
+     "second": "a curved line, pairs, and a horizontal line"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "in pairs",
+     "second": "hand-in-hand pairs"
+    }
    },
    "posture": {
     "grade": "one",
@@ -253,14 +265,14 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson",
@@ -289,11 +301,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "dhol",
+     "second": "dhol drum"
+    }
    },
    "songs": {
     "grade": "one",
@@ -313,14 +329,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 3,
+   "not_compared": 0,
    "one": 6
   }
  },
  "more": "d/luddi.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

@@ -1,6 +1,6 @@
 # Kalamatianos — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
@@ -145,8 +145,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader.
-NARRATION: Teachers of this dance warn against: landing on the left foot
 NARRATION: Teachers of this dance warn against: going to the front or back of the dance circle incorrectly
+NARRATION: Teachers of this dance warn against: landing on the left foot
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -216,8 +216,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader.
-NARRATION: Teachers of this dance warn against: landing on the left foot
 NARRATION: Teachers of this dance warn against: going to the front or back of the dance circle incorrectly
+NARRATION: Teachers of this dance warn against: landing on the left foot
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -285,8 +285,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader.
-NARRATION: Teachers of this dance warn against: landing on the left foot
 NARRATION: Teachers of this dance warn against: going to the front or back of the dance circle incorrectly
+NARRATION: Teachers of this dance warn against: landing on the left foot
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -333,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 3
-Cues: step behind; step up; rocking horse; step forward with our right; cross and walk four steps; open back step open back step; 1 behind 2; 7 8 rocker step
-Common mistakes the studied teachers name: landing on the left foot; going to the front or back of the dance circle incorrectly
+Cues: step behind; step up; rocking horse; 1 behind 2; 7 8 rocker step; step forward with our right; cross and walk four steps; open back step open back step
+Common mistakes the studied teachers name: going to the front or back of the dance circle incorrectly; landing on the left foot
 
 Sources (5): https://en.wikipedia.org/wiki/Kalamatianos; https://www.wikidata.org/wiki/Q1721946; https://es.wikipedia.org/wiki/Kalamatianos; https://fr.wikipedia.org/wiki/Kalamatianos; https://de.wikipedia.org/wiki/Kalamatianos

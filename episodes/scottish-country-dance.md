@@ -1,6 +1,6 @@
 # Scottish country dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Skip-change of step
 NARRATION: Pas de basque
-NARRATION: Count it: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars.
+NARRATION: Count it: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars. The meter is 2/2, 2/4, 6/8, or 4/4 depending on the dance type.
+NARRATION: Count: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing. The meter is 2/2, 2/4, 6/8, or 4/4 depending on the dance type.
 NARRATION: Rhythm pattern: Fast-paced lively pulses for reels and jigs; slower, tempered tempos for strathspeys..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,14 +125,14 @@ NARRATION: Footwork from the sources: Skip-change of step in quick-time dances, 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Strathspey travelling step
 NARRATION: Step 4: Common schottische setting step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +148,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars. The meter is 2/2, 2/4, 6/8, or 4/4 depending on the dance type.
+NARRATION: Count: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing. The meter is 2/2, 2/4, 6/8, or 4/4 depending on the dance type.
 NARRATION: Rhythm pattern: Fast-paced lively pulses for reels and jigs; slower, tempered tempos for strathspeys..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +191,7 @@ NARRATION: Step 1: Slip step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Skip-change of step: A travelling step used in quick-time dances involving a hop and progressive foot placement.
@@ -199,7 +199,7 @@ NARRATION: Pas de basque: A setting step used in quick time executed on the spot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,7 +215,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move in coordinated sets (longwise, square, triangular) maintaining covering and spatial awareness across multi-bar figures.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -245,7 +245,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars. The meter is 2/2, 2/4, 6/8, or 4/4 depending on the dance type.
+NARRATION: Count: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing. The meter is 2/2, 2/4, 6/8, or 4/4 depending on the dance type.
 NARRATION: Rhythm pattern: Fast-paced lively pulses for reels and jigs; slower, tempered tempos for strathspeys..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,7 +259,7 @@ NARRATION: Step 2: Slip step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Strathspey travelling step: A gliding travelling step executed to slower strathspey music.
@@ -267,7 +267,7 @@ NARRATION: Grand Chain: A progressive figure where partners give right and left 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,7 +283,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move in coordinated sets (longwise, square, triangular) maintaining covering and spatial awareness across multi-bar figures.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -320,7 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
-Counting: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing
+Demonstration: views used by most teachers: overhead, front; tempo progression: full
+Cues: set to your partner; turn your partner; right hands across; left hands across
 
 Sources (8): https://en.wikipedia.org/wiki/Scottish_country_dance; https://www.wikidata.org/wiki/Q1430164; https://fr.wikipedia.org/wiki/Danse_écossaise; https://de.wikipedia.org/wiki/Scottish_Country_Dance; https://it.wikipedia.org/wiki/Ballo_tradizionale_scozzese; https://archive.org/details/scottishcountryd00mill; https://archive.org/details/scottishcountryd28unse; https://archive.org/details/scottishcountryd02unse

@@ -1,6 +1,6 @@
 # Maruni — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; teaching steps written out
 
@@ -314,7 +314,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8 and 1 through 16
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 16
-Cues: 5-6-7-go; push; slow slow; left hand; right hand; flip; roll
+Cues: left hand; right hand; flip; roll; 5-6-7-go; push; slow slow
 Common mistakes the studied teachers name: moving both knees too much without focusing on the front knee; confusion when combining hands and legs
 
 Sources (3): https://en.wikipedia.org/wiki/Maruni; https://www.wikidata.org/wiki/Q6777970; https://archive.org/details/c6fe7937-03a4-4388-8652-f2b1829af7da

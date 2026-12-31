@@ -557,6 +557,84 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "pdP4I01Mrsc",
+   "url": "https://www.youtube.com/watch?v=pdP4I01Mrsc",
+   "title": "Trying to learn the traditional dance \"Pentozali\" - Πεντοζάλι",
+   "channel": "Different Together",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "Greek",
+   "counting_scheme": "the dance is performed to the rhythm of the music without ex",
+   "parts": [
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "intro",
+     "note": "The teacher and students stand in a line with arms on shoulders."
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "follow_along",
+     "note": "The group performs the basic steps of the dance together."
+    },
+    {
+     "t": "2:52",
+     "seconds": 172,
+     "segment": "other",
+     "note": "The teacher performs an acrobatic leap while the students continue the basic step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "description": "A rhythmic step involving weight transfer and small hops."
+    }
+   ],
+   "teacher_style": "The teacher demonstrates the steps in a group setting with students. He leads the dance and provides visual guidance through repetition.",
+   "distinctive_method": "The teacher uses a group-based, follow-along approach without verbal instruction or breakdown.",
+   "what_works": [
+    "The teacher performs the steps in a group, allowing students to follow along visually."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation or breakdown of the steps makes it difficult to learn the specific technique."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "A male dancer performs a high, acrobatic leap while holding the hand of another dancer.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 39,
+     "end_s": 49,
+     "topic": "movement",
+     "observation": "A group of dancers in traditional clothing performs a rhythmic, repetitive step in a line.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 252,
+     "end_s": 258,
+     "topic": "movement",
+     "observation": "The lead dancer performs a high, acrobatic leap while the other dancers continue the basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -634,6 +712,6 @@
   "polished": false,
   "file": "episodes/pentozali.json"
  },
- "fingerprint": "67233a759d913246",
- "updated": "2026-12-30"
+ "fingerprint": "fd231c43f9b99005",
+ "updated": "2026-12-31"
 }

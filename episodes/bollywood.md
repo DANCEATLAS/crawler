@@ -1,6 +1,6 @@
 # Bollywood — episode pack
 
-*Status: draft · built 2026-12-29 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -287,6 +287,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: the teacher does not use a formal counting scheme, instead r
 Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: lets start with arms; keep arms tight; get up get up move yourself; shake them do it shake the chest; activate arms; activate legs; activate belly; step and back; soft shuffle; cross kick; overhead hits; reach and squat
+Cues: lets start with arms; get up get up move yourself; shake them do it shake the chest; activate arms; activate legs; activate belly; step and back; soft shuffle; cross kick; overhead hits; reach and squat; lets warm up
 
 Sources (2): https://en.wikipedia.org/wiki/Hindi_dance_music; https://www.wikidata.org/wiki/Q5766029

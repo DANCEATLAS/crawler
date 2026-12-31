@@ -1,6 +1,6 @@
 # Waacking — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -119,7 +119,7 @@ NEEDS: tempo
 NARRATION: Step 1: Arm Whack: rhythmic strike bringing forearm and hand sharply over the head
 NARRATION: Step 2: Rotational Overhead Sweep: continuous circular winding of arms around the crown and neck
 NARRATION: Footwork from the sources: Rhythmic stepping and weight shifts supporting torso orientation, influenced by jazz and club social steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -141,7 +141,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression
-NARRATION: Teachers of this dance warn against: going outwards instead of staying close to the ears
+NARRATION: Teachers of this dance warn against: moving the head while performing the overhead move
+NARRATION: Teachers of this dance warn against: flexing the hands too much
+NARRATION: Teachers of this dance warn against: back should not be bent like that but should be nice and straight
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -187,7 +189,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Arm Whack: rhythmic strike bringing forearm and hand sharply over the head
 NARRATION: Step 2: Rotational Overhead Sweep: continuous circular winding of arms around the crown and neck
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -212,7 +214,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression
-NARRATION: Teachers of this dance warn against: going outwards instead of staying close to the ears
+NARRATION: Teachers of this dance warn against: moving the head while performing the overhead move
+NARRATION: Teachers of this dance warn against: flexing the hands too much
+NARRATION: Teachers of this dance warn against: back should not be bent like that but should be nice and straight
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -258,7 +262,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hollywood Diva Pose: sudden frozen stylized silhouette imitating classic film screen actors
 NARRATION: Step 2: Rhythmic Extension: extending arms explosively outward to music accents before returning to overhead rotation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -280,7 +284,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression
-NARRATION: Teachers of this dance warn against: going outwards instead of staying close to the ears
+NARRATION: Teachers of this dance warn against: moving the head while performing the overhead move
+NARRATION: Teachers of this dance warn against: flexing the hands too much
+NARRATION: Teachers of this dance warn against: back should not be bent like that but should be nice and straight
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -324,10 +330,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: down; back; out; up; hold the position; hit the points; from the start; roll your arm up; touch your hand to the shoulder; push it away; hit the back of your shoulder
-Common mistakes the studied teachers name: going outwards instead of staying close to the ears
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → half → full; repetitions per step: about 8
+Cues: hit the back of your shoulder; hit the back of your shoulders; keep your head still; keep your elbows fixed; keep your hands relaxed; roll it up; waack out; roll from your elbows; this video is mirrored for you to easily follow; pay attention in all the waacking drills; practice this a few times; down
+Common mistakes the studied teachers name: moving the head while performing the overhead move; flexing the hands too much; back should not be bent like that but should be nice and straight; going outwards instead of staying close to the ears
 
 Sources (5): https://en.wikipedia.org/wiki/Waacking; https://www.wikidata.org/wiki/Q2600651; https://fr.wikipedia.org/wiki/Waacking; https://pt.wikipedia.org/wiki/Whacking; https://de.wikipedia.org/wiki/Waacking

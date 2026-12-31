@@ -2,7 +2,7 @@
  "slug": "poco-poco",
  "name": "Poco-poco",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-11-12T17:47:00Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -785,23 +785,24 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, mirror",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "right foot open left foot close",
    "open close open clap",
+   "satu dua tiga empat lima enam tujuh delapan",
+   "front close back close",
    "1-2-3",
    "tutup",
    "putar",
-   "wave",
-   "satu dua tiga empat lima enam tujuh delapan"
+   "wave"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -810,6 +811,7 @@
    "layering",
    "breakdown",
    "slow_practice",
+   "follow_along",
    "music_practice",
    "recap"
   ],
@@ -823,6 +825,21 @@
     "name": "Front and back step",
     "counts": "1-2-3-4",
     "description": "Stepping forward and backward in place."
+   },
+   {
+    "name": "Poco-Poco Basic Step",
+    "counts": "1-8",
+    "description": "Stepping and turning through 8 counts in multiple directions."
+   },
+   {
+    "name": "Basic side steps",
+    "counts": "1-2-3-4",
+    "description": "Two small steps opening to the right and left"
+   },
+   {
+    "name": "Front and back steps",
+    "counts": "1-2-3-4",
+    "description": "Stepping forward and backward with close steps"
    },
    {
     "name": "step 3",
@@ -853,23 +870,6 @@
     "counts": "1-2-3-4",
     "description": "step right then left, kick forward; arms bent at chest level, punch forward",
     "t": "5:25"
-   },
-   {
-    "name": "step 11",
-    "counts": "1-2-3-4",
-    "description": "lift left leg, step back right; arms raised, wave body",
-    "t": "6:18"
-   },
-   {
-    "name": "step 12",
-    "counts": "1-2-3-4",
-    "description": "step right back, left back; punch forward right, then left, wave arms",
-    "t": "6:46"
-   },
-   {
-    "name": "Poco-Poco Basic Step",
-    "counts": "1-8",
-    "description": "Stepping and turning through 8 counts in multiple directions."
    }
   ]
  },
@@ -889,6 +889,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9dae66cbf71690a617d51b4fe446c0800403faccf86fdfdfc9d39ac2459727c3",
+ "input_fingerprint": "ba18afa27cf1ceb16a3fd6f5d5d488275489f05855b1fe4d4c72afbbea51a25e",
  "hero_checked": "pass"
 }

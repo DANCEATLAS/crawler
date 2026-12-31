@@ -2,7 +2,7 @@
  "slug": "verbunkos",
  "version": 4,
  "fingerprint": "f949c923e404a534",
- "asked_at": "2026-12-31T04:23:09Z",
+ "asked_at": "2026-12-31T18:37:48Z",
  "human_verified": false,
  "read_against": [
   {
@@ -34,20 +34,124 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The name verbunkos is derived from the German word Werbung, meaning recruitment.",
+   "stands_on": "https://en.wikipedia.org/wiki/Verbunkos",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Verbunkos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O nome provém da palavra alemã \"Werben\" que significa \"alistar-se na Marinha\"; verbunkos é o recrutador."
+    }
+   ]
+  },
+  {
+   "text": "The dance was performed during military recruitment before Habsburg conscription was introduced in 1849.",
+   "stands_on": "https://en.wikipedia.org/wiki/Verbunkos",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A dozen hussars performed the dance in stages, ending with jumps and spur clicks by the youngest soldiers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Verbunkos",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Verbunkos music typically pairs a slow lassú section with a fast friss section.",
+   "stands_on": "https://en.wikipedia.org/wiki/Verbunkos",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "János Bihari was a Romani violinist who composed 84 surviving works and played at the Congress of Vienna in 1814.",
+   "stands_on": "https://en.wikipedia.org/wiki/Verbunkos",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Verbunkos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El compositor gitano János Bihari es el más conocido compositor e intérprete de verbunkos. Se conservan 84 composiciones de su mano. Bihari fue un gran violinista durante toda su vida y tocó en la corte de Viena durante el Congreso de Viena de 1814."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Verbunkos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O compositor cigano János Bihari é o mais conhecido compositor e intérprete de verbunkos. Há 84 composições conhecidas da sua autoria. Bihari foi um grande violinista durante toda a sua vida e tocou na corte de Viena durante o Congresso de Viena de 1814."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Hungarian village traditions, verbunk variants share hand-slapping on boots as a key feature.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Verbunkos",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The verbunkos style heavily influenced the operas Hunyadi László and Bánk bán by Ferenc Erkel.",
+   "stands_on": "https://de.wikipedia.org/wiki/Verbunkos",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Verbunkos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Las óperas más exitosas fueron las de Ferenc Erkel, principalmente László Hunyadi y Bánk bán, que fueron fuertemente influidas por este género."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Verbunkos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "As óperas de maior êxito foram as de Ferenc Erkel (nomeadamente as óperas László Hunyadi e Bánk bán) foram fortemente influenciadas por este género."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Béla Bartók titled the first movement of his 1938 trio Contrasts 'Verbunkos'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Verbunkos",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Verbunkos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los Contrastes de Béla Bartók (1938), un trío para clarinete, piano y violín, consisten en tres movimientos de los cuales el primero se conoce como Verbunkos."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Verbunkos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Os Contrastes de Béla Bartók (1938), um trio para clarinete, piano e violino consistem em três movimentos dos quais o primeiro é conhecido como Verbunkos."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 7,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 6,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

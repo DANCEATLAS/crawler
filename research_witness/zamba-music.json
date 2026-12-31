@@ -2,7 +2,7 @@
  "slug": "zamba-music",
  "version": 4,
  "fingerprint": "7849e0e96ecf5374",
- "asked_at": "2026-12-31T04:23:31Z",
+ "asked_at": "2026-12-31T18:38:24Z",
  "human_verified": false,
  "read_against": [
   {
@@ -36,20 +36,110 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The zamba was proposed as the national dance of Argentina.",
+   "stands_on": "https://es.wikipedia.org/wiki/Zamba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name zamba refers to the colonial term zambo, denoting mixed Amerindian and African ancestry.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zamba_(artform)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Zamba_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Name „Zamba“ bezieht sich auf eine koloniale Bezeichnung für Zambo (Menschen, die Nachkommen von Indianern und Afrikanern sind)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance entered Argentina between 1825 and 1830 via Upper Peru into Jujuy, Salta, and Tucumán, and via Chile into Mendoza.",
+   "stands_on": "https://es.wikipedia.org/wiki/Zamba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers make contact solely through the use of white handkerchiefs.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Zamba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Carlos Vega established the three principal coreographic figures of the zamacueca variants as vuelta entera, media vuelta, and arresto.",
+   "stands_on": "https://es.wikipedia.org/wiki/Zamba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm of zamba is played on the bombo legüero by striking both the hide and the wood.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Zamba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "At the conclusion of the second part, the gentleman crowns the lady by placing his handkerchief behind her head.",
+   "stands_on": "https://es.wikipedia.org/wiki/Zamba",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 8,
   "names_nothing": 0,
   "from_its_own_source": 2,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Zamba",
+   "quote": "Elle a été proposée comme la danse nationale du pays.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Zamba",
+   "quote": "Zamba, zambos désignait à l'origine les métisses.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Zamba_(artform)",
+   "quote": "It came to Argentina through Upper Peru, a region that is modern day Bolivia and through Chile between 1825 and 1830.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Zamba",
+   "quote": "La zamacueca arriva au Chili vers 1824, puis à Mendoza et entra au nord de l'Argentine depuis la Bolivie.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Zamba_(artform)",
+   "quote": "The zamba also requires a handkerchief.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

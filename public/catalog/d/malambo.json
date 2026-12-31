@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "malambo",
  "name": "Malambo",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -341,15 +341,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -613,6 +608,390 @@
    }
   },
   {
+   "youtube_id": "93FhdZX2Wv8",
+   "url": "https://www.youtube.com/watch?v=93FhdZX2Wv8",
+   "title": "CRISTIAN MALDONADO - APRENDER MALAMBO NORTEÑO - MUDANZA #8",
+   "channel": "Cristian Maldonado Malambo",
+   "analysed_on": "2026-12-31",
+   "level": "intermediate",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Title card for Mudanza 8"
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "other",
+     "note": "Fonetica audio demonstration"
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "full_demo",
+     "note": "Demonstration at 83 BPM from front and back"
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "Ejercicio 1 demonstrated from front and back"
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "breakdown",
+     "note": "Ejercicio 2 demonstrated from front and back"
+    },
+    {
+     "t": "2:17",
+     "seconds": 137,
+     "segment": "breakdown",
+     "note": "Ejercicio 3 demonstrated from front and back"
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "breakdown",
+     "note": "Ejercicio 4 demonstrated from front and back"
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "layering",
+     "note": "Ensamble showing all exercises combined"
+    },
+    {
+     "t": "4:20",
+     "seconds": 260,
+     "segment": "music_practice",
+     "note": "Option 1 at 70 BPM"
+    },
+    {
+     "t": "4:48",
+     "seconds": 288,
+     "segment": "music_practice",
+     "note": "Option 2 at 90 BPM"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ejercicio 1",
+     "description": "First component exercise of mudanza 8"
+    },
+    {
+     "name": "Ejercicio 2",
+     "description": "Second component exercise of mudanza 8"
+    },
+    {
+     "name": "Ejercicio 3",
+     "description": "Third component exercise of mudanza 8"
+    },
+    {
+     "name": "Ejercicio 4",
+     "description": "Fourth component exercise of mudanza 8"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates footwork silently with on-screen titles and percussion audio tracks. Each exercise is presented from multiple angles.",
+   "distinctive_method": "Silent instructional format using on-screen exercise numbers, tempo indicators, and split-screen ensambles instead of verbal explanation.",
+   "what_works": [
+    "Clear multi-angle views",
+    "Breaking down the mudanza into numbered exercises",
+    "Progressive tempo options"
+   ],
+   "what_hinders": [
+    "No spoken instruction or counts",
+    "No detailed verbal breakdown of foot placements"
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 44,
+     "topic": "movement",
+     "observation": "Instructor performs the full mudanza facing forward on a wooden platform",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "upper body posture details due to framing",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "9J5s4AQ-veU",
+   "url": "https://www.youtube.com/watch?v=9J5s4AQ-veU",
+   "title": "CRISTIAN MALDONADO - APRENDER MALAMBO NORTEÑO - MUDANZA #7",
+   "channel": "Cristian Maldonado Malambo",
+   "analysed_on": "2026-12-31",
+   "level": "intermediate",
+   "language": "Spanish",
+   "counting_scheme": "phonetic / 1-4",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Title screen for Mudanza 7"
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "other",
+     "note": "Fonetica audio demonstration"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "full_demo",
+     "note": "Full demonstration at 83 BPM from front and back"
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "breakdown",
+     "note": "Exercise 1 from front and back"
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "Exercise 2 from front and back"
+    },
+    {
+     "t": "2:14",
+     "seconds": 134,
+     "segment": "breakdown",
+     "note": "Exercise 3 from front and back"
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "breakdown",
+     "note": "Exercise 4 from front and back"
+    },
+    {
+     "t": "3:28",
+     "seconds": 208,
+     "segment": "layering",
+     "note": "Ensemble of all four exercises combined"
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "music_practice",
+     "note": "Rhythmic practice at 70 BPM and 90 BPM"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ejercicio 1",
+     "counts": "1-4",
+     "description": "First exercise sequence of Mudanza 7"
+    },
+    {
+     "name": "Ejercicio 2",
+     "counts": "1-4",
+     "description": "Second exercise sequence of Mudanza 7"
+    },
+    {
+     "name": "Ejercicio 3",
+     "counts": "1-4",
+     "description": "Third exercise sequence of Mudanza 7"
+    },
+    {
+     "name": "Ejercicio 4",
+     "counts": "1-4",
+     "description": "Fourth exercise sequence of Mudanza 7"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates footwork patterns systematically from different angles, breaking down exercises sequentially before assembling them. Voiceover audio provides counts and phonetic sounds while visual demonstrations show exact rhythmic steps.",
+   "distinctive_method": "Instruction relies entirely on visual demonstration, phonetic sound previews, and multi-angle repetition without spoken instructional dialogue.",
+   "what_works": [
+    "Clear visual breakdown of exercises from both front and back angles",
+    "Progressive tempo changes from 70 to 90 BPM"
+   ],
+   "what_hinders": [
+    "No verbal explanation or instruction, only title cards and demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 33,
+     "end_s": 43,
+     "topic": "movement",
+     "observation": "Performer stomps and brushes feet on wooden board facing front",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 47,
+     "end_s": 57,
+     "topic": "movement",
+     "observation": "Performer executes footwork sequence facing away from camera",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "upper body posture nuances",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 103,
+     "end_s": 114,
+     "topic": "movement",
+     "observation": "Demonstration of exercise 1 footwork pattern from front view",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "ankle tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 124,
+     "end_s": 134,
+     "topic": "movement",
+     "observation": "Demonstration of exercise 1 footwork pattern from back view",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "foot pressure distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "BQVetEOoqYM",
+   "url": "https://www.youtube.com/watch?v=BQVetEOoqYM",
+   "title": "CRISTIAN MALDONADO - APRENDER MALAMBO NORTEÑO - MUDANZA # 6",
+   "channel": "Cristian Maldonado Malambo",
+   "analysed_on": "2026-12-31",
+   "level": "intermediate",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen for Mudanza 6"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "other",
+     "note": "Fonetica - rhythmic sound demonstration"
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "full_demo",
+     "note": "Demonstration at 83 BPM from front and back"
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "breakdown",
+     "note": "Ejercicio 1 from front and back"
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "Ejercicio 2 from front and back"
+    },
+    {
+     "t": "2:15",
+     "seconds": 135,
+     "segment": "breakdown",
+     "note": "Ejercicio 3 from front and back"
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "breakdown",
+     "note": "Ejercicio 4 from front and back"
+    },
+    {
+     "t": "3:28",
+     "seconds": 208,
+     "segment": "layering",
+     "note": "Ensamble combining all exercises"
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "music_practice",
+     "note": "Option 1 at 70 BPM and Option 2 at 90 BPM"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Mudanza 6 - Ejercicio 1",
+     "description": "First exercise of mudanza 6 footwork combination."
+    },
+    {
+     "name": "Mudanza 6 - Ejercicio 2",
+     "description": "Second exercise of mudanza 6 footwork combination."
+    },
+    {
+     "name": "Mudanza 6 - Ejercicio 3",
+     "description": "Third exercise of mudanza 6 footwork combination."
+    },
+    {
+     "name": "Mudanza 6 - Ejercicio 4",
+     "description": "Fourth exercise of mudanza 6 footwork combination."
+    }
+   ],
+   "teacher_style": "The instructor demonstrates mudanzas with phonetic accompaniment and progressive exercise breakdowns from multiple angles. Instruction relies on silent visual demonstration and rhythmic pacing without verbal explanation.",
+   "distinctive_method": "Using phonetic rhythm sounds at the beginning to establish the cadence before showing the footwork.",
+   "what_works": [
+    "Clear breakdown of exercises into numbered parts",
+    "Multiple viewing angles including front and back",
+    "Progressive tempo options"
+   ],
+   "what_hinders": [
+    "Lack of verbal instruction or count cues",
+    "Fast pacing without slow-motion breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 44,
+     "topic": "movement",
+     "observation": "Instructor performs full sequence on wooden board facing front",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement details due to speed",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 58,
+     "end_s": 76,
+     "topic": "movement",
+     "observation": "Instructor breaks down exercise 1 facing front",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer subtlety",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 118,
+     "end_s": 136,
+     "topic": "movement",
+     "observation": "Instructor demonstrates exercise 1 from the back view",
+     "viewpoint": "back",
+     "cannot_infer": "upper body posture details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "K4ga7LaE8Ao",
    "url": "https://www.youtube.com/watch?v=K4ga7LaE8Ao",
    "title": "Aprender Malambo  sureño mudanza 1 / Cristian Maldonado",
@@ -693,6 +1072,275 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "PMn0G7GhRIs",
+   "url": "https://www.youtube.com/watch?v=PMn0G7GhRIs",
+   "title": "APRENDER MALAMBO NORTEÑO - MUDANZA # 3 - CRISTIAN MALDONADO -",
+   "channel": "Cristian Maldonado Malambo",
+   "analysed_on": "2026-12-31",
+   "level": "intermediate",
+   "language": "Spanish",
+   "counting_scheme": "the teacher does not use verbal counts, relying on the rhyth",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the third mudanza."
+    },
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "full_demo",
+     "note": "The teacher performs the full mudanza from the front."
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "full_demo",
+     "note": "The teacher performs the full mudanza from the back."
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the mudanza into four distinct exercises."
+    },
+    {
+     "t": "2:58",
+     "seconds": 178,
+     "segment": "other",
+     "note": "The teacher combines the four exercises into a single sequence."
+    },
+    {
+     "t": "3:14",
+     "seconds": 194,
+     "segment": "music_practice",
+     "note": "The teacher performs the sequence at two different tempos (70 BPM and 90 BPM)."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Mudanza #3",
+     "description": "A sequence of four distinct percussive footwork exercises combined into a single routine."
+    }
+   ],
+   "teacher_style": "The teacher presents the material in a highly structured, systematic manner, focusing on clear, repetitive demonstrations. He uses minimal verbal instruction, relying instead on visual cues and consistent repetition to guide the student through the choreography.",
+   "distinctive_method": "The teacher uses a purely visual, non-verbal approach, relying on the repetition of the entire sequence and its constituent parts from multiple angles to facilitate learning.",
+   "what_works": [
+    "The clear, repetitive demonstrations from both front and back angles make it easy to follow the footwork.",
+    "The breakdown of the complex sequence into four manageable exercises helps in learning the routine."
+   ],
+   "what_hinders": [
+    "The lack of verbal cues or explanations makes it difficult to understand the mechanics of the steps.",
+    "The absence of counting or rhythmic guidance can make it challenging to time the movements correctly."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher performs a series of percussive footwork steps, including stomps and brushes, while maintaining a steady, upright posture.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "The exact weight distribution and the subtle nuances of the footwork are difficult to discern due to the camera angle and the speed of the movements.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 15,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teacher repeats the same sequence of steps from a back view, allowing for a clearer observation of the footwork patterns.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "The precise timing and the force of the stomps are not fully captured.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 29,
+     "end_s": 40,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the mudanza into individual exercises, demonstrating each one separately before combining them.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "The rationale behind the specific sequence of exercises is not explained.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 258,
+     "end_s": 270,
+     "topic": "teaching",
+     "observation": "The teacher combines the four previously taught exercises into a single, fluid sequence.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "The transition between the exercises is not explicitly taught, only demonstrated.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "The teacher performs the sequence at a slower tempo (70 BPM) to emphasize the rhythm and the precision of the steps.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "The impact of the slower tempo on the overall aesthetic and the energy of the dance is not clear.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 342,
+     "end_s": 355,
+     "topic": "movement",
+     "observation": "The teacher performs the sequence at a faster tempo (90 BPM), demonstrating the increased intensity and the need for greater control.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "The physical demands and the potential for errors at this higher tempo are not addressed.",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "dnTmnJMdNN4",
+   "url": "https://www.youtube.com/watch?v=dnTmnJMdNN4",
+   "title": "CRISTIAN MALDONADO - APRENDER MALAMBO NORTEÑO - MUDANZA # 4",
+   "channel": "Cristian Maldonado Malambo",
+   "analysed_on": "2026-12-31",
+   "level": "intermediate",
+   "language": "Spanish",
+   "counting_scheme": "none used",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Title card for Mudanza 4"
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "full_demo",
+     "note": "Full demonstration of the sequence at 83 BPM"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "breakdown",
+     "note": "Breakdown of exercise 1"
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "Breakdown of exercise 2"
+    },
+    {
+     "t": "2:15",
+     "seconds": 135,
+     "segment": "breakdown",
+     "note": "Breakdown of exercise 3"
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "breakdown",
+     "note": "Breakdown of exercise 4"
+    },
+    {
+     "t": "3:28",
+     "seconds": 208,
+     "segment": "full_demo",
+     "note": "Full assembly of all exercises"
+    },
+    {
+     "t": "3:48",
+     "seconds": 228,
+     "segment": "music_practice",
+     "note": "Practice at 70 BPM"
+    },
+    {
+     "t": "4:11",
+     "seconds": 251,
+     "segment": "music_practice",
+     "note": "Practice at 90 BPM"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Mudanza 4",
+     "description": "A sequence of four distinct zapateado exercises performed in succession."
+    }
+   ],
+   "teacher_style": "The teacher presents a structured, technical breakdown of specific dance sequences. He uses a minimalist approach, focusing on clear visual demonstrations from multiple angles without verbal instruction.",
+   "distinctive_method": "The teacher uses a purely visual, non-verbal instructional style, relying on repeated, multi-angle demonstrations and tempo variations to convey the choreography.",
+   "what_works": [
+    "Clear, consistent camera angles",
+    "Logical progression from individual exercises to full sequence",
+    "Visual labels for tempo and exercise number"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation or counting",
+    "Fast-paced movement makes it difficult to track foot placement"
+   ],
+   "evidence": [
+    {
+     "start_s": 33,
+     "end_s": 43,
+     "topic": "movement",
+     "observation": "The dancer performs a series of rapid, percussive foot strikes while maintaining a stable upper body.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 47,
+     "end_s": 58,
+     "topic": "movement",
+     "observation": "The same sequence is repeated from a back view, showing the weight distribution and heel-toe contact.",
+     "viewpoint": "back, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 104,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "The dancer isolates the first exercise, emphasizing the rhythmic pattern of the zapateado.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 123,
+     "end_s": 135,
+     "topic": "movement",
+     "observation": "The first exercise is shown from the back, highlighting the precision of the footwork.",
+     "viewpoint": "back, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 332,
+     "end_s": 342,
+     "topic": "movement",
+     "observation": "The four exercises are combined into a single, fluid sequence.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 356,
+     "end_s": 408,
+     "topic": "movement",
+     "observation": "The full sequence is performed at a slower tempo of 70 BPM.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -764,6 +1412,6 @@
   "polished": false,
   "file": "episodes/malambo.json"
  },
- "fingerprint": "039237b0a2544d04",
- "updated": "2026-12-30"
+ "fingerprint": "7592964e40accc54",
+ "updated": "2026-12-31"
 }

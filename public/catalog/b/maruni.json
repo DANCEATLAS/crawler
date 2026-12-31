@@ -170,7 +170,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -180,14 +180,18 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "ornaments",
+     "second": "decorative jewelry"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -213,7 +217,7 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "lesson",
      "film"
@@ -241,11 +245,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Basuri (flute)",
+     "second": "flute"
+    }
    },
    "songs": {
     "grade": "one",
@@ -254,7 +262,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -266,14 +274,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 4,
+   "not_compared": 1,
    "one": 6
   }
  },
  "more": "d/maruni.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

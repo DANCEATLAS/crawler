@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "baroque-dance",
  "name": "Baroque dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -129,6 +129,13 @@
    ]
   },
   "tutorials": [
+   {
+    "youtube_id": "F1pO8SAIw78",
+    "title": "Baroque dance arms tutorial",
+    "channel": "Kitty Deluxe",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
    {
     "youtube_id": "4pTo1WZucZQ",
     "title": "The Bourée Achille part 1 - Baroque dance class",
@@ -388,18 +395,13 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "signature_moves": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -528,6 +530,250 @@
     "asked_on": "2026-12-13",
     "checked_by_a_person": false
    },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "F1pO8SAIw78",
+   "url": "https://www.youtube.com/watch?v=F1pO8SAIw78",
+   "title": "Baroque dance arms tutorial",
+   "channel": "Kitty Deluxe",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher does not use a formal counting scheme, but descr",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the basic Baroque dance arm positions."
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the arm movements for a pirouette."
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "The teacher combines the arm movements with the footwork for a pirouette."
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "slow_practice",
+     "note": "The teacher demonstrates the full sequence of steps slowly."
+    },
+    {
+     "t": "1:58",
+     "seconds": 118,
+     "segment": "full_demo",
+     "note": "The teacher performs the sequence from a different angle."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pirouette",
+     "description": "A turn performed with specific arm movements."
+    },
+    {
+     "name": "Contretemps",
+     "description": "A step that transitions back to the starting position."
+    },
+    {
+     "name": "Jeté",
+     "description": "A jump with a flick of the wrist at the end."
+    }
+   ],
+   "cues": [
+    "Keep your elbows and upper arm lifted",
+    "Don't let the elbow drop",
+    "Don't practice until you have the footwork down"
+   ],
+   "images": [
+    "gentle curve"
+   ],
+   "common_mistakes": [
+    "Dropping the elbow during the arm movement"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technical precision. She demonstrates movements from multiple angles to ensure the viewer understands the correct form.",
+   "distinctive_method": "The teacher emphasizes the importance of mastering the footwork before adding the arm movements.",
+   "what_works": [
+    "Clear verbal instructions",
+    "Demonstrations from multiple angles",
+    "Breaking down complex movements into smaller parts"
+   ],
+   "what_hinders": [
+    "Lack of formal counting"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic arm position with a gentle curve and lifted elbows.",
+     "viewpoint": "front, mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the arm movement for a pirouette, bringing one arm up in front of the sternum.",
+     "viewpoint": "front, mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork for a pirouette.",
+     "viewpoint": "back",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 132,
+     "end_s": 142,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the full sequence of steps, including the pirouette, contretemps, and jeté.",
+     "viewpoint": "front, mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 158,
+     "end_s": 168,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the sequence from the side.",
+     "viewpoint": "side",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 210,
+     "topic": "movement",
+     "observation": "The teacher performs the full sequence again.",
+     "viewpoint": "back",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "HSgx7tBsVOU",
+   "url": "https://www.youtube.com/watch?v=HSgx7tBsVOU",
+   "title": "Présentation du cours de danse baroque",
+   "channel": "Les Jardins Chorégraphiques",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "fr",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the Baroque dance course."
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "context",
+     "note": "Teacher explains the four parts of each course: warmup, learning, history, and meeting."
+    }
+   ],
+   "teacher_style": "The teacher presents the course structure clearly and methodically in French, detailing the four-week program. She speaks in a warm and encouraging tone while explaining the weekly modules.",
+   "distinctive_method": "Structuring a dance course around four distinct online components including historical context and a live Zoom meeting.",
+   "what_works": [
+    "Clear breakdown of course weeks and module structure"
+   ],
+   "what_hinders": [
+    "No physical demonstration of steps in this presentation video"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 44,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a painting explaining the curriculum using hand gestures to count points.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "any dance steps or physical technique",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "JEkPQN_fzqs",
+   "url": "https://www.youtube.com/watch?v=JEkPQN_fzqs",
+   "title": "Introduction to Les Jardins' Studio - Online platform on baroque dance classes",
+   "channel": "Les Jardins Chorégraphiques",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction of the two teachers and Studio Les Jardins"
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "context",
+     "note": "Overview of content included in the platform such as warm-ups and step descriptions"
+    },
+    {
+     "t": "1:06",
+     "seconds": 66,
+     "segment": "other",
+     "note": "Explanation of the mini-courses subscription option"
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "other",
+     "note": "Explanation of enrolling in a repertoire dance"
+    },
+    {
+     "t": "3:01",
+     "seconds": 181,
+     "segment": "other",
+     "note": "Explanation of full subscription to Les Jardins' Studio"
+    }
+   ],
+   "teacher_style": "The teachers present their online platform with structured sections and clear descriptive overviews. They guide viewers through options ranging from mini-courses to repertoire dances and full subscriptions.",
+   "distinctive_method": "Structuring the online curriculum into distinct progressive tiers like mini-courses, repertoire dances, and full studio subscriptions",
+   "what_works": [
+    "Clear visual overlays and structured categorization of course offerings"
+   ],
+   "what_hinders": [
+    "Platform promotional format rather than a direct dance lesson"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 8,
+     "topic": "teaching",
+     "observation": "Two teachers standing side by side facing the camera and introducing the platform",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "any dance steps or techniques",
+     "verification": "model_candidate"
+    }
+   ],
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -671,11 +917,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/baroque-dance.json"
  },
- "fingerprint": "35003cf78f7e983f",
- "updated": "2026-12-26"
+ "fingerprint": "11b650bdfc34376d",
+ "updated": "2026-12-31"
 }

@@ -1,0 +1,116 @@
+{
+ "slug": "abbots-bromley-horn-dance",
+ "version": 4,
+ "fingerprint": "f27106761b9c7909",
+ "asked_at": "2026-12-31T20:19:07Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "kind": "encyclopedia",
+   "chars": 7696
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Abbots Bromley Horn Dance is a folk dance which takes place each September in the village of Abbots Bromley in Staffordshire, England.",
+   "stands_on": "https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Radiocarbon dating has shown that at least one of the horns dates to the 11th century",
+   "stands_on": "https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1911, Cecil Sharp described the dance as being made up of two main figures.",
+   "stands_on": "https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Comme l'a décrit Cecil Sharp en 1911, la danse comporte dix figures : six danseurs portant les cornes, la Belle Marianne, le hobby horse, le garçon avec un arc et des flèches, et le fou."
+    }
+   ]
+  },
+  {
+   "text": "According to tradition, the horns must not leave the parish.",
+   "stands_on": "https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Unlike many similar customs, which died out and were revived in the 20th century, the horn dance has been practiced continuously since the 18th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Six of the dancers carry reindeer horns; the remaining four take the roles of a hobby horse, Maid Marian, a fool, and a youth with a bow and arrow.",
+   "stands_on": "https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il y a 12 danseurs. Six d'entre eux portent les bois et sont accompagnés d'un musicien jouant de l'accordéon (autrefois un violon), de la Belle Marianne (un homme en robe), du Hobby horse, du Fou (ou Bouffon), d'un jeune avec un arc et une flèche, et d'un autre jeune avec un triangle."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 2,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "quote": "Une analyse au carbone a permis de découvrir que les bois de cerf utilisés dans la danse datent du XIe siècle",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
+   "quote": "Un autre ensemble de bois (cerf rouge) est conservé pour être utilisé lorsque les danseurs sont invités, comme c'est souvent le cas, à se produire en dehors des limites de la paroisse.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "slug": "expressionist-dance",
+ "version": 4,
+ "fingerprint": "b7b9fcf15c873a65",
+ "asked_at": "2026-12-31T21:08:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Expressionist_dance",
+   "kind": "encyclopedia",
+   "chars": 6081
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ausdruckstanz",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Danza_expresionista",
+   "kind": "encyclopedia",
+   "chars": 6833
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_expressionniste",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Espressionismo_(danza)",
+   "kind": "encyclopedia",
+   "chars": 6850
+  },
+  {
+   "url": "https://accelerandobjmd.weebly.com/issue3/smiljana-mandukic",
+   "kind": "study",
+   "chars": 1951,
+   "index": "doaj",
+   "title": "Smiljana Mandukic (1908-1992) Beginning of Modern Dance and Dance Expressionism in Europe"
+  },
+  {
+   "url": "https://doi.org/10.4148/2334-4415.1561",
+   "kind": "study",
+   "chars": 1152,
+   "index": "doaj",
+   "title": "Restaging Hysteria: Mary Wigman as Writer and Dancer"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Expressionist dance emerged as a counter-movement to classical ballet at the beginning of the 20th century in Europe.",
+   "stands_on": "https://en.wikipedia.org/wiki/Expressionist_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Isadora Duncan rejected traditional dance shoes, famously stating that one does not play the piano with gloves on.",
+   "stands_on": "https://en.wikipedia.org/wiki/Expressionist_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2014, modern dance, including the stylistic forms of rhythmic and expressive dance, was included in the German List of Intangible Cultural Heritage.",
+   "stands_on": "https://en.wikipedia.org/wiki/Expressionist_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rudolf von Laban was a prominent theoretical figure in the movement, basing his work on metaphysical ideas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Expressionist_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Expressionist dance performances often utilized percussion instruments like drums and xylophones, or were performed in silence.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_expressionniste",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Ausdruckstanz",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Und als Begleitmusik zum Ausdruckstanz wurden neben bekannter Musik Trommeln, Xylophone und alle Arten von Rhythmusinstrumenten verwandt. Es gab sogar Tänze ohne Musik."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Butoh, a Japanese dance form, was inspired by German expressionist dance of the 1950s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Expressionist_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Danza_expresionista",
+   "quote": "Con las formas, mediación del ritmo y el movimiento del estilo de la danza expresionista, en el año 2014 fue añadida a la lista alemana de patrimonio cultural inmaterial en el sentido de la convención para la salvaguardia del patrimonio cul",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Danse_expressionniste",
+   "quote": "La danse contemporaine, ses formes et la part faite au rythme a été inscrite en 2014 au Patrimoine culturel immatériel (au sens de l'UNESCO) de l'Allemagne.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Ausdruckstanz",
+   "quote": "Der Japaner Ōno Kazuo sah Wigman, Kreutzberg und Hoyer tanzen und wurde dadurch (und durch andere Einflüsse) inspiriert, den Butoh zu entwickeln.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

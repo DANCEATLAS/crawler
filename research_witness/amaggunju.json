@@ -1,0 +1,146 @@
+{
+ "slug": "amaggunju",
+ "version": 4,
+ "fingerprint": "b98d2bbdb05b1e5e",
+ "asked_at": "2026-12-31T20:20:21Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Music_of_Uganda",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Música_de_Uganda",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Musica_dell'Uganda",
+   "kind": "encyclopedia",
+   "chars": 5180
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Amaggunju is an exclusive dance developed in the royal palace specifically for the Kabaka.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Uganda",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_de_Uganda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Hay otras como la nankasa y el amaggunju, un baile exclusivo desarrollado en el palacio para el Kabaka ugandés."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Baganda are the largest native nationality in Uganda and their kingdom is ruled by the Kabaka, who serves as the traditional patron of Buganda music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Uganda",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Instruments accompanying Baganda dances include sacred royal drums, the long engalabi drum, the ennanga harp, the entongoli lyre, and the kadingidi fiddle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Uganda",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Music in Uganda is mainly functional, tied to specific events such as royal festivals, marriages, initiations, harvests, and war.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Uganda",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_de_Uganda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La música nativa, como en la mayoría de las regiones africanas, es principalmente funcional. Esto significa que la mayor parte de la misma y las actividades musicales generalmente tienen funciones específicas relacionadas con festividades como el matrimonio, la iniciación, los festivales reales, las cosechas y eventos "
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Singing in Bantu traditions of Uganda commonly employs a call and response structure dating back to the 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Uganda",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_de_Uganda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La música se toca para ser bailada en la comunidad, el estilo del canto de llamada y respuesta entre la comunidad, una fórmula común entre los bantúes del siglo XIX."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Buganda dances such as bakisimba, nankasa, and amaggunju are accompanied by elaborate traditional instrumentation including the madinda xylophone.",
+   "stands_on": "https://it.wikipedia.org/wiki/Musica_dell'Uganda",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Nandujja, Albert Ssempeke, and Evalisto Muyinda are among the notable modern musicians who perform traditional Baganda music.",
+   "stands_on": "https://it.wikipedia.org/wiki/Musica_dell'Uganda",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Theatre Limited was a prominent traditional music group persecuted under Idi Amin's regime, leading members into exile before the Ndere Troupe was sponsored under Museveni.",
+   "stands_on": "https://it.wikipedia.org/wiki/Musica_dell'Uganda",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Música_de_Uganda",
+   "quote": "Los Baganda son el grupo étnico nacional más grande del país.​ El reino formado por cincuenta y dos clanes, está gobernado por un rey, conocido como Kabaka. La kabaka ha sido tradicionalmente los principal mecenas de la música de Buganda.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Música_de_Uganda",
+   "quote": "La batería se usa al unísono con varios instrumentos musicales melódicos que van desde los cordófonos como el arpa ennanga y la lira entongoli a los lamelófonos, aerófonos e idiófonos y el violín de fabricación local llamado kadingidi.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Música_de_Uganda",
+   "quote": "Los Baganda tienen una variedad de bailes vibrantes que acompañan a la elaborada instrumentación. La danza bakisimba es la más común y más representativa. Hay otras como la nankasa y el amaggunju",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

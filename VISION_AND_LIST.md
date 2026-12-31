@@ -1,6 +1,6 @@
 # Dance Atlas: what it is for, and the whole list
 
-_The machine wrote this page on 2026-12-30 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
+_The machine wrote this page on 2026-12-31 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
 
 ## What it is for
 
@@ -60,8 +60,13 @@ _the owner of Dance Atlas, 16 December 2026, in two talks that day; 17 December 
 - The owner, 30 December 2026: 'This whole process is the breakthrough we need. If you solve it, we have a business; if you do not, there is no business here.' Every AI here is to understand that it is to be solved absolutely.
 - The films: to see all the films of all the dances, to understand what is seen, and to turn it into code that a platform can understand and act on.
 - The music: made for each dance, original, with no problem of rights, authentic to its source; fitted to the moves, slowed and sped with them; simple moves first, then more complex.
-- A very low payment that solves a bottleneck is allowed. Not for profit: the lower the cost, the more it can be free for people everywhere.
+- Money (his words of 14:30 the same day): a payment is put to him only when it solves a named bottleneck on the day it is paid, with the how, the confidence and the sum said first. Not for profit: the lower the cost, the more it can be free for people everywhere.
 - Where each stands and what counts as solved: LEDGER.md, 'The breakthrough and its bottlenecks'.
+
+**The machine finished**
+- The owner, 31 December 2026: 'what matters is you learning what I need fully, what the machine finished would look like, and then do it completely, and tell me ready. If not ready yet, tell yourself what needs to be done, in priorities and highest IQ of resource allocation. I need the machine to work: less update, more about what is next.'
+- Finished means: the night runs alone and whole; it spends all its free questions and minutes on what waits, by itself; every pile of waiting work has a stage that works it and a number of nights to its end, or a wall with a name; it measures the walls and says the day one falls; and what only a session can build is written in order.
+- Where each part stands, its finish line and the order of work: LEDGER.md, 'The machine, finished'. A session works from that order and tells the owner one of two things: ready, or what is next.
 
 **What this asks**
 - That BDF cannot harm is not given by dancing being good: it is built into what a visit does and shown. The body moves, the visit ends, the person is led to other people.
@@ -80,7 +85,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 340 | 27 | 100 | 213 |
+| **L0.2** The widest knowledge | partial | 341 | 27 | 100 | 214 |
 | **L0.3** Its behaviour fitted to each person | nothing | 115 | 4 | 28 | 83 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -102,8 +107,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 1. The places: 89 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 20. 25 are free to read and are not read; 8 wait for a step of the owner's; 20 are closed; 16 were never asked.
 2. The taking: of the 20 places read, what the place says is taken from 12; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1606 published dances, 667 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4314 times, and nothing compares them 3639 times. Of 10771 statements in words, 104 are held by a second kind of source.
-4. To the agent: 272 dances have a small ready file for an agent; 272 of those files say, subject by subject, what stands behind what they state, and in 135 a second kind of source holds something; 0 agents were ever given the door.
+3. The one body: of 1606 published dances, 665 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4319 times, and nothing compares them 3438 times. Of 10766 statements in words, 104 are held by a second kind of source.
+4. To the agent: 287 dances have a small ready file for an agent; 287 of those files say, subject by subject, what stands behind what they state, and in 157 a second kind of source holds something; 0 agents were ever given the door.
 
 **The walls, and whose each is to move**
 - The assistant works only when the owner writes, and once a month. The night's machine repeats what it was built to do; it does not make itself better. _The owner's: regular work for the assistant, once the next wall has moved_
@@ -118,18 +123,18 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 55, worse: 4, new: 94, gone: 0
+better: 35, worse: 5, new: 83, gone: 0
+- better: **X.chair.learning_scientist** from nothing to partial (2026-12-31)
+- better: **N.stage.moves** from partial to nightly (2026-12-31)
+- worse: **N.stage.pedagogy** from nightly to partial (2026-12-31)
+- worse: **N.stage.health** from nightly to partial (2026-12-31)
 - better: **X.chair.grant_officer** from nothing to partial (2026-12-30)
 - better: **A7.2** from partial to nightly (2026-12-30)
 - better: **X10.4** from nothing to paper (2026-12-30)
 - better: **X.chair.privacy_officer** from nothing to partial (2026-12-29)
 - better: **P.need.competitive** from nothing to partial (2026-12-29)
 - better: **A7.2** from paper to partial (2026-12-29)
-- better: **A11.27.11** from nothing to partial (2026-12-29)
-- better: **A11.27.10** from paper to partial (2026-12-29)
-- worse: **A11.27.11** from paper to nothing (2026-12-29)
-- better: **A11.27.10** from nothing to paper (2026-12-29)
-- and 49 more: `CHECKLIST.md` has each
+- and 30 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -140,8 +145,8 @@ better: 55, worse: 4, new: 94, gone: 0
   - **E5.m1** Recognizing a bored learner who has not yet walked away
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
   - and 21 more: `CHECKLIST.md` has each
-- Candidates of the red team waiting for a judgement: 70.
-- Lines never gone over by a session: 822.
+- Candidates of the red team waiting for a judgement: 73.
+- Lines never gone over by a session: 824.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
@@ -149,7 +154,7 @@ better: 55, worse: 4, new: 94, gone: 0
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
   - **Q8** May the repository be connected to the assistant's own platform, so that the assistant can change the machine when his browser is closed, and later be given regular work without him? (put to him on 2026-12-19, no answer)
 
-## Every line kept by hand (638), by domain
+## Every line kept by hand (641), by domain
 
 `[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. A line longer than 140 characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called. Lines of which nothing exists or nothing is known, standing the same way, are given together too, each by its first words: read the domain in `CHECKLIST.md`, in full, before working in it.
 
@@ -165,17 +170,17 @@ better: 55, worse: 4, new: 94, gone: 0
     - [~] **L1.1.2** A figure at full height standing in the room, seen with both eyes. By geometry a figure of 1.75 metres needs about 45 degrees of height …
     - [ ] **L1.1.3** The figure dances the dance that was asked for, in time
     - [ ] **L1.1.4** Places and scenes shown around the person as the talk goes. Read 13 December 2026: worlds made in real time exist as one company's …
-    - [ ] **L1.1.5** Music heard in time with the …; **L1.1.6** The person is seen standing up …; **L1.1.7** It can be worn while dancing: its … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+    - [ ] **L1.1.5** Music heard in time with the …; **L1.1.6** The person is seen standing …; **L1.1.7** It can be worn while dancing … (3 lines of which nothing exists or is known)
     - [~] **L1.1.8** Another company's agent may run on it, with the microphone and the camera. Read 13 December 2026: one maker opened its glasses to others' …
     - [~] **L1.1.9** Sold where the person lives, at a price a person pays. Read 13 December 2026: 1,099 to 2,195 dollars; the 70-degree pair in four countries …
     - [ ] **L1.1.10** Two people in two places in one visit
     - [~] **L1.1.11** From what age it may be worn. Read 13 December 2026: headsets from 10 with a parent's account, most devices from 13; no display glasses …
   - [ ] **L1.2** The picture is good enough that a person wants to stay in it: a figure standing in the room, seen with both eyes, wide and bright
     - [ ] **L1.2.m1** Balance and the eyes while dancing with a picture before them: dizziness when the person turns and the scene does not stay with the room
-  - [ ] **L1.3** A bored person turns to BDF where …; **L1.4** Around each dance there are other …; **L1.5** BDF's body dances any dance well …; **L1.6** BDF sees and hears the person …; **L1.7** Music plays with the lesson …; **L1.8** A person's first five minutes …; **L1.9** The cost of one hour of BDF for …; **L1.10** The law of the first countries … (8 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **L1.3** A bored person turns to BDF …; **L1.4** Around each dance there are …; **L1.5** BDF's body dances any dance …; **L1.6** BDF sees and hears the person …; **L1.7** Music plays with the lesson …; **L1.8** A person's first five minutes …; **L1.9** The cost of one hour of BDF …; **L1.10** The law of the first … (8 lines of which nothing exists or is known)
   - [~] **L1.11** The library is locked in: enough dances stand ready on every line
   - [ ] **L1.12** A written test says when the gate is open, and who decides
-    - [ ] **L1.12.1** A person who tried it gives up …; **L1.12.2** The person says with certainty …; **L1.12.3** It is an experience: the person …; **L1.12.4** It challenges the person; **L1.12.5** It answers: so responsive that …; **L1.12.6** It is social; **L1.12.7** 'I really enjoy doing it' (7 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+    - [ ] **L1.12.1** A person who tried it gives …; **L1.12.2** The person says with …; **L1.12.3** It is an experience: the …; **L1.12.4** It challenges the person; **L1.12.5** It answers: so responsive …; **L1.12.6** It is social; **L1.12.7** 'I really enjoy doing it' (7 lines of which nothing exists or is known)
     - [ ] **L1.12.8** The trial: the assistant keeps watch; when a platform makes the experience possible it says so; the owner goes in, tries BDF there himself …
       - [~] **L1.12.8.1** The watch that says 'now': by search, at every session, against the list of what a platform must be able to do (L1.1.1 to L1.1.11)
       - [ ] **L1.12.8.2** What he is handed on the day: BDF set up on that platform with the library behind it, and a short list of what to try
@@ -188,13 +193,13 @@ better: 55, worse: 4, new: 94, gone: 0
 - [x] **L10** The way of working until the launch: the owner's limits, his part, the window
 - [ ] **L11** 'The product is the language' (the owner, 13 December): in the end the list's own words and ties are what the product is made from
 - [ ] **L12** What it is for: a human-like AI that has no ability to harm, which brings a person to their own body and through movement to other people …
-  - [ ] **L12.1** It cannot harm: built into what a …; **L12.2** A visit leads to the body and to …; **L12.3** Every person: also the one who … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **L12.1** It cannot harm: built into …; **L12.2** A visit leads to the body and …; **L12.3** Every person: also the one … (3 lines of which nothing exists or is known)
   - [~] **L12.4** What dancing does to a person, each claim with its witnesses: pain, troubles of the mind, sleep, how a person sees themselves, one healthy …
-  - [ ] **L12.5** One process does all of it: what …; **L12.6** A layer between a person and the …; **L12.7** What a person can do when BDF is … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **L12.5** One process does all of it …; **L12.6** A layer between a person and …; **L12.7** What a person can do when BDF … (3 lines of which nothing exists or is known)
 - [ ] **L2** The stages before the gate, and what each may be used for without being a launch
   - [ ] **L2.1** Today's display glasses: a voice, music, a small picture in one lens, adults only
   - [~] **L2.2** Phones and the web: the window site is a demonstration, not a product
-  - [ ] **L2.3** Headsets that show the room with …; **L2.4** A screen with a camera …; **L2.5** A voice or a chat where a person …; **L2.6** A beta in which a community of … (4 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **L2.3** Headsets that show the room …; **L2.4** A screen with a camera …; **L2.5** A voice or a chat where a …; **L2.6** A beta in which a community … (4 lines of which nothing exists or is known)
 - [ ] **L3** For every condition of the gate, a dated forecast with a probability, scored when its date comes
 - [ ] **L4** The measure of 'wants to stay': which numbers, from which trial, with whom
   - [ ] **L4.1** Measures to try: coming back by choice, moving without the mentor, what is remembered, feeling in command, meeting people
@@ -205,16 +210,16 @@ better: 55, worse: 4, new: 94, gone: 0
 - [ ] **L7** The day of activation: every ready profile is given to the agent at once
   - [ ] **L7.1** The order of the day of activation: which element is given to the agent first, and what each waits for
 - [ ] **L8** The nine release gates of the vision (section 7 of PRODUCT_VISION.md, written 11 November)
-  - [ ] **L8.1** Evidence and culture: supported …; **L8.2** Teaching: qualified review of …; **L8.3** Motion and interaction: weight …; **L8.4** Language and access: native …; **L8.5** Music and assets: fit …; **L8.6** BDF and the stages of life: a …; **L8.7** Social, creation, distribution …; **L8.8** Spatial delivery: calibration …; **L8.9** Operations and economics: can be … (9 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **L8.1** Evidence and culture …; **L8.2** Teaching: qualified review of …; **L8.3** Motion and interaction …; **L8.4** Language and access: native …; **L8.5** Music and assets: fit …; **L8.6** BDF and the stages of life: a …; **L8.7** Social, creation …; **L8.8** Spatial delivery …; **L8.9** Operations and economics: can … (9 lines of which nothing exists or is known)
 - [ ] **L9** The activation standard of 11 November: review by people, rights, tests on the platform
-  - [ ] **L9.1** Acceptance of a pilot on a real …; **L9.m1** Review by people in six roles (a …; **L9.m2** Rights cleared for every use a …; **L9.m5** What an editor decides for a … (4 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **L9.1** Acceptance of a pilot on a …; **L9.m1** Review by people in six roles …; **L9.m2** Rights cleared for every use …; **L9.m5** What an editor decides for a … (4 lines of which nothing exists or is known)
 
 ### P. The person (37 lines: 0 work, 9 in part, 28 do not)
 - [~] **P1** The map of needs: what a person may ask for, and the dances that answer
-- [ ] **P10** Level and progress: what a …; **P11** The person's own taste in music …; **P12** The person's room and time …; **P13** More than one person: a family, a … (4 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **P10** Level and progress: what a …; **P11** The person's own taste in …; **P12** The person's room and time …; **P13** More than one person: a … (4 lines of which nothing exists or is known)
 - [~] **P14** The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them …
   - [~] **P14.1** Lessons made for a kind of person are found, in every language: a class for people of seventy, for children of five, for people who dance …
-  - [ ] **P14.2** A person is several kinds at once …; **P14.3** Each item of the research is …; **P14.4** For each kind of person, a way of …; **P14.5** The kinds of person come from … (4 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **P14.2** A person is several kinds at …; **P14.3** Each item of the research is …; **P14.4** For each kind of person, a …; **P14.5** The kinds of person come from … (4 lines of which nothing exists or is known)
   - [~] **P14.6** What the teacher does because of who the learner is, read in the lessons made for them: one model reads ten minutes, a second confirms each …
 - [ ] **P2** The conversation that finds what fits without questioning the person: showing, not asking
   - [ ] **P2.1** A choice is shown, not asked: a very short demonstration and a very short question. BDF moves, BDF sings, and the scene around it changes …
@@ -235,7 +240,7 @@ better: 55, worse: 4, new: 94, gone: 0
 - [ ] **P5** Bodies: seated, limited movement, pregnancy, injury, pain
   - [ ] **P5.1** A dancer who uses a wheelchair: the chair's own moves are the steps (the roll, the turn, the tilt), the room a turn needs, and which dances …
 - [ ] **P6** Senses: a learner who is deaf; a learner who is blind
-  - [ ] **P6.1** The beat for a learner who does …; **P6.2** BDF's words for a learner who …; **P6.3** A learner who does not see: every … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **P6.1** The beat for a learner who …; **P6.2** BDF's words for a learner who …; **P6.3** A learner who does not see … (3 lines of which nothing exists or is known)
 - [~] **P7** Reasons and occasions: a wedding, a journey, one's roots, fitness, company, a child's activity, a stage, a competition
 - [ ] **P8** Remembering the person: what is kept, with consent, and carried to another platform
 - [~] **P9** The person's language and manners: the mother tongue; praise and correction differ between cultures
@@ -250,7 +255,7 @@ better: 55, worse: 4, new: 94, gone: 0
 - [ ] **T11** Teaching a group; teaching a child with a parent
 - [ ] **T12** The examination: a bank of conversations that any future BDF must pass before it meets a person
 - [~] **T13** No teaching rule is written by hand: each traces to the research
-- [ ] **T14** BDF's voice: its intonation …; **T15** The abilities a mentor has that …; **T16** What BDF gives that a filmed … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **T14** BDF's voice: its intonation …; **T15** The abilities a mentor has …; **T16** What BDF gives that a filmed … (3 lines of which nothing exists or is known)
 - [~] **T17** The core of the lesson is reached at once; the world sits in drawers around it
 - [ ] **T18** A learner becomes someone who can teach: the foundations of mentoring carried into life (21 November)
 - [~] **T19** The research is embedded: what it finds changes what the mentor does
@@ -270,7 +275,7 @@ better: 55, worse: 4, new: 94, gone: 0
   - [~] **T3.3** Watching the great dancers of a dance with something to look for
   - [ ] **T3.4** How movement is taught so that it is neither mechanical nor without form; how a dance with no fixed steps is taught (the owner, 14 December)
   - [~] **T3.5** Every talk of the movement director he named, and of the people of her craft, is found and read to its end with questions made for such a …
-  - [ ] **T3.6** What she and her craft say in …; **T3.7** What several people of the craft …; **T3.8** The learner's side of that … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **T3.6** What she and her craft say in …; **T3.7** What several people of the …; **T3.8** The learner's side of that … (3 lines of which nothing exists or is known)
 - [ ] **T4** The person BDF is: friend, mentor, 'even spiritual'; warm without making a person depend on it
 - [~] **T5** The shape of a lesson: the first five minutes, a win at once, small pieces, a recap, the next visit
 - [ ] **T6** Speaking: when to speak, the open microphone, silence, not repeating itself, being interrupted
@@ -281,9 +286,9 @@ better: 55, worse: 4, new: 94, gone: 0
 - [ ] **T9** The voice over the music: the count, the call, the sung instruction, in the learner's language
 
 ### V. The movement: the dance itself (17 lines: 0 work, 2 in part, 15 do not)
-- [ ] **V10** Improvising and dancing socially …; **V11** How many steps make a person able …; **V13** For each step, what can be …; **V14** For each move, what it asks of … (4 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **V10** Improvising and dancing …; **V11** How many steps make a person …; **V13** For each step, what can be …; **V14** For each move, what it asks … (4 lines of which nothing exists or is known)
 - [~] **V15** Dress and things in the hand as part of the movement: a skirt, a fan, castanets, heels
-- [ ] **V16** Where the feet go on the floor …; **V17** How long the first steps take a …; **V19** An authored choreography or a …; **V3** The universal map: each step … (4 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **V16** Where the feet go on the …; **V17** How long the first steps take …; **V19** An authored choreography or a …; **V3** The universal map: each step … (4 lines of which nothing exists or is known)
 - [ ] **V4** The levels of a dance, from the first step to mastery
   - [ ] **V4.1** The axis from simple moves to competition, by which parts of the body a dance sets working (the owner, 13 December)
 - [ ] **V5** The styles inside one dance (a salsa of Los Angeles, of Cuba, of Cali)
@@ -294,11 +299,11 @@ better: 55, worse: 4, new: 94, gone: 0
 - [ ] **V9** The feel: what makes steps into dancing
 
 ### M. The music school (26 lines: 1 work, 6 in part, 19 do not)
-  - [ ] **M.go.1** The owner's go, written in …; **M.go.2** A maker; **M.go.3** The maker's adapter, one small …; **M.go.4** A measure of our own; **M.go.5** A place for the sound that is not …; **M.go.6** The first pieces are heard by a …; **M.go.7** A piece is offered only with its … (7 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **M.go.1** The owner's go, written in …; **M.go.2** A maker; **M.go.3** The maker's adapter, one …; **M.go.4** A measure of our own; **M.go.5** A place for the sound that is …; **M.go.6** The first pieces are heard by …; **M.go.7** A piece is offered only with … (7 lines of which nothing exists or is known)
 - [~] **M1** The music a dance is danced to, by its own name, with two witnesses
 - [ ] **M10** The judgement of those who know the style
 - [~] **M11** The canon: the songs, performers, albums and recordings of a style
-- [ ] **M12** Sound and figure in time on the …; **M13** The count and the call in every …; **M14** Music that feels live: musicians …; **M15** Only listening: BDF as a place to …; **M16** Links to the real music, sent … (5 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **M12** Sound and figure in time on …; **M13** The count and the call in …; **M14** Music that feels live …; **M15** Only listening: BDF as a …; **M16** Links to the real music, sent … (5 lines of which nothing exists or is known)
 - [~] **M2** Time: how fast, how it is counted, its rhythm
 - [ ] **M3** Where things happen inside a recording: sections, entries of instruments
 - [~] **M4** The sound: instruments, voice, key, harmony, feel
@@ -307,7 +312,7 @@ better: 55, worse: 4, new: 94, gone: 0
   - [ ] **M6.1** The score is ours, and every instrument has its own track
   - [ ] **M6.2** What a maker of music may be given to listen to, and the rights in that
   - [x] **M6.3** A tempo stands in a text the writer was given, beside a word of tempo, or the profile states none
-- [ ] **M7** A playlist in the person's own …; **M8** Teaching the music itself …; **M9** Music fitted to the person: a … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **M7** A playlist in the person's …; **M8** Teaching the music itself …; **M9** Music fitted to the person: a … (3 lines of which nothing exists or is known)
 
 ### W. The worlds (16 lines: 0 work, 3 in part, 13 do not)
 - [~] **W1** Where and when the dance belongs, by two witnesses
@@ -316,20 +321,20 @@ better: 55, worse: 4, new: 94, gone: 0
 - [ ] **W11** The world joined to the person's own room
   - [ ] **W11.m1** The walls and the furniture of the person's room known to the world, so that a person dancing does not meet them
 - [~] **W12** The depth of the world: geography, history, people, society
-- [ ] **W13** BDF changes dress and place with …; **W2** The place as a scene a maker of …; **W3** Dress as data: cloth, colour, how …; **W4** The people in the scene: who …; **W5** The sound of the place beyond the …; **W6** The dance's own words, with their … (6 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **W13** BDF changes dress and place …; **W2** The place as a scene a maker …; **W3** Dress as data: cloth, colour …; **W4** The people in the scene: who …; **W5** The sound of the place beyond …; **W6** The dance's own words, with … (6 lines of which nothing exists or is known)
 - [~] **W7** Pictures: three for each dance; every important picture kept with its rights, shown or not
   - [ ] **W7.1** A part that is truly hidden: the repository is public
 - [ ] **W8** What must not be shown or said: care for each people; no caricature
 - [ ] **W9** The journey between worlds: moving from one style to the next like turning a page
 
 ### B. The mentor's body (14 lines: 0 work, 0 in part, 14 do not)
-- [ ] **B1** A figure that can dance any dance; **B10** A made movement is kept only when …; **B11** The figure moves as it speaks …; **B2** The words that drive the figure … (4 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **B1** A figure that can dance any …; **B10** A made movement is kept only …; **B11** The figure moves as it …; **B2** The words that drive the … (4 lines of which nothing exists or is known)
 - [ ] **B3** Motion that exists: who holds it, for which dances, under which rights
-  - [ ] **B3.m1** A list of the sets of motion that …; **B3.m2** Which of the library's dances …; **B3.m3** The terms each set may be used … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **B3.m1** A list of the sets of motion …; **B3.m2** Which of the library's dances …; **B3.m3** The terms each set may be … (3 lines of which nothing exists or is known)
 - [ ] **B4** What BDF looks like: one figure or many, its dress in each world, its form for a child
 - [ ] **B5** The body on the beat: how exactly the figure lands on the count
 - [ ] **B6** Facing and mirroring: where BDF stands, which way it faces
-- [ ] **B7** Hands and face that carry feeling; **B8** BDF as a partner with no touch; **B9** What drawing the figure costs the … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **B7** Hands and face that carry …; **B8** BDF as a partner with no touch; **B9** What drawing the figure costs … (3 lines of which nothing exists or is known)
 
 ### E. The mentor's eyes and ears (10 lines: 0 work, 1 in part, 9 do not)
 - [ ] **E1** What each device senses: cameras that look outward, movement of the head, the microphone; the phone, the watch, the earbuds
@@ -360,19 +365,19 @@ better: 55, worse: 4, new: 94, gone: 0
 - [ ] **D9** Knowing who the person is from one visit to the next: there is no sign-in today, by rule
 
 ### K. Community (13 lines: 0 work, 2 in part, 11 do not)
-- [ ] **K1** People who love one dance find …; **K10** BDF as a partner in making a …; **K11** A support system: what a person … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **K1** People who love one dance …; **K10** BDF as a partner in making a …; **K11** A support system: what a … (3 lines of which nothing exists or is known)
 - [~] **K12** How a lesson joins its learners to each other: seen in 18 of the 300 lessons studied, the thinnest practice the research holds
-- [ ] **K13** Answering to other people: 'we …; **K2** Learning together from two …; **K3** Where to dance nearby: places …; **K4** Showing others what one learned …; **K5** Safety between people: adults and …; **K6** The people a dance belongs to, as … (6 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **K13** Answering to other people …; **K2** Learning together from two …; **K3** Where to dance nearby …; **K4** Showing others what one …; **K5** Safety between people: adults …; **K6** The people a dance belongs … (6 lines of which nothing exists or is known)
 - [~] **K7** The teachers we learned from: named and linked
 - [ ] **K8** Belonging that helps, without comparison that hurts
 - [ ] **K9** Human BDFs: the first BDF leads a person to other people who agree to it, matched by what they love in music and in company (11 November)
 
 ### R. Returning: boredom, the feed, staying (28 lines: 0 work, 1 in part, 27 do not)
 - [ ] **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort
-  - [ ] **R1.1** The feed in the owner's words of …; **R1.2** The feed as a script any agent …; **R1.3** A movement is told apart: a sign …; **R1.m1** What is offered next: chosen from … (4 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **R1.1** The feed in the owner's words …; **R1.2** The feed as a script any …; **R1.3** A movement is told apart: a …; **R1.m1** What is offered next: chosen … (4 lines of which nothing exists or is known)
 - [ ] **R10** Why people stop: what is known of why learners leave a dance class or an app
   - [ ] **R10.m1** At which points of a lesson learners stop
-- [ ] **R11** Thirty seconds: something worth …; **R12** The longer a person stays, the …; **R13** Rewarding at once: the first …; **R14** The journey before the dance: a …; **R15** The moment a person who is …; **R16** After standing up: a first step …; **R17** What it does to the person: the …; **R18** What the research already holds …; **R19** Coming back with no pressure: 'we …; **R20** The first step of a person who …; **R4** The first second: what is there … (11 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+- [ ] **R11** Thirty seconds: something …; **R12** The longer a person stays …; **R13** Rewarding at once: the first …; **R14** The journey before the dance …; **R15** The moment a person who is …; **R16** After standing up: a first …; **R17** What it does to the person …; **R18** What the research already …; **R19** Coming back with no pressure …; **R20** The first step of a person …; **R4** The first second: what is … (11 lines of which nothing exists or is known)
 - [ ] **R5** A pull that is healthy: the line between inspiring a person and holding them
   - [ ] **R5.1** The healthiest interactive experience there has been (the owner, 13 December): the illusion of a friend beside you, used for the person's …
   - [ ] **R5.2** A longing to come back is told apart from being held: what marks a passion that is good for a person and one that holds them; movement that …
@@ -384,7 +389,7 @@ better: 55, worse: 4, new: 94, gone: 0
 - [ ] **R8** Progress that means something to the person
 - [ ] **R9** Being reminded, without being nagged
 
-### X. Truth (96 lines: 6 work, 37 in part, 53 do not)
+### X. Truth (97 lines: 6 work, 38 in part, 53 do not)
 - [~] **X1** Nothing is put before a person on one witness (rule 12)
   - [ ] **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source …
   - [~] **X1.2** The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's …
@@ -400,19 +405,20 @@ better: 55, worse: 4, new: 94, gone: 0
   - [~] **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the …
     - [~] **X1.9.1** A hundred pairs with known answers, judged by eye first: the reader of pairs is measured on them before it runs on the rest
     - [~] **X1.9.2** A 'same' is worth what it is above the control: how often the reader says 'same' of one dance's text beside another dance's, by subject
-  - [ ] **X1.10** A source that says otherwise is …; **X1.11** What one good witness alone says …; **X1.12** The library's own words found … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **X1.10** A source that says otherwise …; **X1.11** What one good witness alone …; **X1.12** The library's own words found … (3 lines of which nothing exists or is known)
   - [ ] **X1.13** Every dance goes through one list of specific questions, each asked of every source by itself (the owner, 21 December)
     - [ ] **X1.13.1** The list of questions is kept by hand, in tens and not thousands, and grows from what sources say unasked: 46 on 21 December
-    - [ ] **X1.13.2** A source is coded on the sheet …; **X1.13.3** What sources of different kinds …; **X1.13.4** A question two coders answer …; **X1.13.5** What an agreement is worth is …; **X1.13.6** The night looks for what is …; **X1.13.7** What a source says that no …; **X1.13.8** Where sources differ the answers …; **X1.13.9** The library is examined by … (8 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+    - [ ] **X1.13.2** A source is coded on the …; **X1.13.3** What sources of different …; **X1.13.4** A question two coders answer …; **X1.13.5** What an agreement is worth is …; **X1.13.6** The night looks for what is …; **X1.13.7** What a source says that no …; **X1.13.8** Where sources differ the …; **X1.13.9** The library is examined by … (8 lines of which nothing exists or is known)
 - [ ] **X10** This list itself: that it grows, that every line is gone over, that it does not flatter
   - [~] **X10.1** The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night …
   - [~] **X10.2** The list works on itself every night: lines gone over, a document read, the red team's candidates judged, by two different models with a …
   - [~] **X10.3** The list knows by itself what rose and what fell since the last count
   - [ ] **X10.4** What only a session can do, and what becomes of it in half a year with no session
-    - [x] **X10.4.1** **X10.4.2** **X10.4.3** **X10.4.4** (4 lines that work; `CHECKLIST.md` has each)
+    - [x] **X10.4.1** **X10.4.2** **X10.4.3** **X10.4.4** (4 lines that work)
   - [~] **X10.5** The weakest links are read every night: the lines where nothing exists that the most of the launch rests on; the list's own nightly work …
   - [~] **X10.6** What only the owner can decide is kept as a list of its own, by age: put to him or never put
   - [ ] **X10.7** The level desired is written: a measure of 'good enough' on every part of the product and every condition of the gate
+    - [~] **X10.7.1** The machine, finished: what finished means for the night that runs alone, every pile of waiting work with its pace and the nights to its …
   - [~] **X10.8** The assistant's walls are written and said to the owner: what holds its work back, whose each is to move, and where its work is good and …
 - [x] **X11** One meaning for each word of state across all files: held, ready, published, may be taught
 - [ ] **X12** The ties between the lines: every line leads to the launch through the lines it needs
@@ -472,7 +478,7 @@ better: 55, worse: 4, new: 94, gone: 0
 
 ### C. Care and law (26 lines: 4 work, 6 in part, 16 do not)
 - [ ] **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured
-  - [ ] **C1.m1** The age of the person is known …; **C1.m2** A parent's tools: to allow, to …; **C1.m3** What of a child's voice, picture … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **C1.m1** The age of the person is …; **C1.m2** A parent's tools: to allow …; **C1.m3** What of a child's voice … (3 lines of which nothing exists or is known)
 - [ ] **C10** A person in distress: what BDF does, and what it never does
   - [ ] **C10.m2** A person in distress is led to people who can help: when, to whom, in which country
   - [ ] **C10.m3** In distress BDF does not become the person's only support: the hour of greatest need is the hour a bond with a machine holds most
@@ -489,29 +495,29 @@ better: 55, worse: 4, new: 94, gone: 0
 - [~] **C7** The peoples: what is sacred is never taught; dances protected by a law of their own; who must be asked
   - [x] **C7.1** A ruling belongs to a context and rests on the community's own published words; among entries of one dance, withheld wins
   - [ ] **C7.2** A dance held back is opened by a reading against what its own community published; no such reading exists
-  - [x] **C7.3** **C7.4** **C7.5** (3 lines that work; `CHECKLIST.md` has each)
+  - [x] **C7.3** **C7.4** **C7.5** (3 lines that work)
   - [~] **C7.6** The lesson search follows the catalogue's one ruling: no lesson of a held dance, lessons of a dance two readers read as open
 - [ ] **C8** Who answers when someone is hurt; the terms a person accepts
 - [ ] **C9** BDF says it is a machine, and says what it does not know
 
-### O. Money and organisation (50 lines: 24 work, 13 in part, 13 do not)
+### O. Money and organisation (51 lines: 24 work, 13 in part, 14 do not)
 - [ ] **O1** Grants: which funders, and the proof each asks for
 - [ ] **O10** The people a launch cannot do without, in a company that is to stay lean
 - [x] **O11** Now: only instruments that cost no money
 - [x] **O12** No payment, trial, membership, referral, sign-in or e-mail on the site
 - [~] **O13** Tokens are saved on every platform
 - [x] **O14** The owner's standing limits on security and spending
-  - [x] **O14.1** **O14.2** **O14.3** **O14.4** **O14.5** **O14.6** **O14.7** (7 lines that work; `CHECKLIST.md` has each)
+  - [x] **O14.1** **O14.2** **O14.3** **O14.4** **O14.5** **O14.6** **O14.7** (7 lines that work)
   - [~] **O14.8** His e-mail addresses appear in no file and no log
   - [x] **O14.9** Nothing is deleted for good without his yes; the old tables' rows stay
   - [~] **O14.10** No CAPTCHA is solved; nothing is scraped against a platform's terms; a site the reader declines is not read another way
-  - [x] **O14.11** **O14.12** **O14.13** **O14.14** **O14.15** **O14.16** **O14.17** **O14.18** (8 lines that work; `CHECKLIST.md` has each)
+  - [x] **O14.11** **O14.12** **O14.13** **O14.14** **O14.15** **O14.16** **O14.17** **O14.18** (8 lines that work)
   - [~] **O14.19** What is sacred or restricted is never taught
   - [~] **O14.20** Teaching rules are never written by hand
   - [x] **O14.21** No prototype is shown to him
   - [x] **O14.22** The owner's other project on the window's platform costs nothing: its jobs stay paused
   - [ ] **O14.23** Before an action that cannot be undone, it is certain that nothing breaks as a result (the owner, 17 November)
-  - [x] **O14.24** **O14.25** **O14.26** (3 lines that work; `CHECKLIST.md` has each)
+  - [x] **O14.24** **O14.25** **O14.26** (3 lines that work)
 - [ ] **O15** So complete that nobody thinks it is easy to copy (30 November)
 - [ ] **O16** A lean company that works by small means and large quantities
 - [ ] **O2** What the go day for music costs
@@ -522,6 +528,7 @@ better: 55, worse: 4, new: 94, gone: 0
   - [ ] **O5.2** A request to the owner is one action in three parts: first why it cannot be done without him; then the action prepared (the page opened …
   - [~] **O5.3** Where the assistant can open a page for the owner and mark the spot: on a page of his browser, yes; on the pages of the assistant's own …
   - [~] **O5.4** A decision the owner cannot weigh is decided from his briefs and told to him; his yes is asked only where his rules ask it, at the act
+  - [ ] **O5.5** The owner is told one of two things: 'ready', or what is next; not an account of what was done (the owner, 31 December: 'less update, more …
 - [~] **O6** One account, one person: the keys, the copies
 - [~] **O7** The handover from one AI to the next: the ledger, the note that says where to start, this list
   - [~] **O7.1** AGENTS.md: the file an AI reads first
@@ -590,7 +597,7 @@ better: 55, worse: 4, new: 94, gone: 0
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 …
 
-### A. The library (107 lines: 4 work, 48 in part, 55 do not)
+### A. The library (108 lines: 4 work, 48 in part, 56 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -610,9 +617,9 @@ better: 55, worse: 4, new: 94, gone: 0
 - [~] **A1** The list of the world's dances keeps growing
 - [~] **A10** The small ready file of each dance, for an agent to answer from at once
 - [ ] **A11** The intelligence picture: every kind of evidence about a dance (the plan of 30 November)
-  - [ ] **A11.1** Names in every language: search …; **A11.2** The words of lessons: counts as …; **A11.3** Short clips: the dance as people …; **A11.4** Other platforms, other languages …; **A11.5** Dance descriptions on paper …; **A11.6** Heritage registers: official … (6 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **A11.1** Names in every language …; **A11.2** The words of lessons: counts …; **A11.3** Short clips: the dance as …; **A11.4** Other platforms, other …; **A11.5** Dance descriptions on paper …; **A11.6** Heritage registers: official … (6 lines of which nothing exists or is known)
   - [~] **A11.7** Research beyond medicine: ethnochoreology, dance history, theses
-  - [ ] **A11.8** Music as data: meter, tempo …; **A11.9** A movement signature: the same 25 …; **A11.10** Masters and landmark recordings …; **A11.11** Bridges between dances: "you …; **A11.12** The image bank: the images and …; **A11.13** What learners struggle with: per …; **A11.14** Pictures and objects: dress …; **A11.15** Where it lives now: festivals …; **A11.16** The body: strain and injuries by …; **A11.17** Time: first mentions, the name's … (10 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **A11.8** Music as data: meter, tempo …; **A11.9** A movement signature: the …; **A11.10** Masters and landmark …; **A11.11** Bridges between dances: "you …; **A11.12** The image bank: the images …; **A11.13** What learners struggle with …; **A11.14** Pictures and objects: dress …; **A11.15** Where it lives now …; **A11.16** The body: strain and injuries …; **A11.17** Time: first mentions, the … (10 lines of which nothing exists or is known)
   - [ ] **A11.18** Motion data: the movement as numbers, for a mentor that sees
     - [ ] **A11.18.1** The movement file: the dance count by count, each statement with who says it and how many kinds of witness agree
     - [~] **A11.18.2** Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers
@@ -631,7 +638,7 @@ better: 55, worse: 4, new: 94, gone: 0
   - [ ] **A11.26** An article whose title shares no word with the dance's name is read by two readers: about it, wider, or about something else
   - [~] **A11.27** The motion map married to the music: the whole body and the music on one clock, slowed and sped to the person (the owner: the MVP)
     - [~] **A11.27.1** One clock: the map in counts, the music in beats, and a count tied to a beat (which beat is the one)
-    - [ ] **A11.27.2** The whole body in the map: hands …; **A11.27.3** Two dancers and a group in the …; **A11.27.4** Music that may be played in a …; **A11.27.5** Music of our own for a dance …; **A11.27.6** The person's own rhythm heard or …; **A11.27.7** How a move is done, not only …; **A11.27.8** One form for the map that any …; **A11.27.9** The feet of the map from words … (8 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+    - [ ] **A11.27.2** The whole body in the map …; **A11.27.3** Two dancers and a group in …; **A11.27.4** Music that may be played in a …; **A11.27.5** Music of our own for a dance …; **A11.27.6** The person's own rhythm heard …; **A11.27.7** How a move is done, not only …; **A11.27.8** One form for the map that any …; **A11.27.9** The feet of the map from … (8 lines of which nothing exists or is known)
     - [~] **A11.27.10** Music from notes: a tune free of rights, played by the machine at any speed, every beat and bar known from the notation
     - [~] **A11.27.11** The one watcher that may be given a film by its address is asked for places, not words: the two ankles as numbers, every half second
     - [~] **A11.27.12** A film asked one second a question: no still picture; the person named by the picture; the ankle the joint; the gate read by the night
@@ -645,9 +652,10 @@ better: 55, worse: 4, new: 94, gone: 0
   - [ ] **A16.2** The free questions of a day are spent on what waits: 100 lessons watched a night and 60 dances asked for their steps, not 40 and 24
   - [~] **A16.3** Counted steps, the item most dances lack: 544 of the 679 dances on the way, and the only item 79 of them lack
   - [~] **A16.4** A film for the dances that have none: looked for by the dance's own-language name; the small film whose own title names the dance; the …
-  - [ ] **A16.5** A dance with no fixed steps can …; **A16.6** What is gathered and read by …; **A16.7** The dictionary of movement: what …; **A16.8** The music of a dance has another …; **A16.9** What is written is gone back to … (5 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **A16.5** A dance with no fixed steps …; **A16.6** What is gathered and read by …; **A16.7** The dictionary of movement …; **A16.8** The music of a dance has …; **A16.9** What is written is gone back … (5 lines of which nothing exists or is known)
+  - [ ] **A16.10** The night goes back to what waits: when its own stages are done, turns of the watcher, the reader of pairs, the second witness and the …
 - [ ] **A17** The search engine for dance (the owner, 16 November): any dance found from what a person has: a name in any language, a piece of music, a …
-  - [ ] **A17.1** Found by a name in any language …; **A17.2** Found by music: a person hears a …; **A17.3** Found by a movement seen: a short …; **A17.4** Found by a place or a people; **A17.5** Found by a need: an occasion, a …; **A17.6** Asked in talk: BDF answers 'what … (6 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+  - [ ] **A17.1** Found by a name in any …; **A17.2** Found by music: a person …; **A17.3** Found by a movement seen: a …; **A17.4** Found by a place or a people; **A17.5** Found by a need: an occasion …; **A17.6** Asked in talk: BDF answers … (6 lines of which nothing exists or is known)
 - [ ] **A18** A view of the world of the dance styles: the library read across its dances, which families there are, what dances share and what sets each …
 - [~] **A19** The map of every place where knowledge about dances lives: for each place whether the night reads it, what is taken from it, and when it is …
   - [~] **A19.1** The open places that have an address are asked every night whether they answer the night's machines, and what came back is written beside …
@@ -669,20 +677,20 @@ better: 55, worse: 4, new: 94, gone: 0
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (750), by kind
+## The lines the machine counts (752), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 147 lines: 0 work, 144 in part, 3 do not
 - `hole`: 130 lines: 0 work, 0 in part, 130 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
-- `ledger`: 96 lines: 0 work, 0 in part, 96 do not
-- `stage`: 52 lines: 36 work, 12 in part, 4 do not
+- `ledger`: 97 lines: 0 work, 0 in part, 97 do not
+- `stage`: 53 lines: 36 work, 13 in part, 4 do not
 - `need`: 44 lines: 0 work, 16 in part, 28 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 4 work, 18 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
-- `chair`: 27 lines: 0 work, 19 in part, 8 do not
+- `chair`: 27 lines: 0 work, 20 in part, 7 do not
 - `watch`: 19 lines: 0 work, 12 in part, 7 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 78641 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 78544 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

@@ -2,7 +2,7 @@
  "slug": "reel-scotland",
  "name": "Reel",
  "pack_version": "e2",
- "built_at": "2026-12-30T18:49:45Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-12-17T16:47:04Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -313,6 +313,7 @@
      "duration_s": 60,
      "narration": [
       "Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).",
+      "Teachers of this dance warn against: not counting the steps, which can lead to being off-beat",
       "Teachers of this dance warn against: the toe should be pointed down as you are doing that circling movement",
       "Teachers of this dance warn against: it is very easy for the foot as you go round to turn to be forward"
      ],
@@ -453,6 +454,7 @@
      "duration_s": 60,
      "narration": [
       "Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).",
+      "Teachers of this dance warn against: not counting the steps, which can lead to being off-beat",
       "Teachers of this dance warn against: the toe should be pointed down as you are doing that circling movement",
       "Teachers of this dance warn against: it is very easy for the foot as you go round to turn to be forward"
      ],
@@ -593,6 +595,7 @@
      "duration_s": 60,
      "narration": [
       "Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).",
+      "Teachers of this dance warn against: not counting the steps, which can lead to being off-beat",
       "Teachers of this dance warn against: the toe should be pointed down as you are doing that circling movement",
       "Teachers of this dance warn against: it is very easy for the foot as you go round to turn to be forward"
      ],
@@ -749,60 +752,77 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "9 tutorial(s) of this dance studied",
+  "videos_studied": 9,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, overhead, back",
    "tempo progression: slow → full",
    "repetitions per step: about 3"
   ],
   "cues": [
-   "hot-beat-beat",
-   "hop-hop-down",
-   "spring point",
-   "side-behind-hop-behind-side-front",
+   "first nine",
+   "shoulder-to-shoulder",
+   "extend your right arm",
+   "right arm round for eight counts",
+   "right hand star for eight counts",
+   "circle right for eight counts",
+   "circle left for eight counts",
+   "long lines forward and back",
+   "sachet to the bottom",
+   "peel the banana",
    "keep those arms in tight",
-   "point that toe",
-   "heels together"
+   "point that toe"
   ],
   "common_mistakes": [
+   "not counting the steps, which can lead to being off-beat",
    "the toe should be pointed down as you are doing that circling movement",
-   "it is very easy for the foot as you go round to turn to be forward"
+   "it is very easy for the foot as you go round to turn to be forward",
+   "not turning out the foot at a 45-degree angle during the close"
   ],
   "segment_order": [
    "intro",
    "breakdown",
-   "music_practice",
    "slow_practice",
+   "music_practice",
    "full_demo"
   ],
   "steps_as_taught": [
    {
-    "name": "hot-beat-beat",
-    "counts": "1-2-3",
-    "description": "a step where you hop on one foot and circle the other"
+    "name": "Reel of the Royal Scots",
+    "counts": "",
+    "description": "Group Scottish country dance performed in sets to live music."
    },
    {
-    "name": "spring point",
-    "counts": "1-2-3",
-    "description": "a step where you spring on one foot and point the other"
+    "name": "Right arm turn",
+    "counts": "8",
+    "description": "The top couple extends their right arms and turns around each other."
    },
    {
-    "name": "flora step",
-    "counts": "1-2-3",
-    "description": "a step where you hop on one foot and turn"
+    "name": "Right-hand star",
+    "counts": "8",
+    "description": "The first and second couples place their right hands in the center and rotate clockwise."
    },
    {
-    "name": "setting step",
-    "counts": "1-2-3",
-    "description": "a step where you point to second and up to third"
+    "name": "Circle",
+    "counts": "8",
+    "description": "All couples join hands in a circle and move right, then left."
    },
    {
-    "name": "hop-hop-down",
-    "counts": "1-2-3",
-    "description": "a step where you hop on one foot and assemble behind"
+    "name": "Long lines forward and back",
+    "counts": "8",
+    "description": "All dancers hold hands in a line and move forward for four counts and back for four counts."
+   },
+   {
+    "name": "Sachet",
+    "counts": "none",
+    "description": "The top couple moves to the bottom of the set and back up."
+   },
+   {
+    "name": "Peel the banana",
+    "counts": "none",
+    "description": "The top couple turns and walks behind the other dancers, who follow them."
    },
    {
     "name": "Jump",
@@ -818,11 +838,6 @@
     "name": "Sevens",
     "counts": "1-2-3-4-5-6-7",
     "description": "A series of seven steps."
-   },
-   {
-    "name": "Lead round",
-    "counts": "1-2-3",
-    "description": "A series of steps in a circle."
    }
   ]
  },
@@ -852,6 +867,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "72a032fa6e400427e45068c9e90eb1a4a0f1b59118d048073090ab1e0377b79a",
+ "input_fingerprint": "62686631835db7d1bc2cc925bf80ca9f1f02e99b36b504fbcb522105b259dccc",
  "hero_checked": "pass"
 }

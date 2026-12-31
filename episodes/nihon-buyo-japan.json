@@ -2,7 +2,7 @@
  "slug": "nihon-buyo-japan",
  "name": "Nihon Buyo",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-12-15T07:26:05Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -265,7 +265,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -408,7 +408,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -551,7 +551,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -827,14 +827,14 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "5 tutorial(s) of this dance studied",
-  "videos_studied": 5,
+  "source": "7 tutorial(s) of this dance studied",
+  "videos_studied": 7,
   "counting": "none used",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, side, back",
    "tempo progression: slow → full",
-   "repetitions per step: about 3"
+   "repetitions per step: about 2"
   ],
   "cues": [
    "right foot half step back",
@@ -844,25 +844,29 @@
    "left hand holds obi",
    "right hand pulls fan",
    "place in front",
-   "form a triangle with hands"
+   "form a triangle with hands",
+   "kamae no te",
+   "akeru te",
+   "ukeru te",
+   "sekai"
   ],
   "common_mistakes": [
    "足がばらつく (feet are scattered)",
    "内股になる (becoming pigeon-toed)",
    "ハイヒールになる (becoming like a high heel)",
    "none mentioned",
-   "足先を大きく開いたり内側に入れ込んだりすること",
-   "足を全部上げてしまうこと",
-   "足の間に隙間が空いているように見えること",
+   "力が入って開かない",
+   "扇子を前にだけ開ける",
+   "扇子を閉じる時にピンと真っ直ぐにならない",
    "足の指が反り返ってしまうこと",
    "着物の乱れ",
-   "背中が猫背にならないように",
-   "このようなお辞儀にならないように"
+   "the teacher points out that the hand should not be stiff or overly straight in certain positions",
+   "the teacher notes that the hand should not be bent or curved incorrectly",
+   "足先を大きく開いたり内側に入れ込んだりすること"
   ],
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
    "breakdown",
    "follow_along",
    "recap"
@@ -889,9 +893,19 @@
     "description": "Place hands in a triangle shape on the floor and bow."
    },
    {
-    "name": "すりashi (Suriashi)",
+    "name": "扇子の開き方",
     "counts": "",
-    "description": "Sliding footwork with lowered hips and continuous floor contact."
+    "description": "The technique for opening the fan using both hands."
+   },
+   {
+    "name": "扇子の閉じ方",
+    "counts": "",
+    "description": "The technique for closing the fan using one hand."
+   },
+   {
+    "name": "扇子の持ち方",
+    "counts": "",
+    "description": "The proper way to hold the fan with the little finger on the pivot point."
    },
    {
     "name": "Suri-ashi (sliding walk)",
@@ -907,16 +921,6 @@
     "name": "Seiza (sitting)",
     "counts": "",
     "description": "The formal way of sitting on the floor."
-   },
-   {
-    "name": "Ojigi (Bow)",
-    "counts": "",
-    "description": "Bowing in a kneeling position with hands forming a triangle on the floor."
-   },
-   {
-    "name": "Osuzu (Fan handling)",
-    "counts": "",
-    "description": "Opening, closing, tucking, and placing the folding fan."
    }
   ]
  },
@@ -935,6 +939,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "57ce9a9ac8aa191438d030e10e29edbe71dfd4b4e90807d846e5977e3229fe43",
+ "input_fingerprint": "0d2e4a2791b64f68abbcc0115aa18b4df297b8847d82cef175d1906826c69bd5",
  "hero_checked": "pass"
 }

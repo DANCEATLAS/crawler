@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "barn-dance",
  "name": "Barn dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IE"
@@ -120,6 +120,13 @@
    "soft_fail": []
   },
   "tutorials": [
+   {
+    "youtube_id": "mc0yO39IRKg",
+    "title": "Canadian Barn Dance Learn to Ceilidh Dance",
+    "channel": "iainhale",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
    {
     "youtube_id": "_xO-bojKCJQ",
     "title": "Barn Dance Tutorial - Dick And Geneva's Western Barn Dance (P)",
@@ -326,20 +333,15 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -419,6 +421,186 @@
      "end_s": 25,
      "topic": "movement",
      "observation": "The teacher demonstrates the step-kick sequence while the students follow along.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "W13VKofK8HA",
+   "url": "https://www.youtube.com/watch?v=W13VKofK8HA",
+   "title": "How to Teach a Barn Dance  THE NEWER VERSION IS BETTER.",
+   "channel": "John Sweeney",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and explains the importance of having a partner."
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "context",
+     "note": "The teacher explains the traditional positioning of men and women in the dance."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic circle formation and the arm hook."
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'do-si-do' step."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'see-saw' step."
+    },
+    {
+     "t": "2:47",
+     "seconds": 167,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'gypsy' step."
+    },
+    {
+     "t": "2:58",
+     "seconds": 178,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'swing' step."
+    },
+    {
+     "t": "4:11",
+     "seconds": 251,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'promenade' step."
+    },
+    {
+     "t": "5:31",
+     "seconds": 331,
+     "segment": "music_practice",
+     "note": "The group practices the steps to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Arm hook",
+     "counts": "1-8",
+     "description": "Hook right forearms with partner and walk around."
+    },
+    {
+     "name": "Do-si-do",
+     "counts": "1-8",
+     "description": "Walk forward, sideways, and backward around partner without turning."
+    },
+    {
+     "name": "See-saw",
+     "counts": "1-8",
+     "description": "A left-shoulder do-si-do."
+    },
+    {
+     "name": "Gypsy",
+     "counts": "1-8",
+     "description": "Lock eyes and walk clockwise around each other."
+    },
+    {
+     "name": "Swing",
+     "counts": "1-8",
+     "description": "Join right arms and walk or skip around."
+    },
+    {
+     "name": "Promenade",
+     "counts": "1-8",
+     "description": "Walk around the room with partner."
+    }
+   ],
+   "cues": [
+    "Circle left",
+    "Circle right",
+    "Do-si-do",
+    "See-saw",
+    "Gypsy",
+    "Swing",
+    "Promenade"
+   ],
+   "images": [
+    "Imagine you are a scooter and turn on the spot",
+    "Hook your fingertips just above your partner's elbow"
+   ],
+   "common_mistakes": [
+    "Leaning back while dancing",
+    "Bouncing up and down"
+   ],
+   "safety": [
+    "Keep your own balance",
+    "Relax your knees"
+   ],
+   "teacher_style": "The teacher uses a direct, instructional style, frequently calling out steps and providing immediate feedback to the dancers. He emphasizes the social and accessible nature of the dance, encouraging participants to enjoy themselves while maintaining proper form.",
+   "distinctive_method": "The teacher uses a 'caller' style, where he provides continuous verbal guidance throughout the dance, even during the music practice.",
+   "what_works": [
+    "The teacher uses clear, repetitive verbal cues.",
+    "The teacher breaks down complex movements into simple, manageable steps."
+   ],
+   "what_hinders": [
+    "The video is a long, continuous shot, making it difficult to isolate specific steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is standing in front of a group of people in a large hall, giving instructions.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 55,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "The teacher demonstrates how to hook arms with a partner.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 132,
+     "end_s": 142,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the do-si-do step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 235,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the see-saw step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 247,
+     "end_s": 257,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the gypsy step.",
      "viewpoint": "front",
      "cannot_infer": "none",
      "verification": "model_candidate"
@@ -547,6 +729,345 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "jqZMyHN7SEQ",
+   "url": "https://www.youtube.com/watch?v=jqZMyHN7SEQ",
+   "title": "The Barn Dance, Dance Lesson,  1 31 13",
+   "channel": "DJ COWBOY JAMES",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "breakdown",
+     "note": "Teacher explains and demonstrates the step-together patterns with voice counts."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "count_in",
+     "note": "Teacher gives a 5-6-7-8 count-in before the step sequence."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "music_practice",
+     "note": "Dancers practice the barn dance routine to country music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step together step touch",
+     "counts": "1-2-3-4",
+     "description": "Step side together side and touch"
+    }
+   ],
+   "cues": [
+    "Step together step touch",
+    "Turn lady out turn lady in",
+    "Step on the outside step on the inside"
+   ],
+   "teacher_style": "The teacher leads the group through social barn dance steps using continuous spoken callouts and count-ins. He instructs participants while the music plays in the background.",
+   "distinctive_method": "The lesson is delivered entirely as live calling over a music track during a social dance event.",
+   "what_works": [
+    "Continuous verbal calling guides participants through the movements."
+   ],
+   "what_hinders": [
+    "Distant camera angle makes it difficult to see footwork clearly."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "Instructor speaks into a microphone while participants dance in a dimly lit hall.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact footwork due to distance and lighting",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "kE4vKPdwPEw",
+   "url": "https://www.youtube.com/watch?v=kE4vKPdwPEw",
+   "title": "How to Teach a Barn Dance - Virginia Reel Circle Mixer",
+   "channel": "John Sweeney",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8 / 1-2-3 stamp",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "welcomes everyone and explains partner pairing"
+    },
+    {
+     "t": "0:54",
+     "seconds": 54,
+     "segment": "breakdown",
+     "note": "demonstrates circle left and right with stamping"
+    },
+    {
+     "t": "1:42",
+     "seconds": 102,
+     "segment": "breakdown",
+     "note": "explains arming and dosido moves"
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "breakdown",
+     "note": "covers seesaw, gypsy, and swing"
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "breakdown",
+     "note": "teaches buzz step technique"
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "breakdown",
+     "note": "explains promenade and passing on"
+    },
+    {
+     "t": "5:31",
+     "seconds": 331,
+     "segment": "music_practice",
+     "note": "practicizes the routine to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "circle left and right",
+     "counts": "8",
+     "description": "holding hands in a big circle and walking left then right"
+    },
+    {
+     "name": "arming",
+     "counts": "8",
+     "description": "linking right or left forearms with partner and turning"
+    },
+    {
+     "name": "dosido",
+     "counts": "8",
+     "description": "passing around partner by right shoulder without turning"
+    },
+    {
+     "name": "seesaw",
+     "counts": "8",
+     "description": "passing around partner by left shoulder without turning"
+    },
+    {
+     "name": "gypsy",
+     "counts": "8",
+     "description": "locking eyeballs and walking clockwise around partner"
+    },
+    {
+     "name": "swing",
+     "counts": "8",
+     "description": "holding partner and turning round"
+    },
+    {
+     "name": "promenade",
+     "counts": "8",
+     "description": "walking in a circle with partner, men on the inside"
+    }
+   ],
+   "cues": [
+    "arm right",
+    "arm left",
+    "dosido",
+    "seesaw",
+    "gypsy",
+    "swing",
+    "promenade"
+   ],
+   "images": [
+    "pretend you're on a scooter"
+   ],
+   "common_mistakes": [
+    "leaning back during the swing"
+   ],
+   "safety": [
+    "don't lean back, keep your own balance",
+    "watch out for slippery or sticky shoes"
+   ],
+   "teacher_style": "The teacher is direct and clear, talking to the group while they stand on the floor. He demonstrates the moves with a partner and guides the whole room through counts and verbal prompts.",
+   "distinctive_method": "Breaking down each folk dance figure slowly with verbal instructions before running the full sequence with live music.",
+   "what_works": [
+    "step-by-step breakdown without music first",
+    "clear verbal descriptions of hand holds and body posture"
+   ],
+   "what_hinders": [
+    "large group makes individual details hard to see from certain angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 102,
+     "end_s": 118,
+     "topic": "movement",
+     "observation": "teacher and students holding hands in a circle moving sideways and stamping",
+     "viewpoint": "front view, unknown mirror",
+     "cannot_infer": "exact foot placement details due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 143,
+     "end_s": 155,
+     "topic": "teaching",
+     "observation": "teacher demonstrates arm hold position with a partner",
+     "viewpoint": "front view, unknown mirror",
+     "cannot_infer": "exact pressure in the arm grip",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "mc0yO39IRKg",
+   "url": "https://www.youtube.com/watch?v=mc0yO39IRKg",
+   "title": "Canadian Barn Dance Learn to Ceilidh Dance",
+   "channel": "iainhale",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher does not use a formal counting scheme, but descr",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand placement for the hold."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "The teacher explains the running step."
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "breakdown",
+     "note": "The teacher explains the step-hop."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "other",
+     "note": "The teacher walks through the entire dance sequence with a group."
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "music_practice",
+     "note": "The dancers perform the full dance to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Running step",
+     "description": "Small, short steps taken while moving forward and backward."
+    },
+    {
+     "name": "Step hop",
+     "description": "A step followed by a hop while turning clockwise."
+    }
+   ],
+   "cues": [
+    "Take very small short running steps",
+    "Turn clockwise as they move",
+    "Two steps towards the line of dance",
+    "Two back",
+    "Step hop round"
+   ],
+   "teacher_style": "The teacher provides clear, concise instructions for each step of the dance. He uses a calm, professional tone and demonstrates the movements with a partner.",
+   "distinctive_method": "The teacher uses a combination of verbal explanation and physical demonstration with a partner to teach the steps.",
+   "what_works": [
+    "The teacher breaks down the dance into small, manageable segments.",
+    "The teacher demonstrates the steps with a partner, making it easier to visualize the movements."
+   ],
+   "what_hinders": [
+    "The lack of a formal counting scheme might make it difficult for some learners to keep time with the music."
+   ],
+   "evidence": [
+    {
+     "start_s": 8,
+     "end_s": 12,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hold by placing his hand on his partner's waist.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 22,
+     "end_s": 26,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the running step by taking small steps forward and backward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 44,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the step-hop by stepping and hopping while turning.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 106,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the running step with a group.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 118,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the clap.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 126,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the steps towards and away from the line of dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -606,11 +1127,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/barn-dance.json"
  },
- "fingerprint": "5478a8377b91aa08",
- "updated": "2026-12-30"
+ "fingerprint": "714fc92a0a7d6484",
+ "updated": "2026-12-31"
 }

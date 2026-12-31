@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "barn-dance",
  "name": "Barn dance",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
@@ -56,7 +56,8 @@
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
     "the teacher DJ COWBOY JAMES, in a filmed lesson",
-    "the teacher JR Silva, in a filmed lesson"
+    "the teacher JR Silva, in a filmed lesson",
+    "the teacher John Sweeney, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -93,27 +94,28 @@
      "lesson": "LzHDyhWr6tc"
     },
     {
-     "step": "Side touch together",
-     "counts": "1-2-3-4",
-     "teacher": "JR Silva",
-     "lesson": "_xO-bojKCJQ"
-    },
-    {
-     "step": "Turn spin out",
-     "counts": "5-6-7-8",
-     "teacher": "JR Silva",
-     "lesson": "_xO-bojKCJQ"
-    },
-    {
-     "step": "Quarter turn step hitch",
+     "step": "Arm hook",
      "counts": "1-8",
-     "teacher": "JR Silva",
-     "lesson": "_xO-bojKCJQ"
+     "teacher": "John Sweeney",
+     "lesson": "W13VKofK8HA"
+    },
+    {
+     "step": "Do-si-do",
+     "counts": "1-8",
+     "teacher": "John Sweeney",
+     "lesson": "W13VKofK8HA"
+    },
+    {
+     "step": "See-saw",
+     "counts": "1-8",
+     "teacher": "John Sweeney",
+     "lesson": "W13VKofK8HA"
     }
    ],
    "witnesses": [
     "the teacher DJ COWBOY JAMES, in a filmed lesson",
-    "the teacher JR Silva, in a filmed lesson"
+    "the teacher JR Silva, in a filmed lesson",
+    "the teacher John Sweeney, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -180,11 +182,43 @@
    "state": "one witness",
    "value": [
     {
+     "call": "arm left",
+     "teachers": 1
+    },
+    {
+     "call": "arm right",
+     "teachers": 1
+    },
+    {
+     "call": "Circle left",
+     "teachers": 1
+    },
+    {
+     "call": "Circle right",
+     "teachers": 1
+    },
+    {
+     "call": "Do-si-do",
+     "teachers": 1
+    },
+    {
+     "call": "dosido",
+     "teachers": 1
+    },
+    {
+     "call": "Gypsy",
+     "teachers": 1
+    },
+    {
+     "call": "Promenade",
+     "teachers": 1
+    },
+    {
      "call": "Roll her back",
      "teachers": 1
     },
     {
-     "call": "Spin out",
+     "call": "See-saw",
      "teachers": 1
     }
    ],
@@ -220,5 +254,5 @@
   "the_tradition_is_named": "Ireland, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

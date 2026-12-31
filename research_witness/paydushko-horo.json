@@ -1,0 +1,123 @@
+{
+ "slug": "paydushko-horo",
+ "version": 4,
+ "fingerprint": "0cb26e9afaea3175",
+ "asked_at": "2026-12-31T19:25:28Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Paydushko_horo",
+   "kind": "encyclopedia",
+   "chars": 2175
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Pajduško_horo",
+   "kind": "encyclopedia",
+   "chars": 828
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The name Paydushko comes from the Turkish word for a person who limps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paydushko_horo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance uses a 5-beat meter divided into quick and slow units.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paydushko_horo",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Pajduško_horo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Pajduško horo o Pajduško oro (in bulgaro Пайдушко хоро?, Pajduško horo, in macedone Пајдушко оро?, Pajduško oro, in turco Payduşka Dansı) è un ballo tradizionale dei Balcani in 5 tempi divisi in 2 unità veloci e 3 lente."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is traditionally performed by men but is now often mixed.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paydushko_horo",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Pajduško_horo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tradizionalmente è un ballo maschile, ma oggi è anche ballato da donne."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In North Macedonia, the dance is known as the Drunken Dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paydushko_horo",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Pajduško_horo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danza in Macedonia del Nord è anche conosciuta come la \"danza ubriaca\" e si crede sia stata portata dalla Turchia, centinaia di anni fa nei primi tempi dell'occupazione ottomana della Macedonia."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves a specific crossing movement to the left.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paydushko_horo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is still practiced in Turkey by those of Macedonian descent.",
+   "stands_on": "https://it.wikipedia.org/wiki/Pajduško_horo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a traditional Balkan folk dance in 5 beats.",
+   "stands_on": "https://it.wikipedia.org/wiki/Pajduško_horo",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 3,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Paydushko_horo",
+   "quote": "Paydushko horo (Bulgarian: Пайдушко хоро, romanized: Pajduško horo; Macedonian: Пајдушко оро, romanized: Pajduško oro; Turkish: Payduşka; Albanian: Pajtushka; Greek: Παϊντούσκα, romanized: Baïdouska) is a Balkan folk dance, particularly ass",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

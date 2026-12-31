@@ -1,0 +1,131 @@
+{
+ "slug": "humppa",
+ "version": 4,
+ "fingerprint": "8ca01bbb48245a67",
+ "asked_at": "2026-12-31T18:40:21Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Humppa",
+   "kind": "encyclopedia",
+   "chars": 2165
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Humppa",
+   "kind": "encyclopedia",
+   "chars": 904
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Humppa",
+   "kind": "encyclopedia",
+   "chars": 1453
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Humppa",
+   "kind": "encyclopedia",
+   "chars": 3173
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The name 'humppa' was coined by Antero Alpola for a radio show in the 1950s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Humppa",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Humppa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El nombre \"humppa\" fue inventado por Antero Alpola para un programa de radio durante la década de 1950."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Humppa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le nom de humppa est pour la première fois cité par Antero Alpola lors d'une émission de radio dans les années 1950."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name was inspired by the German 'oompah' sound at Oktoberfest.",
+   "stands_on": "https://en.wikipedia.org/wiki/Humppa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Humppa is a type of music played in 2/4 time.",
+   "stands_on": "https://en.wikipedia.org/wiki/Humppa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Nilkku dance style is based on a slow, slow, quick, quick rhythm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Humppa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Humppa became popular again in the 1970s, particularly in rural areas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Humppa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Humppa is a living tradition in Finland.",
+   "stands_on": "https://en.wikipedia.org/wiki/Humppa",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Humppa",
+   "quote": "El nombre fue tomado de la forma en que los asistentes a una edición del Oktoberfest alemán llamaban a la forma de tocar de una banda que tocaba este estilo.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Humppa",
+   "quote": "Il usera de ce terme déjà utilisé par les riverains lorsqu'ils jouaient à l'Oktoberfest en Allemagne.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Humppa",
+   "quote": "In den späten 1970er und 80er Jahren wurde Humppa in Finnland erneut populär.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,7 +2,7 @@
  "slug": "dance-in-thailand",
  "name": "Dance in Thailand",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-31T18:30:03Z",
  "researched_at": "2026-12-07T23:09:44Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -192,7 +192,7 @@
     "narration": [
      "Before we go, one step. Assume balanced stance with controlled torso alignment",
      "Execute slow circular walking march",
-     "Count it: .",
+     "Count it: lyrics-based.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -256,7 +256,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: lyrics-based.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -283,7 +283,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "lyrics-based",
      "repetitions": 3
     },
     {
@@ -297,7 +297,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "lyrics-based",
      "repetitions": 3
     },
     {
@@ -334,7 +334,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: lyrics-based.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -398,7 +398,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: lyrics-based.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -424,7 +424,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "lyrics-based",
      "repetitions": 3
     },
     {
@@ -441,7 +441,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "lyrics-based",
      "repetitions": 3
     },
     {
@@ -478,7 +478,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: lyrics-based.",
       "Full tempo, the whole sequence, twice. Formation: Circular marches, paired double-dance lines, and staged combat formations"
      ],
      "on_screen": [
@@ -542,7 +542,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: lyrics-based.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -568,7 +568,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "lyrics-based",
      "repetitions": 3
     },
     {
@@ -584,7 +584,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "lyrics-based",
      "repetitions": 3
     },
     {
@@ -621,7 +621,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: lyrics-based.",
       "Full tempo, the whole sequence, twice. Formation: Circular marches, paired double-dance lines, and staged combat formations"
      ],
      "on_screen": [
@@ -812,18 +812,81 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
+  "counting": "lyrics-based",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front",
-   "tempo progression: full"
+   "tempo progression: slow → full"
   ],
-  "cues": [],
+  "cues": [
+   "start from at abdomen level",
+   "rotate wrist while forming jip nai",
+   "raise hand slightly",
+   "point with index finger or thumb",
+   "point to the ground with index finger",
+   "place palm on cheek"
+  ],
   "common_mistakes": [],
-  "segment_order": [],
-  "steps_as_taught": []
+  "segment_order": [
+   "intro",
+   "follow_along",
+   "breakdown",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "ท่ารำเพลงนาฏยศัพท์",
+    "counts": "singing lyrics",
+    "description": "Thai classical dance hand gestures and poses taught through song."
+   },
+   {
+    "name": "I, Myself",
+    "counts": "",
+    "description": "Left hand starts at abdomen level, rotates wrist, and touches chest."
+   },
+   {
+    "name": "You",
+    "counts": "",
+    "description": "Point with index finger directly at the person being referenced."
+   },
+   {
+    "name": "Go",
+    "counts": "",
+    "description": "Perform the 'come' motion ending in the 'tang mue' position."
+   },
+   {
+    "name": "Come",
+    "counts": "",
+    "description": "Perform the 'pat mue' motion at shoulder level."
+   },
+   {
+    "name": "Here",
+    "counts": "",
+    "description": "Point to the ground with index finger."
+   },
+   {
+    "name": "There",
+    "counts": "",
+    "description": "Point with index finger at shoulder level with wrist bent."
+   },
+   {
+    "name": "Love",
+    "counts": "",
+    "description": "Rotate both hands inward and cross arms."
+   },
+   {
+    "name": "Angry",
+    "counts": "",
+    "description": "Place hand behind ear and rub hand down and back up."
+   },
+   {
+    "name": "Smile",
+    "counts": "",
+    "description": "Perform 'pat mue' motion with hand ending at mouth level."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -839,6 +902,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "15b8130db92ee06a48422b42dad957e4124f3005155cc6f1f22ab5a80b2a3003",
+ "input_fingerprint": "14a86682a33c181d2abdb543d94d445515653ffe1ba2d06afab78ca991ef3044",
  "hero_checked": "pass"
 }

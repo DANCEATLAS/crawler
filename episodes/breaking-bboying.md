@@ -1,6 +1,6 @@
 # Breaking (B-boying) — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Toprock (standing rhythm steps)
 NARRATION: Drop (transition to the floor)
-NARRATION: Count it: step-hook-step-back.
+NARRATION: Count it: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: step-hook-step-back. The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead u. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy syncopated drum breaks with emphasis on the backbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,14 +121,14 @@ NARRATION: Footwork from the sources: Toprock involves two-step patterns; Downro
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: step-hook-step-back · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Six-step (foundational floor footwork pattern)
 NARRATION: Step 4: Freeze (ending pose)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: step-hook-step-back · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,14 +140,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)
+NARRATION: Teachers of this dance warn against: pushing with the right hand instead of bringing shoulders to the left
+NARRATION: Teachers of this dance warn against: letting the left leg touch the floor instead of keeping it in the air
 NARRATION: Teachers of this dance warn against: dropping to the side of the foot
-NARRATION: Teachers of this dance warn against: dropping the heel
-NARRATION: Teachers of this dance warn against: dragging the feet
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: step-hook-step-back.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: step-hook-step-back. The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead u. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy syncopated drum breaks with emphasis on the backbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +191,7 @@ NARRATION: Step 2: Drop (transition to the floor)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: step-hook-step-back · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Six-step (foundational floor footwork pattern)
@@ -201,7 +201,7 @@ NARRATION: Six-step: A 6-count circular footwork sequence performed on the floor
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: step-hook-step-back · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,14 +213,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)
+NARRATION: Teachers of this dance warn against: pushing with the right hand instead of bringing shoulders to the left
+NARRATION: Teachers of this dance warn against: letting the left leg touch the floor instead of keeping it in the air
 NARRATION: Teachers of this dance warn against: dropping to the side of the foot
-NARRATION: Teachers of this dance warn against: dropping the heel
-NARRATION: Teachers of this dance warn against: dragging the feet
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: step-hook-step-back.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance within a circular cypher; requires clear floor space for rotations
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -250,7 +250,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: step-hook-step-back. The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead u. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy syncopated drum breaks with emphasis on the backbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,7 +264,7 @@ NARRATION: Step 2: Freeze (ending pose)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: step-hook-step-back · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Baby Freeze: A balance pose using the hands and head to support the body close to the ground
@@ -272,7 +272,7 @@ NARRATION: Flare: An acrobatic move where the legs swing in circles while suppor
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: step-hook-step-back · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,14 +284,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)
+NARRATION: Teachers of this dance warn against: pushing with the right hand instead of bringing shoulders to the left
+NARRATION: Teachers of this dance warn against: letting the left leg touch the floor instead of keeping it in the air
 NARRATION: Teachers of this dance warn against: dropping to the side of the foot
-NARRATION: Teachers of this dance warn against: dropping the heel
-NARRATION: Teachers of this dance warn against: dragging the feet
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: step-hook-step-back.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance within a circular cypher; requires clear floor space for rotations
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,10 +330,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: step-hook-step-back
-Demonstration: views used by most teachers: front; tempo progression: slow; repetitions per step: about 5
-Cues: step; hook; back; 5-6-7-8; hold your horses
-Common mistakes the studied teachers name: dropping to the side of the foot; dropping the heel; dragging the feet
+Basis: this dance. 9 tutorial(s) of this dance studied · videos studied: 9
+Counting: the teacher does not use a formal counting scheme, instead u
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 5
+Cues: step; let your boogie lose; kick; cross; change; open; 5-6-7-8; hold your horses; slide on your feet; grab something; kick up with the right leg; bring your shoulders to the left
+Common mistakes the studied teachers name: pushing with the right hand instead of bringing shoulders to the left; letting the left leg touch the floor instead of keeping it in the air; dropping to the side of the foot; dropping the heel; dragging the feet; thinking small spaces are a detriment to practice; keeping the knee loose instead of fully tensioned
 
 Sources (6): https://en.wikipedia.org/wiki/Breakdancing; https://www.wikidata.org/wiki/Q169737; https://es.wikipedia.org/wiki/Breakdance; https://fr.wikipedia.org/wiki/Breakdance; https://pt.wikipedia.org/wiki/Breakdance; https://de.wikipedia.org/wiki/Breakdance

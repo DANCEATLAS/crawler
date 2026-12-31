@@ -1,0 +1,116 @@
+{
+ "slug": "el-vito",
+ "version": 4,
+ "fingerprint": "8bc2d9f3e00d3de8",
+ "asked_at": "2026-12-31T21:08:15Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/El_vito",
+   "kind": "encyclopedia",
+   "chars": 1327
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/El_vito",
+   "kind": "encyclopedia",
+   "chars": 3492
+  },
+  {
+   "url": "http://www.centrodedocumentacionmusicaldeandalucia.es/ojs/index.php/mos/article/view/221",
+   "kind": "study",
+   "chars": 1099,
+   "index": "doaj",
+   "title": "Como salamandras en llamas: el fandango y los viajeros extranjeros a España"
+  },
+  {
+   "url": "http://www.centrodedocumentacionmusicaldeandalucia.es/opencms/documentacion/revistas/articulos-mos/like-ralamanders-in-a-flame-the-fandango-and-foreign-travellers-to-spain.html",
+   "kind": "study",
+   "chars": 1095,
+   "index": "doaj",
+   "title": "Like Salamanders in a Flame: The Fandango and Foreign Travellers to Spain"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "\"El Vito\" is a traditional folk song and dance music of Andalusia whose origins can be traced back to the 16th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/El_vito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Its name refers to Saint Vitus, patron of dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/El_vito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It was created in the nineteenth century as a dancing song typical of the bolero.",
+   "stands_on": "https://en.wikipedia.org/wiki/El_vito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It includes steps in the art of bullfighting and is usually played by women.",
+   "stands_on": "https://en.wikipedia.org/wiki/El_vito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La melodía del vito se ejecuta en compás de 3/8.",
+   "stands_on": "https://es.wikipedia.org/wiki/El_vito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Maruja Cazalla hizo renacer el vito en Córdoba, donde se había olvidado este castizo baile.",
+   "stands_on": "https://es.wikipedia.org/wiki/El_vito",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/El_vito",
+   "quote": "cuyo nombre hace alusión a la enfermedad llamada baile de San Vito",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/El_vito",
+   "quote": "The melody of El vito is played fast in a 38 time signature",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

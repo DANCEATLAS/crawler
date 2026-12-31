@@ -1,6 +1,6 @@
 # Tsyganochka — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.45 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.45 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out
 
@@ -94,7 +94,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -105,13 +105,13 @@ NEEDS: tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -125,11 +125,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: complicated figures during slow introduction
 NARRATION: Teachers of this dance warn against: losing balance
+NARRATION: Teachers of this dance warn against: not keeping the skirt taut during movements
+NARRATION: Teachers of this dance warn against: incorrect arm placement relative to the kicking leg
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -157,7 +159,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -168,7 +170,7 @@ NEEDS: tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -176,7 +178,7 @@ NARRATION: Entrance Walk: Slow walk into the dance area showing off without comp
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -189,11 +191,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: complicated figures during slow introduction
 NARRATION: Teachers of this dance warn against: losing balance
+NARRATION: Teachers of this dance warn against: not keeping the skirt taut during movements
+NARRATION: Teachers of this dance warn against: incorrect arm placement relative to the kicking leg
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: solo dance with entrance into the dance area
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -222,7 +226,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -233,7 +237,7 @@ NEEDS: tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -241,7 +245,7 @@ NARRATION: Entrance Walk: Slow walk into the dance area showing off without comp
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -254,11 +258,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: complicated figures during slow introduction
 NARRATION: Teachers of this dance warn against: losing balance
+NARRATION: Teachers of this dance warn against: not keeping the skirt taut during movements
+NARRATION: Teachers of this dance warn against: incorrect arm placement relative to the kicking leg
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: solo dance with entrance into the dance area
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -295,10 +301,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
+Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 4
 Cues: 1-2-3
-Common mistakes the studied teachers name: losing balance
+Common mistakes the studied teachers name: losing balance; not keeping the skirt taut during movements; incorrect arm placement relative to the kicking leg; rushing the first step before the music actually starts
 
 Sources (4): https://en.wikipedia.org/wiki/Tsyganochka; https://www.wikidata.org/wiki/Q52555151; https://es.wikipedia.org/wiki/Tsyganochka; https://it.wikipedia.org/wiki/Cyganočka

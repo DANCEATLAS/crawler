@@ -1,0 +1,143 @@
+{
+ "slug": "jeni-jol",
+ "version": 4,
+ "fingerprint": "11aedea290528939",
+ "asked_at": "2026-12-31T19:23:39Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Jeni_Jol",
+   "kind": "encyclopedia",
+   "chars": 738
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Jeni_Jol",
+   "kind": "encyclopedia",
+   "chars": 971
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Jeni Jol is a Romani folk dance from the Skopje region of Macedonia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jeni_Jol",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Jeni_Jol",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Jeni Jol (em turco: Yeni Yol; lit. \"caminho novo\") é uma dança folclórica cigana da região de Escópia, na República da Macedônia."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in a 2/4 meter with a walking rhythm and hip tilts.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jeni_Jol",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers form a curved line and move to the right.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jeni_Jol",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Jeni_Jol",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "As dançarinas formam uma linha curva, de mãos dadas, onde a dança vai se movendo à direita das participantes."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance belongs to the čoček genre, which has Ottoman military roots.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jeni_Jol",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Jeni_Jol",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O Jeni Jol é uma dança do gênero musical čoček, que se desenvolveu nos balcãs sob influência das bandas militares otomanas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Jeni Jol means 'new road' in Turkish.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Jeni_Jol",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is often performed to the song Rumelaj.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Jeni_Jol",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Jeni_Jol",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The dance is in the čoček musical genre that developed in the Balkans from Ottoman military bands in the 19th century, and is done to slow Rom brass band music, particularly the song Rumelaj."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The step pattern is six measures long.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jeni_Jol",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Jeni_Jol",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O padrão do passo é no compasso 6 longo."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 5,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Jeni_Jol",
+   "quote": "É uma linha de dança feminina, de métrica rítmica 2/4. É dançado a um ritmo caminhado com as dançarinas inclinando seus quadris de forma sensual.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Jeni_Jol",
+   "quote": "The name of the group means \"new road\".",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

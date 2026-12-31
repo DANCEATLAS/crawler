@@ -1,0 +1,140 @@
+{
+ "slug": "landler-switzerland",
+ "version": 4,
+ "fingerprint": "0c12cd0c4fd3e5d0",
+ "asked_at": "2026-12-31T19:23:55Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/L%C3%A4ndler",
+   "kind": "encyclopedia",
+   "chars": 2690
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ländler",
+   "kind": "encyclopedia",
+   "chars": 7792
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Landler",
+   "kind": "encyclopedia",
+   "chars": 1431
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ländler",
+   "kind": "encyclopedia",
+   "chars": 661
+  },
+  {
+   "url": "https://doi.org/10.21608/jfma.2021.70307.1238",
+   "kind": "study",
+   "chars": 1065,
+   "index": "doaj",
+   "title": "Authenticity and modernity Concepts of past and present that shape music history"
+  },
+  {
+   "url": "https://doi.org/10.31866/2410-1176.38.2018.141757",
+   "kind": "study",
+   "chars": 2473,
+   "index": "doaj",
+   "title": "INFLUENCE OF WESTERN EUROPEAN CHOREOGRAPHIC CULTURE ON THE FORMATION OF BALLROOM DANCES IN UKRAINE (THE 19TH – EARLY 20TH CENTURY)"
+  },
+  {
+   "url": "https://doi.org/10.31751/659",
+   "kind": "study",
+   "chars": 803,
+   "index": "doaj",
+   "title": "Form und Soziolekt in Schuberts Tänzen"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Landler is a partner dance that features hopping and stamping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Central Switzerland, the tempo of the Landler is approximately 83 beats per minute.",
+   "stands_on": "https://de.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by intricate arm figures.",
+   "stands_on": "https://de.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Landler is considered a precursor to the waltz.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Switzerland, the term Landler refers to an entire genre of music including various dance types.",
+   "stands_on": "https://de.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was historically performed in hobnail boots.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ländler",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Landler",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Cuando en los salones de baile llegó a ser popular en Europa en el siglo XIX, se hizo más veloz y elegante, y los hombres se despojaron de los clavos de las botas con los que solían bailarlo."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Landler",
+   "quote": "Es una danza para parejas que muestra marcadamente la fiereza y el pisoteo.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/L%C3%A4ndler",
+   "quote": "Along with a number of other folk dances from Germany and Bohemia, it is thought to have influenced the development of the waltz.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 0,
+  "eric": 0
+ }
+}

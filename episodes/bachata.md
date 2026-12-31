@@ -1,6 +1,6 @@
 # Bachata — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step left foot to the side on count 1
 NARRATION: Step right foot next to left foot on count 2
-NARRATION: Count it: 1-2-3-tap-5-6-7-tap.
+NARRATION: Count it: the teachers do not use a verbal counting scheme.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-tap-5-6-7-tap. The meter is 4/4.
+NARRATION: Count: the teachers do not use a verbal counting scheme. The meter is 4/4.
 NARRATION: Rhythm pattern: Dotted quarter - eighth - quarter - quarter bass accents with steady güira scrape and rapid requinto guitar embellishments..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,14 +120,14 @@ NARRATION: Footwork from the sources: Eight-count side-to-side or box pattern; t
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-tap-5-6-7-tap · repetitions: 3
+COUNTS: the teachers do not use a verbal counting scheme · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot to the side on count 3
 NARRATION: Step 4: Tap right toe beside left foot with a hip check on count 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-tap-5-6-7-tap · repetitions: 3
+COUNTS: the teachers do not use a verbal counting scheme · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +144,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-tap-5-6-7-tap.
+NARRATION: Count-in: the teachers do not use a verbal counting scheme.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -174,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-tap-5-6-7-tap. The meter is 4/4.
+NARRATION: Count: the teachers do not use a verbal counting scheme. The meter is 4/4.
 NARRATION: Rhythm pattern: Dotted quarter - eighth - quarter - quarter bass accents with steady güira scrape and rapid requinto guitar embellishments..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -187,7 +187,7 @@ NARRATION: Step 2: Step left foot next to right foot on count 6
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-tap-5-6-7-tap · repetitions: 3
+COUNTS: the teachers do not use a verbal counting scheme · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right foot to the side on count 7
@@ -197,7 +197,7 @@ NARRATION: Box Step (Paso de Caja): Traditional step sequence moving forward, si
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-tap-5-6-7-tap · repetitions: 3
+COUNTS: the teachers do not use a verbal counting scheme · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,7 +214,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-tap-5-6-7-tap.
+NARRATION: Count-in: the teachers do not use a verbal counting scheme.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move within localized spaces on social dance floors, traveling laterally or in compact box movements.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -244,7 +244,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-tap-5-6-7-tap. The meter is 4/4.
+NARRATION: Count: the teachers do not use a verbal counting scheme. The meter is 4/4.
 NARRATION: Rhythm pattern: Dotted quarter - eighth - quarter - quarter bass accents with steady güira scrape and rapid requinto guitar embellishments..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -257,7 +257,7 @@ NARRATION: Step 2: Tap left toe beside right foot with a hip check on count 8
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-tap-5-6-7-tap · repetitions: 3
+COUNTS: the teachers do not use a verbal counting scheme · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Side Basic with Hip Pop: Three lateral steps punctuated on count 4 by a toe tap and upward hip lift.
@@ -265,7 +265,7 @@ NARRATION: Box Step (Paso de Caja): Traditional step sequence moving forward, si
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-tap-5-6-7-tap · repetitions: 3
+COUNTS: the teachers do not use a verbal counting scheme · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -282,7 +282,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-tap-5-6-7-tap.
+NARRATION: Count-in: the teachers do not use a verbal counting scheme.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move within localized spaces on social dance floors, traveling laterally or in compact box movements.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -322,7 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-tap-5-6-7-tap
+Counting: the teachers do not use a verbal counting scheme
 Demonstration: views used by most teachers: back, front; tempo progression: full; repetitions per step: about 1
 Cues: one two three tap five six seven tap; one two three four five six seven eight
 Common mistakes the studied teachers name: doing the hammerlock wrong in the beginning by signaling from the wrong hand

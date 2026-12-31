@@ -2,23 +2,60 @@
  "contract": "da_inner_film_v0",
  "slug": "krakowiakk",
  "name": "Krakowiak",
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "what_this_is": "The dance as a figure does it, count by count, for a mentor to enter. Every line says who says it and how many witnesses agree. \"the_frames\" are drawn by rule from rows two readers wrote the same: a drawing of what the witnesses say, not a measurement. What is not known is listed under \"not_known_yet\" and must be answered as not known.",
  "the_count": {
   "says": "teachers count it aloud to two, four or eight",
   "count": 8,
-  "teachers_who_count_it_so": 1,
+  "teachers_who_count_it_so": 2,
   "teachers_who_count_otherwise": 0,
-  "held": false,
+  "held": true,
   "witnesses": [
    {
     "teacher": "Comenius Poland Kopernik",
     "lesson": "R_IurVQ-ROU",
     "says": "1-2-3-4-5-6-7-8"
+   },
+   {
+    "teacher": "ZESPÓŁ HARNAM",
+    "lesson": "px0vhULlQ78",
+    "says": "raz-i-dwa / 1-i-2"
    }
   ]
  },
- "the_steps": [],
+ "the_steps": [
+  {
+   "lesson": "px0vhULlQ78",
+   "teacher": "ZESPÓŁ HARNAM",
+   "read_by": 2,
+   "the_readers_wrote_the_same": "same_moments",
+   "steps": [
+    {
+     "name": "Kroki marszu / march steps",
+     "counts": "1 i 2 / 1 i 2",
+     "at": "01:43",
+     "feet_in_one_readers_words": "Three walking steps starting left, ending with weight on the left and right foot raised slightly.",
+     "body_in_one_readers_words": "Hands on hips.",
+     "begins_with": "left"
+    },
+    {
+     "name": "Przeskok w obrocie / leap with turn",
+     "counts": "1 i 2 / 1 i 2",
+     "at": "01:54",
+     "feet_in_one_readers_words": "Leap turning to the left, landing on the left foot.",
+     "body_in_one_readers_words": "Left arm raises in upper scoop, right hand on hip.",
+     "begins_with": "left"
+    },
+    {
+     "name": "Porębiańska w prawo / Porebianska step right",
+     "counts": "1 i 2 / 2 i 2 / 3 i 2 / 4 i 2",
+     "at": "02:04",
+     "feet_in_one_readers_words": "Four accented steps starting with the right foot, stepping sideways and crossing.",
+     "body_in_one_readers_words": "Arms change from cross in front to open second position."
+    }
+   ]
+  }
+ ],
  "the_rows": [],
  "the_music": null,
  "the_tunes": null,
@@ -28,8 +65,7 @@
  },
  "the_joints": [],
  "not_known_yet": [
-  "whether a second teacher counts it the same: one teacher's count is all there is",
-  "its steps by name and count: no lesson of it was read the same by two readers",
+  "which foot begins the step \"Porębiańska w prawo / Porebianska step right\"",
   "what each foot does on each count: no part of a lesson was read count by count by two readers",
   "how fast the music is",
   "how a count of the dance sits on the beats of its music: which beat is the one",
@@ -39,8 +75,8 @@
  ],
  "an_agent_can_say": {
   "how_it_is_counted": true,
-  "its_steps_by_name_and_count": false,
-  "which_foot_begins_a_step": false,
+  "its_steps_by_name_and_count": true,
+  "which_foot_begins_a_step": true,
   "a_count_by_count_row": false,
   "a_whole_pattern_as_frames": false,
   "how_fast_the_music_runs": false,

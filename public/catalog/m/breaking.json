@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 11,
+  "held": 1,
+  "one_witness": 10,
   "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
@@ -50,12 +50,13 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to five",
+   "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher VincaniTV, in a filmed lesson"
+    "the teacher Break It Down, in a filmed lesson",
+    "the teacher OneHowto, in a filmed lesson"
    ],
-   "count": 5,
-   "say_otherwise": 0
+   "count": 8,
+   "say_otherwise": 2
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -68,8 +69,26 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "corkscrew",
+     "counts": "1-2-3-4",
+     "teacher": "Break It Down",
+     "lesson": "3y8Hh4NdtpM"
+    },
+    {
+     "step": "3-step",
+     "counts": "1-2-3",
+     "teacher": "LearnToDance",
+     "lesson": "i8jkbQ1Leuc"
+    },
+    {
+     "step": "Rocking",
+     "counts": "1-8",
+     "teacher": "OneHowto",
+     "lesson": "ivUvtWTK4m8"
+    },
     {
      "step": "Windmill Beginner Entry",
      "counts": "1-5",
@@ -77,37 +96,22 @@
      "lesson": "swId_MFHywI"
     },
     {
+     "step": "Rocking",
+     "counts": "1-8",
+     "teacher": "OneHowto",
+     "lesson": "xjCZRdObfjU"
+    },
+    {
      "step": "Step 1",
      "counts": "1",
-     "teacher": "VincaniTV",
-     "lesson": "zPdQ1gN7Ngo"
-    },
-    {
-     "step": "Step 2",
-     "counts": "2",
-     "teacher": "VincaniTV",
-     "lesson": "zPdQ1gN7Ngo"
-    },
-    {
-     "step": "Step 3",
-     "counts": "3",
-     "teacher": "VincaniTV",
-     "lesson": "zPdQ1gN7Ngo"
-    },
-    {
-     "step": "Step 4",
-     "counts": "4",
-     "teacher": "VincaniTV",
-     "lesson": "zPdQ1gN7Ngo"
-    },
-    {
-     "step": "Step 5",
-     "counts": "5",
      "teacher": "VincaniTV",
      "lesson": "zPdQ1gN7Ngo"
     }
    ],
    "witnesses": [
+    "the teacher Break It Down, in a filmed lesson",
+    "the teacher LearnToDance, in a filmed lesson",
+    "the teacher OneHowto, in a filmed lesson",
     "the teacher VincaniTV, in a filmed lesson"
    ]
   },
@@ -181,11 +185,35 @@
    "state": "one witness",
    "value": [
     {
+     "call": "bend your knees",
+     "teachers": 1
+    },
+    {
      "call": "Cross",
      "teachers": 1
     },
     {
+     "call": "go down",
+     "teachers": 1
+    },
+    {
+     "call": "no chicken neck",
+     "teachers": 1
+    },
+    {
      "call": "Pop your hips",
+     "teachers": 1
+    },
+    {
+     "call": "Push the hips",
+     "teachers": 1
+    },
+    {
+     "call": "pushing the hips",
+     "teachers": 1
+    },
+    {
+     "call": "screw it out",
      "teachers": 1
     },
     {
@@ -194,18 +222,6 @@
     },
     {
      "call": "Step behind",
-     "teachers": 1
-    },
-    {
-     "call": "Step in front",
-     "teachers": 1
-    },
-    {
-     "call": "Step out",
-     "teachers": 1
-    },
-    {
-     "call": "Tighten your core",
      "teachers": 1
     }
    ],
@@ -235,5 +251,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

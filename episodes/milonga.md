@@ -1,6 +1,6 @@
 # Milonga — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); teaching steps written out
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Walking forward and backward in time with the 2/4 beat (milonga lisa)
 NARRATION: Executing rapid, syncopated double steps in tight spaces (milonga con traspié)
-NARRATION: Count it: quick-quick-slow.
+NARRATION: Count it: 1-2-3-4 / 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: quick-quick-slow. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4 / 1-2-3. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: 3 + 3 + 2 across eight rhythmic figures.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,12 +124,12 @@ NARRATION: Footwork from the sources: continuous walking on beats or rapid synco
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -148,7 +148,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: quick-quick-slow.
+NARRATION: Count-in: 1-2-3-4 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: quick-quick-slow. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4 / 1-2-3. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: 3 + 3 + 2 across eight rhythmic figures.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +191,7 @@ NARRATION: Step 2: Executing rapid, syncopated double steps in tight spaces (mil
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Milonga lisa: Stepping steadily on every beat utilizing full walking strides across the floor.
@@ -199,7 +199,7 @@ NARRATION: Milonga con traspié: Executing compact, rapid, syncopated double ste
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,7 +217,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: quick-quick-slow.
+NARRATION: Count-in: 1-2-3-4 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: couples moving in a counter-clockwise circle (ronda) respecting surrounding traffic
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: quick-quick-slow. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4 / 1-2-3. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: 3 + 3 + 2 across eight rhythmic figures.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -260,7 +260,7 @@ NARRATION: Step 2: Executing rapid, syncopated double steps in tight spaces (mil
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Milonga lisa: Stepping steadily on every beat utilizing full walking strides across the floor.
@@ -268,7 +268,7 @@ NARRATION: Milonga con traspié: Executing compact, rapid, syncopated double ste
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -286,7 +286,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: quick-quick-slow.
+NARRATION: Count-in: 1-2-3-4 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: couples moving in a counter-clockwise circle (ronda) respecting surrounding traffic
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: quick-quick-slow
+Counting: 1-2-3-4 / 1-2-3
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 2
-Cues: side step front front side; quick quick slow; knees together heels together; change your weight; change the angle
+Cues: change your weight; change the angle; side step front front side; quick quick slow; knees together heels together
 Common mistakes the studied teachers name: dancing milonga too high; putting toes together instead of keeping them open
 
 Sources (9): https://en.wikipedia.org/wiki/Milonga_(music); https://www.wikidata.org/wiki/Q942955; https://es.wikipedia.org/wiki/Milonga_(música); https://pt.wikipedia.org/wiki/Milonga; https://fr.wikipedia.org/wiki/Milonga_pampeana; https://de.wikipedia.org/wiki/Milonga; https://archive.org/details/modernmusicmusic05newy; https://archive.org/details/tangolessons00unse

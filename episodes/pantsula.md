@@ -1,6 +1,6 @@
 # Pantsula — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the costume & setting section
 
@@ -313,7 +313,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: 5-6-7-8; kick bend release; one two three four; here we go; check it out; make sure this part of your ankle is facing left diagonal
+Cues: 5-6-7-8; kick bend release; one two three four; check it out; make sure this part of your ankle is facing left diagonal; here we go
 Common mistakes the studied teachers name: not hearing the sound of the step harder on the floor
 
 Sources (2): https://en.wikipedia.org/wiki/Pantsula; https://www.wikidata.org/wiki/Q13035732

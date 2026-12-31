@@ -199,7 +199,7 @@
    {
     "slug": "krakowiakk",
     "name": "Krakowiak",
-    "ready": false,
+    "ready": true,
     "why": [
      "siblings: they grew from one root",
      "same country",
@@ -229,7 +229,7 @@
    {
     "slug": "polonaise",
     "name": "Polonaise",
-    "ready": false,
+    "ready": true,
     "why": [
      "siblings: they grew from one root",
      "same country",
@@ -273,7 +273,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -283,47 +283,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "traditional Mazovian folk dress",
+     "second": "embroidered white blouses, colorful patterned skirts"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Couples in a circle",
+     "second": "couples circling"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "closed position",
+     "second": "closed dance hold"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "upright torso",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "arms may be held out",
+     "second": "arms held out to the sides"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "heel-clicks (holubiec)",
+     "second": "accented heel taps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -348,7 +372,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -373,14 +397,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 5,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 2,
+   "not_compared": 2,
    "one": 3
   }
  },
  "more": "d/mazurka.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

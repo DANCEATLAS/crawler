@@ -1,6 +1,6 @@
 # Texas Tommy (dance) — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Loose step forward
 NARRATION: Hop-kick on support leg while extending opposite leg
-NARRATION: Count it: 1-2-3-4-5-6-7-8-9-10.
+NARRATION: Count it: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9-10. The meter is 4/4.
+NARRATION: Count: 1-2-3-and-4-5-6-7-and-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated early ragtime two-step rhythm with driving accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,14 +123,14 @@ NARRATION: Footwork from the sources: Loose steps, hop-kicks, runs, and slides i
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Loose step transition
 NARRATION: Step 4: Hop-kick on opposite leg
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,14 +142,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.
+NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
 NARRATION: Teachers of this dance warn against: holding the follower's hand too tightly
 NARRATION: Teachers of this dance warn against: stopping the momentum
-NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
+NARRATION: Count-in: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9-10. The meter is 4/4.
+NARRATION: Count: 1-2-3-and-4-5-6-7-and-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated early ragtime two-step rhythm with driving accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 1: Four quick running steps into breakaway position
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Breakaway Spin: Leader spins follower outward from closed position to single-hand open extension.
@@ -200,7 +200,7 @@ NARRATION: Hop-Kick Slide: Rhythmic combination of a kick and hop three times on
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -212,14 +212,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.
+NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
 NARRATION: Teachers of this dance warn against: holding the follower's hand too tightly
 NARRATION: Teachers of this dance warn against: stopping the momentum
-NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
+NARRATION: Count-in: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Non-progressive couple dancing within a stationary spot on the dance floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9-10. The meter is 4/4.
+NARRATION: Count: 1-2-3-and-4-5-6-7-and-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated early ragtime two-step rhythm with driving accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,7 +263,7 @@ NARRATION: Step 2: Four quick running steps into breakaway position
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Breakaway Spin: Leader spins follower outward from closed position to single-hand open extension.
@@ -271,7 +271,7 @@ NARRATION: Hop-Kick Slide: Rhythmic combination of a kick and hop three times on
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,14 +283,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.
+NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
 NARRATION: Teachers of this dance warn against: holding the follower's hand too tightly
 NARRATION: Teachers of this dance warn against: stopping the momentum
-NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
+NARRATION: Count-in: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Non-progressive couple dancing within a stationary spot on the dance floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7-8-9-10
+Counting: 1-2-3-and-4-5-6-7-and-8
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: keep moving; pass the hand; catch her; long long and low; flick the wrist; connect underneath the wrist; just step step steps; keep body in a vertical alignment
-Common mistakes the studied teachers name: holding the follower's hand too tightly; stopping the momentum; trying to put the hand behind the back too early or into a standard handshake position; over-rotating during turns; losing vertical body alignment
+Cues: long long and low; flick the wrist; connect underneath the wrist; keep moving; pass the hand; catch her; just step step steps; keep body in a vertical alignment
+Common mistakes the studied teachers name: trying to put the hand behind the back too early or into a standard handshake position; holding the follower's hand too tightly; stopping the momentum; over-rotating during turns; losing vertical body alignment
 
 Sources (3): https://en.wikipedia.org/wiki/Texas_Tommy_(dance); https://www.wikidata.org/wiki/Q7708173; https://fr.wikipedia.org/wiki/Texas_Tommy

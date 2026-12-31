@@ -1,6 +1,6 @@
 # Tautoga — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -322,6 +322,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow
-Cues: wrap it around your waist from the back; make sure your two edges meet in the front; adjust it correctly; move together move in sync; the tune is carried from the back to the front
+Cues: move together move in sync; the tune is carried from the back to the front; wrap it around your waist from the back; make sure your two edges meet in the front; adjust it correctly
 
 Sources (2): https://en.wikipedia.org/wiki/Tautoga; https://www.wikidata.org/wiki/Q107416022

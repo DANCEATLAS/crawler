@@ -1,0 +1,175 @@
+{
+ "slug": "kailao",
+ "version": 4,
+ "fingerprint": "59dd2427abdb8b27",
+ "asked_at": "2026-12-31T21:09:06Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kailao",
+   "kind": "encyclopedia",
+   "chars": 5259
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kailao",
+   "kind": "encyclopedia",
+   "chars": 2146
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kailao",
+   "kind": "encyclopedia",
+   "chars": 2898
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kailao",
+   "kind": "encyclopedia",
+   "chars": 2694
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Kailao",
+   "kind": "encyclopedia",
+   "chars": 3943
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Kailao originated on the island collectivity of Wallis and Futuna.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed by men wielding stylized clubs called pate kailao.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los hombres, portando bates estilizados (pate kailao), danzan en una forma feroz que simula una pelea"
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Os homens, empunhando bastões estilizados denominados pate kailao, dançam de forma agressiva e vigorosa, imitando movimentos de combate"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional Kailao is performed without singing.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Historiquement, les kailao sont seulement dansés et non chantés."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Diversamente da molte altre danze tongane, la Kailao viene eseguita senza cantare."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A lead dancer calls out the names of movement sequences.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La secuencia de movimientos que es realizada por el grupo es mostrada por el bailarín principal, quien da el nombre de la secuencia, y marca cuando se la debe realizar."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "As sequências de movimentos são comandadas pelo dançarino principal, que anuncia os nomes das formações e sinaliza o momento de execução."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Before the 19th century, talking in battle was considered a sign of weakness in Tonga.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Aux îles Tonga avant le XIXe siècle, il n'y avait pas de chants de guerre : parler était considéré comme un signe de faiblesse lors d'une bataille."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Sipi Tau was composed by King Tāufaʻāhau Tupou IV in 1994.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 12,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 12,
+  "same": 7,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": "the false one",
+   "source": "https://fr.wikipedia.org/wiki/Kailao",
+   "quote": "Le sipi tau, un kailao chanté tongien créé en 1994, est réalisé par les équipes nationales de rugby avant le début des rencontres. Le chant original a été écrit par le roi Taufaʻahau Tupou IV.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Kailao",
+   "quote": "El Kailao es una danza de guerra wallisiana importada a Tonga desde la vecina isla de 'Uvea (también denominada isla Wallis).",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Kailao",
+   "quote": "Le kailao est un type de danse guerrière tribale, originaire des îles Tonga, Wallis et Futuna.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Kailao",
+   "quote": "Nelle Tonga prima dell'Ottocento non c'era una danza di guerra. Infatti parlare era considerato un segno di debolezza in battaglia prima della guerra.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,7 +2,7 @@
  "slug": "chapelloise",
  "version": 4,
  "fingerprint": "5b76e827e1738998",
- "asked_at": "2026-12-31T05:28:19Z",
+ "asked_at": "2026-12-31T18:39:27Z",
  "human_verified": false,
  "read_against": [
   {
@@ -34,20 +34,110 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The name Chapelloise comes from the village Chapelle-des-Bois where it was taught in the 1970s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chapelloise",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was introduced to France in the 1930s by Alick-Maud Pledge.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chapelloise",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Poland, the dance is known as Belgijka and is popular at proms.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chapelloise",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a mixer where participants progress through a series of partners in a circle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chapelloise",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first part involves walking forward and backward with turns.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Chapelloise",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is often performed to 16-bar jigs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chapelloise",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Belgium, the dance is sometimes called 'Aapje', an acronym for All American Promenade.",
+   "stands_on": "https://de.wikipedia.org/wiki/Chapelloise",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Gay Gordons is a similar dance but lacks the partner change.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chapelloise",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Chapelloise",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Cette danse Aleman's Marsj a également été importée voire adaptée en Écosse sous le nom de Gay Gordons. Les deux danses, chapelloise et Gay Gordons, présentent de très fortes similitudes, mais cette dernière ne comporte pas de changement de partenaire."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 7,
   "names_nothing": 0,
   "from_its_own_source": 1,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Chapelloise",
+   "quote": "Importée en France dans les années 1930 par Miss Pledge, elle a été enseignée dans les années 1970 à Chapelle-des-Bois (Franche-Comté) par André Dufresne qui, ayant oublié le titre, l'a rebaptisée la chapelloise.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Chapelloise",
+   "quote": "Importée en France dans les années 1930 par Miss Pledge, elle a été enseignée dans les années 1970 à Chapelle-des-Bois (Franche-Comté) par André Dufresne qui, ayant oublié le titre, l'a rebaptisée la chapelloise.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Chapelloise",
+   "quote": "La chapelloise est une danse de type mixer, originaire de Scandinavie où elle était appelée Aleman's Marsj ou All American Promenade.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Chapelloise",
+   "quote": "Elle se danse sur un rythme de 8 mesures de 4 temps ou 16 mesures en 6/8",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -1,6 +1,6 @@
 # Armenian dance — episode pack
 
-*Status: draft · built 2026-12-30 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; posture, arms and hands; two or more connections
 
@@ -77,7 +77,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step to the right (symbolizing success)
 NARRATION: Step to the left (symbolizing failure)
-NARRATION: Count it: descriptive verbal cues instead of numbers.
+NARRATION: Count it: 1-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -103,7 +103,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: descriptive verbal cues instead of numbers.
+NARRATION: Count: 1-2.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -117,14 +117,14 @@ NARRATION: Footwork from the sources: Steps forward, backward, and to the right 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: descriptive verbal cues instead of numbers · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Circular formation movement
 NARRATION: Step 4: Snake-like movement patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: descriptive verbal cues instead of numbers · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,7 +140,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: descriptive verbal cues instead of numbers.
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -168,7 +168,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: descriptive verbal cues instead of numbers.
+NARRATION: Count: 1-2.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -181,7 +181,7 @@ NARRATION: Step 2: Step to the left (symbolizing failure)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: descriptive verbal cues instead of numbers · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Circular formation movement
@@ -190,7 +190,7 @@ NARRATION: Berd: A circle of men stand on the shoulders of another circle and ro
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: descriptive verbal cues instead of numbers · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -206,7 +206,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: descriptive verbal cues instead of numbers.
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle and line formations are predominant.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -234,7 +234,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: descriptive verbal cues instead of numbers.
+NARRATION: Count: 1-2.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -247,14 +247,14 @@ NARRATION: Step 2: Snake-like movement patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: descriptive verbal cues instead of numbers · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Berd: A circle of men stand on the shoulders of another circle and rotate.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: descriptive verbal cues instead of numbers · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -270,7 +270,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: descriptive verbal cues instead of numbers.
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle and line formations are predominant.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -308,9 +308,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: descriptive verbal cues instead of numbers
-Demonstration: views used by most teachers: back, front; tempo progression: slow → full
-Cues: step right kick back heel; in front left; step right back in front; step hop step together step; move to your right; two to the right; one to the left; step with your right swing your left; walk four times; down up up down lean
+Counting: 1-2
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: move to your right; two to the right; one to the left; step right kick back heel; in front left; step right back in front; step hop step together step; step with your right swing your left; walk four times; down up up down lean
 Common mistakes the studied teachers name: clashing with others on the dance floor by not following counter-clockwise direction
 
 Sources (2): https://en.wikipedia.org/wiki/Armenian_dance; https://www.wikidata.org/wiki/Q4793264

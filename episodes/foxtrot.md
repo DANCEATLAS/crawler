@@ -1,6 +1,6 @@
 # Foxtrot — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
@@ -320,9 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: lang-lang-schnell-schnell
-Demonstration: views used by most teachers: front, back; tempo progression: full
-Cues: eins-zwei-seit-ran; lang-lang-schnell-schnell
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: eins-zwei-seit-ran; lang-lang-schnell-schnell; ---; zack zack; damensoolo; torplatzwechsel
 
 Sources (7): https://en.wikipedia.org/wiki/Foxtrot; https://www.wikidata.org/wiki/Q245418; https://es.wikipedia.org/wiki/Foxtrot_(baile); https://fr.wikipedia.org/wiki/Slow_fox; https://pt.wikipedia.org/wiki/Foxtrote; https://de.wikipedia.org/wiki/Foxtrott; https://archive.org/details/ERIC_ED146720

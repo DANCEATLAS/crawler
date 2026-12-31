@@ -2,7 +2,7 @@
  "slug": "siguiriyas",
  "version": 4,
  "fingerprint": "578f562f53c27f0d",
- "asked_at": "2026-12-31T04:22:07Z",
+ "asked_at": "2026-12-31T18:36:43Z",
  "human_verified": false,
  "read_against": [
   {
@@ -29,20 +29,73 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Siguiriyas are a form of flamenco music in the cante jondo category.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siguiriyas",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Unlike other palos of flamenco, siguiriyas stands out for being purely Romani in origin.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siguiriyas",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The lyrics of siguiriyas deal with tragic themes such as imprisonment, the death of a loved one, and death in general.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siguiriyas",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance for siguiriyas was first introduced by Vicente Escudero in 1940.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siguiriyas",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Seguiriya",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Erste, der sich an eine tänzerische Interpretation der Seguiriya wagte, war in den 1930er Jahren Vicente Escudero (1888–1980)"
+    }
+   ]
+  },
+  {
+   "text": "Se trata de un baile de velorio.",
+   "stands_on": "https://es.wikipedia.org/wiki/Seguiriya",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "El baile por seguiriyas fue incorporado por primera vez de la mano de Vicente Escudero en 1940. Es ceremonioso, pausado y solemne, y carece de ornamentación.",
+   "stands_on": "https://es.wikipedia.org/wiki/Seguiriya",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 2,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -1,6 +1,6 @@
 # Festejo — episode pack
 
-*Status: draft · built 2026-12-28 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Small jumps on the tips of the toes
 NARRATION: Pelvic-ventral swaying (contoneos de cadera)
-NARRATION: Count it: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4-5-6-7-8. The meter is 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: Polyrhythmic with repeated passes after four or eight measures.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,14 +123,14 @@ NARRATION: Footwork from the sources: Small jumps and quick turns; alternating b
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Quick turns while maintaining rhythmic footwork
 NARRATION: Step 4: Playful displacements (moving across the floor)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,13 +141,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: jumping instead of stepping down
 NARRATION: Teachers of this dance warn against: moving the torso or legs instead of isolating the hips during hip circles
+NARRATION: Teachers of this dance warn against: jumping instead of stepping down
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4-5-6-7-8. The meter is 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: Polyrhythmic with repeated passes after four or eight measures.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,7 +190,7 @@ NARRATION: Step 1: Skirt manipulation (for women) or arm mirroring of hip motion
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Contoneos de cadera: Rhythmic swaying of the hips synchronized with the percussion
@@ -198,7 +198,7 @@ NARRATION: Valentina style: A modern female style characterized by specific colo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -209,13 +209,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: jumping instead of stepping down
 NARRATION: Teachers of this dance warn against: moving the torso or legs instead of isolating the hips during hip circles
+NARRATION: Teachers of this dance warn against: jumping instead of stepping down
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pairs or solo; involves playful displacements across the dance floor
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -245,7 +245,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4-5-6-7-8. The meter is 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: Polyrhythmic with repeated passes after four or eight measures.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,7 +259,7 @@ NARRATION: Step 2: Skirt manipulation (for women) or arm mirroring of hip motion
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Contoneos de cadera: Rhythmic swaying of the hips synchronized with the percussion
@@ -267,7 +267,7 @@ NARRATION: Valentina style: A modern female style characterized by specific colo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,13 +278,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: jumping instead of stepping down
 NARRATION: Teachers of this dance warn against: moving the torso or legs instead of isolating the hips during hip circles
+NARRATION: Teachers of this dance warn against: jumping instead of stepping down
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pairs or solo; involves playful displacements across the dance floor
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 1-2-3 / 1-2-3-4-5-6-7-8
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: flexiona las piernas; mueve las caderas; abre bien los brazos; golpea pelvis y torso; no vayan a saltar; un dos tres cuatro; encera pule; dobla las rodillas; derecha izquierda; adelante; atrs; kimba
-Common mistakes the studied teachers name: jumping instead of stepping down; moving the torso or legs instead of isolating the hips during hip circles
+Cues: calentamos; arriba; estira; un dos tres cuatro; encera pule; dobla las rodillas; derecha izquierda; adelante; atrs; kimba; flexiona las piernas; mueve las caderas
+Common mistakes the studied teachers name: moving the torso or legs instead of isolating the hips during hip circles; jumping instead of stepping down
 
 Sources (5): https://en.wikipedia.org/wiki/Festejo; https://www.wikidata.org/wiki/Q5445668; https://es.wikipedia.org/wiki/Festejo; https://fr.wikipedia.org/wiki/Festejo; https://it.wikipedia.org/wiki/Festejo

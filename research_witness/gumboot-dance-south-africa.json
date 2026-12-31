@@ -1,0 +1,170 @@
+{
+ "slug": "gumboot-dance-south-africa",
+ "version": 4,
+ "fingerprint": "edd70f7b4bb09adf",
+ "asked_at": "2026-12-31T18:40:08Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "kind": "encyclopedia",
+   "chars": 3606
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gumboot",
+   "kind": "encyclopedia",
+   "chars": 5452
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1842
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "kind": "encyclopedia",
+   "chars": 5173
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The gumboot dance is performed wearing Wellington boots.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gumboot",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danza gumboot o gumboots, también conocida en zulú como isicathulo, es una danza originaria de Sudáfrica en la que los ejecutantes que llevan puestas unas botas de goma realizan rutinas de percusión corporal en las que se incluyen los sonidos que se pueden obtener de las botas de goma."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le Gumboot (de l'anglais Gumboot, « botte de caoutchouc »), parfois nommé Gumboot dancing ou gumboot dance, est un type de danse africaine percussive se pratiquant à l'aide de bottes de caoutchouc."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Miners used boot sounds to communicate because talking was forbidden under severe punishment.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Many steps and routines are parodies of the officers and guards who controlled the mines.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gumboot",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Muchos de los pasos y rutinas son parodias de los oficiales y guardias que controlaban las minas y los cuarteles de los trabajadores."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Der Gummistiefel-Tanz entstand vermutlich Ende des 19. Jahrhunderts unter den Arbeitern in den Goldminen von Johannesburg.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Cette danse prend son origine au début du XIXe siècle et se développe auprès des mineurs noirs d'Afrique du Sud durant le régime d'Apartheid instauré en 1948."
+    }
+   ]
+  },
+  {
+   "text": "L’album Graceland du chanteur pop américain Paul Simon comporte un morceau intitulé Gumboots.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gumboot",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En 1986 se publicó el álbum Graceland del cantante pop estadounidense Paul Simon, que contiene una canción titulada \"Gumboots\"."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gumboot dancing started as a codified tap used by black miners deprived of conversation.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 11,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 12,
+  "same": 4,
+  "otherwise": 1,
+  "part": 6,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Gumboot",
+   "quote": "Utilizaban estas rutinas como medio de comunicación alternativo, puesto que tenían prohibido hablar entre ellos bajo amenaza de recibir un castigo por parte del jefe.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "quote": "Den Minenarbeitern war es verboten, miteinander zu sprechen. Um sich unter Tage miteinander verständigen zu können, entwickelten die Schwarzen – ähnlich wie die „sprechenden Trommeln“ oder das Morsen – durch rhythmisches Schlagen mit den Hä",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "quote": "Sie parodierten dabei gern die Bewegungen der Offiziere und Wachen, ohne dass diese es bemerken konnten.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "quote": "Paul Simon nahm in sein Album Graceland den Titel Gumboots auf, der im Stil des südafrikanischen Mbaqanga (Township Jive) gehalten ist.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Gumboot",
+   "quote": "Utilizaban estas rutinas como medio de comunicación alternativo, puesto que tenían prohibido hablar entre ellos bajo amenaza de recibir un castigo por parte del jefe.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "quote": "Um sich unter Tage miteinander verständigen zu können, entwickelten die Schwarzen – ähnlich wie die „sprechenden Trommeln“ oder das Morsen – durch rhythmisches Schlagen mit den Händen auf ihre Gummistiefel, Aufstampfen und Kettenrasseln ein",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

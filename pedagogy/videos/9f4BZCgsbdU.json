@@ -1,0 +1,128 @@
+{
+ "youtube_id": "9f4BZCgsbdU",
+ "slug": "stiletto-dance",
+ "dance": "Stiletto dance",
+ "title": "How to move your arms in High Heels Dance | Beginner Tutorial",
+ "channel": "High Heels Tutorials",
+ "analysed_at": "2026-12-31T18:44:47Z",
+ "url": "https://www.youtube.com/watch?v=9f4BZCgsbdU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains arm techniques clearly while demonstrating movements slowly and methodically. She emphasizes feeling and muscle engagement in every movement.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Class introduction and overview"
+   },
+   {
+    "t": "1:16",
+    "segment": "full_demo",
+    "note": "Demonstration of the arm control combo"
+   },
+   {
+    "t": "3:02",
+    "segment": "breakdown",
+    "note": "Explanation of arm technique and body activation"
+   },
+   {
+    "t": "6:21",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of the right arm movement"
+   }
+  ],
+  "counting_scheme": "5-4-3-2-1",
+  "cues": [
+   "squeeze it in",
+   "shake it off",
+   "relax your body"
+  ],
+  "metaphors": [
+   "look like a noodle"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 5
+  },
+  "common_mistakes": [
+   "moving arms without muscle engagement or feeling like a noodle"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "arms control combo",
+    "counts": "5-4-3-2-1",
+    "description": "Arm technique focusing on muscle activation and smooth transitions"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "clear physical demonstration",
+    "detailed body tension explanations"
+   ],
+   "what_hinders": [
+    "long introductory talk"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:29",
+    "text": "today I would like to give attention for the arms control"
+   },
+   {
+    "t": "3:35",
+    "text": "you can just lift your hand up without any feeling"
+   },
+   {
+    "t": "4:32",
+    "text": "we need to make it very tense"
+   },
+   {
+    "t": "6:48",
+    "text": "make sure that your shoulder blades are flat"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 116,
+    "end_s": 301,
+    "topic": "movement",
+    "observation": "demonstrating full arm control dance sequence in heels facing front",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "floor work stability",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 427,
+    "end_s": 454,
+    "topic": "teaching",
+    "observation": "standing in heels and demonstrating muscle tension hold with count down",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "lower body balance on heels",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Isolates arm movements with explicit tension and relaxation drills before adding rhythm."
+ },
+ "attempts": 1
+}

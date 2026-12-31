@@ -1,0 +1,136 @@
+{
+ "youtube_id": "0AeCQy4M2l8",
+ "slug": "charleston",
+ "dance": "Charleston",
+ "title": "Online dance class. Easy Charleston Variation: \"Rond\"/ Solo Jazz Tutorial",
+ "channel": "Secrets of Solo",
+ "analysed_at": "2026-12-31T18:44:36Z",
+ "url": "https://www.youtube.com/watch?v=0AeCQy4M2l8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is energetic and encouraging, often breaking down complex weight transfers with vivid imagery. She guides students through transitions step-by-step using both verbal cues and demonstration.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "Demo of variation rond turn"
+   },
+   {
+    "t": "0:18",
+    "segment": "intro",
+    "note": "Introduction to the Charleston basic step variation"
+   },
+   {
+    "t": "0:50",
+    "segment": "breakdown",
+    "note": "Breakdown of the rond turn step"
+   },
+   {
+    "t": "1:18",
+    "segment": "breakdown",
+    "note": "Explanation of the step-step feel"
+   },
+   {
+    "t": "3:24",
+    "segment": "layering",
+    "note": "Adding rotation to the turn"
+   },
+   {
+    "t": "6:12",
+    "segment": "music_practice",
+    "note": "Practicing the steps with music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4 / 5-6-7-8",
+  "cues": [
+   "Run, run, rond",
+   "Step, step",
+   "Reach for me",
+   "Touch and go"
+  ],
+  "metaphors": [
+   "Little bit of basketball playing",
+   "Take an apple, grab an apple",
+   "Swimming in the sea"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Losing connection with the floor",
+   "Not shifting weight properly before the leg movement"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Rond Turn",
+    "counts": "1-2-3-4",
+    "description": "Stepping and executing a leg rond with a weight shift"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstrations from both front and back angles",
+    "Detailed explanations of weight distribution and floor connection"
+   ],
+   "what_hinders": [
+    "Complex multi-part variations can feel fast during transitions"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:24",
+    "text": "The first little bit, the first layer that I would like to address is the change of the rhythm."
+   },
+   {
+    "t": "1:15",
+    "text": "It is step-step. There's no kicks there."
+   },
+   {
+    "t": "3:25",
+    "text": "Everything we can do straight, we can do rotating."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 17,
+    "topic": "movement",
+    "observation": "Full demonstration of the Charleston rond turn variation against a white background.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact foot placement details due to dynamic movement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 51,
+    "end_s": 111,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates the steps facing away from the camera, counting aloud.",
+    "viewpoint": "back, unknown",
+    "cannot_infer": "subtle ankle articulation",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using interactive imagery like 'grabbing an apple' and 'basketball playing' to teach weight transfer and floor connection."
+ },
+ "attempts": 1
+}

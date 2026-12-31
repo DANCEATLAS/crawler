@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "seguidilla-spain",
  "name": "Seguidilla",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -260,15 +260,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "study_video": "lesson"
   }
@@ -364,6 +359,130 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "zBWroYxikEc",
+   "url": "https://www.youtube.com/watch?v=zBWroYxikEc",
+   "title": "SEGUIDILLAS CASTELLANAS - Tutorial; servizio folk a domicilio",
+   "channel": "FOLK DEL CALZINO SPAIATO",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "it",
+   "counting_scheme": "1-2-3 / tacco-punta-tacco / bien parado",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Introduction to Seguidillas Castellanas and the basic 1-2-3 rhythm"
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "Explanation of the first figure with lateral movement and bien parado"
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "breakdown",
+     "note": "Explanation of change of position and body posture"
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "breakdown",
+     "note": "Explanation of the second figure involving circle steps around the partner"
+    },
+    {
+     "t": "3:27",
+     "seconds": 207,
+     "segment": "breakdown",
+     "note": "Explanation of the third figure with lateral steps"
+    },
+    {
+     "t": "4:44",
+     "seconds": 284,
+     "segment": "music_practice",
+     "note": "Full dance practice with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Bien parado and lateral shift",
+     "counts": "1-2-3 / ta-ta-ta",
+     "description": "Right foot in front, left foot behind, weight on left. Then 3 steps side to side: tacco, punta, tacco (heel, toe, heel); Torero posture with arms curved",
+     "t": "0:45",
+     "seconds": 45
+    },
+    {
+     "name": "Position change",
+     "counts": "1-2-3-4-5-6",
+     "description": "6 walking steps to change position; Torero arms, walking",
+     "t": "1:49",
+     "seconds": 109
+    }
+   ],
+   "cues": [
+    "un due tre",
+    "bien parado",
+    "tacco punta tacco"
+   ],
+   "teacher_style": "The teacher explains steps clearly while standing in a living room, using a mannequin to represent a partner. She demonstrates movements slowly and repeats them with counting.",
+   "distinctive_method": "Using a mannequin dressed in a coat as a spatial placeholder for a partner during solo practice.",
+   "what_works": [
+    "Breaking down the steps into numbered counts",
+    "Using a mannequin to show spatial orientation relative to a partner"
+   ],
+   "what_hinders": [
+    "The teacher is alone in the room with only a static mannequin"
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher speaks to the camera and introduces the rhythm 1-2-3 with hand gestures.",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details during initial speech",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the bien parado posture with weight on the back foot and front foot raised.",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution nuance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 113,
+     "end_s": 123,
+     "topic": "movement",
+     "observation": "Teacher walks around the mannequin demonstrating direction change.",
+     "viewpoint": "front",
+     "cannot_infer": "partner connection",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 19,
+    "to_s": 499,
+    "asked_on": "2026-12-31",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -427,6 +546,6 @@
   "polished": false,
   "file": "episodes/seguidilla-spain.json"
  },
- "fingerprint": "b84c5a7e59cd0108",
- "updated": "2026-12-26"
+ "fingerprint": "1020606419466876",
+ "updated": "2026-12-31"
 }

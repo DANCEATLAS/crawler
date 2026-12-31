@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -146,7 +146,19 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Le Tombeau de Couperin: Rigaudon",
+     "performer": "Maurice Ravel",
+     "musicbrainz": "e928a4ea-e147-4258-b487-7be4cbbca848",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -179,5 +191,5 @@
   "the_tradition_is_named": "France, Provence/Dauphine",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

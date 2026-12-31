@@ -1,35 +1,49 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 19,
+ "nights": 20,
  "tonight": {
   "sat": true,
-  "chair": "grant_officer",
-  "who": "a grant officer of a culture or health foundation who must justify every payment with evidence",
-  "part": "mentor",
+  "chair": "learning_scientist",
+  "who": "a scientist of how skills of the body are learned, kept and lost",
+  "part": "music",
   "models": [
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 6,
-  "new": 6,
-  "named_again": 0,
+  "named": 4,
+  "new": 3,
+  "named_again": 1,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "learning_scientist",
-  "part": "music"
+  "chair": "game_designer",
+  "part": "worlds"
  },
  "candidates": {
-  "named_so_far": 103,
-  "waiting_for_a_judgement": 70,
+  "named_so_far": 106,
+  "waiting_for_a_judgement": 73,
   "confirmed": 13,
   "already_known": 17,
   "dismissed": 3,
-  "named_by_two_chairs": 0,
+  "named_by_two_chairs": 1,
   "named_by_two_models": 1
  },
  "waiting": [
+  {
+   "id": "R37",
+   "what": "The relationship between music's pitch and the dancer's height",
+   "why": "Elders know that music must be modulated to the singer or lead dancer's vocal range; a static recording forces unnatural movement.",
+   "fill": "A rule set for key transposition based on vocal or dancer anatomy.",
+   "count": "0 of 1053 dances have transposition guidelines.",
+   "chairs": [
+    "keeper_of_a_tradition",
+    "learning_scientist"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
   {
    "id": "R89",
    "what": "Moral rights waivers for teaching modified regional folk choreography in foreign jurisdictions.",
@@ -76,19 +90,6 @@
    "why": "In many dances, stopping the music or silence is a deliberate, meaningful step; a machine playing constantly will break the dance's soul.",
    "fill": "Documentation of 'rest' periods and non-musicality as a formal dance element, validated by elders.",
    "count": "0 of 1053 dances define silence as a step.",
-   "chairs": [
-    "keeper_of_a_tradition"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R37",
-   "what": "The relationship between music's pitch and the dancer's height",
-   "why": "Elders know that music must be modulated to the singer or lead dancer's vocal range; a static recording forces unnatural movement.",
-   "fill": "A rule set for key transposition based on vocal or dancer anatomy.",
-   "count": "0 of 1053 dances have transposition guidelines.",
    "chairs": [
     "keeper_of_a_tradition"
    ],
@@ -626,6 +627,15 @@
     "sat": 1,
     "to_replace": false
    },
+   "learning_scientist": {
+    "named": 4,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 4,
+    "sat": 1,
+    "to_replace": false
+   },
    "musician_of_the_style": {
     "named": 4,
     "confirmed": 0,
@@ -728,29 +738,23 @@
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 40,
+    "named": 41,
     "confirmed": 4,
     "already_known": 6,
     "dismissed": 2,
-    "waiting": 28
+    "waiting": 29
    },
    "gemini-3.1-flash-lite": {
-    "named": 64,
+    "named": 66,
     "confirmed": 9,
     "already_known": 11,
     "dismissed": 1,
-    "waiting": 43
+    "waiting": 45
    }
   },
   "chairs_to_replace": []
  },
  "chairs_named_as_missing": [
-  {
-   "by": "competitive_dancer",
-   "model": "gemini-3.1-flash-lite",
-   "on": "2026-12-22",
-   "who": "A biomechanics engineer specializing in human-computer interaction and motion capture."
-  },
   {
    "by": "teacher_of_thirty_years",
    "model": "gemini-3.5-flash-lite",
@@ -816,6 +820,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-30",
    "who": "A Chief Legal Counsel specializing in international intellectual property and physical liability law."
+  },
+  {
+   "by": "learning_scientist",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-31",
+   "who": "A motor learning psychologist specializing in sensorimotor synchronization and cognitive load in physical skill acquisition."
   }
  ],
  "said_to_be_wrong": [
@@ -850,5 +860,5 @@
    "says": "G1 (The data is already neutral) is mistaken; data representing human movement and cultural expression is inherently biased by its collection source and framing."
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

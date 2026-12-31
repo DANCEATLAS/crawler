@@ -210,7 +210,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -220,47 +220,59 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Non-contact partner coordination",
+     "second": "non-contact hold"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright torso",
+     "second": "Upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Step forward",
+     "second": "Small, rhythmic steps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -284,14 +296,14 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -303,14 +315,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 6,
+   "not_compared": 0,
    "one": 3
   }
  },
  "more": "d/lam-vong-laos.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

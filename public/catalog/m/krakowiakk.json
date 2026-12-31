@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "krakowiakk",
  "name": "Krakowiak",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 2,
   "one_witness": 10,
-  "missing": 19
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,10 +49,11 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Comenius Poland Kopernik, in a filmed lesson"
+    "the teacher Comenius Poland Kopernik, in a filmed lesson",
+    "the teacher ZESPÓŁ HARNAM, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -68,17 +69,36 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Krakowiak basic step",
      "counts": "1-8",
      "teacher": "Comenius Poland Kopernik",
      "lesson": "R_IurVQ-ROU"
+    },
+    {
+     "step": "Kroki marszu / march steps",
+     "counts": "1 i 2 / 1 i 2",
+     "teacher": "ZESPÓŁ HARNAM",
+     "lesson": "px0vhULlQ78"
+    },
+    {
+     "step": "Przeskok w obrocie / leap with turn",
+     "counts": "1 i 2 / 1 i 2",
+     "teacher": "ZESPÓŁ HARNAM",
+     "lesson": "px0vhULlQ78"
+    },
+    {
+     "step": "Porębiańska w prawo / Porebianska step right",
+     "counts": "1 i 2 / 2 i 2 / 3 i 2 / 4 i 2",
+     "teacher": "ZESPÓŁ HARNAM",
+     "lesson": "px0vhULlQ78"
     }
    ],
    "witnesses": [
-    "the teacher Comenius Poland Kopernik, in a filmed lesson"
+    "the teacher Comenius Poland Kopernik, in a filmed lesson",
+    "the teacher ZESPÓŁ HARNAM, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -147,7 +167,32 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "obrót",
+     "teachers": 1
+    },
+    {
+     "call": "przybiciak",
+     "teachers": 1
+    },
+    {
+     "call": "raz i dwa",
+     "teachers": 1
+    },
+    {
+     "call": "trzy kroki marszu",
+     "teachers": 1
+    },
+    {
+     "call": "zeskok",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -158,7 +203,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -171,5 +222,5 @@
   "the_tradition_is_named": "Poland, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

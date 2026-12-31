@@ -1,0 +1,131 @@
+{
+ "slug": "kwadril-gwadloup",
+ "version": 4,
+ "fingerprint": "c657b215edb8088b",
+ "asked_at": "2026-12-31T21:10:29Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kwadril",
+   "kind": "encyclopedia",
+   "chars": 2439
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Quadrille_créole",
+   "kind": "encyclopedia",
+   "chars": 761
+  },
+  {
+   "url": "https://doi.org/10.13125/2039-6597/624",
+   "kind": "study",
+   "chars": 1222,
+   "index": "doaj",
+   "title": "Alice in Danceland"
+  },
+  {
+   "url": "https://media.hal.science/hal-02871241v1",
+   "kind": "study",
+   "chars": 630,
+   "index": "hal",
+   "title": "Fonds Francine Lancelot - Les sociétés de farandole en Provence et en Languedoc : Adolescentes et fillettes de la Société provençale Cigaloun Seignen effectuant le \"quadrille d'amateur\" à La Seyne"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED212445",
+   "kind": "study",
+   "chars": 1191,
+   "index": "eric",
+   "title": "Folk Dances of the Southern Mountains: A Beginner's Collection."
+  },
+  {
+   "url": "http://www.folklore.ee/tagused/nr49/aronen.pdf",
+   "kind": "study",
+   "chars": 1896,
+   "index": "doaj",
+   "title": "Ingeri tantsupärimuse allikad ja tantsude üldpilt"
+  },
+  {
+   "url": "https://theses.hal.science/tel-04123696v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Musique de salon dans la Caraïbe insulaire hispanophone et franco-créolophone au XIXème siècle (1802-1902) : expression d'une identité culturelle créolisée ? / Salon music in the Spanish and French sp"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Guadeloupean quadrille is performed in sets called balakadri or balkadri.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kwadril",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance includes creolized versions of 19th-century couple dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kwadril",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The syak is a specific bamboo rasp used in the Guadeloupean ensemble.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kwadril",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The creole quadrille influenced the development of Séga in La Réunion.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Quadrille_créole",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is directed by a caller known as a konmandé.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kwadril",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ariste Ramier was among the first to record this music on vinyl.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Quadrille_créole",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Quadrille_créole",
+   "quote": "Le quadrille créole, aussi appelée kwadril, est une danse traditionnelle de certaines îles de la France d'outre-mer et de Guyane, celles que l'on regroupe parfois sous le nom de « vieilles colonies ».",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 6,
+  "hal": 7,
+  "eric": 2
+ }
+}

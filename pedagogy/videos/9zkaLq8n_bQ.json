@@ -116,5 +116,81 @@
   ],
   "distinctive_method": "Integrates conditioning exercises specifically targeting the muscle strength required for the continuous rotational movement."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T21:30:50Z",
+  "window": {
+   "start_s": 23,
+   "end_s": 503,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:42",
+      "name": "left leg kick in windmill",
+      "counts": "",
+      "feet": "left leg kicks up and stays in the air without touching the floor",
+      "body": "upper body goes down into pushup position then rolling/windmill motion"
+     },
+     {
+      "t": "1:19",
+      "name": "aerobic leg circle exercise",
+      "counts": "",
+      "feet": "right knee on floor, left leg extended and circling in the air",
+      "body": "hands on floor supporting upper body"
+     },
+     {
+      "t": "2:08",
+      "name": "shoulder-freeze to candle-freeze to shoulder-freeze combo",
+      "counts": "",
+      "feet": "legs in the air, shifting between poses without touching the floor",
+      "body": "starts in baby freeze, goes to shoulder freeze, then candle freeze on shoulder/upper back, and back to shoulder freeze"
+     },
+     {
+      "t": "3:13",
+      "name": "full windmill",
+      "counts": "",
+      "feet": "legs open and rotating in the air",
+      "body": "full continuous windmill rotation on upper body and shoulders"
+     }
+    ],
+    "pattern": "Combines shoulder freeze, candle freeze, and windmill rotation into a continuous loop without touching the legs on the floor.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:44",
+      "name": "Windmill",
+      "counts": "",
+      "feet": "The legs are extended and rotate in the air, with the left leg kicking up and over without touching the floor.",
+      "body": "The dancer starts in a push-up position, then moves down to the floor, rotating the body while keeping the legs in the air."
+     },
+     {
+      "t": "2:10",
+      "name": "Windmill transition",
+      "counts": "",
+      "feet": "The legs are extended and rotate in the air, with the left leg kicking up and over without touching the floor.",
+      "body": "The dancer transitions through shoulder freeze, candle freeze, and back to shoulder freeze."
+     }
+    ],
+    "pattern": "The windmill is a continuous circular motion where the legs rotate in the air while the body transitions through different freeze positions.",
+    "cannot_tell": "The exact speed of the movement and the specific rhythm or counts used, as the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

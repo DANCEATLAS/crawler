@@ -2,7 +2,7 @@
  "slug": "barn-dance",
  "name": "Barn dance",
  "pack_version": "e2",
- "built_at": "2026-12-30T18:49:44Z",
+ "built_at": "2026-12-31T18:30:03Z",
  "researched_at": "2026-11-24T00:06:57Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -312,16 +312,17 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: leaning back while dancing",
+      "Teachers of this dance warn against: bouncing up and down",
+      "Teachers of this dance warn against: leaning back during the swing"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -453,16 +454,17 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: leaning back while dancing",
+      "Teachers of this dance warn against: bouncing up and down",
+      "Teachers of this dance warn against: leaning back during the swing"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -594,16 +596,17 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: leaning back while dancing",
+      "Teachers of this dance warn against: bouncing up and down",
+      "Teachers of this dance warn against: leaning back during the swing"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -770,8 +773,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "6 tutorial(s) of this dance studied",
+  "videos_studied": 6,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -780,22 +783,67 @@
   ],
   "cues": [
    "step together step touch",
+   "gypsy",
+   "swing",
+   "promenade",
+   "turn lady out turn lady in",
+   "step on the outside step on the inside",
+   "circle left",
+   "circle right",
+   "do-si-do",
+   "see-saw",
    "turn the lady out",
-   "step on the outside kick the in",
-   "right together right touch",
-   "left together left touch",
-   "spin out",
-   "roll her back"
+   "step on the outside kick the in"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "leaning back while dancing",
+   "bouncing up and down",
+   "leaning back during the swing"
+  ],
   "segment_order": [
    "intro",
    "context",
    "breakdown",
+   "count_in",
    "full_demo",
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Step together step touch",
+    "counts": "1-2-3-4",
+    "description": "Step side together side and touch"
+   },
+   {
+    "name": "Arm hook",
+    "counts": "1-8",
+    "description": "Hook right forearms with partner and walk around."
+   },
+   {
+    "name": "Do-si-do",
+    "counts": "1-8",
+    "description": "Walk forward, sideways, and backward around partner without turning."
+   },
+   {
+    "name": "See-saw",
+    "counts": "1-8",
+    "description": "A left-shoulder do-si-do."
+   },
+   {
+    "name": "Gypsy",
+    "counts": "1-8",
+    "description": "Lock eyes and walk clockwise around each other."
+   },
+   {
+    "name": "Swing",
+    "counts": "1-8",
+    "description": "Join right arms and walk or skip around."
+   },
+   {
+    "name": "Promenade",
+    "counts": "1-8",
+    "description": "Walk around the room with partner."
+   },
    {
     "name": "Basic step",
     "counts": "1-2-3-4",
@@ -810,26 +858,6 @@
     "name": "Step-kick",
     "counts": "1-2-3-4",
     "description": "Step on the outside, kick the inside."
-   },
-   {
-    "name": "Side touch together",
-    "counts": "1-2-3-4",
-    "description": "Step side together side touch in alternating directions."
-   },
-   {
-    "name": "Turn spin out",
-    "counts": "5-6-7-8",
-    "description": "Spin partner out and back in."
-   },
-   {
-    "name": "Quarter turn step hitch",
-    "counts": "1-8",
-    "description": "Step hitch step hitch turning a quarter."
-   },
-   {
-    "name": "Rolling grapevine",
-    "counts": "1-8",
-    "description": "Grapevine with turns and hip bumps."
    }
   ]
  },
@@ -838,8 +866,7 @@
   "a verified recording to listen to",
   "posture, arms and hands",
   "signature moves",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Barn_dance",
@@ -850,6 +877,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "fd934924cfbbec2c464d1453c7b3291d044198f676b4d073dbcf2eff23c7eb46",
+ "input_fingerprint": "92ff935c04b2a962a54222839666c19670b8b5b15ee4a43c9aef8aaa991a48fb",
  "hero_checked": "pass"
 }

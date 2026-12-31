@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "alegras",
  "name": "Alegrías",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
+  "held": 3,
   "one_witness": 16,
-  "missing": 11
+  "missing": 10
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -68,7 +68,8 @@
    "value": "teachers count it aloud to twelve",
    "witnesses": [
     "the teacher ASAMI, in a filmed lesson",
-    "the teacher Estudio Flamenco Sevilla, in a filmed lesson"
+    "the teacher Estudio Flamenco Sevilla, in a filmed lesson",
+    "the teacher Laura Ramos FLAMENCO, in a filmed lesson"
    ],
    "count": 12,
    "say_otherwise": 0
@@ -87,27 +88,46 @@
    "state": "held",
    "value": [
     {
+     "step": "12-beat cycle",
+     "counts": "1-12",
+     "teacher": "ASAMI",
+     "lesson": "0XJTNEPtdZQ"
+    },
+    {
+     "step": "Marking step",
+     "counts": "12-beat cycle",
+     "teacher": "ASAMI",
+     "lesson": "5yzZznVJUfY"
+    },
+    {
      "step": "Marcaje básico",
      "counts": "7-8-9-10-1-2",
      "teacher": "Estudio Flamenco Sevilla",
      "lesson": "Cl7ooXEwsho"
     },
     {
-     "step": "Marcaje (marking steps)",
-     "counts": "12 counts",
-     "teacher": "ASAMI",
-     "lesson": "ooI9KQU-eTo"
+     "step": "Salida",
+     "counts": "1-12",
+     "teacher": "Laura Ramos FLAMENCO",
+     "lesson": "RLiAlymKSPA"
     },
     {
-     "step": "Remate de zapateado",
-     "counts": "12-beat cycle",
-     "teacher": "Estudio Flamenco Sevilla",
-     "lesson": "vJV8QJSLAj4"
+     "step": "Paseo",
+     "counts": "1-12",
+     "teacher": "Laura Ramos FLAMENCO",
+     "lesson": "RLiAlymKSPA"
+    },
+    {
+     "step": "Zapateado",
+     "counts": "1-12",
+     "teacher": "Laura Ramos FLAMENCO",
+     "lesson": "RLiAlymKSPA"
     }
    ],
    "witnesses": [
     "the teacher ASAMI, in a filmed lesson",
-    "the teacher Estudio Flamenco Sevilla, in a filmed lesson"
+    "the teacher Estudio Flamenco Sevilla, in a filmed lesson",
+    "the teacher Laura Ramos FLAMENCO, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -219,8 +239,16 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "call": "1-2-3-4-5-6-7-8-9-10-11-12",
+     "teachers": 2
+    },
+    {
+     "call": "1-2-3-4-5-6-7-8-9-10-1-2",
+     "teachers": 1
+    },
     {
      "call": "accent it goes",
      "teachers": 1
@@ -234,6 +262,10 @@
      "teachers": 1
     },
     {
+     "call": "Not like this",
+     "teachers": 1
+    },
+    {
      "call": "Paso delante",
      "teachers": 1
     },
@@ -242,11 +274,11 @@
      "teachers": 1
     },
     {
-     "call": "Y giro",
+     "call": "Start from 12",
      "teachers": 1
     },
     {
-     "call": "Y un dos",
+     "call": "y 1-2-3-4-5-6-7-8-9-10-11-12",
      "teachers": 1
     }
    ],
@@ -258,7 +290,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Confusing the 11-12 count with 1-2.",
+     "teacher": "ASAMI"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -282,5 +323,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-31"
 }

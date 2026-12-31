@@ -2,7 +2,7 @@
  "slug": "xuc",
  "version": 4,
  "fingerprint": "c6f44c3d9d8bd7cc",
- "asked_at": "2026-12-31T04:23:25Z",
+ "asked_at": "2026-12-31T18:38:15Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,20 +24,92 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Xuc was created and popularized by Francisco 'Paquito' Palaviccini in Cojutepeque in 1942.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xuc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name originates from the juco instrument which sounds 'xuc, xuc' when played.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xuc",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Xuc",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O nome \"xuc\", origina-se de um instrumento salvadorenho chamado juco ou juque, um instrumento de sopro típico, que soa \"xuc, xuc\" quando tocado."
+    }
+   ]
+  },
+  {
+   "text": "The first choreography was created in 1958, sixteen years after the music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xuc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves heel-toe-heel positions combined with small jumps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xuc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Men dance with their hands inside their front pants pockets.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xuc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm was born with the song 'Adentro Cojutepeque' in honor of sugar cane festivals.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xuc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Palaviccini researched instruments in Tacuba, Ahuachapán, to create the rhythm.",
+   "stands_on": "https://es.wikipedia.org/wiki/Xuc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The choreography was staged by a dancer from the Morena Celarie group.",
+   "stands_on": "https://es.wikipedia.org/wiki/Xuc",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 2,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Xuc",
+   "quote": "El nombre de xuc, se origina de la onomatopeya de un instrumento salvadoreño llamado juco,​ un instrumento típico de El Salvador, que consiste en una especie de tambor en cuya piel se amarra un palito, por el lado de afuera que, al momento ",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: the dance's name is too short to ask an index by",

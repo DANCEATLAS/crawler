@@ -222,31 +222,39 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "nocturnal",
+     "second": "at night"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "two rows, facing each other",
+     "second": "various rows"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -259,19 +267,27 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "raising arms",
+     "second": "reach overhead"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Short, rapid steps",
+     "second": "Rapid stepping"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -295,11 +311,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "tambor alegre",
+     "second": "drum"
+    }
    },
    "mistakes": {
     "grade": "one",
@@ -313,14 +333,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 2,
+   "not_compared": 0,
    "one": 4
   }
  },
  "more": "d/mapale.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

@@ -1,6 +1,6 @@
 # Pajoge — episode pack
 
-*Status: draft · built 2026-12-30 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; teaching steps written out
 
@@ -305,7 +305,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: tum-ta-ta-tum-tum; putar tangan kiri; putar tangan kanan; balik; sisi; atas; putar; balik kanan; kunci; mundur; buka kipas
+Cues: tum-ta-ta-tum-tum; putar tangan kiri; putar tangan kanan; putar; balik kanan; kunci; mundur; buka kipas; balik; sisi; atas
 Common mistakes the studied teachers name: incorrect hand positioning
 
 Sources (2): https://en.wikipedia.org/wiki/Pajoge; https://www.wikidata.org/wiki/Q12502087

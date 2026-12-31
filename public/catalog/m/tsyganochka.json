@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
-  "one_witness": 9,
-  "missing": 19
+  "held": 2,
+  "one_witness": 10,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,13 +49,14 @@
    ]
   },
   "counted": {
-   "state": "one witness",
-   "value": "teachers count it aloud to three or six",
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Corso Gitamo I Gypsy Dance, in a filmed lesson"
+    "the teacher Corso Gitamo I Gypsy Dance, in a filmed lesson",
+    "the teacher SergeyKuzovchikov, in a filmed lesson"
    ],
-   "count": 3,
-   "say_otherwise": 1
+   "count": 4,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -67,22 +68,40 @@
    "state": "held",
    "value": [
     {
+     "step": "Ретро выпады",
+     "counts": "1-2-3-4",
+     "teacher": "Corso Gitamo I Gypsy Dance",
+     "lesson": "48TxITxpIb0"
+    },
+    {
+     "step": "Перекрестные шаги назад",
+     "counts": "1-2-3-4",
+     "teacher": "Corso Gitamo I Gypsy Dance",
+     "lesson": "48TxITxpIb0"
+    },
+    {
+     "step": "Поворот назад",
+     "counts": "1-2-3-4",
+     "teacher": "Corso Gitamo I Gypsy Dance",
+     "lesson": "48TxITxpIb0"
+    },
+    {
+     "step": "Gypsy kick forward",
+     "counts": "1-2-3-4",
+     "teacher": "Corso Gitamo I Gypsy Dance",
+     "lesson": "Fqnfb-xE_AU"
+    },
+    {
+     "step": "Gypsy kick to the side",
+     "counts": "1-2-3-4",
+     "teacher": "Corso Gitamo I Gypsy Dance",
+     "lesson": "Fqnfb-xE_AU"
+    },
+    {
      "step": "Основной шаг",
      "counts": "1-2-3-4",
      "teacher": "SergeyKuzovchikov",
      "lesson": "XicfyLrBnrU"
-    },
-    {
-     "step": "vykhodka",
-     "counts": "1-2-3",
-     "teacher": "Corso Gitamo I Gypsy Dance",
-     "lesson": "lw5yWyhMZ74"
-    },
-    {
-     "step": "prokhodka",
-     "counts": "1-2",
-     "teacher": "Corso Gitamo I Gypsy Dance",
-     "lesson": "lw5yWyhMZ74"
     }
    ],
    "witnesses": [
@@ -159,6 +178,26 @@
     {
      "call": "1-2-3",
      "teachers": 1
+    },
+    {
+     "call": "Делаем выпад",
+     "teachers": 1
+    },
+    {
+     "call": "Круговые движения кистями",
+     "teachers": 1
+    },
+    {
+     "call": "Руки за голову",
+     "teachers": 1
+    },
+    {
+     "call": "Руки на середине",
+     "teachers": 1
+    },
+    {
+     "call": "Шаг в сторону",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -169,12 +208,27 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Rushing the first step before the music actually starts",
+     "teacher": "Corso Gitamo I Gypsy Dance"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -187,5 +241,5 @@
   "the_tradition_is_named": "Russia, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-31"
 }

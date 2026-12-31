@@ -2,7 +2,7 @@
  "slug": "baroque-dance",
  "name": "Baroque dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-31T18:30:03Z",
  "researched_at": "2026-11-15T17:39:02Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -273,7 +273,7 @@
       "Footwork from the sources: Complex steps based on five positions, recorded in Beauchamp-Feuillet notation."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -314,16 +314,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: dropping the elbow during the arm movement"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -416,7 +415,7 @@
       "Step 2: Footwork based on the five positions"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -459,16 +458,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: dropping the elbow during the arm movement"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -561,7 +559,7 @@
       "Step 2: Step-sequences corresponding to musical bars"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -602,16 +600,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: dropping the elbow during the arm movement"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -806,13 +803,14 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "5 tutorial(s) of this dance studied",
+  "videos_studied": 5,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: back",
-   "tempo progression: full"
+   "views used by most teachers: back, front, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
   ],
   "cues": [
    "1 2 3 4",
@@ -823,13 +821,20 @@
    "contretemps",
    "temps de courante",
    "pas coupe",
-   "sissonne"
+   "sissonne",
+   "keep your elbows and upper arm lifted",
+   "don't let the elbow drop",
+   "don't practice until you have the footwork down"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "dropping the elbow during the arm movement"
+  ],
   "segment_order": [
    "intro",
    "context",
    "breakdown",
+   "slow_practice",
+   "full_demo",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -854,14 +859,28 @@
     "counts": "1-2-3-4",
     "description": "four bourée steps turning left; turning to left",
     "t": "1:19"
+   },
+   {
+    "name": "Pirouette",
+    "counts": "none",
+    "description": "A turn performed with specific arm movements."
+   },
+   {
+    "name": "Contretemps",
+    "counts": "none",
+    "description": "A step that transitions back to the starting position."
+   },
+   {
+    "name": "Jeté",
+    "counts": "none",
+    "description": "A jump with a flick of the wrist at the end."
    }
   ]
  },
  "gaps": [
   "tempo (bpm)",
   "licensed images (3 needed)",
-  "two or more connections",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Baroque_dance",
@@ -873,6 +892,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8e90bbd670374086a4dc10df12526f0368947dcd467ae3a5653bdfe8a6393197",
+ "input_fingerprint": "1ad70bef17bcc581856c1781a9979de794a1112126a2fec6b80d85615f8ff659",
  "hero_checked": "pass"
 }

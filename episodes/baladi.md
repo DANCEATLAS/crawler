@@ -1,6 +1,6 @@
 # Baladi — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -143,6 +143,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic
+NARRATION: Teachers of this dance warn against: doing a hip circle with both hips instead of leading with one hip
 NARRATION: Teachers of this dance warn against: the teacher notes that the tricky part of the hip circle is needing to face the front
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -211,6 +212,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic
+NARRATION: Teachers of this dance warn against: doing a hip circle with both hips instead of leading with one hip
 NARRATION: Teachers of this dance warn against: the teacher notes that the tricky part of the hip circle is needing to face the front
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -280,6 +282,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic
+NARRATION: Teachers of this dance warn against: doing a hip circle with both hips instead of leading with one hip
 NARRATION: Teachers of this dance warn against: the teacher notes that the tricky part of the hip circle is needing to face the front
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -324,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: step out; figure eight; step in; hip hit; shimmy up; doom-doom tech doom tech; one and three; doom-doom; go down; hip twist and heel tap; dip down on the right hip; hip drop kick
-Common mistakes the studied teachers name: the teacher notes that the tricky part of the hip circle is needing to face the front
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: mirror me; push the hips forward; doom-doom tech doom tech; one and three; doom-doom; go down; push this hip forward; swing the leg back; switch the legs; step out; figure eight; step in
+Common mistakes the studied teachers name: doing a hip circle with both hips instead of leading with one hip; the teacher notes that the tricky part of the hip circle is needing to face the front
 
 Sources (4): https://en.wikipedia.org/wiki/Baladi; https://www.wikidata.org/wiki/Q804596; https://de.wikipedia.org/wiki/Baladi; https://it.wikipedia.org/wiki/Baladi

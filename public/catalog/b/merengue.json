@@ -371,7 +371,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -381,32 +381,48 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "contemporary social attire",
+     "second": "dark t-shirt and shorts"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Couples",
+     "second": "The couple"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "close partner hold",
+     "second": "Closed position partner dance"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright yet relaxed, with soft knees",
+     "second": "Upright torso, relaxed knees"
+    }
    },
    "arms": {
     "grade": "not_compared",
@@ -474,14 +490,14 @@
    }
   },
   "counts": {
-   "held": 2,
-   "general": 0,
+   "held": 3,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 1,
+   "not_compared": 5,
    "one": 1
   }
  },
  "more": "d/merengue.json",
- "updated": "2026-12-29"
+ "updated": "2026-12-31"
 }

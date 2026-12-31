@@ -1,6 +1,6 @@
 # Mopacho — episode pack
 
-*Status: draft · built 2026-12-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
@@ -328,7 +328,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: forward back; sway your hips; heel heel heel; step one; step two; are you ready; lean across; come back up straight; step on the leg; step with your left; step with your right
+Cues: forward back; sway your hips; heel heel heel; lean across; come back up straight; step on the leg; step with your left; step with your right; step one; step two; are you ready
 Common mistakes the studied teachers name: doing the move straight up instead of leaning
 
 Sources (2): https://www.wikidata.org/wiki/Q118950878; https://fr.wikipedia.org/wiki/Mopacho

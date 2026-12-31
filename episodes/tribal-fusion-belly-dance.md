@@ -1,6 +1,6 @@
 # Tribal Fusion Belly Dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; two or more connections; teaching steps written out
 
@@ -101,7 +101,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: free-form / breath-based.
+NARRATION: Count: no counts.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -112,13 +112,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: free-form / breath-based · repetitions: 3
+COUNTS: no counts · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: free-form / breath-based · repetitions: 3
+COUNTS: no counts · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -130,13 +130,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly
 NARRATION: Teachers of this dance warn against: stretching too much in the beginning
+NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: free-form / breath-based.
+NARRATION: Count-in: no counts.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -164,7 +164,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: free-form / breath-based.
+NARRATION: Count: no counts.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -175,13 +175,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: free-form / breath-based · repetitions: 3
+COUNTS: no counts · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: free-form / breath-based · repetitions: 3
+COUNTS: no counts · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -193,13 +193,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly
 NARRATION: Teachers of this dance warn against: stretching too much in the beginning
+NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: free-form / breath-based.
+NARRATION: Count-in: no counts.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or choreographed group formations
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -227,7 +227,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: free-form / breath-based.
+NARRATION: Count: no counts.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -238,13 +238,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: free-form / breath-based · repetitions: 3
+COUNTS: no counts · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: free-form / breath-based · repetitions: 3
+COUNTS: no counts · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -256,13 +256,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly
 NARRATION: Teachers of this dance warn against: stretching too much in the beginning
+NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: free-form / breath-based.
+NARRATION: Count-in: no counts.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or choreographed group formations
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -300,9 +300,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: free-form / breath-based
-Demonstration: views used by most teachers: mirror, back, front; tempo progression: slow → full
-Cues: deep slow hip circles; hips to one side in little pulses; breathe in arms come up; roll through the spine; belly rolls both directions; make a little bit space between feet; feel it moving inside your torso; let it go; make the plie; not too much in the beginning; try to make the head circle
-Common mistakes the studied teachers name: trying to copy the teacher exactly; stretching too much in the beginning
+Counting: no counts
+Demonstration: views used by most teachers: mirror, front, back; tempo progression: slow → full
+Cues: not too much in the beginning; try to make the head circle; make a little bit space between feet; feel it moving inside your torso; let it go; make the plie; deep slow hip circles; hips to one side in little pulses; breathe in arms come up; roll through the spine; belly rolls both directions
+Common mistakes the studied teachers name: stretching too much in the beginning; trying to copy the teacher exactly
 
 Sources (4): https://en.wikipedia.org/wiki/Tribal_Fusion; https://www.wikidata.org/wiki/Q2743437; https://es.wikipedia.org/wiki/Danza_del_vientre_tribal; https://fr.wikipedia.org/wiki/Tribal_fusion

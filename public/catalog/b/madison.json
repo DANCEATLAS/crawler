@@ -275,11 +275,15 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "social gatherings",
+     "second": "dance party"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
@@ -291,40 +295,56 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "side by side in lines",
+     "second": "arranged in rows"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "No partner contact",
+     "second": "None"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "Upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "crossing feet",
+     "second": "double-cross step"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -350,11 +370,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "rhythm section",
+     "second": "drums, bass"
+    }
    },
    "songs": {
     "grade": "one",
@@ -363,7 +387,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -375,14 +399,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 5,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 8,
+   "read": 3,
+   "not_compared": 0,
    "one": 4
   }
  },
  "more": "d/madison.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

@@ -2,7 +2,7 @@
  "slug": "watusi",
  "version": 4,
  "fingerprint": "e38233e45ae604c1",
- "asked_at": "2026-12-31T04:23:19Z",
+ "asked_at": "2026-12-31T18:38:02Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,20 +19,91 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The Watusi enjoyed brief popularity during the early 1960s as a solo dance craze in the United States.",
+   "stands_on": "https://en.wikipedia.org/wiki/Watusi_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name of the dance derives from a former name for the Tutsi people of Africa.",
+   "stands_on": "https://en.wikipedia.org/wiki/Watusi_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Orlons had a major hit on the Billboard Hot 100 with 'The Wah-Watusi' in 1962.",
+   "stands_on": "https://en.wikipedia.org/wiki/Watusi_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ray Barretto achieved a hit single with 'El Watusi' on the Billboard Hot 100 in 1963.",
+   "stands_on": "https://en.wikipedia.org/wiki/Watusi_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In classic Watusi posture, the dancer stands almost still with slightly flexed knees and alternating vertical arm movements.",
+   "stands_on": "https://es.wikipedia.org/wiki/Watusi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers in 1960s surf culture often simulated having their feet in the sand while dancing the Watusi.",
+   "stands_on": "https://es.wikipedia.org/wiki/Watusi",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 7,
   "names_nothing": 0,
   "from_its_own_source": 2,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Watusi",
+   "quote": "El Watusi (A veces llamado Uatusi) es un género de baile en solitario que disfrutó de gran popularidad a principios de la década de 1960.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Watusi",
+   "quote": "El término \"watusi\" es un antiguo nombre para el pueblo tutsi de África, cuyas tradiciones incluyen bailes espectaculares.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Watusi",
+   "quote": "The Orlons, un grupo vocal de la ciudad de Filadelfia, tuvo el mayor éxito de su carrera como artistas discográficos con su grabación del tema llamado \"The Wah-Watusi\" (Cameo 218), que debutó en el Billboard Hot 100 el 9 de junio de 1962 y ",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Watusi",
+   "quote": "La grabación de Barretto, \"El Watusi\" (Tico 419), debutó en el Billboard Hot 100 singles chart el 27 de abril de 1963 y se mantuvo en el Hot 100 durante 9 semanas; alcanzó su punto máximo en el  número 17 durante 9 semanas.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -2,7 +2,7 @@
  "slug": "finnish-tango",
  "version": 4,
  "fingerprint": "1c0f2b39ccf084bd",
- "asked_at": "2026-12-31T05:28:52Z",
+ "asked_at": "2026-12-31T18:40:00Z",
  "human_verified": false,
  "read_against": [
   {
@@ -29,20 +29,92 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Finnish tango was brought to Finland in 1913 by travelling musicians.",
+   "stands_on": "https://en.wikipedia.org/wiki/Finnish_tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first Finnish tango was written by Emil Kauppi in 1914 for a film called Salainen perintömääräys.",
+   "stands_on": "https://en.wikipedia.org/wiki/Finnish_tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Finnish tango music uses a rhythm pattern with habanera and changes to beguine during chorus.",
+   "stands_on": "https://en.wikipedia.org/wiki/Finnish_tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The bandoneon was replaced by accordion and drums were added in Finnish tango music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Finnish_tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Finnish tango is danced with close contact of pelvis, upper thighs, and upper body, using SSQQ basic step sequence.",
+   "stands_on": "https://en.wikipedia.org/wiki/Finnish_tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Finnish tango lyrics focus on love, sorrow, nature, and countryside, often using seasonal metaphors.",
+   "stands_on": "https://en.wikipedia.org/wiki/Finnish_tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Tangomarkkinat festival in Seinäjoki has been held annually since 1985 and attracts over 100,000 participants.",
+   "stands_on": "https://en.wikipedia.org/wiki/Finnish_tango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tango_de_Finlandia",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Uno de los puntos destacados de los veranos finlandeses es el Tangomarkkinat, o festival de tango, celebrado anualmente desde 1985 en Seinäjoki, considerada por los tangueros finlandeses como la segunda ciudad del tango después de Buenos Aires. El festival atrae más de 100.000 participantes anualmente"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 6,
+  "offered": 3,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Tango_de_Finlandia",
+   "quote": "Los temas centrales de las letras del tango finlandés son: el amor, la tristeza o la infelicidad, la naturaleza y el campo. Muchos tangos expresan el deseo de reencuentro con el antiguo hogar, con un antiguo lugar donde uno fue feliz. Los c",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://pt.wikipedia.org/wiki/Tango_finlandês",
+   "quote": "Um dos pontos fortes do verão na Finlândia é a realização do Tangomarkkinat, ou festival de tango, que ocorre todos os anos desde 1985. O festival recebe cerca de 100 mil participantes todo ano.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

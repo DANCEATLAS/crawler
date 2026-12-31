@@ -2,7 +2,7 @@
  "slug": "dance-of-osman-taka",
  "version": 4,
  "fingerprint": "41be776c3e6d8cf6",
- "asked_at": "2026-12-31T05:28:30Z",
+ "asked_at": "2026-12-31T18:39:37Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,20 +19,111 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The Dance of Osman Taka (Albanian: Vallja Çame e Osman Takës; Greek: Οσμαντάκας or Σαμαντάκας) is a traditional dance in Albania and Greece.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_of_Osman_Taka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance bears the name of Osman Taka, a 19th-century Cham Albanian guerrilla fighter who fought against Ottoman forces.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_of_Osman_Taka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "When he was asked to give his final wish, he wanted to dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_of_Osman_Taka",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Tanz_von_Osman_Taka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Als er nach seinem letzten Wunsch gefragt wurde, habe er tanzen wollen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is a 24 meter with steps 'slow-quick-quick'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_of_Osman_Taka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a row dance, with a lead dancer performing skillfully executed steps. He then drops to his knees, arches his back and extends his chest upward, forming a bridge.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_of_Osman_Taka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dancers hold each other from the hands, bend 90 degrees upwards at the elbows.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_of_Osman_Taka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Albania it is mainly danced by Cham Albanians.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_of_Osman_Taka",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Tanz_von_Osman_Taka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Tanz von Osman Taka (albanisch Vallja çame e Osman Takës oder kurz Vallja Osman Taka) ist ein traditioneller Tanz der Çamen, der Albaner aus dem Epirus, der in ganz Albanien bekannt und beliebt geworden ist."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Tanz_von_Osman_Taka",
+   "quote": "Der Tanz von Osman Taka (albanisch Vallja çame e Osman Takës oder kurz Vallja Osman Taka) ist ein traditioneller Tanz der Çamen, der Albaner aus dem Epirus, der in ganz Albanien bekannt und beliebt geworden ist.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Tanz_von_Osman_Taka",
+   "quote": "Der Tanz ist nach Osman Taka, einem albanischen Çamen-Führer, welcher gegen die Osmanen gekämpft hat, benannt.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Tanz_von_Osman_Taka",
+   "quote": "Den Höhepunkt bildet dann die vom führenden Tänzer geformte Brücke, bei der dieser auf seine Knie fällt, seinen Rücken wölbt und seine Brust nach oben streckt.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Tanz_von_Osman_Taka",
+   "quote": "Der Tanz beginnt als Reihentanz, bei dem sich die Tänzer stets gegenseitig an den Händen festhalten.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -1,0 +1,123 @@
+{
+ "slug": "ahidus-morocco",
+ "version": 4,
+ "fingerprint": "251f88bfc79cc7c4",
+ "asked_at": "2026-12-31T20:19:17Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ahidus",
+   "kind": "encyclopedia",
+   "chars": 1711
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ahidous",
+   "kind": "encyclopedia",
+   "chars": 3372
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Ahidous",
+   "kind": "encyclopedia",
+   "chars": 1241
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ahidous",
+   "kind": "encyclopedia",
+   "chars": 1272
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Ahidous",
+   "kind": "encyclopedia",
+   "chars": 2447
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Ahidus is a traditional Berber style of collective performance originating in central Morocco.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ahidus",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The leader who directs the dancers in the center is called the Ammehreb.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ahidus",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ahidus is a traditional dance practiced by the Berbers of the Middle Atlas and High Atlas in Morocco.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ahidous",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Men and women aligned side by side form flexible, undulating wheels.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Ahidous",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is danced during festive occasions, major feasts, weddings, and summer evenings after harvest.",
+   "stands_on": "https://it.wikipedia.org/wiki/Ahidous",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Ahidous",
+   "quote": "dans laquelle hommes et femmes, coude à coude, forment des rondes souples et ondulantes",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Ahidous",
+   "quote": "in cui uomini e donne, affiancati gomito a gomito, formano linee morbide e ondeggianti",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Ahidous",
+   "quote": "On le danse à l'occasion des moindres fêtes et même, l'été, après la moisson, presque tous les soirs dans les villages.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://pt.wikipedia.org/wiki/Ahidous",
+   "quote": "É dançado nos dias festivos e ,no verão depois das colheitas, quase todas as noites nas aldeias.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

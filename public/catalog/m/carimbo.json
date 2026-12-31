@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "carimbo",
  "name": "Carimbó",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
@@ -52,9 +52,10 @@
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
     "the teacher Arte em pedra marmoraria pedra nobre, in a filmed lesson",
+    "the teacher REDEVIDA, in a filmed lesson",
     "the teacher kaká cordovil, in a filmed lesson"
    ],
-   "count": 4,
+   "count": 2,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -83,6 +84,12 @@
      "lesson": "OEAMiPeW9DE"
     },
     {
+     "step": "Passo básico",
+     "counts": "1-2",
+     "teacher": "REDEVIDA",
+     "lesson": "osqXJc-G8bI"
+    },
+    {
      "step": "Passo 1",
      "counts": "4 counts",
      "teacher": "Arte em pedra marmoraria pedra nobre",
@@ -99,16 +106,11 @@
      "counts": "4 counts",
      "teacher": "Arte em pedra marmoraria pedra nobre",
      "lesson": "sd2ci6UoMLk"
-    },
-    {
-     "step": "Passo 4",
-     "counts": "4 counts",
-     "teacher": "Arte em pedra marmoraria pedra nobre",
-     "lesson": "sd2ci6UoMLk"
     }
    ],
    "witnesses": [
     "the teacher Arte em pedra marmoraria pedra nobre, in a filmed lesson",
+    "the teacher REDEVIDA, in a filmed lesson",
     "the teacher kaká cordovil, in a filmed lesson"
    ]
   },
@@ -175,6 +177,10 @@
    "state": "one witness",
    "value": [
     {
+     "call": "contrai o abdômen",
+     "teachers": 1
+    },
+    {
      "call": "Gire 2 vezes",
      "teachers": 1
     },
@@ -184,6 +190,10 @@
     },
     {
      "call": "Mexe o quadril",
+     "teachers": 1
+    },
+    {
+     "call": "semiflexionar as pernas",
      "teachers": 1
     }
    ],
@@ -219,5 +229,5 @@
   "the_tradition_is_named": "Brazil, Para (Amazon)",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-31"
 }

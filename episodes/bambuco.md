@@ -1,8 +1,8 @@
 # Bambuco — episode pack
 
-*Status: draft · built 2026-12-30 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. {'description': 'Placing one foot before the other with the back foot supported on the toe, then sliding it backward with a small jump.'}
 NARRATION: {'description': 'Executing the characteristic zapateo footwork while alternating steps with the partner.'}
-NARRATION: Count it: 4-count / descriptive timing.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 4-count / descriptive timing. The meter is 6/8 or 3/4.
+NARRATION: Count: 1-2-3. The meter is 6/8 or 3/4.
 NARRATION: Rhythm pattern: Sesquialtera alternating between 6/8 and 3/4 meters.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,15 +120,15 @@ NEEDS: tempo
 NARRATION: Step 1: {'description': 'Placing one foot before the other with the back foot supported on the toe, then sliding it backward with a small jump.'}
 NARRATION: Step 2: {'description': 'Executing the characteristic zapateo footwork while alternating steps with the partner.'}
 NARRATION: Footwork from the sources: Placing one foot in front of the other, supported on the tip of the toe, sliding it backward in a small jump, combined with zapateo
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 4-count / descriptive timing · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 4-count / descriptive timing · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -140,12 +140,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: none mentioned
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 4-count / descriptive timing.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 4-count / descriptive timing. The meter is 6/8 or 3/4.
+NARRATION: Count: 1-2-3. The meter is 6/8 or 3/4.
 NARRATION: Rhythm pattern: Sesquialtera alternating between 6/8 and 3/4 meters.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -185,10 +185,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'description': 'Placing one foot before the other with the back foot supported on the toe, then sliding it backward with a small jump.'}
 NARRATION: Step 2: {'description': 'Executing the characteristic zapateo footwork while alternating steps with the partner.'}
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 4-count / descriptive timing · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Raboegallo Flourish: Graceful manipulation of the handkerchief by the partners to add elegance to the courtship interaction.
@@ -196,7 +196,7 @@ NARRATION: Zapateo and Slide: Stepping forward onto a toe-supported foot, slidin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 4-count / descriptive timing · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -207,12 +207,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: none mentioned
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 4-count / descriptive timing.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A single dancing couple on the floor while spectators watch and accompany from the sides
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -241,7 +241,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 4-count / descriptive timing. The meter is 6/8 or 3/4.
+NARRATION: Count: 1-2-3. The meter is 6/8 or 3/4.
 NARRATION: Rhythm pattern: Sesquialtera alternating between 6/8 and 3/4 meters.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -252,10 +252,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'description': 'Placing one foot before the other with the back foot supported on the toe, then sliding it backward with a small jump.'}
 NARRATION: Step 2: {'description': 'Executing the characteristic zapateo footwork while alternating steps with the partner.'}
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 4-count / descriptive timing · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Raboegallo Flourish: Graceful manipulation of the handkerchief by the partners to add elegance to the courtship interaction.
@@ -263,7 +263,7 @@ NARRATION: Zapateo and Slide: Stepping forward onto a toe-supported foot, slidin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 4-count / descriptive timing · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -274,12 +274,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: none mentioned
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 4-count / descriptive timing.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A single dancing couple on the floor while spectators watch and accompany from the sides
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -318,9 +318,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 4-count / descriptive timing
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: comenzamos con el pie izquierdo; haciendo un pequeo crculo; 1 2 3 posicion cero; derecho izquierdo; paso uno
+Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 2
+Cues: 1-2-3; 1 2 3 posicion cero; derecho izquierdo; paso uno; derecha al lado; izquierda atrs; marco nuevamente; arrastrar la tierra; comenzamos con el pie izquierdo; haciendo un pequeo crculo; pie derecho adelante; pie izquierdo en el puesto
+Common mistakes the studied teachers name: none mentioned
 
 Sources (7): https://en.wikipedia.org/wiki/Bambuco; https://www.wikidata.org/wiki/Q527675; https://es.wikipedia.org/wiki/Bambuco; https://fr.wikipedia.org/wiki/Bambuco; https://pt.wikipedia.org/wiki/Bambuco; https://de.wikipedia.org/wiki/Bambuco; https://archive.org/details/honoringafrocol1226beta

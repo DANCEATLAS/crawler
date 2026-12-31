@@ -1,0 +1,136 @@
+{
+ "youtube_id": "HRXUIkuhpl8",
+ "slug": "classical-persian-dance",
+ "dance": "Classical Persian Dance",
+ "title": "آموزش تکنیک رقص کلاسیک ایرانی – بخش سوم | Persian Dance Tutorial Part 3",
+ "channel": "iamladydivine",
+ "analysed_at": "2026-12-31T19:33:37Z",
+ "url": "https://www.youtube.com/watch?v=HRXUIkuhpl8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor patiently guides viewers through combinations of Persian classical dance steps, breaking them down into structured segments with counts and spatial directions. She works alongside an assistant in a mirrored studio, demonstrating footwork and arm placements clearly.",
+  "language": "Persian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "Demonstration of the dance combination"
+   },
+   {
+    "t": "0:13",
+    "segment": "intro",
+    "note": "Greeting and introduction to the tutorial"
+   },
+   {
+    "t": "0:31",
+    "segment": "breakdown",
+    "note": "Explanation of the ABC step and circular movement"
+   },
+   {
+    "t": "1:03",
+    "segment": "breakdown",
+    "note": "Demonstrating circling around a central object"
+   },
+   {
+    "t": "3:06",
+    "segment": "breakdown",
+    "note": "Adding arm movements and hand wrist twists"
+   },
+   {
+    "t": "3:57",
+    "segment": "layering",
+    "note": "Combining arms and legs together"
+   }
+  ],
+  "counting_scheme": "1-2-3",
+  "cues": [
+   "پای یک دو سه",
+   "چرخ عرووسکی",
+   "مرکز دایره",
+   "شانه هاتون حتما پایین باشه"
+  ],
+  "metaphors": [
+   "چرخ عروسکی (doll turn)"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "ABC move (needle step / needle move)",
+    "counts": "1-2-3",
+    "description": "Opening one foot to the side shoulder width and following with a needle step."
+   },
+   {
+    "name": "Doll turn",
+    "counts": "1-2-3-4",
+    "description": "Turning in a circle on toes with knees straight."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Visual demonstration with an assistant in front of a mirror",
+    "Step-by-step breakdown from footwork to arm integration"
+   ],
+   "what_hinders": [
+    "Lack of musical accompaniment during the instructional breakdown"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:13",
+    "text": "سلام، خیلی خوش اومدید به کانال یوتیوب من"
+   },
+   {
+    "t": "0:31",
+    "text": "برای حرکت های یک دو سه، پاها به اندازه ی طرفین باز میشه"
+   },
+   {
+    "t": "3:07",
+    "text": "یه فرم حرکت دست برای ترکیب این دوتا حرکت با همدیگه"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 12,
+    "topic": "movement",
+    "observation": "Dancer performing fluid arm and foot movements in front of a studio mirror",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 31,
+    "end_s": 49,
+    "topic": "teaching",
+    "observation": "Teacher explaining and demonstrating foot placement while facing forward with an assistant",
+    "viewpoint": "front",
+    "cannot_infer": "precise muscular tension",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using a physical object (purple marker) on the floor to visually establish the center of a circle during turn practice."
+ },
+ "attempts": 1
+}

@@ -2,7 +2,7 @@
  "slug": "calabrian-tarantella",
  "version": 4,
  "fingerprint": "80aa47f0e55ed6cf",
- "asked_at": "2026-12-31T05:27:23Z",
+ "asked_at": "2026-12-31T18:39:22Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,20 +24,112 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Calabrian tarantella is a generic term to include different musical-dancing expressions spread in Calabrian peninsula.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calabrian_tarantella",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Tarantella_calabrese",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La tarantella calabrese o tirantella (più raramente taranteja, anticamente chiamata u sonu) è un termine generico che racchiude le diverse espressioni coreutico-musicali diffuse nella penisola calabrese"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rhythm is based on terzine with time in 12/8 and sometimes in 6/8.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calabrian_tarantella",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Tarantella_calabrese",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il ritmo è basato su terzine con un tempo in 12/8 e talvolta in 6/8."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "U mastru i ballu ('Master of dance') decide the order of the dancers inside rota managed turns.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calabrian_tarantella",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Tarantella_calabrese",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "U mastru i ballu (maestro di ballo) si pone al servizio dei danzatori e dei suonatori e decide l'ordine con cui i componenti della rota possono ballare gestendone i turni."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In essa sono assenti i riferimenti agli esorcismi del tarantismo, ma assume più un ruolo di danza per le occasioni festive o religioso-processionali.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tarantella_calabrese",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Il ballo è in coppia uomo-donna, ma può essere anche uomo-uomo o donna-donna, e avviene dentro ad uno spazio circolare di persone definito rota.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tarantella_calabrese",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Un passo particolare è il soprappasso o 'intricciata' dove appunto i passi vengono intrecciati battendo un piede all'esterno dell'altro in maniera alternativa.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tarantella_calabrese",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 8,
   "names_nothing": 0,
   "from_its_own_source": 1,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 3,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Tarantella_calabresa",
+   "quote": "La tarantella calabresa, es un término genérico que hace referencia a diferentes tipos de baile típicos de la región italiana de Calabria.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Tarantella_calabresa",
+   "quote": "El U mastru i ballu (maestro de baile) elige el orden de las personas de la \"rota\" que pueden bailar cada vez.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Calabrian_tarantella",
+   "quote": "Calabrian tarantella is a man-women couple dance, but it could be also man-man and woman-woman, in a circular space made of moving people named rota ('wheel').",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Tarantella_calabresa",
+   "quote": "Se baila en pareja, rodeados de un círculo de personas llamado rota (rueda).",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

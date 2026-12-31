@@ -1,0 +1,174 @@
+{
+ "slug": "kolo",
+ "version": 4,
+ "fingerprint": "acee57b2f29202e2",
+ "asked_at": "2026-12-31T19:23:50Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+   "kind": "encyclopedia",
+   "chars": 2338
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kolo_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1208
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 4459
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Kolo_(danza)",
+   "kind": "encyclopedia",
+   "chars": 2574
+  },
+  {
+   "url": "https://doi.org/10.21301/EAP.v9i1.11",
+   "kind": "study",
+   "chars": 1472,
+   "index": "doaj",
+   "title": "Tourismological valorization of intangible cultural heritage of Serbia According to the Hilary du Cros method"
+  },
+  {
+   "url": "https://doi.org/10.26650/CONS2023-1266649",
+   "kind": "study",
+   "chars": 1493,
+   "index": "doaj",
+   "title": "Selena Rakočević’s Contributions to Southeastern Europe Dance and Music Studies"
+  },
+  {
+   "url": "https://scindeks-clanci.ceon.rs/data/pdf/0353-9008/2019/0353-90081949419S.pdf",
+   "kind": "study",
+   "chars": 1160,
+   "index": "doaj",
+   "title": "The significance of the Representative List of the Intangible Cultural Heritage for the preservation of Serbian cultural heritage"
+  },
+  {
+   "url": "https://doi.org/10.2298/GEI1202089Z",
+   "kind": "study",
+   "chars": 2189,
+   "index": "doaj",
+   "title": "Wedding, traditional women’s costume and identity discourses of the Serb community of southeast Kosovo"
+  },
+  {
+   "url": "https://doi.org/10.3986/Traditio2006350106",
+   "kind": "study",
+   "chars": 1295,
+   "index": "doaj",
+   "title": "Transformation of Folk Dances in Presentations for “Others”. Three Circle Dances from Bela krajina"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kolo is a South Slavic circle dance found in Bosnia and Herzegovina, Croatia, and Serbia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance requires almost no movement above the waist.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Kolo_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Praticamente la parte del corpo sopra la vita non si muove."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Silent Glamoč Kolo is performed without instrumental accompaniment.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers wear traditional leather shoes called opanci.",
+   "stands_on": "https://it.wikipedia.org/wiki/Kolo_(danza)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Es wird dabei lediglich mit den Füßen (getragen werden traditionelle Opanci, Opanke) der Rhythmus „gestampft“."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance can be performed in a closed circle, a single chain, or multiple parallel lines.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Kolo kann von gemischten Gruppen von Frauen und Männern in einem geschlossenen Kreis oder in einer bzw. mehreren Linien getanzt werden."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Silent Kolo was historically used to test the physical endurance of potential marriage partners.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+   "quote": "Beinahe jede Region in Bosnien und Herzegowina, Kroatien, Montenegro und Serbien hat eine eigene Variante des Kolo.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Kolo_(danza)",
+   "quote": "Kolo o Horo (in serbo-croato: Kolo, Коло, \"cerchio\", in bulgaro Horo, Xоро) è una danza tradizionale di gruppo, popolare soprattutto in  Bosnia ed Erzegovina, Croazia, Bulgaria, Macedonia del Nord, Montenegro e Serbia.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Kolo_(danse)",
+   "quote": "Ces danses se pratiquent en cercle fermé, en demi-cercle ou en spirale ; les danseurs se tiennent généralement par la main ou par la ceinture.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 7,
+  "hal": 0,
+  "eric": 0
+ }
+}

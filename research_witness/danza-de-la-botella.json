@@ -2,7 +2,7 @@
  "slug": "danza-de-la-botella",
  "version": 4,
  "fingerprint": "1a277e2231016670",
- "asked_at": "2026-12-31T05:28:39Z",
+ "asked_at": "2026-12-31T18:39:47Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,20 +19,108 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The Paraguayan bottle dance is a traditional folk dance from Paraguay.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paraguayan_bottle_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danza de la botella es una danza folclórica tradicional de Paraguay en la que los artistas bailan con botellas de vidrio en equilibrio sobre sus cabezas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance may have been derived from the galopa folk dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paraguayan_bottle_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Una teoría es que la danza se derivó de la danza folclórica galopa, que consiste en bailarines que actúan con jarras sobre la cabeza, y los bailarines reemplazan las jarras con botellas de vidrio."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performances feature female dancers wearing 19th-century rural costumes with ankle-length skirts.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paraguayan_bottle_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los espectáculos de bailes de botellas presentan bailarinas vestidas con trajes rurales del siglo XIX que incluyen una falda hasta los tobillos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performances are accompanied by music from the Paraguayan polka genre.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paraguayan_bottle_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Las actuaciones suelen ir acompañadas de música del género de la polka paraguaya."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Advanced dancers are able to balance ten or more bottles on their heads.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paraguayan_bottle_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El baile puede ser realizado por individuos, parejas o grupos con cada bailarín balanceando una o dos botellas, pero los bailarines más avanzados pueden balancear diez o más botellas sobre sus cabezas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bottles are decorated with tricolored ribbons or flowers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paraguayan_bottle_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Las botellas que usan los bailarines suelen estar decoradas con una cinta tricolor que recuerda a la bandera paraguaya o con flores."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 6,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

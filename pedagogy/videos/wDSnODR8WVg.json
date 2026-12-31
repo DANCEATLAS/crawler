@@ -83,6 +83,12 @@
   "safety": [],
   "steps_taught": [
    {
+    "name": "cavalier recule",
+    "counts": "1-2-3",
+    "description": "cavalier recule pied droit, puis pied gauche, puis pied droit; couple en position de danse fermée",
+    "t": "1:59"
+   },
+   {
     "name": "Valse musette à l'envers",
     "counts": "1-2-3",
     "description": ""
@@ -131,7 +137,77 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Emphasizing the mental concept of progression direction before teaching footwork mechanics."
+  "distinctive_method": "Emphasizing the mental concept of progression direction before teaching footwork mechanics.",
+  "steps_first_study": [
+   {
+    "name": "Valse musette à l'envers",
+    "counts": "1-2-3",
+    "description": ""
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T19:49:33Z",
+  "window": {
+   "start_s": 52,
+   "end_s": 532,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "01:59",
+      "name": "reculer du cavalier",
+      "counts": "1-2-3",
+      "feet": "le cavalier recule du pied droit, puis avance du pied gauche",
+      "body": "en position de valse"
+     },
+     {
+      "t": "03:19",
+      "name": "reculer du cavalier dos à la caméra",
+      "counts": "1-2-3",
+      "feet": "le cavalier recule du pied droit, puis avance du pied gauche",
+      "body": "le cavalier tourne le dos à la caméra pour montrer l'exercice"
+     }
+    ],
+    "pattern": "Le cavalier commence par reculer du pied droit tandis que la cavalière avance, puis inversement.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "1:59",
+      "name": "cavalier recule",
+      "counts": "1-2-3",
+      "feet": "cavalier recule pied droit, puis pied gauche, puis pied droit",
+      "body": "couple en position de danse fermée"
+     },
+     {
+      "t": "2:03",
+      "name": "cavalier avance",
+      "counts": "1-2-3",
+      "feet": "cavalier avance pied gauche, puis pied droit, puis pied gauche",
+      "body": "couple en position de danse fermée"
+     }
+    ],
+    "pattern": "Le pas de base consiste à reculer du pied droit sur 1-2-3, puis avancer du pied gauche sur 1-2-3.",
+    "cannot_tell": "Le rythme de la musique n'est pas audible, mais le professeur compte 1-2-3 pour chaque pas.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.5,
+  "agree": "one_step"
+ }
 }

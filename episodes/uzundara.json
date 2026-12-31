@@ -2,7 +2,7 @@
  "slug": "uzundara",
  "name": "Uzundara",
  "pack_version": "e2",
- "built_at": "2026-12-30T18:49:45Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-11-06T17:43:00Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -271,7 +271,7 @@
       "Footwork from the sources: small lateral steps, floating steps (syzme), and small forward/side movements (khyrdalyk)"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -413,7 +413,7 @@
       "Step 2: Syzme: small, floating steps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -558,7 +558,7 @@
       "Step 2: Khyrdalyk: small lateral or forward movements"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -743,33 +743,59 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "5 tutorial(s) of this dance studied",
+  "videos_studied": 5,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, mirror, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "1-2-3-4",
-   "dayanrq",
-   "bir daha",
+   "sa sol sa",
+   "dyidik",
+   "frlanrq",
    "stop",
    "bir iki uc dord",
+   "eyni qaydada sa trf",
+   "liniz baxn",
+   "dayanrq",
+   "bir daha",
    "bir-iki--drd",
-   "saa",
-   "sola",
-   "dayann"
+   "saa"
   ],
   "common_mistakes": [],
   "segment_order": [
+   "full_demo",
    "intro",
    "breakdown",
+   "slow_practice",
    "recap",
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Uzundara basic step",
+    "counts": "1-2-3-4",
+    "description": "A sequence of side-to-side steps with arm movements."
+   },
+   {
+    "name": "Footwork sequence",
+    "counts": "1-2-3-4",
+    "description": "Stepping side to side and turning with lateral steps"
+   },
+   {
+    "name": "Arm movements",
+    "counts": "1-2-3-4",
+    "description": "Graceful circular arm positioning accompanying the feet"
+   },
+   {
+    "name": "Basic step",
+    "counts": "1-2-3-4",
+    "description": "Small lateral steps with circular arm movements."
+   },
    {
     "name": "Foot exercise",
     "counts": "1-2-3-4",
@@ -781,16 +807,6 @@
     "counts": "1-2-3-4",
     "description": "turning to the left, stepping and pointing foot; arms raising up overhead and extending",
     "t": "1:17"
-   },
-   {
-    "name": "Footwork sequence",
-    "counts": "1-2-3-4",
-    "description": "Stepping side to side and turning with lateral steps"
-   },
-   {
-    "name": "Arm movements",
-    "counts": "1-2-3-4",
-    "description": "Graceful circular arm positioning accompanying the feet"
    },
    {
     "name": "Süzmələr (floating steps)",
@@ -822,6 +838,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "80fde0777695405f832eb7770c2b566de8ebbb1d352093074ffbcd911c02cdc8",
+ "input_fingerprint": "1f93b7d295f53e54b11a7a9a06973d3524dfb48427f556cfde3da85d72b7cfe4",
  "hero_checked": "pass"
 }

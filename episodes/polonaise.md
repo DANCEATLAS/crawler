@@ -1,8 +1,6 @@
 # Polonaise — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 21/22 claims verified · narration assembled from the profile*
-
-**Gaps** (handed to the research queue): what to avoid / common mistakes
+*Status: complete · built 2026-12-31 · judge 10.0 · 21/22 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -140,9 +138,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: wykoszlawic stopa, która jest z tyłu
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / 1-2-3.
@@ -207,9 +205,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: wykoszlawic stopa, która jest z tyłu
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / 1-2-3.
@@ -273,9 +271,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: wykoszlawic stopa, która jest z tyłu
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / 1-2-3.
@@ -317,9 +315,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3 / 1-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow
-Cues: 1-2-3
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Cues: 1-2-3; i; raz dwa trzy
+Common mistakes the studied teachers name: wykoszlawic stopa, która jest z tyłu
 
 Sources (9): https://en.wikipedia.org/wiki/Polonaise; https://www.wikidata.org/wiki/Q203478; https://es.wikipedia.org/wiki/Polonesa; https://fr.wikipedia.org/wiki/Polonaise_(danse); https://pt.wikipedia.org/wiki/Polonesa; https://de.wikipedia.org/wiki/Polonaise; https://ich.unesco.org/en/RL/01982; https://archive.org/details/danceman201

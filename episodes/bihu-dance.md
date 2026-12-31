@@ -1,6 +1,6 @@
 # Bihu — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); notable figures; two or more connections; teaching steps written out
 
@@ -132,9 +132,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: placing hands on the sides of the waist instead of the back
-NARRATION: Teachers of this dance warn against: moving shoulders and back instead of hips
 NARRATION: Teachers of this dance warn against: bending the knees too much while breaking the waist
+NARRATION: Teachers of this dance warn against: moving too roughly instead of smoothly
+NARRATION: Teachers of this dance warn against: placing hands on the sides of the waist instead of the back
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -199,9 +199,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: placing hands on the sides of the waist instead of the back
-NARRATION: Teachers of this dance warn against: moving shoulders and back instead of hips
 NARRATION: Teachers of this dance warn against: bending the knees too much while breaking the waist
+NARRATION: Teachers of this dance warn against: moving too roughly instead of smoothly
+NARRATION: Teachers of this dance warn against: placing hands on the sides of the waist instead of the back
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -265,9 +265,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: placing hands on the sides of the waist instead of the back
-NARRATION: Teachers of this dance warn against: moving shoulders and back instead of hips
 NARRATION: Teachers of this dance warn against: bending the knees too much while breaking the waist
+NARRATION: Teachers of this dance warn against: moving too roughly instead of smoothly
+NARRATION: Teachers of this dance warn against: placing hands on the sides of the waist instead of the back
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -309,10 +309,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: kokal bhanga; hori gita; 1 2 3 4 5 6 7 8; sereki pak; pakhila pak; mourai sali dhora; takuri pak; hauli pak
-Common mistakes the studied teachers name: placing hands on the sides of the waist instead of the back; moving shoulders and back instead of hips; bending the knees too much while breaking the waist; moving too roughly instead of smoothly
+Cues: 1 2 3 4 5 6 7 8; tak dighan tak grani tighan tak tak; kokal bhanga; hori gita; sereki pak; pakhila pak; mourai sali dhora; takuri pak; hauli pak
+Common mistakes the studied teachers name: bending the knees too much while breaking the waist; moving too roughly instead of smoothly; placing hands on the sides of the waist instead of the back; moving shoulders and back instead of hips
 
 Sources (4): https://en.wikipedia.org/wiki/Bihu_dance; https://www.wikidata.org/wiki/Q3351768; https://archive.org/details/kacharis009491mbp; https://archive.org/details/celebrationoflif0000pani

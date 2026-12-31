@@ -249,7 +249,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -259,47 +259,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "straw hat",
+     "second": "straw hats"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "circling in circular paths",
+     "second": "traveling paths"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Unconnected partner dance",
+     "second": "independent solo traveling with mutual circling and facing without continuous body contact"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "white handkerchief",
+     "second": "white handkerchief"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "zapateo",
+     "second": "zapateo"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -323,11 +347,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "guitar",
+     "second": "guitar"
+    }
    },
    "songs": {
     "grade": "one",
@@ -336,7 +364,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -348,14 +376,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 4,
+   "general": 3,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 9,
+   "read": 3,
+   "not_compared": 0,
    "one": 3
   }
  },
  "more": "d/marinera-nortena.json",
- "updated": "2026-12-29"
+ "updated": "2026-12-31"
 }

@@ -2,7 +2,7 @@
  "slug": "shim-sham",
  "name": "Shim Sham",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-11-21T18:45:24Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -313,9 +313,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: doing a full foot stomp instead of a toe stomp",
       "Teachers of this dance warn against: making steps too big",
-      "Teachers of this dance warn against: being too upright"
+      "Teachers of this dance warn against: being too upright",
+      "Teachers of this dance warn against: doing a full foot stomp instead of a toe stomp"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -457,9 +457,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: doing a full foot stomp instead of a toe stomp",
       "Teachers of this dance warn against: making steps too big",
-      "Teachers of this dance warn against: being too upright"
+      "Teachers of this dance warn against: being too upright",
+      "Teachers of this dance warn against: doing a full foot stomp instead of a toe stomp"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -598,9 +598,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: doing a full foot stomp instead of a toe stomp",
       "Teachers of this dance warn against: making steps too big",
-      "Teachers of this dance warn against: being too upright"
+      "Teachers of this dance warn against: being too upright",
+      "Teachers of this dance warn against: doing a full foot stomp instead of a toe stomp"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -762,26 +762,26 @@
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: back, front, mirror",
+   "views used by most teachers: front, back, mirror",
    "tempo progression: slow → full",
    "repetitions per step: about 3"
   ],
   "cues": [
-   "stomp spank step",
-   "stomp spank ball change",
-   "step heel step heel step",
    "5-6-7-8",
    "keep going",
    "and stop",
    "right back left back double right",
    "step touch step touch walk walk walk walk",
    "step return step return step kick across and back",
-   "stomp off touch step touch step touch step"
+   "stomp off touch step touch step touch step",
+   "stomp spank step",
+   "stomp spank ball change",
+   "step heel step heel step"
   ],
   "common_mistakes": [
-   "doing a full foot stomp instead of a toe stomp",
    "making steps too big",
-   "being too upright"
+   "being too upright",
+   "doing a full foot stomp instead of a toe stomp"
   ],
   "segment_order": [
    "intro",
@@ -790,26 +790,6 @@
    "follow_along"
   ],
   "steps_as_taught": [
-   {
-    "name": "Stomp, spank, step",
-    "counts": "1-2-3-4",
-    "description": "A basic tap step involving a stomp, a spank, and a step."
-   },
-   {
-    "name": "Stomp, spank, ball change",
-    "counts": "1-2-3-4",
-    "description": "A basic tap step involving a stomp, a spank, and a ball change."
-   },
-   {
-    "name": "Break",
-    "counts": "1-2-3-4",
-    "description": "A transition step used throughout the routine."
-   },
-   {
-    "name": "Push",
-    "counts": "1-2-3-4",
-    "description": "A step involving a stomp, heel, stomp, heel."
-   },
    {
     "name": "Shim Sham",
     "counts": "8-count",
@@ -839,6 +819,26 @@
     "name": "Double Shuffle",
     "counts": "5-6-7-8",
     "description": "Single single double pattern moving to the right and left"
+   },
+   {
+    "name": "Break",
+    "counts": "5-6-7-8",
+    "description": "Step and touch followed by four walking steps back"
+   },
+   {
+    "name": "Falling Off a Log",
+    "counts": "5-6-7-8",
+    "description": "Step, return, kick, cross, and back across directions"
+   },
+   {
+    "name": "Tack Annie",
+    "counts": "and-8",
+    "description": "Stomp off with right and left foot stomps"
+   },
+   {
+    "name": "Stomp, spank, step",
+    "counts": "1-2-3-4",
+    "description": "A basic tap step involving a stomp, a spank, and a step."
    }
   ]
  },
@@ -856,6 +856,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6ac00bcb451239c5907e245361bba227b9c09b1e1279fe9ef3770f9d3263db28",
+ "input_fingerprint": "f5a080227b875f9ebf097a1b319ba6737fec8bd708853fa069a0c53fc9916bbf",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "reggaeton",
  "name": "Reggaeton",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-12-02T03:52:45Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -321,7 +321,8 @@
      "narration": [
       "Avoid stiff upright posture; the dance requires fluid hip and lower back movement.",
       "Teachers of this dance warn against: being right in front of each other making movement impossible",
-      "Teachers of this dance warn against: not staying close enough for body connection"
+      "Teachers of this dance warn against: not staying close enough for body connection",
+      "Teachers of this dance warn against: moving only the shoulders instead of the torso and shoulders together"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -464,7 +465,8 @@
      "narration": [
       "Avoid stiff upright posture; the dance requires fluid hip and lower back movement.",
       "Teachers of this dance warn against: being right in front of each other making movement impossible",
-      "Teachers of this dance warn against: not staying close enough for body connection"
+      "Teachers of this dance warn against: not staying close enough for body connection",
+      "Teachers of this dance warn against: moving only the shoulders instead of the torso and shoulders together"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -608,7 +610,8 @@
      "narration": [
       "Avoid stiff upright posture; the dance requires fluid hip and lower back movement.",
       "Teachers of this dance warn against: being right in front of each other making movement impossible",
-      "Teachers of this dance warn against: not staying close enough for body connection"
+      "Teachers of this dance warn against: not staying close enough for body connection",
+      "Teachers of this dance warn against: moving only the shoulders instead of the torso and shoulders together"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -790,27 +793,38 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-and-4-and-5-6-7-and-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, mirror, back",
+   "tempo progression: slow → half → full"
   ],
   "cues": [
    "go back and forward and circle",
    "stay close to each other",
-   "hold the lady so she can know"
+   "hold the lady so she can know",
+   "saca la cadera",
+   "cruza el pie",
+   "sube la rodilla",
+   "got it",
+   "super easy",
+   "double double",
+   "let's do it again",
+   "uno y dos y",
+   "uno y dos y uno y dos y"
   ],
   "common_mistakes": [
    "being right in front of each other making movement impossible",
-   "not staying close enough for body connection"
+   "not staying close enough for body connection",
+   "moving only the shoulders instead of the torso and shoulders together"
   ],
   "segment_order": [
    "intro",
-   "full_demo",
    "breakdown",
+   "full_demo",
+   "layering",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -823,6 +837,46 @@
     "name": "Back to Chest Position Move",
     "counts": "1-2-3 and 4 and 5-6-7 and 8",
     "description": "Partner stands behind and coordinates hip movements with the lead partner."
+   },
+   {
+    "name": "Paso 1",
+    "counts": "1-2-3",
+    "description": "Grabbing an imaginary object and moving it side to side while moving the hips."
+   },
+   {
+    "name": "Paso 2",
+    "counts": "1-2",
+    "description": "Crossing one foot over the other and stepping out."
+   },
+   {
+    "name": "Paso 3",
+    "counts": "1-2-3-4",
+    "description": "Lifting the knees alternately."
+   },
+   {
+    "name": "Paso 4",
+    "counts": "1-2-3",
+    "description": "Raising hands above the head, moving the hips in a circle, and stepping back."
+   },
+   {
+    "name": "Basic leg and chest step",
+    "counts": "1-2-3-4",
+    "description": "Opening with right and left legs combined with chest bounces."
+   },
+   {
+    "name": "Side step with arms",
+    "counts": "1-2",
+    "description": "Stepping side to side with arm movements."
+   },
+   {
+    "name": "Walk and clap",
+    "counts": "1-2-3-4",
+    "description": "Walking forward and backward with claps."
+   },
+   {
+    "name": "Basic Bounce",
+    "counts": "1-and-2-and",
+    "description": "A rhythmic downward and upward movement of the body."
    }
   ]
  },
@@ -842,6 +896,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e763b549fe86ab7192c98ba7f4f8c7e98702bfeeeebd735e811c2672fdf967dc",
+ "input_fingerprint": "08bb1ec3b76ecd068eca1217912f79f3fa4024fe0ae046bbd1e682adf11a8b7d",
  "hero_checked": null
 }

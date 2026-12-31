@@ -1,6 +1,6 @@
 # Jazz dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -335,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: straight down; straight back up; find length in your spine; squeeze through your glute muscles; step together step; brush the foot; arms open close in a circle; lift up; keep going; don't forget to breathe; slow it down; hold it there
+Cues: step together step; brush the foot; arms open close in a circle; straight down; straight back up; find length in your spine; squeeze through your glute muscles; lift up; keep going; don't forget to breathe; slow it down; hold it there
 Common mistakes the studied teachers name: pitching forward during a sumo squat; leaning back during a sumo squat; crunched up back during a pyramid stretch; rounding the back during a stretch; opening up to the side during a lunge
 
 Sources (5): https://en.wikipedia.org/wiki/Jazz_dance; https://www.wikidata.org/wiki/Q936055; https://es.wikipedia.org/wiki/Jazz_(baile); https://fr.wikipedia.org/wiki/Danse_jazz; https://pt.wikipedia.org/wiki/Jazz_dance

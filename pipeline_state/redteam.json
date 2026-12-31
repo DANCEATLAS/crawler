@@ -552,6 +552,12 @@
      "part": "music",
      "model": "gemini-3.1-flash-lite",
      "on": "2026-12-19"
+    },
+    {
+     "chair": "learning_scientist",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-31"
     }
    ]
   },
@@ -1550,9 +1556,54 @@
      "on": "2026-12-30"
     }
    ]
+  },
+  {
+   "id": "R104",
+   "what": "The sensor latency threshold for detecting early motor fatigue during repetitive rhythmic execution.",
+   "why": "Without knowing when a learner's motor control degrades from fatigue, the mentor will push them past safe repetition thresholds, causing injury.",
+   "fill": "Kinematic variance thresholds measured via wearable inertial sensors during continuous practice.",
+   "count": "0 of 1173 dances",
+   "named_by": [
+    {
+     "chair": "learning_scientist",
+     "part": "music",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "R105",
+   "what": "A formal definition of 'rhythmic error' in the learner's feedback loop.",
+   "why": "Without a rule for what constitutes a missed beat versus an stylistic interpretation, the mentor cannot provide constructive, non-discouraging correction.",
+   "fill": "A tolerance matrix defining acceptable millisecond deviations from the beat grid per dance genre.",
+   "count": "0 of 1173 dances",
+   "named_by": [
+    {
+     "chair": "learning_scientist",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "R106",
+   "what": "The audio-motor coupling delay constant for diverse sound systems.",
+   "why": "Latency between the mentor's rhythmic instruction and the learner's audio output disrupts motor synchronization, leading to incorrect movement timing.",
+   "fill": "Standardized latency calibration protocol for Bluetooth and room-audio playback setups.",
+   "count": "0 of 1173 dances",
+   "named_by": [
+    {
+     "chair": "learning_scientist",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-31"
+    }
+   ]
   }
  ],
- "last_id": 103,
+ "last_id": 106,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -1727,6 +1778,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-30",
    "who": "A Chief Legal Counsel specializing in international intellectual property and physical liability law."
+  },
+  {
+   "by": "learning_scientist",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-31",
+   "who": "A motor learning psychologist specializing in sensorimotor synchronization and cognitive load in physical skill acquisition."
   }
  ],
  "said_to_be_wrong": [
@@ -1761,7 +1818,7 @@
    "says": "G1 (The data is already neutral) is mistaken; data representing human movement and cultural expression is inherently biased by its collection source and framing."
   }
  ],
- "turn": 19,
+ "turn": 20,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -1781,6 +1838,7 @@
   "childrens_safety_regulator": 1,
   "rights_lawyer": 1,
   "privacy_officer": 1,
-  "grant_officer": 1
+  "grant_officer": 1,
+  "learning_scientist": 1
  }
 }

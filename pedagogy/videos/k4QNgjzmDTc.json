@@ -66,9 +66,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "valse musette",
+    "name": "Basic step for the man",
     "counts": "1-2-3",
-    "description": "A basic step involving forward and backward movements."
+    "description": "Right foot forward, left foot back, right foot forward; Solo man demonstrating footwork facing the camera",
+    "t": "1:12"
+   },
+   {
+    "name": "Basic step in hold",
+    "counts": "1-2-3",
+    "description": "Leader's right foot forward, left foot back. Follower's left foot back, right foot forward.; In closed dance hold",
+    "t": "3:37"
    }
   ],
   "absorbability": {
@@ -145,12 +152,19 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "The teacher emphasizes the importance of marking steps to manage movement on a crowded dance floor."
+  "distinctive_method": "The teacher emphasizes the importance of marking steps to manage movement on a crowded dance floor.",
+  "steps_first_study": [
+   {
+    "name": "valse musette",
+    "counts": "1-2-3",
+    "description": "A basic step involving forward and backward movements."
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-28T20:41:33Z",
+  "asked_at": "2026-12-31T19:03:46Z",
   "window": {
    "start_s": 17,
    "end_s": 497,
@@ -165,31 +179,71 @@
     "steps": [
      {
       "t": "1:12",
+      "name": "Basic step for the man",
+      "counts": "1-2-3",
+      "feet": "Right foot forward, left foot back, right foot forward",
+      "body": "Solo man demonstrating footwork facing the camera"
+     },
+     {
+      "t": "3:37",
+      "name": "Basic step in hold",
+      "counts": "1-2-3",
+      "feet": "Leader's right foot forward, left foot back. Follower's left foot back, right foot forward.",
+      "body": "In closed dance hold"
+     }
+    ],
+    "pattern": "Steps are danced in sets of three counts, repeating continuously around the room.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "1:12",
       "name": "basic step",
       "counts": "1-2-3",
       "feet": "left foot forward, right foot back, left foot forward",
-      "body": "travels in a square pattern"
+      "body": "traveling forward and backward"
      },
      {
-      "t": "2:09",
-      "name": "reduced step",
+      "t": "1:30",
+      "name": "quarter turn",
       "counts": "1-2-3",
       "feet": "left foot forward, right foot back, left foot forward",
-      "body": "travels in a two-face pattern"
+      "body": "turning a quarter turn"
      },
      {
-      "t": "3:36",
+      "t": "2:10",
+      "name": "two-face step",
+      "counts": "1-2-3",
+      "feet": "left foot forward, right foot back, left foot forward",
+      "body": "traveling forward and backward"
+     },
+     {
+      "t": "3:37",
       "name": "partnered basic step",
       "counts": "1-2-3",
-      "feet": "leader left foot forward, follower right foot back, then reverse",
-      "body": "leader and follower in closed position"
+      "feet": "left foot forward, right foot back, left foot forward",
+      "body": "in closed position"
+     },
+     {
+      "t": "3:43",
+      "name": "partnered turn",
+      "counts": "1-2-3",
+      "feet": "left foot back, right foot forward, left foot back",
+      "body": "turning in closed position"
      }
     ],
-    "pattern": "The basic step is a square pattern, which can be reduced to a two-face pattern for travel.",
-    "cannot_tell": "The exact tempo of the music is not provided.",
+    "pattern": "The basic step is a 3-count pattern that can be performed in place, with turns, or while traveling.",
+    "cannot_tell": "The video is in French, which I cannot translate.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "same_moments"
  }
 }

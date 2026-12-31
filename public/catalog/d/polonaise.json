@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "polonaise",
  "name": "Polonaise",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PL"
@@ -516,20 +516,120 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "NHSAXnBOIK8",
+   "url": "https://www.youtube.com/watch?v=NHSAXnBOIK8",
+   "title": "POLONEZ - NAUKA TAŃCA POLONEZA - AKADEMIA \"HARNAM\" - ĆWICZENIA NA ŚRODKU SALI",
+   "channel": "ZESPÓŁ HARNAM",
+   "analysed_on": "2026-12-31",
+   "level": "intermediate",
+   "language": "Polish",
+   "counting_scheme": "1-2-3 / 2-2-3",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Introduction of teachers Maria Kuśnierz-Skonieczna and Marcos de Lima"
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "context",
+     "note": "Discussion on the history of Polish folk dances and the polonaise"
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "full_demo",
+     "note": "Demonstration of the full polonaise combination by both instructors"
+    },
+    {
+     "t": "2:54",
+     "seconds": 174,
+     "segment": "breakdown",
+     "note": "Breakdown of the 8-count polonaise combination for men"
+    },
+    {
+     "t": "6:04",
+     "seconds": 364,
+     "segment": "breakdown",
+     "note": "Breakdown of the ladies' bow and side steps"
+    }
+   ],
+   "steps": [
+    {
+     "name": "kroki poloneza",
+     "counts": "1-2-3",
+     "description": "Basic walking steps of the polonaise forward and backward"
+    },
+    {
+     "name": "kłeączek krokiem poloneza",
+     "counts": "1-2-3",
+     "description": "Circular steps moving in turning patterns"
+    },
+    {
+     "name": "ukłony polonezowe",
+     "counts": "1-2-3",
+     "description": "Bowing and curtsy movements in left and right directions"
+    },
+    {
+     "name": "ukłon damski",
+     "counts": "1-2-3",
+     "description": "Ladies' bow consisting of side steps and an inclination"
+    }
+   ],
+   "cues": [
+    "I",
+    "raz, dwa, trzy"
+   ],
+   "common_mistakes": [
+    "wykoszlawic stopa, która jest z tyłu"
+   ],
+   "teacher_style": "The teachers introduce the historical context of the polonaise and break down specific dance combinations step-by-step. They demonstrate movements from multiple angles and provide spatial orientation tips to improve technique.",
+   "distinctive_method": "Practicing the same combination while rotating directions sequentially to cover all four spatial orientations",
+   "what_works": [
+    "Clear breakdown of counts and foot positions",
+    "Demonstrations from different angles including back view"
+   ],
+   "what_hinders": [
+    "Fast transitions in spoken explanations"
+   ],
+   "evidence": [
+    {
+     "start_s": 136,
+     "end_s": 175,
+     "topic": "movement",
+     "observation": "Instructors dance together in partner hold demonstrating full movement routine",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight shifts between partners",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 321,
+     "end_s": 353,
+     "topic": "teaching",
+     "observation": "Male instructor breaks down footwork counting aloud with hand on hip",
+     "viewpoint": "front",
+     "cannot_infer": "subtle ankle adjustments in shoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "iJuZAITH4oc",
    "url": "https://www.youtube.com/watch?v=iJuZAITH4oc",
@@ -713,14 +813,20 @@
   }
  ],
  "episodes": {
-  "status": "draft",
+  "status": "complete",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 1,
+  "gaps": 0,
   "runtime_min": 50,
   "polished": false,
+  "languages": [
+   "es",
+   "fr",
+   "de",
+   "pt"
+  ],
   "file": "episodes/polonaise.json"
  },
- "fingerprint": "1fa7244546a099f5",
- "updated": "2026-12-26"
+ "fingerprint": "19e861504c2c7d6e",
+ "updated": "2026-12-31"
 }

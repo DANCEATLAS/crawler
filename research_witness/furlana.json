@@ -1,0 +1,141 @@
+{
+ "slug": "furlana",
+ "version": 4,
+ "fingerprint": "7eabda3a5448b922",
+ "asked_at": "2026-12-31T21:08:39Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Furlana",
+   "kind": "encyclopedia",
+   "chars": 3284
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Furlana",
+   "kind": "encyclopedia",
+   "chars": 1493
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Forlane",
+   "kind": "encyclopedia",
+   "chars": 767
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Forlane",
+   "kind": "encyclopedia",
+   "chars": 5273
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Furlana",
+   "kind": "encyclopedia",
+   "chars": 1373
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The furlana is an Italian folk dance originating from Friuli-Venezia Giulia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Furlana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Friulian, the word furlane means Friulian dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Furlana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance dates at least to 1583 when L'arboscello was published by Pierre Phalèse the Younger.",
+   "stands_on": "https://en.wikipedia.org/wiki/Furlana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Casanova noted that there is no national dance more violent than the furlana.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Forlane",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed by one or two couples with jerked gestures.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Forlane",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Johann Sebastian Bach included a forlane in his first orchestral suite.",
+   "stands_on": "https://en.wikipedia.org/wiki/Furlana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Maurice Ravel included a forlane in his suite Le Tombeau de Couperin.",
+   "stands_on": "https://en.wikipedia.org/wiki/Furlana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1914 Paris, a revival promoted the dance to counter the tango.",
+   "stands_on": "https://de.wikipedia.org/wiki/Furlana",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Furlana",
+   "quote": "Casanova noted that there is no national dance more violent than the furlana.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Furlana",
+   "quote": "La furlana (anche forlana, frullana o friulana) è una danza molto allegra in 6/8 o in 6/4 che si balla in una o in più coppie.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://it.wikipedia.org/wiki/Furlana",
+   "quote": "Maurice Ravel nel 1919 - Movimento III de Le Tombeau de Couperin.",
+   "why": "part"
+  },
+  {
+   "statement": 7,
+   "source": "https://fr.wikipedia.org/wiki/Forlane",
+   "quote": "Elle a été promue par l'Église et notamment le pape Pie X pour contrecarrer le tango jugé indécent.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

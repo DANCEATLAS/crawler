@@ -1,0 +1,191 @@
+{
+ "youtube_id": "JcoFvHVhH9s",
+ "slug": "breaking-bboying",
+ "dance": "Breaking (B-boying)",
+ "title": "How To Breakdance | Kick Out Drills | Breaking For Beginners",
+ "channel": "VincaniTV",
+ "analysed_at": "2026-12-31T19:08:11Z",
+ "url": "https://www.youtube.com/watch?v=JcoFvHVhH9s",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down specific drills with clear verbal instructions and high repetition. He connects practice routines to practical learning concepts like handwriting.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:25",
+    "segment": "intro",
+    "note": "Teacher introduces himself and explains his teaching background."
+   },
+   {
+    "t": "1:18",
+    "segment": "context",
+    "note": "Teacher explains the purpose of doing drills."
+   },
+   {
+    "t": "2:21",
+    "segment": "breakdown",
+    "note": "Teacher breaks down what a kickout is."
+   },
+   {
+    "t": "3:34",
+    "segment": "layering",
+    "note": "Teacher explains how to add movement across the floor."
+   },
+   {
+    "t": "5:12",
+    "segment": "follow_along",
+    "note": "Teacher performs 200 kickouts continuously."
+   }
+  ],
+  "counting_scheme": "1-2-3",
+  "cues": [
+   "Keep your legs straight",
+   "Land on your heels",
+   "Land on your toes"
+  ],
+  "metaphors": [
+   "Learning movement is like learning your ABCs",
+   "Like a little flea bouncing around"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 200
+  },
+  "common_mistakes": [
+   "Going too sloppy when drilling",
+   "Not landing on heels when out and toes when in"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Kickout",
+    "counts": "",
+    "description": "Kick legs out together from starting footwork position to heels and back to toes."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstrations",
+    "Repetition of drills"
+   ],
+   "what_hinders": [
+    "High repetition counts can be tiring"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:47",
+    "text": "It becomes a hot mess. It becomes sloppy."
+   },
+   {
+    "t": "3:03",
+    "text": "The point of drilling it is to make it look effortless."
+   },
+   {
+    "t": "4:44",
+    "text": "If we really focus on these, it's going to really make sure that we stay nice and clean."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 2,
+    "end_s": 5,
+    "topic": "movement",
+    "observation": "Teacher demonstrates a floor kickout move in a classroom setting",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 231,
+    "end_s": 236,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates kickout slowly on the floor from a squat position",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "muscle tension",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Doing high-volume repetition (200 repetitions) of a single drill on camera to match student homework assignments."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T19:48:48Z",
+  "window": {
+   "start_s": 121,
+   "end_s": 601,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:31",
+      "name": "Basic kick out",
+      "counts": "",
+      "feet": "Kick both legs straight out together, landing on heels, then bring them back in landing on toes.",
+      "body": "Support weight on one hand on the floor beside the body while kicking out, alternating hands."
+     },
+     {
+      "t": "3:47",
+      "name": "Travel kick out",
+      "counts": "",
+      "feet": "Kick both legs straight out together, landing on heels, then bring back in on toes.",
+      "body": "Move the supporting hand further forward on the floor with each kick to travel across the floor."
+     }
+    ],
+    "pattern": "Kick out from a squat position, landing on heels with straight legs, then pull back in to toes, repeating continuously while traveling forward.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:26",
+      "name": "Kick Out",
+      "counts": "",
+      "feet": "Start in a crouch, kick both legs out together to land on heels, then return to crouch landing on toes.",
+      "body": "Place one hand on the floor to the side for support, keep legs straight when kicked out."
+     },
+     {
+      "t": "3:47",
+      "name": "Moving Kick Out",
+      "counts": "",
+      "feet": "Perform a kick out, then switch hands and move the hand forward to perform the next kick out.",
+      "body": "Travel across the floor by placing the hand further forward with each repetition."
+     }
+    ],
+    "pattern": "The kick out is a single movement that can be repeated in place or while traveling across the floor.",
+    "cannot_tell": "The speed of the movement is not consistent as the teacher performs it at different paces.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

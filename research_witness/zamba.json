@@ -1,0 +1,152 @@
+{
+ "slug": "zamba",
+ "version": 4,
+ "fingerprint": "2d747cfef9d98a7a",
+ "asked_at": "2026-12-31T20:18:53Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Zamba_(artform)",
+   "kind": "encyclopedia",
+   "chars": 1569
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Zamba",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Zamba",
+   "kind": "encyclopedia",
+   "chars": 2963
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Zamba_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 1037
+  },
+  {
+   "url": "https://doi.org/10.52930/mt.v7i1.228",
+   "kind": "study",
+   "chars": 771,
+   "index": "doaj",
+   "title": "Algunas consideraciones formales y armónicas en la zamba argentina"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The zamba is a traditional Argentine folk dance and music genre.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zamba_(artform)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance originated in the Argentine province of Salta, derived from the Peruvian zamacueca.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zamba_(artform)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Zamba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Esto da por tierra con la versión que sostiene que procedería de la zamacueca sino más bien todo lo contrario, sería la zamba la madre de la zamacueca ya que esta última se sabe surgida en los años 1820's."
+    }
+   ]
+  },
+  {
+   "text": "The name 'zamba' refers to a colonial term for people of mixed Amerindian and African descent.",
+   "stands_on": "https://de.wikipedia.org/wiki/Zamba_(Tanz)",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Zamba_(artform)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The name \"zamba\" refers to a colonial term for zambo (people that are descendants of Amerindian and African people)."
+    },
+    {
+     "source": "https://es.wikipedia.org/wiki/Zamba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La denominación «zamba» se refiere al término que se aplica a los individuos hijos de una persona amerindia y otra negra."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The zamba is a slow dance played on guitar and bombo legüero.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zamba_(artform)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Zamba_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Zamba ist ein langsamer Tanz im Dreivierteltakt, der hauptsächlich von der Gitarre und dem Bombo legüero begleitet wird."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance structure is binary, consisting of a 'first' and 'second' part.",
+   "stands_on": "https://es.wikipedia.org/wiki/Zamba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a courtship ritual performed by independent couples using handkerchiefs.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Zamba",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 1,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Zamba_(artform)",
+   "quote": "Zamba is a majestic dance, performed by couples who circle each other waving white handkerchiefs very elegantly.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Zamba",
+   "quote": "Cette danse est dérivée de la Zamacueca péruvienne, qui a été créée vers 1824 à Lima",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Zamba",
+   "quote": "La musique se joue au chant et à la guitare et parfois d'autres instruments pour la mélodie, le rythme étant marqué par le bombo argentin (bombo legüero)",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

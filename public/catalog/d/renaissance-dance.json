@@ -323,19 +323,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "lesson",
@@ -597,9 +594,25 @@
    ],
    "steps": [
     {
-     "name": "Piva",
-     "counts": "1-2-3",
-     "description": "Skippy step alternating feet starting with the left foot"
+     "name": "Dancer 2 walks away",
+     "counts": "1-2-3-pause",
+     "description": "dancer 2 walks away with three steps and a pause, starting with the left foot; hands held in setup",
+     "t": "04:54",
+     "seconds": 294
+    },
+    {
+     "name": "Backwards and forwards",
+     "counts": "1-2-3-pause",
+     "description": "three steps backwards and a pause, then three steps forwards and a pause; hands in setup",
+     "t": "05:28",
+     "seconds": 328
+    },
+    {
+     "name": "Set and turn",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "step to your own left, then right; drop hands with partners and turn over left shoulder",
+     "t": "05:40",
+     "seconds": 340
     }
    ],
    "cues": [
@@ -632,6 +645,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.6,
+    "from_s": 116,
+    "to_s": 596,
+    "asked_on": "2026-12-31",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -691,6 +716,6 @@
   "polished": false,
   "file": "episodes/renaissance-dance.json"
  },
- "fingerprint": "1a1a2df56461af17",
- "updated": "2026-12-30"
+ "fingerprint": "4449662bfd7259f0",
+ "updated": "2026-12-31"
 }

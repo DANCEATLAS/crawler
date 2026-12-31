@@ -2,7 +2,7 @@
  "slug": "gato",
  "name": "Gato",
  "pack_version": "e2",
- "built_at": "2026-12-30T18:49:45Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-12-24T18:08:47Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -271,7 +271,7 @@
       "Footwork from the sources: zapateo performed by the man"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -312,16 +312,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: incorrect footwork during the zapateo sequence"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -412,7 +411,7 @@
       "Step 2: {'movement': 'Giro (turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -456,16 +455,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: incorrect footwork during the zapateo sequence"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -555,7 +553,7 @@
       "Step 2: {'movement': 'Media vuelta (half turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -597,16 +595,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: incorrect footwork during the zapateo sequence"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -750,45 +747,89 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "6 tutorial(s) of this dance studied",
+  "videos_studied": 6,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror",
-   "tempo progression: full"
+   "views used by most teachers: front, back, mirror",
+   "tempo progression: slow → full",
+   "repetitions per step: about 8"
   ],
   "cues": [
+   "adentro",
    "zapateo",
    "zarandeo",
-   "giro"
+   "preparados va",
+   "uno dos tres cuatro",
+   "aura",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "voy y regreso",
+   "a bailar",
+   "golpe de planta",
+   "contragiro"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "incorrect footwork during the zapateo sequence"
+  ],
   "segment_order": [
    "intro",
+   "context",
    "breakdown",
-   "music_practice"
+   "music_practice",
+   "slow_practice"
   ],
   "steps_as_taught": [
    {
-    "name": "Vuelta entera",
-    "counts": "1 to 8",
-    "description": "Full turn around the partner"
+    "name": "Vuelta Entera",
+    "counts": "8 counts",
+    "description": "Full turn exchanging places with partner and returning"
    },
    {
     "name": "Giro",
-    "counts": "1 to 4",
-    "description": "Turning movement"
+    "counts": "4 counts",
+    "description": "Circular turn moving toward left shoulder"
    },
    {
-    "name": "Zapateo",
-    "counts": "1 to 8",
-    "description": "Male footwork stamping section"
+    "name": "Zapateo y Zarandeo",
+    "counts": "8 counts",
+    "description": "Male footwork combined with female skirt swaying"
+   },
+   {
+    "name": "Media Vuelta",
+    "counts": "4 counts",
+    "description": "Half turn moving to partner's base"
    },
    {
     "name": "Zarandeo",
-    "counts": "1 to 8",
-    "description": "Female swaying movement with skirt"
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A swaying movement performed in a rhombus shape."
+   },
+   {
+    "name": "Zapateo",
+    "counts": "1-2-3-4-5",
+    "description": "A basic footwork pattern involving rhythmic stomping."
+   },
+   {
+    "name": "Vuelta entera",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A full turn performed by the dancers."
+   },
+   {
+    "name": "Giro",
+    "counts": "1-2-3-4",
+    "description": "A turn performed in place."
+   },
+   {
+    "name": "Media vuelta",
+    "counts": "1-2-3-4",
+    "description": "A half turn performed by the dancers."
+   },
+   {
+    "name": "Paso de polca",
+    "counts": "1-2-3",
+    "description": "A three-step movement with two foot taps."
    }
   ]
  },
@@ -798,8 +839,7 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "notable figures",
-  "what to avoid / common mistakes"
+  "notable figures"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Gato_(artform)",
@@ -812,6 +852,6 @@
  "claims_verified": 8,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "fcef7adcfd04acecce79ce717ed80ba197fcbefefc8b00bc4bb6c19131369f3b",
+ "input_fingerprint": "f42d3949a323b7cfc3fa1bbb8311c84ee2ac4b9683680c20a0dabd38f646c5de",
  "hero_checked": "pass"
 }

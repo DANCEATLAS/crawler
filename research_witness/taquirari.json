@@ -2,7 +2,7 @@
  "slug": "taquirari",
  "version": 4,
  "fingerprint": "c6354b1f9db883a7",
- "asked_at": "2026-12-31T04:22:24Z",
+ "asked_at": "2026-12-31T18:36:59Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,17 +24,69 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The taquirari is an established folkloric rhythm and musical form of Bolivia.",
+   "stands_on": "https://es.wikipedia.org/wiki/Música_de_Bolivia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The taquirari originates specifically from the eastern lowlands of Bolivia.",
+   "stands_on": "https://es.wikipedia.org/wiki/Música_de_Bolivia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music of the oriental lowlands is conditioned by a tropical climate and lively customs, frequently featuring lyrics about romantic love and devotion to the homeland.",
+   "stands_on": "https://es.wikipedia.org/wiki/Música_de_Bolivia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Musical genres typical of the llanos include the carnavalito, taquirari, and chobena.",
+   "stands_on": "https://es.wikipedia.org/wiki/Música_de_Bolivia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the eastern lowlands of Bolivia, musical instrumentation is dominated by guitars, drums, and trumpets.",
+   "stands_on": "https://es.wikipedia.org/wiki/Música_de_Bolivia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Notable folkloric performers from the eastern region include Los Cambitas, Los Taitas del Beni, and Trío Oriental, as well as singers Gladys Moreno and Guísela Santa Cruz.",
+   "stands_on": "https://es.wikipedia.org/wiki/Música_de_Bolivia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Taquirari is categorized as mestizo folk music, representing a cultural blend of European and indigenous traditions that persists in Bolivian towns.",
+   "stands_on": "https://es.wikipedia.org/wiki/Música_de_Bolivia",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 2,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 1
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [
   {
@@ -42,9 +94,15 @@
    "source": "https://en.wikipedia.org/wiki/Music_of_Bolivia",
    "quote": "Au contraire, dans les plaines chaudes, vers Tarija, la guitare occidentale, l'accordéon et autres instruments pour le moins étranges, font danser les foules sur des rythmes vifs et joyeux.",
    "why": "not in the source word for word"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Music_of_Bolivia",
+   "quote": "Cuecas, bailecitos, taquiraris and other dances were performed at social gatherings and public festivities.",
+   "why": "the two readers differed"
   }
  ],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

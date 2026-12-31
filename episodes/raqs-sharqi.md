@@ -1,6 +1,6 @@
 # Raqs Sharqi — episode pack
 
-*Status: draft · built 2026-12-30 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); teaching steps written out
 
@@ -133,9 +133,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid floor work and exposed midriff during public Egyptian performances, both of which violate statutory performance regulations.
-NARRATION: Teachers of this dance warn against: salsa-style hip movement
-NARRATION: Teachers of this dance warn against: upper body movement during hip isolations
 NARRATION: Teachers of this dance warn against: thrusting the pelvis forward instead of tucking
+NARRATION: Teachers of this dance warn against: collapsing the chest forward during side crunches
+NARRATION: Teachers of this dance warn against: salsa-style hip movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -200,9 +200,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid floor work and exposed midriff during public Egyptian performances, both of which violate statutory performance regulations.
-NARRATION: Teachers of this dance warn against: salsa-style hip movement
-NARRATION: Teachers of this dance warn against: upper body movement during hip isolations
 NARRATION: Teachers of this dance warn against: thrusting the pelvis forward instead of tucking
+NARRATION: Teachers of this dance warn against: collapsing the chest forward during side crunches
+NARRATION: Teachers of this dance warn against: salsa-style hip movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -267,9 +267,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid floor work and exposed midriff during public Egyptian performances, both of which violate statutory performance regulations.
-NARRATION: Teachers of this dance warn against: salsa-style hip movement
-NARRATION: Teachers of this dance warn against: upper body movement during hip isolations
 NARRATION: Teachers of this dance warn against: thrusting the pelvis forward instead of tucking
+NARRATION: Teachers of this dance warn against: collapsing the chest forward during side crunches
+NARRATION: Teachers of this dance warn against: salsa-style hip movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -314,7 +314,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / 5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: slide the hips right to left; grow your spine tall; soften your knees; squeeze the glute; swing the hips like a pendulum; zip up like a zipper; squeeze into your glutes; chin to chest; flat back; tuck and lift; brush your hair frame your face
-Common mistakes the studied teachers name: salsa-style hip movement; upper body movement during hip isolations; thrusting the pelvis forward instead of tucking; collapsing the chest forward during side crunches
+Cues: squeeze into your glutes; chin to chest; flat back; tuck and lift; brush your hair frame your face; slide the hips right to left; grow your spine tall; soften your knees; squeeze the glute; swing the hips like a pendulum; zip up like a zipper
+Common mistakes the studied teachers name: thrusting the pelvis forward instead of tucking; collapsing the chest forward during side crunches; salsa-style hip movement; upper body movement during hip isolations
 
 Sources (3): https://en.wikipedia.org/wiki/Raqs_sharqi; https://www.wikidata.org/wiki/Q1744658; https://de.wikipedia.org/wiki/Klassisch-orientalischer_Tanz

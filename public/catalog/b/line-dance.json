@@ -282,7 +282,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -292,25 +292,37 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "casual clothing",
+     "second": "casual exercise attire"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Parallel rows or lines",
+     "second": "single horizontal line"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "perform independently",
+     "second": "perform individually"
+    }
    },
    "posture": {
     "grade": "one",
@@ -325,12 +337,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "shuffles",
+     "second": "side-shuffles"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -377,14 +393,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 5,
+   "read": 1,
+   "not_compared": 0,
    "one": 7
   }
  },
  "more": "d/line-dance.json",
- "updated": "2026-12-29"
+ "updated": "2026-12-31"
 }

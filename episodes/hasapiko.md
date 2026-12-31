@@ -1,6 +1,6 @@
 # Hasapiko — episode pack
 
-*Status: draft · built 2026-12-30 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -321,7 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8-9
 Demonstration: views used by most teachers: back, front, side; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: step tap kick kick back kick back together; step together step together step together; step; extend; sweep; kick; rock; up; down; turn on our heels; both feet open both feet closed; step across with the right foot
+Cues: step tap kick kick back kick back together; step together step together step together; turn on our heels; both feet open both feet closed; step across with the right foot; stamp the left foot one two kick; and one two three four; start from the top; let's wrap it up; step; extend; sweep
 Common mistakes the studied teachers name: doing the steps too large at speed; don't grab them here, grab them closer to their neck
 
 Sources (4): https://en.wikipedia.org/wiki/Hasapiko; https://www.wikidata.org/wiki/Q303377; https://es.wikipedia.org/wiki/Hasapiko; https://de.wikipedia.org/wiki/Chasapiko

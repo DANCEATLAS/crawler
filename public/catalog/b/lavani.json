@@ -249,7 +249,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -259,14 +259,18 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "saree",
+     "second": "saree"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -292,7 +296,7 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "lesson",
      "film"
@@ -320,11 +324,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "tabla",
+     "second": "percussion"
+    }
    },
    "mistakes": {
     "grade": "one",
@@ -338,14 +346,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 6,
+   "read": 3,
+   "not_compared": 1,
    "one": 5
   }
  },
  "more": "d/lavani.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

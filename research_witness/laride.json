@@ -1,0 +1,113 @@
+{
+ "slug": "laride",
+ "version": 4,
+ "fingerprint": "7f82d0fdd4660ad7",
+ "asked_at": "2026-12-31T21:10:37Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Balfolk",
+   "kind": "encyclopedia",
+   "chars": 8973
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Bal_folk",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bal_Folk",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Balfolk",
+   "kind": "encyclopedia",
+   "chars": 2748
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Breton dances like the 'Ridée', 'Laridé', 'Andro', 'Hanter Dro' and 'Kost ar c'hoat', often danced in lines linked by holding hands or little fingers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Balfolk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the region of Brittany, a specific type of balfolk exists called a Fest-noz.",
+   "stands_on": "https://en.wikipedia.org/wiki/Balfolk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2012, the tradition of the fest-noz was included in UNESCO's list of intangible cultural heritage.",
+   "stands_on": "https://en.wikipedia.org/wiki/Balfolk",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Bal_folk",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En 2012, le fest-noz est inscrit sur la Liste représentative du patrimoine culturel immatériel de l'humanité par l'UNESCO."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Danze bretoni come il 'Ridée', 'Laridé', 'An Dro', 'Hanter Dro' e 'Kost ar c'hoat'",
+   "stands_on": "https://it.wikipedia.org/wiki/Balfolk",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Balfolk",
+   "quote": "Danze bretoni come il \"Ridée\", \"Laridé\", \"An Dro\", \"Hanter Dro\" e \"Kost ar c'hoat\"",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Bal_folk",
+   "quote": "En Bretagne, il existe différentes types de bals : le fest-noz, où l'on danse surtout les danses traditionnelles bretonnes et le bal folk ou bal trad où l'on danse à la fois des danses bretonnes et des danses venues d'autres régions de Fran",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Balfolk",
+   "quote": "Breton dances like the \"Ridée\", \"Laridé\", \"Andro\", \"Hanter Dro\" and \"Kost ar c'hoat\", often danced in lines linked by holding hands or little fingers.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

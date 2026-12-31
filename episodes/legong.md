@@ -1,6 +1,6 @@
 # Legong — episode pack
 
-*Status: draft · built 2026-12-28 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Agem: The fundamental low-centered posture with knees turned out
 NARRATION: Seledet: Rapid, rhythmic eye movements coordinated with the music
-NARRATION: Count it: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga.
+NARRATION: Count it: indonesian vocal counting and rhythmic calls.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga. The meter is Colotomic structure (cyclical).
+NARRATION: Count: indonesian vocal counting and rhythmic calls. The meter is Colotomic structure (cyclical).
 NARRATION: Rhythm pattern: Interlocking figuration (kotekan) over a steady gong cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,14 +124,14 @@ NARRATION: Footwork from the sources: Complicated and rapid; involves shifting w
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
+COUNTS: indonesian vocal counting and rhythmic calls · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ngeligig: Intricate, fast-paced footwork patterns
 NARRATION: Step 4: Ngepel: Specific finger positions and fan manipulation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
+COUNTS: indonesian vocal counting and rhythmic calls · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga.
+NARRATION: Count-in: indonesian vocal counting and rhythmic calls.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga. The meter is Colotomic structure (cyclical).
+NARRATION: Count: indonesian vocal counting and rhythmic calls. The meter is Colotomic structure (cyclical).
 NARRATION: Rhythm pattern: Interlocking figuration (kotekan) over a steady gong cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 1: Mirroring: Synchronized movement with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
+COUNTS: indonesian vocal counting and rhythmic calls · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Seledet: Expressive, rapid darting of the eyes without moving the head
@@ -200,7 +200,7 @@ NARRATION: Mirroring: Two dancers performing identical movements in perfect sync
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
+COUNTS: indonesian vocal counting and rhythmic calls · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +218,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga.
+NARRATION: Count-in: indonesian vocal counting and rhythmic calls.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear and mirrored; dancers move in precise synchronization across the performance space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga. The meter is Colotomic structure (cyclical).
+NARRATION: Count: indonesian vocal counting and rhythmic calls. The meter is Colotomic structure (cyclical).
 NARRATION: Rhythm pattern: Interlocking figuration (kotekan) over a steady gong cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,7 +262,7 @@ NARRATION: Step 2: Mirroring: Synchronized movement with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
+COUNTS: indonesian vocal counting and rhythmic calls · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Seledet: Expressive, rapid darting of the eyes without moving the head
@@ -270,7 +270,7 @@ NARRATION: Mirroring: Two dancers performing identical movements in perfect sync
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
+COUNTS: indonesian vocal counting and rhythmic calls · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,7 +288,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga.
+NARRATION: Count-in: indonesian vocal counting and rhythmic calls.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear and mirrored; dancers move in precise synchronization across the performance space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga
+Counting: indonesian vocal counting and rhythmic calls
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: kepalanya ke kiri; tup-tup-ja; tu-wa-ga-pat; kanan; kiri; pendek
+Cues: kanan; kiri; pendek; kepalanya ke kiri; tup-tup-ja; tu-wa-ga-pat
 Common mistakes the studied teachers name: incorrect head and neck alignment; improper arm and hand positioning
 
 Sources (7): https://en.wikipedia.org/wiki/Legong; https://www.wikidata.org/wiki/Q1209720; https://es.wikipedia.org/wiki/Legong; https://fr.wikipedia.org/wiki/Legong; https://de.wikipedia.org/wiki/Legong_(Tanz); https://it.wikipedia.org/wiki/Legong; https://archive.org/details/20131117program

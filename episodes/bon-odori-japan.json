@@ -2,7 +2,7 @@
  "slug": "bon-odori-japan",
  "name": "Bon Odori",
  "pack_version": "e2",
- "built_at": "2026-12-30T18:49:44Z",
+ "built_at": "2026-12-31T18:30:03Z",
  "researched_at": "2026-12-19T16:46:03Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -248,7 +248,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: rhythm.",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -271,7 +271,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "rhythm",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -286,7 +286,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "rhythm",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -327,7 +327,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: rhythm.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -389,7 +389,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: rhythm.",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -412,7 +412,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "rhythm",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -430,7 +430,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "rhythm",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -468,7 +468,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: rhythm.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice. Formation: people lining up in a circle around a high wooden scaffold called a yagura; some proceed clockwise, some counter-clockwise, some in a straight line"
      ],
      "on_screen": [
@@ -530,7 +530,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: rhythm.",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -553,7 +553,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "rhythm",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -571,7 +571,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "rhythm",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -609,7 +609,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: rhythm.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice. Formation: people lining up in a circle around a high wooden scaffold called a yagura; some proceed clockwise, some counter-clockwise, some in a straight line"
      ],
      "on_screen": [
@@ -859,42 +859,44 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "5 tutorial(s) of this dance studied",
-  "videos_studied": 5,
-  "counting": "rhythm",
+  "source": "7 tutorial(s) of this dance studied",
+  "videos_studied": 7,
+  "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back, mirror",
    "tempo progression: slow → full"
   ],
   "cues": [
-   "clap in rhythm three times",
-   "dig to your right twice",
-   "push forward twice",
    "clap 2x clap 1x clap 1x",
    "dig right 2x dig left 2x",
    "coal over right shoulder coal over left shoulder",
    "shade eyes and step back right left",
    "push push spread arms out",
-   "migi ni yotsu",
-   "hidari ni yotsu",
-   "hatsu de mawatte",
-   "migi ni go-go"
+   "3 steps left",
+   "spread arms sideways like waves",
+   "turn right 360 degrees",
+   "left hand to shoulder",
+   "draw sideways figure-8 with right arm",
+   "arms forward",
+   "sweep left hand back and forth"
   ],
   "common_mistakes": [],
   "segment_order": [
+   "full_demo",
    "intro",
    "breakdown",
    "count_in",
    "context",
    "music_practice",
-   "follow_along"
+   "follow_along",
+   "recap"
   ],
   "steps_as_taught": [
    {
-    "name": "Tanko Bushi Sequence",
-    "counts": "rhythm",
-    "description": "Clapping, coal digging motions, shoulder arcs, steps back, and pushing forward"
+    "name": "Goshu Ondo basic step",
+    "counts": "",
+    "description": "Facing the scaffold, stepping back with the right foot, bringing left foot to match, and raising hands in sequence."
    },
    {
     "name": "Clap",
@@ -922,24 +924,24 @@
     "description": "Push forward twice, then spread arms out."
    },
    {
-    "name": "Side steps",
-    "counts": "4",
-    "description": "Four steps to the right followed by four steps to the left."
-   },
-   {
-    "name": "Turn",
-    "counts": "8",
-    "description": "A full turn performed over eight counts."
-   },
-   {
-    "name": "Arm movements",
-    "counts": "various",
-    "description": "Specific arm gestures including 'go-go' and 'kurukuru' motions."
-   },
-   {
-    "name": "Goshu Ondo basic step",
+    "name": "3 steps left",
     "counts": "",
-    "description": "Facing the scaffold, stepping back with the right foot, bringing left foot to match, and raising hands in sequence."
+    "description": "Three steps to the left while spreading arms sideways like waves."
+   },
+   {
+    "name": "Turn right 360 degrees",
+    "counts": "",
+    "description": "A full 360-degree turn to the right with arms stretched out."
+   },
+   {
+    "name": "Figure-8 arm movement",
+    "counts": "",
+    "description": "Left hand to shoulder, draw a sideways figure-8 with the right arm."
+   },
+   {
+    "name": "Arms forward sweep",
+    "counts": "",
+    "description": "Arms forward, sweep the left hand back and forth twice."
    }
   ]
  },
@@ -959,6 +961,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5bae4c063d1cc632957b1b1fd01cbbd2ea23477a5ceb892805f4ecb48926ac38",
+ "input_fingerprint": "7fbf0fc34898aa54cdc6915bb9640847225fa91121a93930cffb6071049d209e",
  "hero_checked": "pass"
 }

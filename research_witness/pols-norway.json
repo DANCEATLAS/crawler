@@ -1,0 +1,94 @@
+{
+ "slug": "pols-norway",
+ "version": 4,
+ "fingerprint": "8582725ec958f7bb",
+ "asked_at": "2026-12-31T19:25:32Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "kind": "encyclopedia",
+   "chars": 10992
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Polska_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1867
+  },
+  {
+   "url": "https://doi.org/10.18261/issn.1504-2960-2017-01-05",
+   "kind": "study",
+   "chars": 1679,
+   "index": "doaj",
+   "title": "Empirical Research on Asymmetrical Rhythms in Scandinavian Folk Music: A Critical Review"
+  },
+  {
+   "url": "https://doi.org/10.52145/mot.v40i.2607",
+   "kind": "study",
+   "chars": 999,
+   "index": "doaj",
+   "title": "Christian Dahlbak: Spelemann, bygdemusiker og komponist"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "no sentence that stands was offered for any statement"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Norwegian variants of polska include pols, rundom, springleik, and springar.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pols is danced to standard fiddles and follows a sequence of 64 three-beat measures.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pols is popular in Røros, Trøndelag, Østerdal, and Gudbrandsdalen.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pols structure includes promenade, bakmes turn, escort position, and pols turn.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pols is a faster Norwegian variant of polska.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Polska_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Norway has a consistent living tradition of unique local social dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

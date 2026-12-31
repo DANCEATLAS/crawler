@@ -1,6 +1,6 @@
 # Uzundara — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; lineage; two or more connections; what to avoid / common mistakes
 
@@ -109,7 +109,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Circular strokes of the arms and body
 NARRATION: Step 2: Syzme: small, floating steps
 NARRATION: Footwork from the sources: small lateral steps, floating steps (syzme), and small forward/side movements (khyrdalyk)
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -173,7 +173,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circular strokes of the arms and body
 NARRATION: Step 2: Syzme: small, floating steps
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -240,7 +240,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Syzme: small, floating steps
 NARRATION: Step 2: Khyrdalyk: small lateral or forward movements
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -305,9 +305,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: 1-2-3-4; dayanrq; bir daha; stop; bir iki uc dord; bir-iki--drd; saa; sola; dayann
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: 1-2-3-4; sa sol sa; dyidik; frlanrq; stop; bir iki uc dord; eyni qaydada sa trf; liniz baxn; dayanrq; bir daha; bir-iki--drd; saa
 
 Sources (2): https://en.wikipedia.org/wiki/Uzundara; https://www.wikidata.org/wiki/Q2508077

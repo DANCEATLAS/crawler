@@ -1,6 +1,6 @@
 # The Running Man — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed)
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand with feet together.
 NARRATION: Lift one knee while sliding the standing foot backward.
-NARRATION: Count it: down-up-down-up.
+NARRATION: Count it: 1-2 / 7-and.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: down-up-down-up. The meter is 4/4.
+NARRATION: Count: 1-2 / 7-and. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady, driving beat with a strong downbeat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,14 +120,14 @@ NARRATION: Footwork from the sources: Shuffling and sliding steps.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: down-up-down-up · repetitions: 3
+COUNTS: 1-2 / 7-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Place the lifted foot down where the standing foot was.
 NARRATION: Step 4: Repeat the motion with the opposite leg.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: down-up-down-up · repetitions: 3
+COUNTS: 1-2 / 7-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,14 +139,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing balance by keeping the weight centered.
-NARRATION: Teachers of this dance warn against: landing heel heavy
-NARRATION: Teachers of this dance warn against: standing too straight and robotic
-NARRATION: Teachers of this dance warn against: skipping foundational steps
+NARRATION: Teachers of this dance warn against: not lifting the back foot up on the count
+NARRATION: Teachers of this dance warn against: leaning too far forward or backward, causing one foot to land before the other
+NARRATION: Teachers of this dance warn against: landing in a lunge-like position instead of the required a-shape
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: down-up-down-up.
+NARRATION: Count-in: 1-2 / 7-and.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: down-up-down-up. The meter is 4/4.
+NARRATION: Count: 1-2 / 7-and. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady, driving beat with a strong downbeat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,7 +190,7 @@ NARRATION: Step 2: Lift one knee while sliding the standing foot backward.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: down-up-down-up · repetitions: 3
+COUNTS: 1-2 / 7-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Place the lifted foot down where the standing foot was.
@@ -199,7 +199,7 @@ NARRATION: The Slide: The backward movement of the front foot that creates the i
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: down-up-down-up · repetitions: 3
+COUNTS: 1-2 / 7-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,14 +211,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing balance by keeping the weight centered.
-NARRATION: Teachers of this dance warn against: landing heel heavy
-NARRATION: Teachers of this dance warn against: standing too straight and robotic
-NARRATION: Teachers of this dance warn against: skipping foundational steps
+NARRATION: Teachers of this dance warn against: not lifting the back foot up on the count
+NARRATION: Teachers of this dance warn against: leaning too far forward or backward, causing one foot to land before the other
+NARRATION: Teachers of this dance warn against: landing in a lunge-like position instead of the required a-shape
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: down-up-down-up.
+NARRATION: Count-in: 1-2 / 7-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary, performed in place.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: down-up-down-up. The meter is 4/4.
+NARRATION: Count: 1-2 / 7-and. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady, driving beat with a strong downbeat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,14 +262,14 @@ NARRATION: Step 2: Repeat the motion with the opposite leg.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: down-up-down-up · repetitions: 3
+COUNTS: 1-2 / 7-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Slide: The backward movement of the front foot that creates the illusion of running.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: down-up-down-up · repetitions: 3
+COUNTS: 1-2 / 7-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,14 +281,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing balance by keeping the weight centered.
-NARRATION: Teachers of this dance warn against: landing heel heavy
-NARRATION: Teachers of this dance warn against: standing too straight and robotic
-NARRATION: Teachers of this dance warn against: skipping foundational steps
+NARRATION: Teachers of this dance warn against: not lifting the back foot up on the count
+NARRATION: Teachers of this dance warn against: leaning too far forward or backward, causing one foot to land before the other
+NARRATION: Teachers of this dance warn against: landing in a lunge-like position instead of the required a-shape
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: down-up-down-up.
+NARRATION: Count-in: 1-2 / 7-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary, performed in place.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: down-up-down-up
+Counting: 1-2 / 7-and
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: land on the balls of your feet; engage your core; down up down up; down slide; one two; back leg goes up; perch forward back; two-footed flat foot split; weighted foot hop-back; land at the same time; split the line
-Common mistakes the studied teachers name: landing heel heavy; standing too straight and robotic; skipping foundational steps; not lifting the back foot up on the count; leaning too far forward or backward, causing one foot to land before the other; landing in a lunge-like position instead of the required a-shape
+Cues: one two; back leg goes up; perch forward back; two-footed flat foot split; weighted foot hop-back; land at the same time; split the line; land on the balls of your feet; engage your core; down up down up; down slide
+Common mistakes the studied teachers name: not lifting the back foot up on the count; leaning too far forward or backward, causing one foot to land before the other; landing in a lunge-like position instead of the required a-shape; landing heel heavy; standing too straight and robotic; skipping foundational steps
 
 Sources (2): https://en.wikipedia.org/wiki/Running_man_(dance); https://www.wikidata.org/wiki/Q7761867

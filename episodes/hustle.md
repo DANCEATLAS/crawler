@@ -1,6 +1,6 @@
 # Hustle — episode pack
 
-*Status: draft · built 2026-12-29 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
@@ -143,9 +143,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.
-NARRATION: Teachers of this dance warn against: putting all weight on the rock step
 NARRATION: Teachers of this dance warn against: chicken wings
 NARRATION: Teachers of this dance warn against: helping the lead
+NARRATION: Teachers of this dance warn against: putting all weight on the rock step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -214,9 +214,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.
-NARRATION: Teachers of this dance warn against: putting all weight on the rock step
 NARRATION: Teachers of this dance warn against: chicken wings
 NARRATION: Teachers of this dance warn against: helping the lead
+NARRATION: Teachers of this dance warn against: putting all weight on the rock step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -286,9 +286,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.
-NARRATION: Teachers of this dance warn against: putting all weight on the rock step
 NARRATION: Teachers of this dance warn against: chicken wings
 NARRATION: Teachers of this dance warn against: helping the lead
+NARRATION: Teachers of this dance warn against: putting all weight on the rock step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -335,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4 / and-1-and-2
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 2
-Cues: 1 2 3 4; inside left turn; outside right turn; rock step on 1-2; palm to the sky; open the newspaper; rock step walk walk; read the paper; float with your follower; left hand leads
-Common mistakes the studied teachers name: putting all weight on the rock step; chicken wings; helping the lead
+Cues: rock step walk walk; read the paper; float with your follower; left hand leads; 1 2 3 4; inside left turn; outside right turn; rock step on 1-2; palm to the sky; open the newspaper
+Common mistakes the studied teachers name: chicken wings; helping the lead; putting all weight on the rock step
 
 Sources (3): https://en.wikipedia.org/wiki/Hustle_(dance); https://www.wikidata.org/wiki/Q2914794; https://es.wikipedia.org/wiki/Hustle_(baile)

@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 3,
   "one_witness": 13,
-  "missing": 15
+  "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -62,7 +62,14 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher POLO DO CONHECIMENTO, in a filmed lesson",
+    "the teacher Versa-Style Street Dance Company, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -75,8 +82,20 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Fresno pose",
+     "counts": "8 counts",
+     "teacher": "POLO DO CONHECIMENTO",
+     "lesson": "3zgjN0Ubrkg"
+    },
+    {
+     "step": "two-step",
+     "counts": "1-2",
+     "teacher": "Versa-Style Street Dance Company",
+     "lesson": "4inzEiYOd-8"
+    },
     {
      "step": "Wrist pop",
      "counts": "boom",
@@ -94,10 +113,18 @@
      "counts": "boom",
      "teacher": "Red Bull Dance",
      "lesson": "PSYI1cb8PV8"
+    },
+    {
+     "step": "Popping Routine Part 1",
+     "counts": "5-6-7-8",
+     "teacher": "Versa-Style Street Dance Company",
+     "lesson": "as3pruRPdxI"
     }
    ],
    "witnesses": [
-    "the teacher Red Bull Dance, in a filmed lesson"
+    "the teacher POLO DO CONHECIMENTO, in a filmed lesson",
+    "the teacher Red Bull Dance, in a filmed lesson",
+    "the teacher Versa-Style Street Dance Company, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -190,7 +217,23 @@
    "state": "one witness",
    "value": [
     {
+     "call": "abre",
+     "teachers": 1
+    },
+    {
+     "call": "arm",
+     "teachers": 1
+    },
+    {
+     "call": "be in time",
+     "teachers": 1
+    },
+    {
      "call": "contract",
+     "teachers": 1
+    },
+    {
+     "call": "cruzamos",
      "teachers": 1
     },
     {
@@ -198,27 +241,19 @@
      "teachers": 1
     },
     {
+     "call": "head",
+     "teachers": 1
+    },
+    {
      "call": "Keep it tight",
      "teachers": 1
     },
     {
-     "call": "Pop your arm",
+     "call": "lean",
      "teachers": 1
     },
     {
-     "call": "relax hands",
-     "teachers": 1
-    },
-    {
-     "call": "Slow down",
-     "teachers": 1
-    },
-    {
-     "call": "Stop",
-     "teachers": 1
-    },
-    {
-     "call": "Vibrate",
+     "call": "Let's get started",
      "teachers": 1
     }
    ],
@@ -248,7 +283,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -261,5 +302,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

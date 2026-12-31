@@ -1,0 +1,141 @@
+{
+ "slug": "lurish-dances",
+ "version": 4,
+ "fingerprint": "629dd23725ea0be8",
+ "asked_at": "2026-12-31T19:24:19Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Luri_dances",
+   "kind": "encyclopedia",
+   "chars": 5133
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Baile_luro",
+   "kind": "encyclopedia",
+   "chars": 1024
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_lori",
+   "kind": "encyclopedia",
+   "chars": 1350
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lurischer_Tanz",
+   "kind": "encyclopedia",
+   "chars": 689
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Danza_luro",
+   "kind": "encyclopedia",
+   "chars": 673
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Luri dances include a range of folk dances popular among different groups of Iran's Lurs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Luri_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Archeological excavations in Kozagaran, Tepe Giyan, Tepe Musiyan, CheghaMish and Kul-e Farah show dance history predates Aryan migrations to the Iranian plateau.",
+   "stands_on": "https://en.wikipedia.org/wiki/Luri_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Motifs depicting three dancing persons appear on pottery and bronze flags of Luristan from the first millennium BC.",
+   "stands_on": "https://en.wikipedia.org/wiki/Luri_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The mass dance starts with Sangin-Samâ, accelerates to Sepâ, reaches Dopâ, and returns to Sangin-Samâ.",
+   "stands_on": "https://en.wikipedia.org/wiki/Luri_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Čubâzi stick dance, the attacker holds a tarka stick while the defender holds a long heavy stick up to four or five feet long.",
+   "stands_on": "https://en.wikipedia.org/wiki/Luri_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The lead performer in Čupi mass dance is called Sarčupi or Čupikeš.",
+   "stands_on": "https://en.wikipedia.org/wiki/Luri_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lurish dances are vibrant folk dances passed down through generations.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_luro",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Baile_luro",
+   "quote": "Las danzas luras incluyen una gama de danzas populares populares entre los diferentes grupos de luros que se han formado, desarrollado y transferido durante las generaciones siguientes.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Baile_luro",
+   "quote": "Debido a los objetos descubiertos y las excavaciones arqueológicas de áreas habitadas por el luro como Kozagaran, Tepe Giyan, Tepe Musiyan, CheghaMish y Kul-e Farah, es evidente que la historia de la danza es anterior a las migraciones aria",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Danse_lori",
+   "quote": "En raison des objets découverts et des fouilles archéologiques des zones habitées lori comme Kozagaran, TepeGiyan, TepeMusiyan, CheghaMish et Kul-e Farah, il est évident que l'histoire de la danse est antérieure aux migrations ariennes vers",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Danse_lori",
+   "quote": "Cette danse, accompagnée de musique tochmal, est exécutée de manière graduelle, débutant avec un rythme lent SanginSamâ, puis enchaînant sur le Seh-pâ (trois pas) puis le Do-Pâ (deux pas), la forme la plus rapide.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 6,
+   "source": "https://fr.wikipedia.org/wiki/Danse_lori",
+   "quote": "Les danses lori incluent une gamme de danses folkloriques populaires parmi différents groupes de personnes lors qui se sont formés, développés et transférés au cours des générations suivantes.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

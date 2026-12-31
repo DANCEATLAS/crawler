@@ -2,7 +2,7 @@
  "slug": "hustle",
  "name": "Hustle",
  "pack_version": "e2",
- "built_at": "2026-12-29T18:27:20Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-11-15T16:48:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -323,9 +323,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.",
-      "Teachers of this dance warn against: putting all weight on the rock step",
       "Teachers of this dance warn against: chicken wings",
-      "Teachers of this dance warn against: helping the lead"
+      "Teachers of this dance warn against: helping the lead",
+      "Teachers of this dance warn against: putting all weight on the rock step"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -469,9 +469,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.",
-      "Teachers of this dance warn against: putting all weight on the rock step",
       "Teachers of this dance warn against: chicken wings",
-      "Teachers of this dance warn against: helping the lead"
+      "Teachers of this dance warn against: helping the lead",
+      "Teachers of this dance warn against: putting all weight on the rock step"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -616,9 +616,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.",
-      "Teachers of this dance warn against: putting all weight on the rock step",
       "Teachers of this dance warn against: chicken wings",
-      "Teachers of this dance warn against: helping the lead"
+      "Teachers of this dance warn against: helping the lead",
+      "Teachers of this dance warn against: putting all weight on the rock step"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -786,21 +786,21 @@
    "repetitions per step: about 2"
   ],
   "cues": [
+   "rock step walk walk",
+   "read the paper",
+   "float with your follower",
+   "left hand leads",
    "1 2 3 4",
    "inside left turn",
    "outside right turn",
    "rock step on 1-2",
    "palm to the sky",
-   "open the newspaper",
-   "rock step walk walk",
-   "read the paper",
-   "float with your follower",
-   "left hand leads"
+   "open the newspaper"
   ],
   "common_mistakes": [
-   "putting all weight on the rock step",
    "chicken wings",
-   "helping the lead"
+   "helping the lead",
+   "putting all weight on the rock step"
   ],
   "segment_order": [
    "intro",
@@ -812,6 +812,26 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Basic",
+    "counts": "1-2-3-4 / &1-2-3",
+    "description": "A rock step followed by two walks."
+   },
+   {
+    "name": "Rotating Basic",
+    "counts": "1-2-3-4 / &1-2-3",
+    "description": "A basic step that rotates the couple."
+   },
+   {
+    "name": "Cuddle Position",
+    "counts": "1-2-3-4 / &1-2-3",
+    "description": "A position where the follower is held in a cuddle-like embrace."
+   },
+   {
+    "name": "Hammerlock Position",
+    "counts": "1-2-3-4 / &1-2-3",
+    "description": "A position where the follower's arm is held behind their back."
+   },
    {
     "name": "Stationary Basic",
     "counts": "1-2-3-4",
@@ -841,26 +861,6 @@
     "name": "Hammerlock",
     "counts": "1-2-3-4",
     "description": "Hammerlock turn pattern."
-   },
-   {
-    "name": "Rock Step",
-    "counts": "1-2",
-    "description": "Stepping back with light weight on the heel"
-   },
-   {
-    "name": "Basic Hustle",
-    "counts": "1-2-3-4",
-    "description": "Rock step followed by two walking steps"
-   },
-   {
-    "name": "Basic",
-    "counts": "1-2-3-4 / &1-2-3",
-    "description": "A rock step followed by two walks."
-   },
-   {
-    "name": "Rotating Basic",
-    "counts": "1-2-3-4 / &1-2-3",
-    "description": "A basic step that rotates the couple."
    }
   ]
  },
@@ -877,6 +877,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "e51919e8788a7847c41193b26192f9d0b9d73cad57452da457e47ccdb8c5e552",
+ "input_fingerprint": "dba39c7a8b684d965a62a57e2ee837713cfdc167c26c84e08f8818497953dbf3",
  "hero_checked": "pass"
 }

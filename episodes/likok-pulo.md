@@ -1,6 +1,6 @@
 # Likok Pulo — episode pack
 
-*Status: draft · built 2026-12-30 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 

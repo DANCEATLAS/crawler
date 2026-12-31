@@ -253,7 +253,7 @@
    {
     "slug": "carimbo",
     "name": "Carimbó",
-    "ready": false,
+    "ready": true,
     "why": [
      "Lambada grew out of it",
      "same country"
@@ -326,7 +326,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -343,40 +343,56 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Tight chest-to-chest contact",
+     "second": "close embrace"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "soft knees",
+     "second": "soft knees"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Close upper-body embrace",
+     "second": "arms frame the partner"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "loose hips",
+     "second": "hip-led walking patterns"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -402,11 +418,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Carimbó drums",
+     "second": "drums"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -416,7 +436,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -428,14 +448,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 12,
+   "read": 3,
+   "not_compared": 4,
    "one": 1
   }
  },
  "more": "d/lambada.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

@@ -1,6 +1,6 @@
 # Krakowiak — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Galop: fast traveling sideways run using jumping steps in duple time.
 NARRATION: Hołubiec: jumping step executed by striking the metal heels of the boots together in mid-air.
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: raz-i-dwa / 1-i-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: raz-i-dwa / 1-i-2. The meter is 2/4.
 NARRATION: Rhythm pattern: Eighth note - quarter note - eighth note, alternating with two eighth notes and a quarter note..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,13 +126,13 @@ NARRATION: Footwork from the sources: Sharp heel clicks, fast galloping side ste
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: raz-i-dwa / 1-i-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Krzesany: sliding foot movement striking the heel or sole briskly against the floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: raz-i-dwa / 1-i-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +148,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: raz-i-dwa / 1-i-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: raz-i-dwa / 1-i-2. The meter is 2/4.
 NARRATION: Rhythm pattern: Eighth note - quarter note - eighth note, alternating with two eighth notes and a quarter note..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 2: Hołubiec: jumping step executed by striking the metal heels 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: raz-i-dwa / 1-i-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Krzesany: sliding foot movement striking the heel or sole briskly against the floor.
@@ -201,7 +201,7 @@ NARRATION: Hołubiec: Mid-air leap clicking boot heels together sharply.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: raz-i-dwa / 1-i-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,7 +217,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: raz-i-dwa / 1-i-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples begin in a file, move into a large circle, and execute group figures including stars, lines, and crossings.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -247,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: raz-i-dwa / 1-i-2. The meter is 2/4.
 NARRATION: Rhythm pattern: Eighth note - quarter note - eighth note, alternating with two eighth notes and a quarter note..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,14 +261,14 @@ NARRATION: Step 2: Krzesany: sliding foot movement striking the heel or sole bri
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: raz-i-dwa / 1-i-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Krzesany: Sliding foot motion striking the heel or sole against the ground.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: raz-i-dwa / 1-i-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,7 +284,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: raz-i-dwa / 1-i-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples begin in a file, move into a large circle, and execute group figures including stars, lines, and crossings.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, side, back; tempo progression: full
-Cues: raz dwa trzy cztery pi sze siedem osiem
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: raz-i-dwa / 1-i-2
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full
+Cues: raz i dwa; trzy kroki marszu; przybiciak; zeskok; obrt; raz dwa trzy cztery pi sze siedem osiem
 
 Sources (6): https://en.wikipedia.org/wiki/Krakowiak; https://www.wikidata.org/wiki/Q648283; https://es.wikipedia.org/wiki/Krakowiak; https://fr.wikipedia.org/wiki/Krakowiak; https://de.wikipedia.org/wiki/Krakowiak_(Tanz); https://it.wikipedia.org/wiki/Krakowiak

@@ -2,7 +2,7 @@
  "slug": "ayyalah",
  "version": 4,
  "fingerprint": "470a4032552fa0bb",
- "asked_at": "2026-12-31T05:26:45Z",
+ "asked_at": "2026-12-31T18:38:50Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,20 +19,99 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The yowlah, or Al Ayyala dance, involves dance, drum music, and chanted poetry; its routine is meant to simulate a battle scene.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Two rows of about twenty men face each other, carrying thin sticks of bamboo to signify spears or swords.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Yowlah",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Negli Emirati Arabi Uniti ognuno pone le mani attorno alla vita dell'altro, mentre in Qatar si fa uso di bastoni o spade."
+    }
+   ]
+  },
+  {
+   "text": "The yowlah is recorded (as al-ayyala) on UNESCO's Representative List of Intangible Cultural Heritage Items of Humanity in November 2014.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Yowlah",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Nel 2014 è stata iscritta nella lista rappresentativa del patrimonio culturale immateriale dell'umanità dell'UNESCO."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The yowlah originated as a Bedouin war dance where men would spin rifles after victory in a battle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the United Arab Emirates, girls wearing traditional dresses stand at the front, tossing their long hair from side to side.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Oman the dancers arrange themselves in two rows facing each other and moving forward, swaying back and forth to simulate the head of a moving camel.",
+   "stands_on": "https://it.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 2,
+  "offered": 5,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 1,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Yowlah",
+   "quote": "Simulando una finta battaglia, i danzatori si pongono l'uno di fronte all'altro.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Yowlah",
+   "quote": "Un tempo questa danza era parte di un rituale di unità tribale e veniva eseguita qualora la tribù venisse minacciata dai nemici.",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Yowlah",
+   "quote": "Le donne circondano i ballerini facendo ondeggiare i loro capelli nel rito della naash, che ricorda l'obbligo dei cavalieri di proteggere le donne.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

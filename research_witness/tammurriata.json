@@ -2,7 +2,7 @@
  "slug": "tammurriata",
  "version": 4,
  "fingerprint": "ccacd688aa1e1e0a",
- "asked_at": "2026-12-31T04:22:15Z",
+ "asked_at": "2026-12-31T18:36:47Z",
  "human_verified": false,
  "read_against": [
   {
@@ -31,20 +31,92 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Tammurriata is a traditional dance of Campania classified as a specific subgroup of the southern tarantella.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tammurriata",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by a strictly binary rhythm and danced exclusively in couples, which may be mixed or same-gender.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tammurriata",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The use of castagnette clappers provides the basic rhythm and enforces specific kinetics across the hands, arms, and torso.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tammurriata",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tammorra is a large frame drum with tin jingles, painted frames, and optional ribbons or bells.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tammurriata",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Vesuviano sarnese-sommese style includes choreographic figures like the vutata turn on a drum accent, the counter-turn, frontal position, and passata.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tammurriata",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Nocerino style incorporates pantomimic action, frequent body proximity, pelvic oscillations, leg bends, and varied arm movements.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tammurriata",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed across an extensive area of Campania, from Caserta and the Volturno valley to Nola, Sarno, and the Amalfi coast.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tammurriata",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Tammurriata",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Viene eseguita in una vasta zona che va dalla bassa valle del Volturno, il casertano, l'agro giuglianese, l'area circumvesuviana, sino all'Agro Nocerino, il nolano ed alla Costiera amalfitana."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 3,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://en.wikipedia.org/wiki/Tarantella",
+   "quote": "The specific dance-name varies with every region, for instance sonu a ballu in Calabria, tammurriata in Campania, and pizzica in Salento.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Tammurriata",
+   "quote": "Elle fait partie de la grande famille des danses traditionnelles appelées tarentelle.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -2,7 +2,7 @@
  "slug": "danmye-martinique",
  "version": 4,
  "fingerprint": "1ee898c69e95daf3",
- "asked_at": "2026-12-31T05:28:35Z",
+ "asked_at": "2026-12-31T18:39:43Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,20 +19,112 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Danmye is a martial art from Martinique that features two combatants fighting inside a circle formed by supporters and spectators.",
+   "stands_on": "https://en.wikipedia.org/wiki/Danmyé",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The drumming orchestra features a drum played by two people and is connected to Kalenda-Bèlè dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Danmyé",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danmyé",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'orchestre est habituellement composé d'un tambour (tambou), joué à deux sur la peau et le corps (ti-bwa), et accompagné de chants, parfois improvisés, et de claquements de main modulés. Cette musique est directement reliée à celle des danses Kalennda-Bèlè."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Katherine Dunham filmed ladja matches in Martinique in the 1930s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Danmyé",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The martial art features three combat positions ranging from upright to very low.",
+   "stands_on": "https://en.wikipedia.org/wiki/Danmyé",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danmyé",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il existe trois positions de combat : Pozisyon kò doubout : posture debout ; Pozisyon kò ba : posture basse ; Pozisyon kò ba atè : posture très basse"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Municipal regulations strongly repressed Danmye following departmentalization in 1948.",
+   "stands_on": "https://en.wikipedia.org/wiki/Danmyé",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danmyé",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La pratique a été fortement réprimée au moment de la départementalisation (1948), de nombreux arrêtés municipaux l'ayant interdite."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional uniforms consist of specific color combinations for students and masters.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danmyé",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Before combat, participants circle the space to warm up and connect with the drum music.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danmyé",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 8,
   "names_nothing": 0,
   "from_its_own_source": 2,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danmyé",
+   "quote": "Le Danmyé ou Ladja est un art martial martiniquais qui s’apparente à la Capoeira brésilienne et à d'autres formes présentes dans différentes îles (Guadeloupe, Haïti, Jamaïque). Il est aussi connu sous d'autres appellations (Kokoyé, Wonpwen)",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Danmy%C3%A9",
+   "quote": "The origins are not entirely clear, although most authors trace them back to Africa and agree that it were brought by slaves.",
+   "why": "no"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Danmy%C3%A9",
+   "quote": "The term danmyé may well have come to the fight from the drumming technique called danmyé, which serves as a means for drummers to communicate with fighters and guide the ceremonial combat.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

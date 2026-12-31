@@ -2,7 +2,7 @@
  "slug": "scottish-sword-dances",
  "version": 4,
  "fingerprint": "ca06d99c8ab01690",
- "asked_at": "2026-12-31T04:22:02Z",
+ "asked_at": "2026-12-31T18:35:51Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,20 +19,104 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Performance of sword dances in the folklore of Scotland is recorded from as early as the 15th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Scottish_sword_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dancer crosses two swords on the ground in an 'X' or a '+' shape, and dances around and within the 4 quarters of it.",
+   "stands_on": "https://en.wikipedia.org/wiki/Scottish_sword_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The oldest source is Walter Bower's Scotichronicon of 1440, describing a war dance at the wedding of Alexander III in 1285.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gillie_Callum",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Gille Chaluim is a solo sword dance where the dancer does not hold the swords, but dances over them as they lie crossed on the ground.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gillie_Callum",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Scottish Official Board of Highland Dancing recommends a tempo of 104–116 bpm for the slow part and 120–144 bpm for the fast part.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gillie_Callum",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Legend suggests the dance originated with Noah, who crossed two vines and danced over them while his piper played.",
+   "stands_on": "https://en.wikipedia.org/wiki/Scottish_sword_dances",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Gillie_Callum",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Mit dem Tanz sind zahlreiche unbelegte Überlieferungen verbunden. So soll der Tanz auf Malcolm Canmore zurückgehen, der nach dem Sieg über einen von Macbeths Offizieren im Jahr 1054 sein Schwert quer über das des Besiegten legte und darüber tanzte."
+    }
+   ]
+  }
+ ],
  "tally": {
   "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 0,
+  "otherwise": 1,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Gillie_Callum",
+   "quote": "Schottische Schwerttänze anderer Art werden bereits im Mittelalter erwähnt.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Gillie_Callum",
+   "quote": "Der Tänzer steht dabei teils außerhalb der Schwerter, teils in den vier durch die Klingen getrennten Feldern („inside“ the swords).",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Scottish_sword_dances",
+   "quote": "The earliest reference to these dances in Scotland is mentioned in the Scotichronicon, compiled in Scotland by Walter Bower in the 1440s. The passage is in Lib. X, Cap. XL (Book 10, Chapter 40), and regards Alexander III and his second marr",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Scottish_sword_dances",
+   "quote": "To prepare for the Sword Dance, a soldier arranges two crossed swords. Then to the sound of bagpipes he dances a choreographed series of steps and movements between and around the swords",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Scottish_sword_dances",
+   "quote": "Illustration from The Book of the Club of True Highlanders showing step patterns and timing of the Sword Dance: http://www.electricscotland.com/history/club/club2%20084.jpg",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

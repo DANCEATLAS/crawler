@@ -1,6 +1,6 @@
 # Finger Tutting — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); teaching steps written out
 
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -115,16 +115,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -139,11 +139,12 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree corners to maintain the illusion.
 NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
 NARRATION: Teachers of this dance warn against: tech vomit
+NARRATION: Teachers of this dance warn against: going too slow making it look boring
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -182,10 +183,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -194,7 +195,7 @@ NARRATION: Digital Waves: A sequential rippling movement through the fingers fro
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,11 +209,12 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree corners to maintain the illusion.
 NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
 NARRATION: Teachers of this dance warn against: tech vomit
+NARRATION: Teachers of this dance warn against: going too slow making it look boring
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small, localized space directly in front of the dancer's body.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -242,7 +244,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -251,10 +253,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -263,7 +265,7 @@ NARRATION: Digital Waves: A sequential rippling movement through the fingers fro
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -277,11 +279,12 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree corners to maintain the illusion.
 NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
 NARRATION: Teachers of this dance warn against: tech vomit
+NARRATION: Teachers of this dance warn against: going too slow making it look boring
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small, localized space directly in front of the dancer's body.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -320,10 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, overhead; tempo progression: slow → full; repetitions per step: about 4
-Cues: make it nice make it neat; make sure you keep your thumbs connected; make an l; close the box; make a little heart; make these two touch at the top; start rotating your finger gesture on beat; take things slow
-Common mistakes the studied teachers name: trying to do finger tutting with tense or stiff hands; tech vomit
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front, overhead; tempo progression: slow → full; repetitions per step: about 3
+Cues: make an l; close the box; make a little heart; make these two touch at the top; start rotating your finger gesture on beat; take things slow; make it nice make it neat; make sure you keep your thumbs connected; grab your pinky with your middle finger; wrap your pointer around your middle; clench until it hooks
+Common mistakes the studied teachers name: trying to do finger tutting with tense or stiff hands; tech vomit; going too slow making it look boring; going too fast making intricate movements invisible
 
 Sources (2): https://en.wikipedia.org/wiki/Finger-tutting; https://www.wikidata.org/wiki/Q25041058

@@ -1,6 +1,6 @@
 # Ballet — episode pack
 
-*Status: draft · built 2026-12-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Dégagé
 NARRATION: Rond de jambe
-NARRATION: Count it: 8-7-6-5-4-3-2-1.
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 8-7-6-5-4-3-2-1. The meter is Diverse, including 3/4 for waltzes and 4/4 for marches..
+NARRATION: Count: 5-6-7-8. The meter is Diverse, including 3/4 for waltzes and 4/4 for marches..
 NARRATION: Rhythm pattern: Highly variable based on the specific 'entrée' or movement type..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,13 +121,13 @@ NARRATION: Footwork from the sources: Based on five codified positions with exte
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Grand jeté
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 8-7-6-5-4-3-2-1.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 8-7-6-5-4-3-2-1. The meter is Diverse, including 3/4 for waltzes and 4/4 for marches..
+NARRATION: Count: 5-6-7-8. The meter is Diverse, including 3/4 for waltzes and 4/4 for marches..
 NARRATION: Rhythm pattern: Highly variable based on the specific 'entrée' or movement type..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,7 +190,7 @@ NARRATION: Step 2: Rond de jambe
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Grand jeté
@@ -199,7 +199,7 @@ NARRATION: Pointe work: Dancing on the tips of the toes using reinforced shoes.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +218,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 8-7-6-5-4-3-2-1.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Utilizes the entire stage, often moving in geometric patterns or diagonal paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 8-7-6-5-4-3-2-1. The meter is Diverse, including 3/4 for waltzes and 4/4 for marches..
+NARRATION: Count: 5-6-7-8. The meter is Diverse, including 3/4 for waltzes and 4/4 for marches..
 NARRATION: Rhythm pattern: Highly variable based on the specific 'entrée' or movement type..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,14 +262,14 @@ NARRATION: Step 2: Grand jeté
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pirouette: A complete turn of the body on one foot.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,7 +288,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 8-7-6-5-4-3-2-1.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Utilizes the entire stage, often moving in geometric patterns or diagonal paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -327,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 8-7-6-5-4-3-2-1
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: shoulders down; keep your chin lifted; squeeze your butts and guts; keep your eye line forward; grab some space; start with a nice tandu devant; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in; push the floor away; ribs in; long in your waist
-Common mistakes the studied teachers name: elbows drooping; shoulders stressed; hula dancing with hips; pulling retire to the back of the knee instead of underneath; weight not centered during plié; rolling in (weight shifting forward); passive legs; losing balance
+Basis: this dance. 7 tutorial(s) of this dance studied · videos studied: 7
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: shoulders down; keep your chin lifted; squeeze your butts and guts; keep your eye line forward; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in; push the floor away; ribs in; long in your waist; active legs; find your balance
+Common mistakes the studied teachers name: elbows drooping; shoulders stressed; hula dancing with hips; rolling in (weight shifting forward); passive legs; losing balance; tilting forward during pliés; dropping heels too quickly; hitting the leg of the bar; stopping the demi-pliés; pulling retire to the back of the knee instead of underneath; weight not centered during plié
 
 Sources (10): https://en.wikipedia.org/wiki/Ballet; https://www.wikidata.org/wiki/Q41425; https://fr.wikipedia.org/wiki/Ballet; https://es.wikipedia.org/wiki/Ballet; https://pt.wikipedia.org/wiki/Balé; https://de.wikipedia.org/wiki/Ballett; https://ich.unesco.org/en/RL/00060; https://archive.org/details/gramaticadelale00bourgoog

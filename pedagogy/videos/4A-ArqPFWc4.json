@@ -1,0 +1,155 @@
+{
+ "youtube_id": "4A-ArqPFWc4",
+ "slug": "breaking-bboying",
+ "dance": "Breaking (B-boying)",
+ "title": "Breaking Made Simple | How To Breakdance For Absolute Beginners | A Full Course",
+ "channel": "Magnus.Magneto",
+ "analysed_at": "2026-12-31T18:46:09Z",
+ "url": "https://www.youtube.com/watch?v=4A-ArqPFWc4",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher uses an informal, conversational approach while sitting in a chair, explaining course structure through analogies like Lego blocks and TV shows. He is very self-referential and details-oriented, structuring learning in sequential building blocks.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces himself and his experience level"
+   },
+   {
+    "t": "0:15",
+    "segment": "context",
+    "note": "Explains what Breaking Made Simple is and who it is for"
+   },
+   {
+    "t": "0:59",
+    "segment": "other",
+    "note": "Uses Lego brick analogy to explain course building blocks"
+   },
+   {
+    "t": "4:20",
+    "segment": "other",
+    "note": "Shows Facebook community page and Dropbox folder for full course"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "From a student, for a student"
+  ],
+  "metaphors": [
+   "Just like in Lego how we have a platform where we build whatever our heart desires on it",
+   "Like a Netflix TV show where you're watching episodes and it just goes next to the next",
+   "Each basic move is basically a fast track into getting the more advanced move"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Breaking down movements into sequential building blocks",
+    "Connecting each move to previously learned foundations"
+   ],
+   "what_hinders": [
+    "Extensive talking and sitting in a chair rather than demonstrating steps directly in this preview clip"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:15",
+    "text": "Breaking Made Simple is a full absolute beginners guide to breaking."
+   },
+   {
+    "t": "0:59",
+    "text": "Just like in Lego how we have a platform where we build whatever our heart desires on it."
+   },
+   {
+    "t": "2:30",
+    "text": "Breaking has always been one of the most complex things that I've ever learned."
+   },
+   {
+    "t": "4:36",
+    "text": "The reality is I can't fit everything into one course."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 3,
+    "end_s": 6,
+    "topic": "teaching",
+    "observation": "Teacher speaks directly to camera while sitting in an armchair wearing a hoodie and baseball cap.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "dance technique",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 101,
+    "end_s": 106,
+    "topic": "teaching",
+    "observation": "Teacher holds a green Lego baseplate to illustrate the concept of building foundations.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "dance execution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 427,
+    "end_s": 432,
+    "topic": "teaching",
+    "observation": "Teacher shows screen recordings of a Facebook group page and a Dropbox folder.",
+    "viewpoint": "screen recording, unknown mirror",
+    "cannot_infer": "physical movement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Structuring the entire dance curriculum like a TV show series (episode by episode) and using Lego building analogies to explain progression from basics to advanced moves."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T20:46:33Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is an introduction and overview of a breaking course and does not teach any dance steps.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a promotional trailer for a dance course and does not contain any instructional breakdown of dance steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

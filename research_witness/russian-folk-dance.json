@@ -2,7 +2,7 @@
  "slug": "russian-folk-dance",
  "version": 4,
  "fingerprint": "38b983ddbc6d39a1",
- "asked_at": "2026-12-31T04:21:57Z",
+ "asked_at": "2026-12-31T18:35:40Z",
  "human_verified": false,
  "read_against": [
   {
@@ -38,18 +38,160 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Russian folk dance has been documented since at least the 10th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Muchas danzas rusas se conocieron a partir del siglo X."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Danza_popolare_russa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Molte danze russe sono note almeno dal X secolo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features a unique male technique of striking various body parts with flat hands.",
+   "stands_on": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The color red is a central element of the costumes due to its cultural link to beauty.",
+   "stands_on": "https://it.wikipedia.org/wiki/Danza_popolare_russa",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The color red is incorporated into many of the costumes because it is associated with beauty in Russian tradition."
+    },
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El color rojo se incorpora en muchos de los trajes porque está asociado con la belleza en la tradición rusa."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Horovod is a circular dance with ancient Slavic origins.",
+   "stands_on": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Male dancers perform specific knee-bending movements known as squat work.",
+   "stands_on": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music for these dances is characterized by its shifting intensity between soft and aggressive.",
+   "stands_on": "https://it.wikipedia.org/wiki/Danza_popolare_russa",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Both furious and gentle music is the basis for Russian dances."
+    },
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La base de los bailes de danza rusa es la música suave y furiosa."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition remains an active and important part of contemporary Russian culture.",
+   "stands_on": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 14,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 15,
+  "same": 6,
+  "otherwise": 0,
+  "part": 8,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+   "quote": "En la danza rusa también es común que los bailarines pisoteen, aplaudan y golpeen la planta, la parte delantera del pie, los muslos, las rodillas y el pecho con las palmas de sus manos, de forma similar al Schuhplattler alemán, pero a un ri",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Danza_popolare_russa",
+   "quote": "Nella danza russa è inoltre comune che i ballerini battano i piedi, applaudano e colpiscano con le mani aperte la suola, la parte anteriore del piede, le cosce, le ginocchia e il petto, in modo simile allo Schuhplattler tedesco, ma con un r",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+   "quote": "The Russian circle dance Horovod has its roots in ancient Slavic traditions and exists in similar forms in Balkans (Choros in Greece), in Middle Eastern cultures and in China.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Danza_popolare_russa",
+   "quote": "La danza circolare russa chiamata horovod affonda le proprie radici nelle antiche tradizioni slave ed è presente in forme simili anche nei Balcani, in Grecia (dove è chiamata choros), nelle culture del Medio Oriente e in Cina.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+   "quote": "Las sentadillas rusas y las flexiones de rodillas suelen ser realizadas por los bailarines.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Danza_popolare_russa",
+   "quote": "I movimenti accovacciati e i piegamenti delle ginocchia sono eseguiti soprattutto dai danzatori uomini.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+   "quote": "Las tradiciones originales de la danza folclórica rusa continúan desempeñando un papel importante en la cultura del país y han estado en constante interacción con los numerosos grupos étnicos de Rusia.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://it.wikipedia.org/wiki/Danza_popolare_russa",
+   "quote": "Le tradizioni originarie della danza popolare russa continuano ancora oggi a svolgere un ruolo importante nella cultura del paese e sono rimaste in costante interazione con i numerosi gruppi etnici presenti in Russia.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

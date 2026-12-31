@@ -1,6 +1,6 @@
 # Niiko — episode pack
 
-*Status: draft · built 2026-12-26 · judge 7.8 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 7.8 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; two or more connections; teaching steps written out
 
@@ -285,7 +285,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: full
+Demonstration: views used by most teachers: front, back, side; tempo progression: full
 Cues: hada; sidaas; sidaas u samee
 
 Sources (2): https://en.wikipedia.org/wiki/Niiko; https://www.wikidata.org/wiki/Q56280793

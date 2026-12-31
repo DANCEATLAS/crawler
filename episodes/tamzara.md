@@ -1,6 +1,6 @@
 # Tamzara — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; teaching steps written out
 
@@ -309,6 +309,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: 1-2-3-4; step forward with a right foot; stamp two times; step behind with your left foot; clapping to the rhythm
+Cues: 1-2-3-4; clapping to the rhythm; step forward with a right foot; stamp two times; step behind with your left foot
 
 Sources (4): https://en.wikipedia.org/wiki/Tamzara; https://www.wikidata.org/wiki/Q106729545; https://fr.wikipedia.org/wiki/Tamzara; https://pt.wikipedia.org/wiki/Tamzara

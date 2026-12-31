@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "classical-ballet",
  "name": "Classical Ballet",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR",
@@ -429,15 +429,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
   }
@@ -575,6 +570,110 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "e0sJm_Eo0AE",
+   "url": "https://www.youtube.com/watch?v=e0sJm_Eo0AE",
+   "title": "Frosty the Snowman - Classical Ballet - Ballet Folklorico DFW",
+   "channel": "Ballet Folklorico DFW Academy",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8 and plie",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Teacher stands with children and sets position"
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates point and passé exercise"
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "music_practice",
+     "note": "Group practices swishing steps with music"
+    },
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates first position and turns"
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "music_practice",
+     "note": "Marching in place to music"
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "breakdown",
+     "note": "Demonstrating toe touches and arm positions"
+    },
+    {
+     "t": "2:24",
+     "seconds": 144,
+     "segment": "recap",
+     "note": "Final curtsey and finish"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Point and Passé",
+     "counts": "1-8",
+     "description": "Pointing the foot and bringing it to the knee"
+    },
+    {
+     "name": "Swish",
+     "counts": "1-8",
+     "description": "Swishing foot outward and around"
+    },
+    {
+     "name": "March",
+     "counts": "1-8",
+     "description": "Marching in place with high knees"
+    }
+   ],
+   "cues": [
+    "Point and passé",
+    "First position",
+    "Now we swish",
+    "Marching",
+    "Hands to your hips"
+   ],
+   "teacher_style": "The teacher leads the young students through a structured classical ballet routine, demonstrating each movement alongside them. She provides continuous verbal counts and instructions while maintaining an encouraging, upbeat tone.",
+   "distinctive_method": "Using colored floor mats/spots for each child to maintain spacing and orientation.",
+   "what_works": [
+    "Clear visual demonstration",
+    "Use of floor markers for positioning",
+    "Music accompaniment matching the counts"
+   ],
+   "what_hinders": [
+    "Very young children may struggle with precise alignment"
+   ],
+   "evidence": [
+    {
+     "start_s": 12,
+     "end_s": 23,
+     "topic": "movement",
+     "observation": "Teacher demonstrates pointing the foot and lifting to passé while children imitate on floor spots.",
+     "viewpoint": "front",
+     "cannot_infer": "exact muscular engagement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -638,6 +737,6 @@
   "polished": false,
   "file": "episodes/classical-ballet.json"
  },
- "fingerprint": "52f967215835a809",
- "updated": "2026-12-26"
+ "fingerprint": "d25ef2bce3d983c5",
+ "updated": "2026-12-31"
 }

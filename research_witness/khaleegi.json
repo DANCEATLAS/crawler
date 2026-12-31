@@ -1,0 +1,109 @@
+{
+ "slug": "khaleegi",
+ "version": 4,
+ "fingerprint": "9b4ad9ee12d19b99",
+ "asked_at": "2026-12-31T21:10:02Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+   "kind": "encyclopedia",
+   "chars": 3542
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Khaleegy_(danza)",
+   "kind": "encyclopedia",
+   "chars": 1880
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Khaleegy (Arabic: خليجي) is a traditional pre-Islamic folkloric dance in eastern Arabia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name of the dance literally means 'gulf' in Arabic and it is performed by young girls at weddings and other social events.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "This dance entails rows of young girls in close proximity to one another who move in a slow, shuffling fashion while rhythmically swaying their hair.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The main body parts involved in the dance are the hands, the head and the thobe itself; dancers move it to create undulating figures resembling the sea waves.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional costume for khaleegy is composed of two pieces or dresses.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The most used rhythms are Adani (from the Arabian Peninsula, original from Saudi Arabia) and Nagazy.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Khaleegy_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los ritmos más utilizados son el adani (de la península arábiga, original de Yemen) y Nagazy."
+    }
+   ]
+  },
+  {
+   "text": "El baile implica complicidad entre las mujeres con movimientos muy rítmicos.",
+   "stands_on": "https://es.wikipedia.org/wiki/Khaleegy_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Khaleegy_(danza)",
+   "quote": "Khaleegy o Khaliji (de árabe خليج) es un baile que mezcla los estilos moderno y tradicional del Golfo Pérsico y otros países de la península arábiga",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "slug": "ballo-sardo",
+ "version": 4,
+ "fingerprint": "af028424199c7468",
+ "asked_at": "2026-12-31T20:20:41Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Music_of_Sardinia",
+   "kind": "encyclopedia",
+   "chars": 7287
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Musica_della_Sardegna",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Musique_sarde",
+   "kind": "encyclopedia",
+   "chars": 3926
+  },
+  {
+   "url": "https://rivisteclueb.it/index.php/etnoantropologia/article/view/368",
+   "kind": "study",
+   "chars": 849,
+   "index": "doaj",
+   "title": "Rapporti di genere e “balli sardi”. Il femminile tra piacere e potere nel campo coreutico della Sardegna centro-meridionale"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The launeddas are an ancient instrument dating back to at least the 8th century BC in Sardinia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Sardinia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Launeddas are played using circular breathing to accompany religious ceremonies and traditional dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Sardinia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Because of circular breathing, a single song on the launeddas can last over an hour.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Sardinia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Efisio Melis, Antonio Lara, Dionigi Burranca, and Luigi Lai are among the most famous launeddas players.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Sardinia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional Sardinian dances include su ballu tundu, su passu torrau, su durdurinu, su dillu, sa logudoresa, s'arroxiada, su passu e tres, and sa campidanesa.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Sardinia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional Sardinian musical instruments include benas, organittu, chiterra, and tamburinos.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Sardinia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cantu a tenore polyphonic throat singing was proclaimed a UNESCO Masterpiece of the Intangible Heritage of Humanity in 2005.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Sardinia",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Musica_della_Sardegna",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Per la sua unicità, nel 2005 il canto a tenore è stato inserito dall'UNESCO nel novero dei patrimoni orali e immateriali dell'umanità."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Musique_sarde",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En 2005, le cantu a tenore a été inscrit sur la liste du patrimoine culturel immatériel de l'humanité de l'UNESCO."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Musica_della_Sardegna",
+   "quote": "Le launeddas sono un antico strumento musicale, che risale almeno all'VIII secolo a.C.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Musica_della_Sardegna",
+   "quote": "Le launeddas sono usate sia nelle cerimonie religiose sia per accompagnare i balli  (su ballu).",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Musica_della_Sardegna",
+   "quote": "Tra i più famosi suonatori sono considerati Efisio Melis, Antonio Lara, Dionigi Burranca e Luigi Lai, Giovanni Casu.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

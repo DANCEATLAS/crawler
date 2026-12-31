@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 3,
-  "one_witness": 10,
-  "missing": 16
+  "one_witness": 11,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -216,7 +216,20 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "going too slow making it look boring",
+     "teacher": "StatusSilver"
+    },
+    {
+     "says": "going too fast making intricate movements invisible",
+     "teacher": "StatusSilver"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -240,5 +253,5 @@
   "the_tradition_is_named": "United States, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

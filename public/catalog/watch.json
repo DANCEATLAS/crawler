@@ -191,10 +191,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC and arXiv (preprints)",
-    "last_read": "2026-12-27",
+    "last_read": "2026-12-31",
     "current": true,
-    "read": 10,
-    "kept": 9
+    "read": 15,
+    "kept": 13
    }
   },
   "what_dancing_does": {
@@ -289,6 +289,70 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-31",
+   "subject": "machines_that_befriend",
+   "title": "Affective and Functional Needs in AI Use: User Patterns and Their Relation to Real-Life Support and Well-Being",
+   "published": "2026-10-26",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2610.34732",
+   "says": "Users frequently adopt conversational AI to fulfill high levels of both functional and affective needs simultaneously, requiring support designs aligned with individual adoption profiles.",
+   "touches": "P1",
+   "how": "supports",
+   "why": "The map of needs must accommodate users seeking both practical and emotional support.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-31",
+   "subject": "machines_that_befriend",
+   "title": "Effects of Artificial Intelligence Chatbot Interventions on Women during Pregnancy and Postpartum: A Systematic Review and Meta-analysis",
+   "published": "2026-10-31",
+   "journal": "Healthcare informatics research",
+   "address": "https://europepmc.org/article/MED/43059072",
+   "says": "AI chatbot interventions during pregnancy and postpartum improved maternal knowledge, self-efficacy, and attachment, but showed no significant effect on depression or anxiety across six studies.",
+   "touches": "P5",
+   "how": "supports",
+   "why": "Supports tailoring physical and mental care specifically for pregnancy.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-31",
+   "subject": "machines_that_befriend",
+   "title": "The association between interpersonal alienation and problematic use of conversational AI among adolescents: A mediated network analysis of perceived anthropomorphism and AI attachment",
+   "published": "2026-11-02",
+   "journal": "Journal of behavioral addictions",
+   "address": "https://europepmc.org/article/MED/42969978",
+   "says": "Adolescent problematic conversational AI use is positively associated with interpersonal alienation, mediated by perceived anthropomorphism and AI attachment.",
+   "touches": "C1",
+   "how": "supports",
+   "why": "The law and safety rules must protect minors from machines that over-befriend.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-31",
+   "subject": "machines_that_befriend",
+   "title": "\"Social\" artificial intelligence? When interactions with AI conversational agents feel social and why it matters",
+   "published": "2026-11-05",
+   "journal": "Current opinion in psychology",
+   "address": "https://europepmc.org/article/MED/43025212",
+   "says": "Perceived AI sociality emerges jointly from AI characteristics, human perceivers, and interaction purposes, and amplifies both the emotional support benefits and the attachment risks of human-AI interactions.",
+   "touches": "T4",
+   "how": "supports",
+   "why": "The product needs warmth without creating unhealthy dependence.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-30",
    "subject": "natural_behaviour_with_a_person",
@@ -1346,8 +1410,8 @@
    }
   }
  ],
- "studies_read": 110,
- "readings_kept": 66,
+ "studies_read": 115,
+ "readings_kept": 70,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -1386,5 +1450,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

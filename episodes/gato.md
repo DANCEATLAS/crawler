@@ -1,8 +1,8 @@
 # Gato — episode pack
 
-*Status: draft · built 2026-12-30 · judge 9.1 · 8/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.1 · 8/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -108,7 +108,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: {'movement': 'Vuelta entera (full turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}
 NARRATION: Step 2: {'movement': 'Giro (turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}
 NARRATION: Footwork from the sources: zapateo performed by the man
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -129,9 +129,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: incorrect footwork during the zapateo sequence
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -172,7 +172,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'movement': 'Vuelta entera (full turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}
 NARRATION: Step 2: {'movement': 'Giro (turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -196,9 +196,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: incorrect footwork during the zapateo sequence
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -238,7 +238,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'movement': 'Zapateo (male footwork) and zarandeo (female balancing)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}
 NARRATION: Step 2: {'movement': 'Media vuelta (half turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -260,9 +260,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: incorrect footwork during the zapateo sequence
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -302,9 +302,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: zapateo; zarandeo; giro
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 8
+Cues: adentro; zapateo; zarandeo; preparados va; uno dos tres cuatro; aura; 1-2-3; 1-2-3-4-5-6-7-8; voy y regreso; a bailar; golpe de planta; contragiro
+Common mistakes the studied teachers name: incorrect footwork during the zapateo sequence
 
 Sources (6): https://en.wikipedia.org/wiki/Gato_(artform); https://www.wikidata.org/wiki/Q2494949; https://es.wikipedia.org/wiki/Gato_(danza); https://fr.wikipedia.org/wiki/Gato_(danse); https://pt.wikipedia.org/wiki/Gato_(dança); https://archive.org/details/musiciansintrans00karu

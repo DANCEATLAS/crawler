@@ -1,6 +1,6 @@
 # Hit Dem Folks — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -137,7 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: doing the hit in the wrong part of the music
 NARRATION: Teachers of this dance warn against: being too lazy to try the move
-NARRATION: Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape
+NARRATION: Teachers of this dance warn against: doing it without a bounce
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -205,7 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: doing the hit in the wrong part of the music
 NARRATION: Teachers of this dance warn against: being too lazy to try the move
-NARRATION: Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape
+NARRATION: Teachers of this dance warn against: doing it without a bounce
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -271,7 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: doing the hit in the wrong part of the music
 NARRATION: Teachers of this dance warn against: being too lazy to try the move
-NARRATION: Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape
+NARRATION: Teachers of this dance warn against: doing it without a bounce
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -318,7 +318,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: hit dem folks; slam that mother down; pay attention to how i'm knocking my head; in; hit; cross; pull; tree pose; flex; bounce with it; one leg go up; put a little bounce into it
-Common mistakes the studied teachers name: doing the hit in the wrong part of the music; being too lazy to try the move; bringing the leg up too far to the side resembling an a shape; doing it without a bounce; having your arm too close in your face
+Cues: hit dem folks; slam that mother down; pay attention to how i'm knocking my head; bounce with it; one leg go up; put a little bounce into it; in; hit; cross; pull; tree pose; flex
+Common mistakes the studied teachers name: doing the hit in the wrong part of the music; being too lazy to try the move; doing it without a bounce; having your arm too close in your face; bringing the leg up too far to the side resembling an a shape
 
 Sources (2): https://en.wikipedia.org/wiki/Hit_Dem_Folks; https://www.wikidata.org/wiki/Q110921126

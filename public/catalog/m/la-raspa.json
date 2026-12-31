@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 2,
   "one_witness": 10,
-  "missing": 18
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,12 +49,13 @@
    ]
   },
   "counted": {
-   "state": "one witness",
-   "value": "teachers count it aloud to three or six",
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher kodomo kids, in a filmed lesson"
+    "the teacher Ballet Folklorico DFW Academy, in a filmed lesson",
+    "the teacher Sofy Amezcua, in a filmed lesson"
    ],
-   "count": 3,
+   "count": 8,
    "say_otherwise": 1
   },
   "rhythm_cell": {
@@ -95,16 +96,16 @@
      "lesson": "78ZRR0pBZSE"
     },
     {
-     "step": "Scissor step",
-     "counts": "1-2-3",
-     "teacher": "kodomo kids",
-     "lesson": "hVwCKCptB4s"
+     "step": "Scraping footwork",
+     "counts": "6/8",
+     "teacher": "Ballet Folklorico DFW Academy",
+     "lesson": "ZlcdCXfKILg"
     },
     {
-     "step": "Circular movement",
-     "counts": "16 counts",
-     "teacher": "kodomo kids",
-     "lesson": "hVwCKCptB4s"
+     "step": "Circle partner turn",
+     "counts": "6/8",
+     "teacher": "Ballet Folklorico DFW Academy",
+     "lesson": "ZlcdCXfKILg"
     }
    ],
    "witnesses": [
@@ -184,11 +185,31 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Butterfly fashion",
+     "teachers": 1
+    },
+    {
+     "call": "Circle around",
+     "teachers": 1
+    },
+    {
+     "call": "Kick kick kick",
+     "teachers": 1
+    },
+    {
      "call": "Left, right, left",
      "teachers": 1
     },
     {
      "call": "Right, left, right",
+     "teachers": 1
+    },
+    {
+     "call": "skip in place",
+     "teachers": 1
+    },
+    {
+     "call": "step-heel movement",
      "teachers": 1
     },
     {
@@ -209,7 +230,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -222,5 +249,5 @@
   "the_tradition_is_named": "Mexico, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

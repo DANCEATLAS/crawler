@@ -1,6 +1,6 @@
 # Kullawada — episode pack
 
-*Status: draft · built 2026-12-29 · judge 9.5 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.5 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -335,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3 / derecho-izquierdo
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: derecha izquierda; adelante y atrs; derecha; izquierda; plantas plantas plantas; un dos tres cuatro cinco seis siete ocho; suavecito; rebota; como si estuviera pisando algodn
+Cues: derecha izquierda; adelante y atrs; derecha; izquierda; suavecito; rebota; como si estuviera pisando algodn; plantas plantas plantas; un dos tres cuatro cinco seis siete ocho
 Common mistakes the studied teachers name: not keeping the heels slightly lifted; not maintaining the bouncy quality of the steps
 
 Sources (4): https://en.wikipedia.org/wiki/Kullawada; https://www.wikidata.org/wiki/Q3200329; https://es.wikipedia.org/wiki/Kullawada; https://fr.wikipedia.org/wiki/Kullawa

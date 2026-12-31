@@ -1,6 +1,6 @@
 # Bomba — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; two or more connections
 
@@ -79,7 +79,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Paseo: Stroll around the batey circle to establish spatial presence, mark territory, and bow in front of the primo drum.
 NARRATION: Piquete: Execute improvised rhythmic footwork and body gestures with elegance and firmness, initiating a direct dialogue with the lead drummer.
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, 6/8, 12/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 4/4, 6/8, 12/8.
 NARRATION: Rhythm pattern: Sicá (3-3-2 syncopation), Yubá (6/8 compound meter), Holandés (4/4 off-beat syncopation)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Piquetes consisting of sharp, improvised f
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Sicá Basic Step: Execute the fundamental walking step characteristic of the 3-3-2 Sicá rhythm.
 NARRATION: Step 4: Cuembé Sungueo: Perform the stylized hips-and-torso basic step used in the flirtatious Cuembé style.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,11 +141,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the skirt above the chest level or letting it drag on the ground; avoid dancing out of sync with the buleador rhythm.
+NARRATION: Teachers of this dance warn against: no apoya el pie porque si apoya el pie es otra cosa
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -175,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, 6/8, 12/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 4/4, 6/8, 12/8.
 NARRATION: Rhythm pattern: Sicá (3-3-2 syncopation), Yubá (6/8 compound meter), Holandés (4/4 off-beat syncopation)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -189,7 +190,7 @@ NARRATION: Step 2: Yuba Sencillo: Execute the single basic footwork pattern for 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Yuba Doble: Execute the double basic footwork pattern for 6/8 Yubá rhythms.
@@ -198,7 +199,7 @@ NARRATION: Paseo: Initial promenade around the batey to set up spatial boundarie
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,11 +211,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the skirt above the chest level or letting it drag on the ground; avoid dancing out of sync with the buleador rhythm.
+NARRATION: Teachers of this dance warn against: no apoya el pie porque si apoya el pie es otra cosa
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo entry into a circular batey, moving spatially to approach and face the lead drum.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -244,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, 6/8, 12/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 4/4, 6/8, 12/8.
 NARRATION: Rhythm pattern: Sicá (3-3-2 syncopation), Yubá (6/8 compound meter), Holandés (4/4 off-beat syncopation)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,14 +260,14 @@ NARRATION: Step 2: Yuba Doble: Execute the double basic footwork pattern for 6/8
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Subir ritmo: Progressive acceleration of step complexity and speed to build musical intensity.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -277,11 +279,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the skirt above the chest level or letting it drag on the ground; avoid dancing out of sync with the buleador rhythm.
+NARRATION: Teachers of this dance warn against: no apoya el pie porque si apoya el pie es otra cosa
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo entry into a circular batey, moving spatially to approach and face the lead drum.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -320,7 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: bsico; derecha; izquierda; cadera
+Common mistakes the studied teachers name: no apoya el pie porque si apoya el pie es otra cosa
 
 Sources (7): https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico); https://www.wikidata.org/wiki/Q2278063; https://es.wikipedia.org/wiki/Bomba_(música); https://fr.wikipedia.org/wiki/Bomba; https://pt.wikipedia.org/wiki/Bomba_(gênero_musical); https://it.wikipedia.org/wiki/Bomba_(musica); https://archive.org/details/Pokemon_Revista_27

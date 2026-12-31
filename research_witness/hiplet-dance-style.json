@@ -1,0 +1,129 @@
+{
+ "slug": "hiplet-dance-style",
+ "version": 4,
+ "fingerprint": "b3a78ad3f2fa4e71",
+ "asked_at": "2026-12-31T18:40:15Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "kind": "encyclopedia",
+   "chars": 3508
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Hiplet",
+   "kind": "encyclopedia",
+   "chars": 4355
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Hiplet is a recognized dance style fusing ballet and hip hop created by Homer Hans Bryant.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Chicago Multi-Cultural Dance Center is currently the only studio in the world training dancers in hiplet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hiplet",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El CMDC es actualmente el único estudio en el mundo enfocado a la formación del Hiplet."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers wear traditional ballet attire including buns, leotards, tights, and skin-toned pointe shoes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hiplet resembles traditional ballet combined with sharper angles and less restricted movements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hiplet",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El hiplet se parece al ballet tradicional mezclado con ángulos más agudos y menor restricción en los movimientos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Los bailarines de hiplet tienen entre doce y dieciséis años de edad.",
+   "stands_on": "https://es.wikipedia.org/wiki/Hiplet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Homer Bryant helps Black dancers express their cultural identity through this art form.",
+   "stands_on": "https://es.wikipedia.org/wiki/Hiplet",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Homer is helping black dancers express a more contemporary and culturally reflective art form that expresses who they are and where they come from."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Hiplet",
+   "quote": "Hiplet (pronunciada  /hɪp.ˈleɪ/) es un nuevo género de baile reconocido que fusiona el ballet con el hip hop.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Hiplet",
+   "quote": "Los vídeos de los bailarines de hiplet normalmente aparecen con el tradicional atuendo de ballet, incluyendo moños, leotardos y mallas.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "quote": "This provides young, predominantly black, dancers of color the chance to train in an art that still largely excludes them.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

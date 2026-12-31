@@ -1,6 +1,6 @@
 # Treble reel — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
 
@@ -326,7 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 7-2-3-and-8-2-3
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 2
-Cues: bang; step; treble; hop back; 7-2-3 and 8-2-3; treble hop back; treble step in; bang step; bang step treble hop toe heel down; down treble switch treble up; down treble treble step in; let's try this all together
+Cues: bang; step; treble; hop back; 7-2-3 and 8-2-3; treble hop back; treble step in; let's try this all together; bang step; bang step treble hop toe heel down; down treble switch treble up; down treble treble step in
 Common mistakes the studied teachers name: dropping heels and creating extra sounds that muddy the rhythm; knees going out instead of staying together and turned out; not pulling up enough
 
 Sources (6): https://en.wikipedia.org/wiki/Reel_(dance); https://www.wikidata.org/wiki/Q118120; https://es.wikipedia.org/wiki/Reel; https://fr.wikipedia.org/wiki/Reel; https://de.wikipedia.org/wiki/Reel; https://it.wikipedia.org/wiki/Reel

@@ -1,0 +1,155 @@
+{
+ "slug": "alkap",
+ "version": 4,
+ "fingerprint": "fc284b1f93673901",
+ "asked_at": "2026-12-31T20:20:15Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Alkap",
+   "kind": "encyclopedia",
+   "chars": 1296
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Alkap",
+   "kind": "encyclopedia",
+   "chars": 865
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Alkap is a Bengali folk dance popular across Murshidabad, Malda, and Birbhum in West Bengal, as well as Chapai Nawabganj and Rajshahi in Bangladesh.",
+   "stands_on": "https://en.wikipedia.org/wiki/Alkap",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance tradition has reached adjacent regions including Dumka and Purnia in Jharkhand and Bihar.",
+   "stands_on": "https://en.wikipedia.org/wiki/Alkap",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Alkap",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "También ha extendido a las áreas contiguas de Jharkhand y Bihar como Dumka y Purnia."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the etymology of the name, Kaap denotes verse while Aal means a part of the verse or sharp.",
+   "stands_on": "https://en.wikipedia.org/wiki/Alkap",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term Kaap also signifies a distorted gesture in the performance space or a comic representation of societal subjects.",
+   "stands_on": "https://en.wikipedia.org/wiki/Alkap",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Alkap brings together music, dance, and theatrical performance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Alkap",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Alkap",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Alkap es una amalgamación de música, danza y representación teatral."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "An Alkap troupe consists of ten to twelve members headed by a sarkar or guru and features two or three young chhokras, gayens, dohar choristers, and musicians.",
+   "stands_on": "https://en.wikipedia.org/wiki/Alkap",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Alkap",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Un grupo alkap de diez a doce actores es dirigido por un sarkar (maestro) o guru (líder) e incluye dos o tres chicos llamados chhokras, uno o dos gayens o cantantes, dohar, coristas y músicos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance is divided into five parts: Asar Vandana, Chhora, Kaap, Baithaki Gaan, and Khemta Pala.",
+   "stands_on": "https://en.wikipedia.org/wiki/Alkap",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Alkap",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Alkap es representado en cinco partes: Asar Vandana, Chhora, Kaap, Baithaki Gaan y Khemta Pala."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Alkap programme mirrors village society and highlights the socio-economic reality of the rural masses.",
+   "stands_on": "https://en.wikipedia.org/wiki/Alkap",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Alkap",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El programa es una reflexión de la sociedad rural y se centra en la condición socioeconómica imperante de las masas rurales."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Syed Mustafa Siraj's novel Mayamrdanga depicts an Alkap troupe, and Narayan Gangopadhyay's novel Baitalik also features the art form.",
+   "stands_on": "https://en.wikipedia.org/wiki/Alkap",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 5,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Alkap",
+   "quote": "Alkap (en bengalí আলকাপ) es una forma de representación folclórica que es popular en los distritos de Murshidabad, Maldá y Birbhum en Bengala Occidental y Rajshahi en Bangladés.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Alkap",
+   "quote": "Kaap quiere decir ‘kaviá’ (verso) y aal forma parte del verso.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

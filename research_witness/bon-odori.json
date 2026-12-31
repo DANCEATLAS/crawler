@@ -2,7 +2,7 @@
  "slug": "bon-odori",
  "version": 4,
  "fingerprint": "3264285286ac0fba",
- "asked_at": "2026-12-31T05:27:06Z",
+ "asked_at": "2026-12-31T18:39:09Z",
  "human_verified": false,
  "read_against": [
   {
@@ -41,17 +41,83 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Bon Odori has a history of nearly 600 years as a folk entertainment.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Obon",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Traditionsgemäß mit einem Tanz-Festival verbunden, besteht das Obon in Japan bereits seit mehr als 500 Jahren."
+    }
+   ]
+  },
+  {
+   "text": "The dance originated from the joy of Mokuren upon his mother's release from suffering.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers typically circle a high wooden scaffold called a yagura.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Regional dances often depict local history and specializations like mining.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Participants wear yukata, a light cotton kimono, due to the summer heat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/O-bon",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dado que el Bon transcurre en el calor del verano, los participantes tradicionalmente llevan un yukata o kimonos de algodón ligero."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Obon",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Das Obon wird in ganz Japan gefeiert, da es in den Sommermonaten stattfindet tragen viele Japaner zum Fest einen Yukata als „leichte Variante“ des traditionellen Kimonos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is currently practiced as a living custom across Japan and the diaspora.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 11,
   "names_nothing": 0,
   "from_its_own_source": 2,
-  "not_in_the_source": 1
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 9,
+  "same": 2,
+  "otherwise": 1,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [
   {
@@ -59,9 +125,39 @@
    "source": "https://fr.wikipedia.org/wiki/O_bon",
    "quote": "O bon existe depuis plus de cinq cents ans et fut importé de Chine où elle est appelée « fête des fantômes »",
    "why": "not in the source word for word"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/O-bon",
+   "quote": "Según dice la leyenda el o-bon se origina en la historia de Maha Maudgalyayana (Mokuren), un discípulo de Buda Gautama que empleó sus poderes sobrenaturales para intentar contactar con su madre fallecida.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/O_bon",
+   "quote": "La légende associée à O bon veut que Mokuren, un disciple de Shakyamuni, ait eu une vision de sa défunte mère, tourmentée dans le Royaume des esprits affamés, où elle payait pour son égoïsme.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/O_bon",
+   "quote": "Les gens forment généralement une ronde autour d'un petit bâtiment de bois nommé yagura et monté spécialement pour l'occasion.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Bon_Festival",
+   "quote": "Le persone generalmente formano un cerchio attorno a un piccolo edificio in legno chiamato yagura, che viene eretto appositamente per l'occasione.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://doi.org/10.36311/1982-8004.2020.v13n1.p77-98",
+   "quote": "No interior paulista, tal ritual ocorre através de eventos anuais organizados pelas comunidades nipo-brasileiras.",
+   "why": "part"
   }
  ],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

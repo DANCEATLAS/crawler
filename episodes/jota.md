@@ -1,6 +1,6 @@
 # Jota — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); what to avoid / common mistakes
 
@@ -315,6 +315,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 7
-Cues: 1-2-3; tap in front of us rock back; pause right pause left and turn; 1 2 3 y patada; un dos tres
+Cues: 1-2-3; tap in front of us rock back; pause right pause left and turn; un dos tres; 1 2 3 y patada
 
 Sources (8): https://en.wikipedia.org/wiki/Jota_(music); https://www.wikidata.org/wiki/Q252626; https://es.wikipedia.org/wiki/Jota_(música); https://fr.wikipedia.org/wiki/Jota; https://pt.wikipedia.org/wiki/Jota_(música); https://de.wikipedia.org/wiki/Jota_(Tanz); https://archive.org/details/sietecancionespo00fall; https://archive.org/details/birch_122up

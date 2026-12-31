@@ -2,7 +2,7 @@
  "slug": "randai-minangkabau",
  "name": "Randai",
  "pack_version": "e2",
- "built_at": "2026-12-27T03:48:50Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-12-19T16:43:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -836,15 +836,15 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "ikuti saya",
-   "posisinya adalah",
-   "gerak gelek",
    "1-2-3",
    "hop",
    "jalan",
    "belakang",
    "tepuk",
-   "bawah"
+   "bawah",
+   "ikuti saya",
+   "posisinya adalah",
+   "gerak gelek"
   ],
   "common_mistakes": [
    "striking too high on the galembong which reduces sound volume",
@@ -861,31 +861,6 @@
    "full_demo"
   ],
   "steps_as_taught": [
-   {
-    "name": "Gerak Tegak Alif",
-    "counts": "",
-    "description": "Standing straight up in a neutral position as the first basic movement."
-   },
-   {
-    "name": "Gerak Kudo-kudo",
-    "counts": "",
-    "description": "Horse stance posture derived from silat, with variations for middle, front, and back."
-   },
-   {
-    "name": "Gerak Gelek",
-    "counts": "",
-    "description": "Shifting body orientation and facing direction without moving or lifting the feet."
-   },
-   {
-    "name": "Gerak Gantuang",
-    "counts": "",
-    "description": "Suspended movement lifting one leg while keeping the opposite arm across the torso."
-   },
-   {
-    "name": "Gerak Simpi",
-    "counts": "",
-    "description": "Stepping forward with an open stance, one hand across the chest and the other extended with fingers pointing downward."
-   },
    {
     "name": "Teknik Galembong 1",
     "counts": "1-2-3",
@@ -910,6 +885,31 @@
     "name": "Teknik Galembong 5",
     "counts": "1-2-3",
     "description": "Striking galembong with one hand while the other hand forms a face guard (balabe) and one leg is raised"
+   },
+   {
+    "name": "Galombang",
+    "counts": "1-2-3-4",
+    "description": "Rhythmic walking and striking sequence derived from silat in a circular formation."
+   },
+   {
+    "name": "Gerak Tegak Alif",
+    "counts": "",
+    "description": "Standing straight up in a neutral position as the first basic movement."
+   },
+   {
+    "name": "Gerak Kudo-kudo",
+    "counts": "",
+    "description": "Horse stance posture derived from silat, with variations for middle, front, and back."
+   },
+   {
+    "name": "Gerak Gelek",
+    "counts": "",
+    "description": "Shifting body orientation and facing direction without moving or lifting the feet."
+   },
+   {
+    "name": "Gerak Gantuang",
+    "counts": "",
+    "description": "Suspended movement lifting one leg while keeping the opposite arm across the torso."
    }
   ]
  },
@@ -927,6 +927,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "ccc39bcd9e56ce081e5c6b77574360a4ae28b921d4febdd646dc6a37b44e9f12",
+ "input_fingerprint": "ad310c29921ef86189fa3dd7d8e3b14b0c24d2177957c807362999212fe4fddf",
  "hero_checked": "pass"
 }

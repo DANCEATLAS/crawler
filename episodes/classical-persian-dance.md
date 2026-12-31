@@ -1,6 +1,6 @@
 # Classical Persian Dance — episode pack
 
-*Status: draft · built 2026-12-30 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; notable figures; teaching steps written out
 
@@ -97,7 +97,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2.
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -106,16 +106,16 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Footwork from the sources: Delicate footwork influenced by ballet principles introduced in 1928
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -128,14 +128,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy or stomping footwork, which contradicts the core aesthetic of lightness
-NARRATION: Teachers of this dance warn against: not turning the foot out (turnout)
 NARRATION: Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ
 NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
+NARRATION: Teachers of this dance warn against: the teacher warns about the arm position when moving to the side
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -163,7 +163,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2.
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -171,16 +171,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -193,14 +193,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy or stomping footwork, which contradicts the core aesthetic of lightness
-NARRATION: Teachers of this dance warn against: not turning the foot out (turnout)
 NARRATION: Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ
 NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
+NARRATION: Teachers of this dance warn against: the teacher warns about the arm position when moving to the side
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or concert stage presentation
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -227,7 +227,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2.
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -235,16 +235,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -257,14 +257,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy or stomping footwork, which contradicts the core aesthetic of lightness
-NARRATION: Teachers of this dance warn against: not turning the foot out (turnout)
 NARRATION: Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ
 NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
+NARRATION: Teachers of this dance warn against: the teacher warns about the arm position when moving to the side
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or concert stage presentation
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -301,10 +301,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 8
-Cues: start with three needle moves to the side; take a big step with the opposite leg; twist your wrist from up to down; bring down the upper hand; brush up the other hand from your hip; try to kick your shoulders forward and backward
-Common mistakes the studied teachers name: not turning the foot out (turnout); صادقانه بالا بردن دست بدون شکست مچ; صاف آوردن دست بالا; moving hands in the same line; not keeping the chest facing forward; keeping the shoulder up while moving the hands
+Basis: this dance. 7 tutorial(s) of this dance studied · videos studied: 7
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
+Cues: start with three needle moves to the side; take a big step with the opposite leg; twist your wrist from up to down; bring down the upper hand; brush up the other hand from your hip; try to kick your shoulders forward and backward; yek do se chahar; shooneh shooneh; zarbdar baz
+Common mistakes the studied teachers name: صادقانه بالا بردن دست بدون شکست مچ; صاف آوردن دست بالا; the teacher warns about the arm position when moving to the side; the teacher warns about the hand position when the arm is raised; moving hands in the same line; not keeping the chest facing forward; keeping the shoulder up while moving the hands; letting the knee bend when lifting the foot; bending the knee on the supporting leg incorrectly; not turning the foot out (turnout); خیلی دستامو پشت نمی برم; خیلی خمش نمی کنیم
 
 Sources (2): https://en.wikipedia.org/wiki/Classical_Persian_dance; https://www.wikidata.org/wiki/Q6199945

@@ -273,7 +273,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -283,25 +283,33 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Circular formation",
+     "second": "loose circle"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Non-touching",
+     "second": "without continuous physical contact"
+    }
    },
    "posture": {
     "grade": "one",
@@ -310,19 +318,27 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "fluid, graceful gestures",
+     "second": "gesturing gracefully"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "toe-dancing",
+     "second": "toes"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -346,11 +362,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "garmon",
+     "second": "accordion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -359,7 +379,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -371,14 +391,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 8,
+   "read": 3,
+   "not_compared": 0,
    "one": 4
   }
  },
  "more": "d/lezginka.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

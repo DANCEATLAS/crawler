@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 11,
-  "missing": 16
+  "one_witness": 12,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -56,7 +56,9 @@
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
     "the teacher FitLara Dance , in a filmed lesson",
-    "the teacher JoeyTheJAM, in a filmed lesson"
+    "the teacher Funky Bros Locking, in a filmed lesson",
+    "the teacher JoeyTheJAM, in a filmed lesson",
+    "the teacher Locking - BS, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -87,33 +89,35 @@
      "lesson": "-l2KbyrPKBo"
     },
     {
-     "step": "Lock",
+     "step": "Time Step",
+     "counts": "1-2-and-3-and-4-5-6",
+     "teacher": "JoeyTheJAM",
+     "lesson": "-ma5PU6nqRY"
+    },
+    {
+     "step": "Sneak",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Locking - BS",
+     "lesson": "0VKpqF92BAc"
+    },
+    {
+     "step": "2-step",
      "counts": "1-2",
-     "teacher": "JoeyTheJAM",
-     "lesson": "d4jXQmXnvzo"
+     "teacher": "Locking - BS",
+     "lesson": "1AffK_FbB1s"
     },
     {
-     "step": "Camel Walk",
-     "counts": "1-2-3-4",
-     "teacher": "JoeyTheJAM",
-     "lesson": "d4jXQmXnvzo"
-    },
-    {
-     "step": "Prep",
-     "counts": "1",
-     "teacher": "JoeyTheJAM",
-     "lesson": "d4jXQmXnvzo"
-    },
-    {
-     "step": "Muscle lock",
-     "counts": "1",
-     "teacher": "FitLara Dance ",
-     "lesson": "uuxFumbQ3WM"
+     "step": "Don Campbell Walk",
+     "counts": "1-2",
+     "teacher": "Locking - BS",
+     "lesson": "1AffK_FbB1s"
     }
    ],
    "witnesses": [
     "the teacher FitLara Dance , in a filmed lesson",
-    "the teacher JoeyTheJAM, in a filmed lesson"
+    "the teacher Funky Bros Locking, in a filmed lesson",
+    "the teacher JoeyTheJAM, in a filmed lesson",
+    "the teacher Locking - BS, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -186,7 +190,27 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1歩目はアップ",
+     "teachers": 1
+    },
+    {
+     "call": "2歩目はダウン",
+     "teachers": 1
+    },
+    {
+     "call": "Add groove",
+     "teachers": 1
+    },
+    {
+     "call": "Do it widely",
+     "teachers": 1
+    },
+    {
      "call": "flex your muscles",
+     "teachers": 1
+    },
+    {
+     "call": "heel and step",
      "teachers": 1
     },
     {
@@ -204,14 +228,6 @@
     {
      "call": "Muscle lock",
      "teachers": 1
-    },
-    {
-     "call": "Strong and sharp",
-     "teachers": 1
-    },
-    {
-     "call": "Up and out",
-     "teachers": 1
     }
    ],
    "witnesses": [
@@ -222,7 +238,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "incorrect rhythm when taking steps",
+     "teacher": "Locking - BS"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -246,5 +271,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

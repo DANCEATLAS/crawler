@@ -208,7 +208,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -218,42 +218,58 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "suspended ribbons",
+     "second": "ribbons attached"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Circular formation",
+     "second": "a circle around"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright torso",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Left hand holds streamer end",
+     "second": "hands are used to manipulate the ribbons"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson",
@@ -283,11 +299,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Accordion",
+     "second": "accordion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -296,7 +316,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -308,14 +328,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 4,
+   "not_compared": 1,
    "one": 3
   }
  },
  "more": "d/maypole-dance.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

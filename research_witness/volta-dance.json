@@ -1,0 +1,191 @@
+{
+ "slug": "volta-dance",
+ "version": 4,
+ "fingerprint": "b9467e00072f5d3b",
+ "asked_at": "2026-12-31T20:18:49Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Volta_(dance)",
+   "kind": "encyclopedia",
+   "chars": 4380
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Volta_(danza)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Volta_(danza)",
+   "kind": "encyclopedia",
+   "chars": 6406
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Volte",
+   "kind": "encyclopedia",
+   "chars": 3609
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Volte_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 2978
+  },
+  {
+   "url": "https://doi.org/10.19179/rdf.v52i52.1071",
+   "kind": "study",
+   "chars": 2014,
+   "index": "doaj",
+   "title": "LIVRO DIDÁTICO DE ARTE DO 6º ANO DO ENSINO FUNDAMENTAL UMA ANÁLISE A PARTIR DA BNCC"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-04519633v1",
+   "kind": "study",
+   "chars": 1607,
+   "index": "hal",
+   "title": "Biennale Teatro: tra performance e spazio"
+  },
+  {
+   "url": "https://doi.org/10.1590/S1415-65552011000600004",
+   "kind": "study",
+   "chars": 1463,
+   "index": "doaj",
+   "title": "Um \"Pas de Deux\" da estratégia com a arte: as práticas do grupo Corpo de Balé"
+  },
+  {
+   "url": "https://hal.science/hal-04436630v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Candy Mafia\". Il marketing dell’immagine mafiosa"
+  },
+  {
+   "url": "http://www.seer.ufu.br/index.php/ouvirouver/article/view/12344",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "O jogo steiniano de detetive"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Detailed instructions for the volta were documented by Thoinot Arbeau in 1589.",
+   "stands_on": "https://en.wikipedia.org/wiki/Volta_(dance)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Volte",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Thoinot Arbeau la mentionne, en 1585, dans son Orchésographie"
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Volte_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Auch Thoinot Arbeau beschrieb 1588 in seiner Orchésographie die Volte."
+    }
+   ]
+  },
+  {
+   "text": "The Parliament of Provence banned the dance under penalty of the whip in 1542.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Volte",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "François d'Agoult, Count of Sault, introduced the volta to the French court of Henry II in 1556.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Volte",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rinaldo Corso attested to the practice of the volta in Italy in 1555.",
+   "stands_on": "https://it.wikipedia.org/wiki/Volta_(danza)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Volta_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Rinaldo Corso la sitúa en Italia en 1555"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cesare Negri described the dance under the title La nizzarda in his 1602 manual.",
+   "stands_on": "https://it.wikipedia.org/wiki/Volta_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Michael Praetorius published forty-eight voltas in his 1612 collection Terpsichore.",
+   "stands_on": "https://it.wikipedia.org/wiki/Volta_(danza)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Volta_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En la obra Terpsícore de Michael Praetorius ( 1612 ) hay cuarenta y ocho voltas."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Volte_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Michael Praetorius’ Terpsichore aus dem Jahre 1612 ist mit 48 Volten eine der bedeutendsten Sammlungen an Volten dieser Zeit."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 8,
+  "same": 3,
+  "otherwise": 2,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Volte",
+   "quote": "la volte est décrite par Cesare Negri dans son traité Le gratie d'amore (1602) sous le nome de volta.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Volta_(danza)",
+   "quote": "Qui fu introdotto nella corte parigina dei Valois nel 1556 dal conte di Sault",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Volta_(danza)",
+   "quote": "Se sabe que esta danza fue introducida en la corte francesa por el conde di Salut en 1556",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 4,
+  "eric": 0
+ }
+}

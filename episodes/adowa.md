@@ -1,6 +1,6 @@
 # Adowa — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.55 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-31 · judge 9.55 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out
 
@@ -11,41 +11,41 @@
 ## Episode 1 · Meet Adowa · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: We communicate with hands and feet in Ghanaian Adowa.
-NARRATION: This is Adowa, originating in the pre-colonial period with oral traditions placing its roots around the 18th-century Asante kingdom.
+NARRATION: This is Adowa, communicating with hands and feet in Ghana.
+NARRATION: Oral traditions place its origins in the pre-colonial 18th-century Asante kingdom.
 ON SCREEN: Hero video, first 10 seconds (sBPomwXuK7c)
 ON SCREEN: Title card: Adowa · Ghana · Pre-colonial period (oral traditions place origins around the 18th century Asante kingdom)
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Adowa is rooted in the Akan populations of Ghana, particularly the Ashanti.
-NARRATION: Oral traditions link its creation to the movements of an antelope, the adowa, imitated after a ceremony intended to heal an Asante queen mother.
+NARRATION: Oral traditions link its creation to the movements of an antelope, called adowa, imitated after a ceremony intended to heal an Asante queen mother.
 NARRATION: Kingsley Ampomah distinguishes it from coastal Fante forms like Adzewa, noting differing song repertoires and rhythmic patterns.
 ON SCREEN: Map: Ghana · Africa
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Dancers use it as a medium of communication for emotions such as joy, grief, respect, and solemnity.
+NARRATION: People use this dance to communicate emotions like joy, grief, respect, and solemnity.
 NARRATION: Settings dictate the mood, with positive expressions used at weddings and enstoolments, and grave gestures utilized during funerals.
-NARRATION: Today it remains a living tradition.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage: File:Boy Dancing Adwoa dance.webm (https://upload.wikimedia.org/wikipedia/commons/8/8c/Boy_Dancing_Adwoa_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Performers communicate emotions through their hands, arms, torso, and feet.
+NARRATION: Dancers communicate emotions through the hands, arms, torso, and feet.
 NARRATION: Basic movements involve applying pressure and moving the right foot forward.
-NARRATION: Dancers hold a white cloth to accentuate gestures and maintain a subtle, responsive interaction with the drummers.
+NARRATION: Performers hold a white cloth to accentuate gestures and maintain a subtle, responsive interaction with the drummers.
 NARRATION: Watch for the right foot forward step.
 ON SCREEN: Hero video full screen, 30–45 s (sBPomwXuK7c)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Ensembles feature a lead singer and chorus of middle-aged women, hand-clapping, a double bell (dawure/dawuru), and a single bell (atoke).
+NARRATION: Ensembles feature a lead singer and chorus of middle-aged women, hand-clapping, a double bell called dawure or dawuru, and a single bell called atoke.
 NARRATION: Percussion instruments include atumpan talking drums, apentemma, petia, brenko, donno, and gourd rattles.
-NARRATION: Listen for the dawure, atoke, atumpan, apentemma.
-NARRATION: An ensemble featuring middle-aged women singing and clapping, accompanied by double and single bells, gourd rattles, and percussion instruments including atumpan and apentemma drums.
+NARRATION: Listen for the dawure, atoke, atumpan, and apentemma.
+NARRATION: An ensemble features middle-aged women singing and clapping, accompanied by double and single bells, gourd rattles, and percussion instruments including atumpan and apentemma drums.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -53,7 +53,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: People perform it at cultural ceremonies including festivals, funerals, engagements, weddings, and chieftaincy enstoolments.
+NARRATION: Performances occur at cultural ceremonies including festivals, funerals, engagements, weddings, and chieftaincy enstoolments.
 NARRATION: Dancers characteristically hold a white cloth in their hand to make their symbolic gestures more visible to onlookers.
 ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
@@ -68,14 +68,14 @@ ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Adowa is a variant of Adzewa, the coastal Fante form with a different song repertoire and rhythmic patterns.
+NARRATION: Adowa is a variant of Adzewa, which is a coastal Fante form with a different song repertoire and rhythmic patterns.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, try one step. Apply pressure and move the right foot forward.
-NARRATION: Count it: 1-2-3.
+NARRATION: Before we go, try one step: apply pressure and move the right foot forward.
+NARRATION: Count it as 1-2-3 or king-king-king.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -90,8 +90,8 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Adowa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 covers first steps. Today we learn the first steps of Adowa.
-NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 covers first steps. Today, we learn the first steps of Adowa.
+NARRATION: The level is beginner, and the overall difficulty of the dance is intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: The count is 1-2-3 or king-king-king.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -110,23 +110,23 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Apply pressure and move the right foot forward.
-NARRATION: Footwork from the sources: The performer applies pressure and moves the right foot forward.
+NARRATION: Step 1: apply pressure and move the right foot forward.
+NARRATION: Footwork from the sources: the performer applies pressure and moves the right foot forward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / king-king-king · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / king-king-king · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping. Keep it slow first.
-NARRATION: Now do it at half tempo. Now at full tempo.
-NARRATION: Mirror the instructor: they face you and mirror, so your right is your right.
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -138,7 +138,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3 / king-king-king.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -155,19 +155,19 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Adowa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 focuses on building the dance. Today we build the dance of Adowa.
-NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 covers building the dance. Today, we build the dance of Adowa.
+NARRATION: The level is intermediate, and the overall difficulty of the dance is intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Use symbolic hand movements telling a story, accentuated by a white cloth held in hand.
-NARRATION: Incorporate movements of the torso alongside hands and feet.
+NARRATION: Use symbolic hand movements to tell a story, accentuated by a white cloth held in the hand.
+NARRATION: Move the torso alongside the hands and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: The count is 1-2-3 or king-king-king.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -175,23 +175,23 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Apply pressure and move the right foot forward.
+NARRATION: Step 1: apply pressure and move the right foot forward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / king-king-king · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Right foot forward step: The performer applies pressure and moves the right foot forward while interacting with the drummer.
+NARRATION: Right foot forward step: the performer applies pressure and moves the right foot forward while interacting with the drummer.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / king-king-king · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping. Keep it slow first.
-NARRATION: Now at half tempo. Now at full tempo.
-NARRATION: Mirror the instructor: they face you and mirror, so your right is your right.
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -203,7 +203,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3 / king-king-king.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -220,19 +220,19 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Adowa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 is about dancing it fully. Today we dance Adowa in its entirety.
-NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 covers dancing it fully. Today, we dance Adowa fully.
+NARRATION: The level is advanced, and the overall difficulty of the dance is intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Execute symbolic hand movements telling a story, accentuated by a white cloth held in hand.
-NARRATION: Move the torso alongside hands and feet.
+NARRATION: Use symbolic hand movements to tell a story, accentuated by a white cloth held in the hand.
+NARRATION: Move the torso alongside the hands and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: The count is 1-2-3 or king-king-king.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -240,23 +240,23 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Apply pressure and move the right foot forward.
+NARRATION: Step 1: apply pressure and move the right foot forward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / king-king-king · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Right foot forward step: The performer applies pressure and moves the right foot forward while interacting with the drummer.
+NARRATION: Right foot forward step: the performer applies pressure and moves the right foot forward while interacting with the drummer.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 / king-king-king · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping. Slow first.
+NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror the instructor: they face you and mirror, so your right is your right.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -268,7 +268,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3 / king-king-king.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -306,9 +306,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3
+Counting: 1-2-3 / king-king-king
 Demonstration: views used by most teachers: front, side; tempo progression: full
-Cues: 1-2-3; turn to your right side; you have to smile; king king king; one two three
+Cues: king king king; one two three; 1-2-3; turn to your right side; you have to smile
 Common mistakes the studied teachers name: not smiling; just doing movements without dancing
 
 Sources (6): https://en.wikipedia.org/wiki/Adowa_dance; https://www.wikidata.org/wiki/Q18209056; https://fr.wikipedia.org/wiki/Danse_Adowa; https://archive.org/details/NPDP19351014; https://archive.org/details/NPCM19351008; https://archive.org/details/NPSH19410406

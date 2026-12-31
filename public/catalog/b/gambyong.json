@@ -286,14 +286,18 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hand movement",
+     "second": "expressive hand gestures"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "lesson",
      "film"
@@ -321,11 +325,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "kendang",
+     "second": "drums"
+    }
    },
    "mistakes": {
     "grade": "one",
@@ -340,13 +348,13 @@
   },
   "counts": {
    "held": 2,
-   "general": 0,
+   "general": 2,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 3,
+   "read": 2,
+   "not_compared": 0,
    "one": 6
   }
  },
  "more": "d/gambyong.json",
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

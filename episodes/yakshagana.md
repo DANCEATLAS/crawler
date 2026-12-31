@@ -1,6 +1,6 @@
 # Yakshagana — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Initial beating of the drums (abbara or peetike) for up to an hour
 NARRATION: Entry of the characters onto the stage in full costume
-NARRATION: Count it: 1-2-3-start.
+NARRATION: Count it: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-start. The meter is Determined by the poetry style called Yakshagana Padya..
+NARRATION: Count: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto. The meter is Determined by the poetry style called Yakshagana Padya..
 NARRATION: Rhythm pattern: Specific patterns known as mattu..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,14 +123,14 @@ NARRATION: Footwork from the sources: Intricate steps following the tala; includ
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-start · repetitions: 3
+COUNTS: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic footwork following the maddale and chande beats
 NARRATION: Step 4: Dhigina (jumping spins in the air) for vigorous characters
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-start · repetitions: 3
+COUNTS: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,14 +142,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Falling out of character during improvised debates; ignoring the bhagavata's cues.
-NARRATION: Teachers of this dance warn against: landing heavily on feet causing knee and leg pain
-NARRATION: Teachers of this dance warn against: losing body balance and grip during turns
 NARRATION: Teachers of this dance warn against: bending knees too much like bharatanatyam
+NARRATION: Teachers of this dance warn against: tilting head down and losing focus
+NARRATION: Teachers of this dance warn against: letting feet go too far apart causing loss of balance
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-start.
+NARRATION: Count-in: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-start. The meter is Determined by the poetry style called Yakshagana Padya..
+NARRATION: Count: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto. The meter is Determined by the poetry style called Yakshagana Padya..
 NARRATION: Rhythm pattern: Specific patterns known as mattu..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 1: Extempore dialogue delivery in response to the bhagavata's so
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-start · repetitions: 3
+COUNTS: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dhigina: Jumping spins in the air, often performed continuously.
@@ -200,7 +200,7 @@ NARRATION: Guttu: A specific dance element characteristic of the Tenkutittu styl
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-start · repetitions: 3
+COUNTS: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -212,14 +212,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Falling out of character during improvised debates; ignoring the bhagavata's cues.
-NARRATION: Teachers of this dance warn against: landing heavily on feet causing knee and leg pain
-NARRATION: Teachers of this dance warn against: losing body balance and grip during turns
 NARRATION: Teachers of this dance warn against: bending knees too much like bharatanatyam
+NARRATION: Teachers of this dance warn against: tilting head down and losing focus
+NARRATION: Teachers of this dance warn against: letting feet go too far apart causing loss of balance
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-start.
+NARRATION: Count-in: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open stage (bayalata) or modern proscenium; movement is often circular or linear across the stage.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-start. The meter is Determined by the poetry style called Yakshagana Padya..
+NARRATION: Count: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto. The meter is Determined by the poetry style called Yakshagana Padya..
 NARRATION: Rhythm pattern: Specific patterns known as mattu..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,7 +263,7 @@ NARRATION: Step 2: Extempore dialogue delivery in response to the bhagavata's so
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-start · repetitions: 3
+COUNTS: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dhigina: Jumping spins in the air, often performed continuously.
@@ -271,7 +271,7 @@ NARRATION: Guttu: A specific dance element characteristic of the Tenkutittu styl
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-start · repetitions: 3
+COUNTS: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,14 +283,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Falling out of character during improvised debates; ignoring the bhagavata's cues.
-NARRATION: Teachers of this dance warn against: landing heavily on feet causing knee and leg pain
-NARRATION: Teachers of this dance warn against: losing body balance and grip during turns
 NARRATION: Teachers of this dance warn against: bending knees too much like bharatanatyam
+NARRATION: Teachers of this dance warn against: tilting head down and losing focus
+NARRATION: Teachers of this dance warn against: letting feet go too far apart causing loss of balance
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-start.
+NARRATION: Count-in: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open stage (bayalata) or modern proscenium; movement is often circular or linear across the stage.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-start
+Counting: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1 2 3 start; thatto dimmi tat dimmi thatto; 1-2-3-4
-Common mistakes the studied teachers name: landing heavily on feet causing knee and leg pain; losing body balance and grip during turns; bending knees too much like bharatanatyam; tilting head down and losing focus; letting feet go too far apart causing loss of balance
+Cues: thatto dimmi tat dimmi thatto; 1-2-3-4; 1 2 3 start
+Common mistakes the studied teachers name: bending knees too much like bharatanatyam; tilting head down and losing focus; letting feet go too far apart causing loss of balance; landing heavily on feet causing knee and leg pain; losing body balance and grip during turns
 
 Sources (4): https://en.wikipedia.org/wiki/Yakshagana; https://www.wikidata.org/wiki/Q1584013; https://de.wikipedia.org/wiki/Yakshagana; https://archive.org/details/Yakshagana

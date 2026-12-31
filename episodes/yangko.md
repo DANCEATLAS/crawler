@@ -1,6 +1,6 @@
 # Yangko — episode pack
 
-*Status: draft · built 2026-12-30 · judge 8.9 · 6/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 8.9 · 6/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward briskly on the leading foot
 NARRATION: Step forward briskly on the alternating foot
-NARRATION: Count it: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: Three-quick-step forward drive followed by a single-step backward retreat and pause.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Three quick steps forward, one step backwa
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward briskly on the first foot
 NARRATION: Step 4: Step backward one pace
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,14 +141,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Elimination of sexually suggestive torso swinging, flirtatious gestures, and excessive makeup in reformed styles; avoiding stilt work without appropriate balance proficiency.
+NARRATION: Teachers of this dance warn against: the hands should not swing back and forth
 NARRATION: Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形
 NARRATION: Teachers of this dance warn against: stiff wrist movements
-NARRATION: Teachers of this dance warn against: incorrect posture
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: Three-quick-step forward drive followed by a single-step backward retreat and pause.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 2: Swing the torso laterally in time with the percussive drum an
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Struggle Step Pattern: Three quick steps forward, one step backward, and a brief pause before repeating.
@@ -200,7 +200,7 @@ NARRATION: Dragon Waves Its Tail: A snakelike, winding group procession through 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -212,14 +212,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Elimination of sexually suggestive torso swinging, flirtatious gestures, and excessive makeup in reformed styles; avoiding stilt work without appropriate balance proficiency.
+NARRATION: Teachers of this dance warn against: the hands should not swing back and forth
 NARRATION: Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形
 NARRATION: Teachers of this dance warn against: stiff wrist movements
-NARRATION: Teachers of this dance warn against: incorrect posture
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open street corridors or public plazas, moving from single-file lines into circles, spiraling 'Double Cabbage Heart' coils, and serpentine 'Dragon Waves Its Tail' tracks
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: Three-quick-step forward drive followed by a single-step backward retreat and pause.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,7 +263,7 @@ NARRATION: Step 2: Swing the torso laterally in time with the percussive drum an
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double Cabbage Heart: A spiraling, inward-coiling collective movement designed to incorporate crowds.
@@ -271,7 +271,7 @@ NARRATION: Jiaxiang: A static pyramid formation of various poses performed on st
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,14 +283,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Elimination of sexually suggestive torso swinging, flirtatious gestures, and excessive makeup in reformed styles; avoiding stilt work without appropriate balance proficiency.
+NARRATION: Teachers of this dance warn against: the hands should not swing back and forth
 NARRATION: Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形
 NARRATION: Teachers of this dance warn against: stiff wrist movements
-NARRATION: Teachers of this dance warn against: incorrect posture
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open street corridors or public plazas, moving from single-file lines into circles, spiraling 'Double Cabbage Heart' coils, and serpentine 'Dragon Waves Its Tail' tracks
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 5-6-7-8 / 1-2-3-4-5-6-7-8
+Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full
-Cues: keep the movements fluid; focus on the wrist; maintain the posture; 5-6-7-8; 1-2-3-4-5-6-7-8
-Common mistakes the studied teachers name: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形; stiff wrist movements; incorrect posture; the hands should not swing back and forth
+Cues: 5-6-7-8; 1-2-3-4-5-6-7-8; keep the movements fluid; focus on the wrist; maintain the posture
+Common mistakes the studied teachers name: the hands should not swing back and forth; 注意我们的胳膊肘不是伸直的，要有和一个圆弧形; stiff wrist movements; incorrect posture
 
 Sources (4): https://en.wikipedia.org/wiki/Yangge; https://www.wikidata.org/wiki/Q3268872; https://fr.wikipedia.org/wiki/Yangge; https://archive.org/details/NPCM19500104

@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "bambuco",
  "name": "Bambuco",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
@@ -55,10 +55,11 @@
    "state": "one witness",
    "value": "teachers count it aloud to three or six",
    "witnesses": [
+    "the teacher Cultura Arboledas, in a filmed lesson",
     "the teacher UNIMINUTO TOLIMA OFICIAL, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 1
+   "say_otherwise": 2
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -86,25 +87,33 @@
      "lesson": "9gXQBOmXCNw"
     },
     {
-     "step": "Posicion cero",
-     "counts": "0",
-     "teacher": "UNIMINUTO TOLIMA OFICIAL",
-     "lesson": "b9COPHYcx4M"
-    },
-    {
-     "step": "Paso uno",
-     "counts": "1",
-     "teacher": "UNIMINUTO TOLIMA OFICIAL",
-     "lesson": "b9COPHYcx4M"
-    },
-    {
-     "step": "Lateral derecho",
+     "step": "Paso de tres cuartos",
      "counts": "1-2-3",
-     "teacher": "UNIMINUTO TOLIMA OFICIAL",
-     "lesson": "b9COPHYcx4M"
+     "teacher": "San MateoV",
+     "lesson": "Apc_ecm-oUI"
+    },
+    {
+     "step": "Invitación",
+     "counts": "1-2-3-4",
+     "teacher": "San MateoV",
+     "lesson": "Apc_ecm-oUI"
+    },
+    {
+     "step": "Perseguida",
+     "counts": "1-2-3",
+     "teacher": "San MateoV",
+     "lesson": "Apc_ecm-oUI"
+    },
+    {
+     "step": "Coqueteos",
+     "counts": "1-2-3-4",
+     "teacher": "San MateoV",
+     "lesson": "Apc_ecm-oUI"
     }
    ],
    "witnesses": [
+    "the teacher Cultura Arboledas, in a filmed lesson",
+    "the teacher San MateoV, in a filmed lesson",
     "the teacher UNIMINUTO TOLIMA OFICIAL, in a filmed lesson",
     "the teacher angie motta, in a filmed lesson"
    ]
@@ -181,11 +190,43 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "arrastrar la tierra",
+     "teachers": 1
+    },
+    {
+     "call": "derecha al lado",
+     "teachers": 1
+    },
+    {
      "call": "derecho, izquierdo",
      "teachers": 1
     },
     {
+     "call": "hacerlo en casa",
+     "teachers": 1
+    },
+    {
+     "call": "izquierda atrás",
+     "teachers": 1
+    },
+    {
+     "call": "marco nuevamente",
+     "teachers": 1
+    },
+    {
+     "call": "parar el video",
+     "teachers": 1
+    },
+    {
      "call": "paso uno",
+     "teachers": 1
+    },
+    {
+     "call": "pie derecho adelante",
      "teachers": 1
     }
    ],
@@ -215,5 +256,5 @@
   "the_tradition_is_named": "Colombia, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-31"
 }

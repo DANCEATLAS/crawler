@@ -2,7 +2,7 @@
  "slug": "guaracha",
  "name": "Guaracha",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-12-08T22:21:52Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -759,16 +759,16 @@
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, mirror",
+   "views used by most teachers: front, mirror, back",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "1 2 3 4",
-   "5 y 6 7 y 8",
-   "piso y abro",
    "puntea hacia abajo",
-   "pateo y abro"
+   "pateo y abro",
+   "5 y 6 7 y 8",
+   "piso y abro"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -778,6 +778,11 @@
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "paso basico de guaracha",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Basic step with front steps, toe tap, and open kick"
+   },
    {
     "name": "Basic step",
     "counts": "1-2-3-4-5-6-7-8",
@@ -789,11 +794,6 @@
     "counts": "1-2-3-4-5-6-7-8",
     "description": "Right foot steps forward, left foot in place, right foot back, left foot in place, right foot taps, left foot taps, right foot taps, left foot taps; The body turns slightly to the right",
     "t": "1:33"
-   },
-   {
-    "name": "paso basico de guaracha",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "Basic step with front steps, toe tap, and open kick"
    }
   ]
  },
@@ -816,6 +816,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "291ee8f350de3cadb982b1a4cad6fa5cfa5df5d5265bcc9e194d0f98bb92f993",
+ "input_fingerprint": "91a701d5b2c7c14beb126fc2d1ecf446a8f76fb814d38477fae558b7f8921323",
  "hero_checked": "pass"
 }

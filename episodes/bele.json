@@ -2,7 +2,7 @@
  "slug": "bele",
  "name": "Bèlè",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-31T18:30:03Z",
  "researched_at": "2026-11-22T19:29:16Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -325,7 +325,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.",
-      "Teachers of this dance warn against: keeping knees straight limits hip movement"
+      "Teachers of this dance warn against: keeping knees straight limits hip movement",
+      "Teachers of this dance warn against: not keeping the rhythm",
+      "Teachers of this dance warn against: not using the skirt correctly"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -468,7 +470,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.",
-      "Teachers of this dance warn against: keeping knees straight limits hip movement"
+      "Teachers of this dance warn against: keeping knees straight limits hip movement",
+      "Teachers of this dance warn against: not keeping the rhythm",
+      "Teachers of this dance warn against: not using the skirt correctly"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -612,7 +616,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.",
-      "Teachers of this dance warn against: keeping knees straight limits hip movement"
+      "Teachers of this dance warn against: keeping knees straight limits hip movement",
+      "Teachers of this dance warn against: not keeping the rhythm",
+      "Teachers of this dance warn against: not using the skirt correctly"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -773,8 +779,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -784,22 +790,34 @@
   "cues": [
    "heel and back",
    "arms go close and open",
-   "bend a knee"
+   "bend a knee",
+   "it's all about the pulse",
+   "watch my foot",
+   "heels in toes out",
+   "keep the rhythm"
   ],
   "common_mistakes": [
-   "keeping knees straight limits hip movement"
+   "keeping knees straight limits hip movement",
+   "not keeping the rhythm",
+   "not using the skirt correctly"
   ],
   "segment_order": [
    "intro",
    "context",
+   "breakdown",
    "layering",
-   "breakdown"
+   "music_practice"
   ],
   "steps_as_taught": [
    {
     "name": "Basic forward step",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "Step forward on the heel, starting with the right foot, and bring it back."
+   },
+   {
+    "name": "Basic Step",
+    "counts": "1-2",
+    "description": "A heel-toe movement that establishes the pulse of the dance."
    }
   ]
  },
@@ -817,6 +835,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b87780ceb927f7488130e31636533eea5b45bbf8dd81b144c8a293a97600789e",
+ "input_fingerprint": "9af35f688c9499d0d140cfec1d3b4d21e0b82ad7676763c7df2458cc0eb1d249",
  "hero_checked": "pass"
 }

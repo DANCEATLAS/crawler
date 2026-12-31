@@ -52,6 +52,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-30"
+  },
+  {
+   "start": 1200,
+   "end": 1599,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show seated alternatives or modifications for balance issues.",
+   "made_for": "Terceira Idade",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 1,
+   "on": "2026-12-31"
   }
  ],
  "moves": [
@@ -142,10 +163,32 @@
    "reader": "gemini-3.1-flash-lite",
    "checker": "gemini-3.5-flash-lite",
    "stretch": 600
+  },
+  {
+   "t": "20:50",
+   "who": "",
+   "kind": "to_begin",
+   "says": "The teacher tells learners they can drink water if they want.",
+   "cue": "Quem quiser beber água pode",
+   "case": "These learners need hydration during exercise.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "23:09",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher praises the learners for doing a great job at home.",
+   "cue": "Vocês estão de parabéns aí em casa",
+   "case": "These learners are participating from home.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1599,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Terceira Idade"

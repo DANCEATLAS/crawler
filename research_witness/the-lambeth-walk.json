@@ -2,7 +2,7 @@
  "slug": "the-lambeth-walk",
  "version": 4,
  "fingerprint": "e08142bd0006c0a5",
- "asked_at": "2026-12-31T04:22:31Z",
+ "asked_at": "2026-12-31T18:37:04Z",
  "human_verified": false,
  "read_against": [
   {
@@ -26,20 +26,80 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The tune gave its name to a Cockney dance popularized by Lupino Lane in 1937.",
+   "stands_on": "https://en.wikipedia.org/wiki/The_Lambeth_Walk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Adele England adapted the stage movement into a social dance at the Locarno Dance Hall in Streatham.",
+   "stands_on": "https://en.wikipedia.org/wiki/The_Lambeth_Walk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "King George VI and Queen Elizabeth attended a performance and joined in the shouted 'Oi'.",
+   "stands_on": "https://en.wikipedia.org/wiki/The_Lambeth_Walk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Charles A. Ridley created a short propaganda film editing newsreel footage to make German soldiers appear to dance the Lambeth Walk.",
+   "stands_on": "https://en.wikipedia.org/wiki/The_Lambeth_Walk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lupino Lane presented the Lambeth Walk in its premiere performance.",
+   "stands_on": "https://de.wikipedia.org/wiki/Lambeth_Walk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bill Brandt took a famous photograph titled 'Dancing the Lambeth Walk' showing girls dancing in high heels.",
+   "stands_on": "https://en.wikipedia.org/wiki/The_Lambeth_Walk",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Lambeth_Walk",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Eins der bekanntesten Fotos des englischen Fotografen Bill Brandt trägt den Titel „East End Girl Dancing the Lambeth Walk“."
+    }
+   ]
+  }
+ ],
  "tally": {
   "offered": 2,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Lambeth_Walk",
+   "quote": "1941 erstellte Charles A. Ridley im Auftrag des British Ministry of Information einen 3-Minutenfilm, in dem er Ausschnitte aus Leni Riefenstahls Film Triumph des Willens so montierte, als tanzten die Soldaten zum Lambeth Walk, mit Hitler al",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -32,6 +32,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-29"
+  },
+  {
+   "start": 600,
+   "end": 1254,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 6,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show any floor exercises or options for sitting down.",
+   "made_for": "Beginner",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 1,
+   "said_to_anyone": 1,
+   "on": "2026-12-31"
   }
  ],
  "moves": [
@@ -45,10 +66,54 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "11:21",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher encourages learners if they do not get the step the first time, reminding them they can practice it a hundred times.",
+   "cue": "You're gonna repeat this workout a hundred times",
+   "case": "These learners are beginners.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "11:26",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher tells learners not to put pressure on themselves during the steps.",
+   "cue": "Don't put pressure on yourself",
+   "case": "These learners are beginners.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:45",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher tells learners they can choose whether to do step touches or add a knee lift depending on what works for them.",
+   "cue": "You do what works for you",
+   "case": "These learners have different fitness levels.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "17:28",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher tells learners to keep their feet a little bit smaller while they are drinking water.",
+   "cue": "Take your feet a little bit smaller when you're drinking",
+   "case": "These learners are drinking water during a break.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1254,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Beginner Dance"

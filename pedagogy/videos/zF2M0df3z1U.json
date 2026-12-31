@@ -155,5 +155,80 @@
   ],
   "distinctive_method": "The teacher emphasizes the emotional and expressive aspects of the dance over technical precision, encouraging students to focus on the feeling of the movement."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T19:03:52Z",
+  "window": {
+   "start_s": 52,
+   "end_s": 532,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a general follow-along dance performance and motivational talk rather than a structured breakdown of specific steps with counts.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:17",
+      "name": "side-to-side",
+      "counts": "",
+      "feet": "step side to side, shifting weight",
+      "body": "arms bent at elbows, hands open, moving side to side with the torso"
+     },
+     {
+      "t": "1:42",
+      "name": "swim",
+      "counts": "",
+      "feet": "step side to side",
+      "body": "arms move in a swimming motion, alternating forward and back"
+     },
+     {
+      "t": "1:56",
+      "name": "reach up",
+      "counts": "",
+      "feet": "step side to side",
+      "body": "arms reach up and across the body, alternating sides"
+     },
+     {
+      "t": "2:12",
+      "name": "shake",
+      "counts": "",
+      "feet": "step side to side",
+      "body": "arms bent at elbows, hands shaking, moving side to side"
+     },
+     {
+      "t": "2:21",
+      "name": "up and down",
+      "counts": "",
+      "feet": "step side to side",
+      "body": "arms reach up and pull down, alternating with the torso bending"
+     },
+     {
+      "t": "2:28",
+      "name": "point",
+      "counts": "",
+      "feet": "step side to side",
+      "body": "one arm extended forward, pointing, while the other arm is bent at the side"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence, each repeated for a few counts, and the entire sequence can be repeated.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the music is not clearly audible to determine the rhythm.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

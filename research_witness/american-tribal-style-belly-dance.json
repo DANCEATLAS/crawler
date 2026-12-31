@@ -1,0 +1,114 @@
+{
+ "slug": "american-tribal-style-belly-dance",
+ "version": 4,
+ "fingerprint": "18834e1efc2be921",
+ "asked_at": "2026-12-31T20:20:29Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance",
+   "kind": "encyclopedia",
+   "chars": 7779
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_tribale_américaine",
+   "kind": "encyclopedia",
+   "chars": 4487
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "American Tribal Style Belly Dance was created by Carolena Nericcio.",
+   "stands_on": "https://en.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The primary characteristic of ATS is group improvisation.",
+   "stands_on": "https://en.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The leader is always positioned to the left of the group.",
+   "stands_on": "https://en.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "ATS movements are categorized as slow or fast.",
+   "stands_on": "https://en.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_tribale_américaine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "ces mouvements sont classés en deux catégories : vocabulaire lent et vocabulaire rapide."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The military zil pattern is also known as the 3-3-7 pattern.",
+   "stands_on": "https://en.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "ATS emphasizes core muscle isolation over skeletal virtuosity.",
+   "stands_on": "https://en.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danse_tribale_américaine",
+   "quote": "Si ses racines remontent aux années 1960 et 1970 avec Jamila Salimpour et Masha Archer, ce style s'est structuré et développé dans les années 1990 grâce à Carolena Nericcio-Bohlman.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Danse_tribale_américaine",
+   "quote": "Sa principale caractéristique est d'être une danse de groupe semi-improvisée",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

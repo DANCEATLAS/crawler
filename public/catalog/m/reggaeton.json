@@ -5,11 +5,11 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 10,
-  "one_witness": 10,
-  "missing": 9
+  "held": 12,
+  "one_witness": 9,
+  "missing": 8
  },
- "a_first_piece_could_be_asked_for": false,
+ "a_first_piece_could_be_asked_for": true,
  "the_music": {
   "danced_to": {
    "state": "held",
@@ -72,10 +72,13 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Howcast, in a filmed lesson"
+    "the teacher Howcast, in a filmed lesson",
+    "the teacher OneHowto, in a filmed lesson",
+    "the teacher Sara Prada, in a filmed lesson",
+    "the teacher Yopi Quintero, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -91,8 +94,26 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Basic Bounce",
+     "counts": "1-and-2-and",
+     "teacher": "Yopi Quintero",
+     "lesson": "8ITZf0hkBiw"
+    },
+    {
+     "step": "Side-to-Side Step",
+     "counts": "1-and-2-and",
+     "teacher": "Yopi Quintero",
+     "lesson": "8ITZf0hkBiw"
+    },
+    {
+     "step": "Torso Movement",
+     "counts": "1-and-2-and",
+     "teacher": "Yopi Quintero",
+     "lesson": "8ITZf0hkBiw"
+    },
     {
      "step": "Partner Close Position Move",
      "counts": "1-2-3 and 4 and 5-6-7 and 8",
@@ -104,10 +125,19 @@
      "counts": "1-2-3 and 4 and 5-6-7 and 8",
      "teacher": "Howcast",
      "lesson": "D4_0HZ0UnGg"
+    },
+    {
+     "step": "Paso 1",
+     "counts": "1-2-3",
+     "teacher": "Sara Prada",
+     "lesson": "VAf9o6qmkKQ"
     }
    ],
    "witnesses": [
-    "the teacher Howcast, in a filmed lesson"
+    "the teacher Howcast, in a filmed lesson",
+    "the teacher OneHowto, in a filmed lesson",
+    "the teacher Sara Prada, in a filmed lesson",
+    "the teacher Yopi Quintero, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -722,7 +752,36 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "cruza el pie",
+     "teachers": 1
+    },
+    {
+     "call": "Double double",
+     "teachers": 1
+    },
+    {
+     "call": "Got it?",
+     "teachers": 1
+    },
+    {
+     "call": "saca la cadera",
+     "teachers": 1
+    },
+    {
+     "call": "sube la rodilla",
+     "teachers": 1
+    },
+    {
+     "call": "Super easy",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -736,6 +795,7 @@
    "state": "held",
    "value": [
     "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance",
     "major or minor as the style's recordings are",
     "its length is that of real pieces"
    ],
@@ -754,5 +814,5 @@
   "the_tradition_is_named": "Puerto Rico, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

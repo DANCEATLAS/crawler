@@ -76,8 +76,20 @@
      "has": "missing"
     },
     {
+     "dance": "pasillo",
+     "has": "missing"
+    },
+    {
      "dance": "polka",
      "has": "one witness"
+    },
+    {
+     "dance": "polonaise",
+     "has": "one witness"
+    },
+    {
+     "dance": "reggaeton",
+     "has": "recordings that agree with each other"
     },
     {
      "dance": "rumba-flamenca",
@@ -126,13 +138,13 @@
   "lacking": {
    "danced_to": 1072,
    "tempo": 1161,
-   "counted": 1018
+   "counted": 1006
   },
   "lacking_together": {
-   "danced_to + tempo + counted": 940,
-   "danced_to + tempo": 130,
-   "tempo + counted": 72,
-   "tempo": 19,
+   "danced_to + tempo + counted": 931,
+   "danced_to + tempo": 139,
+   "tempo + counted": 69,
+   "tempo": 22,
    "counted": 5,
    "danced_to + counted": 1,
    "danced_to": 1
@@ -140,7 +152,7 @@
   "the_sound": {
    "instruments": {
     "authenticated": 0,
-    "one_witness": 936
+    "one_witness": 937
    },
    "rhythm_as_a_grid": {
     "authenticated": 0,
@@ -160,7 +172,7 @@
    },
    "form": {
     "authenticated": 0,
-    "one_witness": 843
+    "one_witness": 844
    }
   }
  },
@@ -741,5 +753,5 @@
   "pieces_refused": 0,
   "kept_and_not_heard_by_a_person": 0
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

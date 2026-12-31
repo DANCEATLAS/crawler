@@ -1,0 +1,132 @@
+{
+ "slug": "troika-dance",
+ "version": 4,
+ "fingerprint": "a7d71206a294f0ee",
+ "asked_at": "2026-12-31T20:17:36Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "kind": "encyclopedia",
+   "chars": 1193
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Troïka_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1487
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Trojka_(danza)",
+   "kind": "encyclopedia",
+   "chars": 886
+  },
+  {
+   "url": "https://www.bstjournal.com/articles/232",
+   "kind": "study",
+   "chars": 954,
+   "index": "doaj",
+   "title": "Digital Dance Theatre: The Marriage of Computers, Choreography and Techno/Human Reactivity"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Russian word troika signifies a three-horse team or gear, and dancers imitate horses pulling a sled or carriage.",
+   "stands_on": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The initial choreography of Troika was created by Nadezhda Nadezhdina for the Beryozka folklore troupe in 1948.",
+   "stands_on": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Although originally performed by a man and two women, later variants featured one woman and two men or three women.",
+   "stands_on": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A Cajun dance called Troika exists and may date back to Russian Cossacks stationed in Paris.",
+   "stands_on": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A German contra dance named Triolet was recorded in 1829 for one man and two women.",
+   "stands_on": "https://en.wikipedia.org/wiki/Troika_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Trios place themselves in a circle moving counterclockwise across four equal repeating phases.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Troïka_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "During the first phase, trios trot behind each other along the circle holding hands.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Troïka_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "During the third phase, dancers form a three-person circle holding shoulders, turning clockwise and stamping on the final two beats.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Troïka_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "At the end of the fourth phase, the center dancer is ejected forward by partners to join the preceding pair.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Troïka_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance alternates a counterclockwise promenade with passes where dancers move under raised arms behind the lead partner's back.",
+   "stands_on": "https://it.wikipedia.org/wiki/Trojka_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Troïka_(danse)",
+   "quote": "La troïka est une danse traditionnelle russe.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

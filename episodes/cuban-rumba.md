@@ -1,6 +1,6 @@
 # Cuban Rumba — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -76,7 +76,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Pelvic and hip movement in a figure-eight pattern
 NARRATION: Semi-flexed leg position
-NARRATION: Count it: 1-2-3-4 / ba-change-ba-ru-pa-change.
+NARRATION: Count it: pa-pa-pau-pa-pa.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / ba-change-ba-ru-pa-change. The meter is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).
+NARRATION: Count: pa-pa-pau-pa-pa. The meter is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).
 NARRATION: Rhythm pattern: Five-stroke clave pattern.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,13 +119,13 @@ NARRATION: Footwork from the sources: Alternating steps synchronized with arm mo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / ba-change-ba-ru-pa-change · repetitions: 3
+COUNTS: pa-pa-pau-pa-pa · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternating arm and leg movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / ba-change-ba-ru-pa-change · repetitions: 3
+COUNTS: pa-pa-pau-pa-pa · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -136,14 +136,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: losing chest posture when bending knees
-NARRATION: Teachers of this dance warn against: making side steps massive and messing up weight transfer
 NARRATION: Teachers of this dance warn against: not bending the knees
+NARRATION: Teachers of this dance warn against: incorrect posture
+NARRATION: Teachers of this dance warn against: forgetting to alternate arms with the opposite leg
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / ba-change-ba-ru-pa-change.
+NARRATION: Count-in: pa-pa-pau-pa-pa.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +173,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / ba-change-ba-ru-pa-change. The meter is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).
+NARRATION: Count: pa-pa-pau-pa-pa. The meter is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).
 NARRATION: Rhythm pattern: Five-stroke clave pattern.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -187,7 +187,7 @@ NARRATION: Step 2: Semi-flexed leg position
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / ba-change-ba-ru-pa-change · repetitions: 3
+COUNTS: pa-pa-pau-pa-pa · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternating arm and leg movement
@@ -195,7 +195,7 @@ NARRATION: Vacunao: An erotic pelvic thrust gesture performed by the man and eva
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / ba-change-ba-ru-pa-change · repetitions: 3
+COUNTS: pa-pa-pau-pa-pa · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -206,14 +206,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: losing chest posture when bending knees
-NARRATION: Teachers of this dance warn against: making side steps massive and messing up weight transfer
 NARRATION: Teachers of this dance warn against: not bending the knees
+NARRATION: Teachers of this dance warn against: incorrect posture
+NARRATION: Teachers of this dance warn against: forgetting to alternate arms with the opposite leg
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / ba-change-ba-ru-pa-change.
+NARRATION: Count-in: pa-pa-pau-pa-pa.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -243,7 +243,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / ba-change-ba-ru-pa-change. The meter is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).
+NARRATION: Count: pa-pa-pau-pa-pa. The meter is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).
 NARRATION: Rhythm pattern: Five-stroke clave pattern.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -257,14 +257,14 @@ NARRATION: Step 2: Alternating arm and leg movement
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / ba-change-ba-ru-pa-change · repetitions: 3
+COUNTS: pa-pa-pau-pa-pa · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vacunao: An erotic pelvic thrust gesture performed by the man and evaded by the woman
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / ba-change-ba-ru-pa-change · repetitions: 3
+COUNTS: pa-pa-pau-pa-pa · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -275,14 +275,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: losing chest posture when bending knees
-NARRATION: Teachers of this dance warn against: making side steps massive and messing up weight transfer
 NARRATION: Teachers of this dance warn against: not bending the knees
+NARRATION: Teachers of this dance warn against: incorrect posture
+NARRATION: Teachers of this dance warn against: forgetting to alternate arms with the opposite leg
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / ba-change-ba-ru-pa-change.
+NARRATION: Count-in: pa-pa-pau-pa-pa.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -322,9 +322,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4 / ba-change-ba-ru-pa-change
+Counting: pa-pa-pau-pa-pa
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: press and then a step; opposite arm drives the upper body movement; press change weight; bend your knees; keep the head up; push your hand out; derecho derecho izquierdo izquierdo; derecho detrs izquierdo izquierdo
-Common mistakes the studied teachers name: losing chest posture when bending knees; making side steps massive and messing up weight transfer; not bending the knees; incorrect posture; forgetting to alternate arms with the opposite leg
+Cues: bend your knees; keep the head up; push your hand out; derecho derecho izquierdo izquierdo; derecho detrs izquierdo izquierdo; press and then a step; opposite arm drives the upper body movement; press change weight
+Common mistakes the studied teachers name: not bending the knees; incorrect posture; forgetting to alternate arms with the opposite leg; losing chest posture when bending knees; making side steps massive and messing up weight transfer
 
 Sources (6): https://en.wikipedia.org/wiki/Cuban_rumba; https://www.wikidata.org/wiki/Q388475; https://es.wikipedia.org/wiki/Rumba; https://fr.wikipedia.org/wiki/Rumba; https://pt.wikipedia.org/wiki/Rumba_cubana; https://de.wikipedia.org/wiki/Afrokubanische_Rumba

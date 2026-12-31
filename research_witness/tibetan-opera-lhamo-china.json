@@ -1,0 +1,109 @@
+{
+ "slug": "tibetan-opera-lhamo-china",
+ "version": 4,
+ "fingerprint": "45e074ae517ff3e1",
+ "asked_at": "2026-12-31T19:26:15Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lhamo",
+   "kind": "encyclopedia",
+   "chars": 4994
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ache_Lhamo",
+   "kind": "encyclopedia",
+   "chars": 1368
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Oral accounts credit the founding of the Ache Lhamo tradition to the 14th-century mystic Thang Tong Gyalpo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lhamo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Thang Tong Gyalpo constructed 58 iron bridges and 60 wooden bridges across towns and villages.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lhamo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "All styles of the Lhamo tradition rely fundamentally on the drum and cymbal.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lhamo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "There are at least three unique schools of Lhamo known as Kyimulunga, Gyangara, and Chungba.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lhamo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The core theatrical stories are drawn mostly from ancient Indian Buddhist folk tales, lives of important people, and historical events.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lhamo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Every Lhamo troupe installs a statue of Thang Tong Gyalpo on stage during the opening ritual dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lhamo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tibetan Opera was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2009.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ache_Lhamo",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Lhamo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "It is regarded as the \"living fossil\" of Tibetan culture, and was included as a 2009 UNESCO inscription on the \"Representative List of the Intangible Cultural Heritage of Humanity.\""
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 5,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Ache_Lhamo",
+   "quote": "L'opéra tibétain a été fondé au XIVe siècle par Thang Tong Gyalpo, un Lama et un constructeur de pont.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

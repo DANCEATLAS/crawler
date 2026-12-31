@@ -1,6 +1,6 @@
 # Reel — episode pack
 
-*Status: draft · built 2026-12-30 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out
 
@@ -127,6 +127,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).
+NARRATION: Teachers of this dance warn against: not counting the steps, which can lead to being off-beat
 NARRATION: Teachers of this dance warn against: the toe should be pointed down as you are doing that circling movement
 NARRATION: Teachers of this dance warn against: it is very easy for the foot as you go round to turn to be forward
 ON SCREEN: Side-by-side: source-supported correction
@@ -194,6 +195,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).
+NARRATION: Teachers of this dance warn against: not counting the steps, which can lead to being off-beat
 NARRATION: Teachers of this dance warn against: the toe should be pointed down as you are doing that circling movement
 NARRATION: Teachers of this dance warn against: it is very easy for the foot as you go round to turn to be forward
 ON SCREEN: Side-by-side: source-supported correction
@@ -261,6 +263,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).
+NARRATION: Teachers of this dance warn against: not counting the steps, which can lead to being off-beat
 NARRATION: Teachers of this dance warn against: the toe should be pointed down as you are doing that circling movement
 NARRATION: Teachers of this dance warn against: it is very easy for the foot as you go round to turn to be forward
 ON SCREEN: Side-by-side: source-supported correction
@@ -305,10 +308,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 9 tutorial(s) of this dance studied · videos studied: 9
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
-Cues: hot-beat-beat; hop-hop-down; spring point; side-behind-hop-behind-side-front; keep those arms in tight; point that toe; heels together
-Common mistakes the studied teachers name: the toe should be pointed down as you are doing that circling movement; it is very easy for the foot as you go round to turn to be forward
+Demonstration: views used by most teachers: front, overhead, back; tempo progression: slow → full; repetitions per step: about 3
+Cues: first nine; shoulder-to-shoulder; extend your right arm; right arm round for eight counts; right hand star for eight counts; circle right for eight counts; circle left for eight counts; long lines forward and back; sachet to the bottom; peel the banana; keep those arms in tight; point that toe
+Common mistakes the studied teachers name: not counting the steps, which can lead to being off-beat; the toe should be pointed down as you are doing that circling movement; it is very easy for the foot as you go round to turn to be forward; not turning out the foot at a 45-degree angle during the close
 
 Sources (8): https://en.wikipedia.org/wiki/Reel_(dance); https://www.wikidata.org/wiki/Q118120; https://es.wikipedia.org/wiki/Reel; https://fr.wikipedia.org/wiki/Reel; https://de.wikipedia.org/wiki/Reel; https://it.wikipedia.org/wiki/Reel; https://archive.org/details/autossacramenta01candgoog; https://archive.org/details/evolutionlitera00mackgoog

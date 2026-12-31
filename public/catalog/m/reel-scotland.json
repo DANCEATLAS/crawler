@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 13,
-  "missing": 14
+  "one_witness": 14,
+  "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -66,7 +66,10 @@
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
     "the teacher Brooks Academy , in a filmed lesson",
-    "the teacher Dancing Deb, in a filmed lesson"
+    "the teacher Dancing Deb, in a filmed lesson",
+    "the teacher Dancing for Dunces, in a filmed lesson",
+    "the teacher Fly with Crane, in a filmed lesson",
+    "the teacher Jessie D. Chan, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -115,15 +118,17 @@
      "lesson": "5fVGXPYsiYY"
     },
     {
-     "step": "Jump",
-     "counts": "1-2-3",
-     "teacher": "Brooks Academy ",
-     "lesson": "TLhNKcA1i4c"
+     "step": "Right arm turn",
+     "counts": "8",
+     "teacher": "Dancing for Dunces",
+     "lesson": "8pCVPGGI4ow"
     }
    ],
    "witnesses": [
     "the teacher Brooks Academy , in a filmed lesson",
-    "the teacher Dancing Deb, in a filmed lesson"
+    "the teacher Dancing Deb, in a filmed lesson",
+    "the teacher Dancing for Dunces, in a filmed lesson",
+    "the teacher Fly with Crane, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -211,7 +216,27 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Cut little step",
+     "teachers": 1
+    },
+    {
+     "call": "Cut step close",
+     "teachers": 1
+    },
+    {
+     "call": "first nine",
+     "teachers": 1
+    },
+    {
      "call": "Heels together",
+     "teachers": 1
+    },
+    {
+     "call": "Hop rise heel",
+     "teachers": 1
+    },
+    {
+     "call": "Hop step close",
      "teachers": 1
     },
     {
@@ -223,11 +248,11 @@
      "teachers": 1
     },
     {
-     "call": "Point that toe",
+     "call": "Peel the banana",
      "teachers": 1
     },
     {
-     "call": "spring point",
+     "call": "Point and point",
      "teachers": 1
     }
    ],
@@ -239,7 +264,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Not counting the steps, which can lead to being off-beat.",
+     "teacher": "Dancing for Dunces"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -263,5 +297,5 @@
   "the_tradition_is_named": "Scotland, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

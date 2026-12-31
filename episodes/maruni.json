@@ -2,7 +2,7 @@
  "slug": "maruni",
  "name": "Maruni",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-12-22T17:32:59Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -766,13 +766,13 @@
    "repetitions per step: about 16"
   ],
   "cues": [
-   "5-6-7-go",
-   "push",
-   "slow slow",
    "left hand",
    "right hand",
    "flip",
-   "roll"
+   "roll",
+   "5-6-7-go",
+   "push",
+   "slow slow"
   ],
   "common_mistakes": [
    "moving both knees too much without focusing on the front knee",
@@ -787,6 +787,11 @@
   ],
   "steps_as_taught": [
    {
+    "name": "Thal flipping technique",
+    "counts": "",
+    "description": "A hand movement technique used to flip a plate in the Maruni dance."
+   },
+   {
     "name": "Basic leg push step",
     "counts": "1 to 16",
     "description": "Pushing the floor with alternate feet while keeping a bouncy rhythm."
@@ -795,11 +800,6 @@
     "name": "Hand movements",
     "counts": "1 to 16",
     "description": "Four variations of arm and hand sweeps coordinated with the body."
-   },
-   {
-    "name": "Thal flipping technique",
-    "counts": "",
-    "description": "A hand movement technique used to flip a plate in the Maruni dance."
    }
   ]
  },
@@ -819,6 +819,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1e871898bc67c11d92a68fcaf080bc6594412dca32a2ad25a4a944cb78eae3a4",
+ "input_fingerprint": "f2d76e550c89864c7afcf0e76683fe584f8409f5b2b7471588833a7114019ffb",
  "hero_checked": "pass"
 }

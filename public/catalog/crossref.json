@@ -2,24 +2,24 @@
  "contract": "da_crossref_v1",
  "what_this_is": "For each dance, statements compared across witnesses that do not depend on each other, by rule. counted: how teachers of different channels count the dance aloud (what they say, not the meter). said: what its profile states in words, each statement with the sources of another kind that state the same and those that state it otherwise, as two models read them (pipeline/witness.py); the encyclopedia in another language is counted on its own and holds nothing. tempo: how fast its music is, by the dance's research and by the measured tempo of recordings offered for it. held is true when at least two witnesses agree and outnumber those who say otherwise; say_otherwise names the dissent. One witness is not a conclusion.",
  "counts": {
-  "dances_whose_teachers_count_aloud": 534,
-  "counted_and_held_by_two_teachers": 160,
-  "counted_by_one_teacher_waiting_for_a_second": 328,
-  "counted_and_the_teachers_do_not_agree": 46,
-  "counted_held_with_a_teacher_who_says_otherwise": 20,
+  "dances_whose_teachers_count_aloud": 541,
+  "counted_and_held_by_two_teachers": 172,
+  "counted_by_one_teacher_waiting_for_a_second": 326,
+  "counted_and_the_teachers_do_not_agree": 43,
+  "counted_held_with_a_teacher_who_says_otherwise": 24,
   "dances_with_a_tempo_from_the_research_or_a_measure": 170,
   "tempo_held_by_two_witnesses": 19,
   "tempo_with_one_witness_waiting_for_a_second": 137,
   "tempo_where_the_measure_says_otherwise": 14,
   "tempo_where_the_research_span_is_too_wide_to_test": 15,
-  "statements_the_profiles_make_in_words": 10771,
+  "statements_the_profiles_make_in_words": 10766,
   "statements_held_by_a_second_source_of_another_kind": 104,
   "statements_another_kind_of_source_says_in_the_same_words": 15,
-  "statements_the_same_encyclopedia_says_too_in_another_language": 761,
-  "statements_a_source_says_otherwise": 127,
-  "statements_on_one_source": 9891,
-  "dances_read_for_a_second_witness": 617,
-  "dances_waiting_to_be_read_for_one": 456,
+  "statements_the_same_encyclopedia_says_too_in_another_language": 883,
+  "statements_a_source_says_otherwise": 145,
+  "statements_on_one_source": 9764,
+  "dances_read_for_a_second_witness": 699,
+  "dances_waiting_to_be_read_for_one": 374,
   "dances_researched_from_one_text": 533
  },
  "dances": {
@@ -239,7 +239,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "tempo": {
     "says": "its music runs at 176-208",
@@ -488,10 +489,27 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Agbadza evolved from an older war dance called Atrikpui.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Agbadja",
+        "kind": "encyclopedia",
+        "quote": "En réalité, l'agbadja est une danse qui est issue de l'atrikpui qui est une danse de guerre qu'exécutaient les populations de la région de la Volta dans le but d'encourager leurs guerriers ou de les accueillir triomphalement."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Agbadza"
   },
@@ -577,10 +595,77 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 4,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 2,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Ahidous is a traditional collective performance practiced by Amazigh communities in Morocco.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Ahidous",
+        "kind": "encyclopedia",
+        "quote": "C'est une danse traditionnelle pratiquée par les Berbères du Moyen Atlas et du Haut-Atlas au Maroc"
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ahidous",
+        "kind": "encyclopedia",
+        "quote": "O ahidous (em tifinague: ⴰⵃⵉⴷⵓⵙ) é uma dança tradicional das tribos berberes do Médio e Alto Atlas, Marrocos"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is performed in a circle, semicircle, or two facing lines.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ahidous",
+        "kind": "encyclopedia",
+        "quote": "Os dançarinos colocam-se em círculo, em semicírculo ou e duas filas frente a frente"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is accompanied by the bendir frame drum.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ahidous",
+        "kind": "encyclopedia",
+        "quote": "ao ritmo do bendir (pandeireta tradicional de Marrocos)."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is believed to have originated with the Zenata tribe.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Ahidous",
+        "kind": "encyclopedia",
+        "quote": "Man geht jedoch davon aus, dass er beim Berberstamm der Zanata seinen Ursprung hat."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Ahidous"
   },
@@ -878,14 +963,14 @@
    "counted": {
     "says": "teachers count it aloud to twelve",
     "count": 12,
-    "held_by": 2,
+    "held_by": 3,
     "against": 0,
     "held": true,
     "witnesses": [
      {
       "teacher": "ASAMI",
-      "lesson": "ooI9KQU-eTo",
-      "says": "12-1-2-3-4-5-6-7-8-9-10",
+      "lesson": "0XJTNEPtdZQ",
+      "says": "1-2-3-4-5-6-7-8-9-10-11-12",
       "count": 12
      },
      {
@@ -893,6 +978,12 @@
       "lesson": "Cl7ooXEwsho",
       "says": "7-8-9-10-1-2",
       "count": 10
+     },
+     {
+      "teacher": "Laura Ramos FLAMENCO",
+      "lesson": "RLiAlymKSPA",
+      "says": "1-2-3-4-5-6-7-8-9-10-11-12",
+      "count": 12
      }
     ],
     "say_otherwise": []
@@ -1922,7 +2013,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Attan"
   },
@@ -2046,10 +2138,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 1,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Two rows of about twenty men face each other, carrying thin sticks of bamboo to signify spears or swords.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Yowlah",
+        "kind": "encyclopedia",
+        "quote": "Negli Emirati Arabi Uniti ognuno pone le mani attorno alla vita dell'altro, mentre in Qatar si fa uso di bastoni o spade."
+       }
+      ]
+     },
+     {
+      "says": "The yowlah is recorded (as al-ayyala) on UNESCO's Representative List of Intangible Cultural Heritage Items of Humanity in November 2014.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Yowlah",
+        "kind": "encyclopedia",
+        "quote": "Nel 2014 è stata iscritta nella lista rappresentativa del patrimonio culturale immateriale dell'umanità dell'UNESCO."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Ayyalah (Al-Ayyala)"
   },
@@ -3005,14 +3129,20 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 3,
+    "held_by": 5,
     "against": 0,
     "held": true,
     "witnesses": [
      {
+      "teacher": "Ballet For All",
+      "lesson": "nvRWal9EPmU",
+      "says": "5-6-7-8",
+      "count": 8
+     },
+     {
       "teacher": "Ballet Misfit",
-      "lesson": "FD6bB3Mz7q0",
-      "says": "1-2-3-4-5-6-7-8",
+      "lesson": "-W9aGsVOTlI",
+      "says": "5-6-7-8",
       "count": 8
      },
      {
@@ -3026,6 +3156,12 @@
       "lesson": "ydZjzCjZNcs",
       "says": "1-2-3-4 / 5-6-7-8",
       "count": 8
+     },
+     {
+      "teacher": "kodomo kids",
+      "lesson": "DniZ75pszX4",
+      "says": "1-2-3-4",
+      "count": 4
      }
     ],
     "say_otherwise": []
@@ -3161,7 +3297,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -3226,10 +3363,16 @@
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 3,
-    "held_by": 1,
-    "against": 1,
+    "held_by": 2,
+    "against": 2,
     "held": false,
     "witnesses": [
+     {
+      "teacher": "Cultura Arboledas",
+      "lesson": "hknQaIPAb9U",
+      "says": "1-2-3",
+      "count": 3
+     },
      {
       "teacher": "UNIMINUTO TOLIMA OFICIAL",
       "lesson": "b9COPHYcx4M",
@@ -3238,6 +3381,12 @@
      }
     ],
     "say_otherwise": [
+     {
+      "teacher": "San MateoV",
+      "lesson": "Apc_ecm-oUI",
+      "says": "5-6-7-8 / 1-2-3-4",
+      "count": 8
+     },
      {
       "teacher": "angie motta",
       "lesson": "9gXQBOmXCNw",
@@ -3407,7 +3556,7 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 2,
+    "held_by": 3,
     "against": 0,
     "held": true,
     "witnesses": [
@@ -3421,6 +3570,12 @@
       "teacher": "JR Silva",
       "lesson": "_xO-bojKCJQ",
       "says": "5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "John Sweeney",
+      "lesson": "W13VKofK8HA",
+      "says": "1-2-3-4-5-6-7-8",
       "count": 8
      }
     ],
@@ -3538,7 +3693,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Barynya"
   },
@@ -3660,10 +3816,132 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 6,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 2,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Batuque is a music and dance genre originating from Cape Verde.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+        "kind": "encyclopedia",
+        "quote": "O Batuque (Batuku ou Batuk em crioulo cabo-verdiano) é um género musical, um património cultural e um género de dança de Cabo Verde."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+        "kind": "encyclopedia",
+        "quote": "Le batuque (en créole capverdien batuku /bɐˈtuku/ ou batuk /bɐˈtuk/) est une danse et un genre musical capverdien."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Batuque features a polyrhythmic structure layering a 3-beat rhythm over a 2-beat rhythm.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+        "kind": "encyclopedia",
+        "quote": "De facto, analisando o ritmo, descobre-se que o mesmo é uma sobreposição de um ritmo de 3 tempos sobre um ritmo de 2 tempos."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+        "kind": "encyclopedia",
+        "quote": "En analysant le rythme on découvre qu'il s'agit d'une superposition d'un rythme à 3 temps sur un rythme à 2 temps."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Performers assemble in a circular space called a terreru.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+        "kind": "encyclopedia",
+        "quote": "Numa sessão de batuque, um conjunto de intérpretes (quase sempre unicamente mulheres) organizam-se, havendo uma solista e um coro que desempenha a função de resposta, num cenário chamado terreru."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+        "kind": "encyclopedia",
+        "quote": "Dans une séance de batuque, un ensemble d'interprètes (presque toujours, uniquement des femmes) s'assemblent en cercle dans un scénario qui s'appelle terreru /teˈʀeɾu/."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In the galion movement, dance is executed through body swinging and alternate leg steps.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+        "kind": "encyclopedia",
+        "quote": "Neste primeiro movimento a dança é feita apenas com o oscilar do corpo, com o movimento alternado das pernas a marcar o tempo forte do ritmo."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+        "kind": "encyclopedia",
+        "quote": "Dans ce premier mouvement, la danse est faite seulement avec l'oscillation du corps, avec le mouvement alterné des jambes marquant le tempo."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In the txabéta movement, the da ku tornu dance features hip swinging powered by rapid knee flexions.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+        "kind": "encyclopedia",
+        "quote": "Neste caso, a dança (chamada da ku tornu) é feita com um requebrar das ancas, conseguido através de flexões rápidas dos joelhos, acompanhando o ritmo."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+        "kind": "encyclopedia",
+        "quote": "Dans ce cas-ci, la danse (appelée da ku tornu /dɐ ku ˈtoɾnu/) est faite avec l'oscillation des hanches, réussie à travers des flexions rapides des genoux accompagnant le rythme."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Batuque was banned in urban centers during the Estado Novo policy.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+        "kind": "encyclopedia",
+        "quote": "Hostilizada pela administração colonial e pela Igreja, foi durante a política do Estado Novo que essa repressão foi mais forte. O batuque chegou a ser proibido nos centros urbanos"
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+        "kind": "encyclopedia",
+        "quote": "mais c'est pendant la politique du Estado Novo que les autorités coloniales ont réagi par rapport à ces danses et chants. Le batuque a même été interdit dans les centres urbains"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "tempo": {
     "says": "its music runs at about 85 beats a minute (or half, or double)",
@@ -3941,10 +4219,16 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
+     {
+      "teacher": "DBS Radio",
+      "lesson": "_-OW--MibwE",
+      "says": "5-6-7-8 / 1-2-3-4-5-6-7",
+      "count": 8
+     },
      {
       "teacher": "The Demouchets REACT",
       "lesson": "O_AXXWbtkUA",
@@ -4000,16 +4284,16 @@
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
-    "count": 4,
+    "count": 8,
     "held_by": 1,
     "against": 0,
     "held": false,
     "witnesses": [
      {
       "teacher": "BellyFIT by Leilah",
-      "lesson": "zZ-LJxf3reI",
-      "says": "4-3-2-1 / slow counting",
-      "count": 4
+      "lesson": "4-z_V6CLqio",
+      "says": "1-2-3-4 / 5-6-7-8",
+      "count": 8
      }
     ],
     "say_otherwise": []
@@ -4750,9 +5034,41 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 2,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The Black Bottom originated in New Orleans in the first decade of the 20th century.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Black_bottom",
+        "kind": "encyclopedia",
+        "quote": "Su origen se sitúa en la zona portuaria de Nashville, Tennessee, llamada popularmente black bottom"
+       }
+      ]
+     },
+     {
+      "says": "El primer tema de black botton que se conoce fue compuesto por Perry Bradford en 1907",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Black_Bottom_(dance)",
+        "kind": "encyclopedia",
+        "quote": "Songwriters Gus Horsley and Perry Bradford published their composition \"Original Black Bottom Dance\" in 1926"
+       }
+      ]
+     }
+    ]
    },
    "name": "Black Bottom"
   },
@@ -5301,6 +5617,22 @@
      }
     ]
    },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Borentinos",
+      "lesson": "FlRmJ-ABN_c",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "name": "Bomba"
   },
   "bomba-puerto-rico": {
@@ -5392,10 +5724,47 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 1,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Bon Odori has a history of nearly 600 years as a folk entertainment.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Obon",
+        "kind": "encyclopedia",
+        "quote": "Traditionsgemäß mit einem Tanz-Festival verbunden, besteht das Obon in Japan bereits seit mehr als 500 Jahren."
+       }
+      ]
+     },
+     {
+      "says": "Participants wear yukata, a light cotton kimono, due to the summer heat.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/O-bon",
+        "kind": "encyclopedia",
+        "quote": "Dado que el Bon transcurre en el calor del verano, los participantes tradicionalmente llevan un yukata o kimonos de algodón ligero."
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Obon",
+        "kind": "encyclopedia",
+        "quote": "Das Obon wird in ganz Japan gefeiert, da es in den Sommermonaten stattfindet tragen viele Japaner zum Fest einen Yukata als „leichte Variante“ des traditionellen Kimonos."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Bon Odori"
   },
@@ -6067,20 +6436,39 @@
     ]
    },
    "counted": {
-    "says": "teachers count it aloud to five",
-    "count": 5,
-    "held_by": 1,
-    "against": 0,
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 2,
+    "against": 2,
     "held": false,
     "witnesses": [
+     {
+      "teacher": "Break It Down",
+      "lesson": "3y8Hh4NdtpM",
+      "says": "1-2-3-4",
+      "count": 4
+     },
+     {
+      "teacher": "OneHowto",
+      "lesson": "ivUvtWTK4m8",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": [
      {
       "teacher": "VincaniTV",
       "lesson": "swId_MFHywI",
       "says": "1-2-3-4-5",
       "count": 5
+     },
+     {
+      "teacher": "LearnToDance",
+      "lesson": "i8jkbQ1Leuc",
+      "says": "1-2-3",
+      "count": 3
      }
-    ],
-    "say_otherwise": []
+    ]
    },
    "name": "Breaking"
   },
@@ -6357,7 +6745,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Buchaechum (Fan dance)"
   },
@@ -7264,7 +7653,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to twelve",
@@ -7321,7 +7711,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Cachua"
   },
@@ -7586,10 +7977,57 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 3,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Calabrian tarantella is a generic term to include different musical-dancing expressions spread in Calabrian peninsula.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Tarantella_calabrese",
+        "kind": "encyclopedia",
+        "quote": "La tarantella calabrese o tirantella (più raramente taranteja, anticamente chiamata u sonu) è un termine generico che racchiude le diverse espressioni coreutico-musicali diffuse nella penisola calabrese"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Rhythm is based on terzine with time in 12/8 and sometimes in 6/8.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Tarantella_calabrese",
+        "kind": "encyclopedia",
+        "quote": "Il ritmo è basato su terzine con un tempo in 12/8 e talvolta in 6/8."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "U mastru i ballu ('Master of dance') decide the order of the dancers inside rota managed turns.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Tarantella_calabrese",
+        "kind": "encyclopedia",
+        "quote": "U mastru i ballu (maestro di ballo) si pone al servizio dei danzatori e dei suonatori e decide l'ordine con cui i componenti della rota possono ballare gestendone i turni."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Calabrian tarantella"
   },
@@ -7708,7 +8146,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Calypso (dance)"
   },
@@ -7957,8 +8396,8 @@
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
-    "count": 4,
-    "held_by": 2,
+    "count": 2,
+    "held_by": 3,
     "against": 0,
     "held": true,
     "witnesses": [
@@ -7967,6 +8406,12 @@
       "lesson": "sd2ci6UoMLk",
       "says": "1-2-3-4",
       "count": 4
+     },
+     {
+      "teacher": "REDEVIDA",
+      "lesson": "osqXJc-G8bI",
+      "says": "1-2",
+      "count": 2
      },
      {
       "teacher": "kaká cordovil",
@@ -9327,10 +9772,27 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 7,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The Gay Gordons is a similar dance but lacks the partner change.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Chapelloise",
+        "kind": "encyclopedia",
+        "quote": "Cette danse Aleman's Marsj a également été importée voire adaptée en Écosse sous le nom de Gay Gordons. Les deux danses, chapelloise et Gay Gordons, présentent de très fortes similitudes, mais cette dernière ne comporte pas de changement de"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Chapelloise"
   },
@@ -10207,10 +10669,33 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 1,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The word 'chinelos' is derived from the Nahuatl word 'zineloquie' which means 'disguised.'",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Chinelos",
+        "kind": "encyclopedia",
+        "quote": "Le mot «chinelos» est dérivé du mot nahuatl «zineloquie» qui signifie «déguisé»."
+       }
+      ],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Chinelo",
+        "kind": "encyclopedia",
+        "quote": "comenzando a recibir la denominación de tzinelohua, palabra de etimología náhuatl que quiere decir “movimiento de cadera”, derivando de ella el nombre contemporáneo, el chinelo."
+       }
+      ]
+     }
+    ]
    },
    "name": "Chinelos"
   },
@@ -10730,6 +11215,22 @@
      }
     ]
    },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Ballet Folklorico DFW Academy",
+      "lesson": "e0sJm_Eo0AE",
+      "says": "1-2-3-4-5-6-7-8 and plie",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "name": "Classical Ballet"
   },
   "classical-persian-dance": {
@@ -11078,8 +11579,8 @@
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 6,
-    "held_by": 2,
-    "against": 0,
+    "held_by": 3,
+    "against": 1,
     "held": true,
     "witnesses": [
      {
@@ -11089,13 +11590,26 @@
       "count": 6
      },
      {
+      "teacher": "SwingStreet.nl",
+      "lesson": "-ooQFln488o",
+      "says": "1-2-3-4-5-6 / quick-quick-slow",
+      "count": 6
+     },
+     {
       "teacher": "shaggingdancelessons",
       "lesson": "jBTxhdmfZUM",
       "says": "1-and-2, 3-and-4, 5-and-6",
       "count": 6
      }
     ],
-    "say_otherwise": []
+    "say_otherwise": [
+     {
+      "teacher": "Mary & Christoffer",
+      "lesson": "8maxCpOiUg0",
+      "says": "5-6-7-8",
+      "count": 8
+     }
+    ]
    },
    "tempo": {
     "says": "its music runs at 185-250+",
@@ -11812,10 +12326,16 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 4,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
+     {
+      "teacher": "Country Dance X",
+      "lesson": "MYfVD9l5x3o",
+      "says": "slow-quick-quick-slow-quick-quick / 1-and-2-3-and-4",
+      "count": 4
+     },
      {
       "teacher": "Grant & Shalee - King & Queen of Country Swing",
       "lesson": "_owoRJON-Yk",
@@ -12134,7 +12654,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -13081,10 +13602,42 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "When he was asked to give his final wish, he wanted to dance.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Tanz_von_Osman_Taka",
+        "kind": "encyclopedia",
+        "quote": "Als er nach seinem letzten Wunsch gefragt wurde, habe er tanzen wollen."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In Albania it is mainly danced by Cham Albanians.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Tanz_von_Osman_Taka",
+        "kind": "encyclopedia",
+        "quote": "Der Tanz von Osman Taka (albanisch Vallja çame e Osman Takës oder kurz Vallja Osman Taka) ist ein traditioneller Tanz der Çamen, der Albaner aus dem Epirus, der in ganz Albanien bekannt und beliebt geworden ist."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Dance of Osman Taka"
   },
@@ -13423,10 +13976,57 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The drumming orchestra features a drum played by two people and is connected to Kalenda-Bèlè dances.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Danmyé",
+        "kind": "encyclopedia",
+        "quote": "L'orchestre est habituellement composé d'un tambour (tambou), joué à deux sur la peau et le corps (ti-bwa), et accompagné de chants, parfois improvisés, et de claquements de main modulés. Cette musique est directement reliée à celle des dan"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The martial art features three combat positions ranging from upright to very low.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Danmyé",
+        "kind": "encyclopedia",
+        "quote": "Il existe trois positions de combat : Pozisyon kò doubout : posture debout ; Pozisyon kò ba : posture basse ; Pozisyon kò ba atè : posture très basse"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Municipal regulations strongly repressed Danmye following departmentalization in 1948.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Danmyé",
+        "kind": "encyclopedia",
+        "quote": "La pratique a été fortement réprimée au moment de la départementalisation (1948), de nombreux arrêtés municipaux l'ayant interdite."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Danmye"
   },
@@ -13447,10 +14047,102 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 6,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 0,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The Paraguayan bottle dance is a traditional folk dance from Paraguay.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+        "kind": "encyclopedia",
+        "quote": "La danza de la botella es una danza folclórica tradicional de Paraguay en la que los artistas bailan con botellas de vidrio en equilibrio sobre sus cabezas."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance may have been derived from the galopa folk dance.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+        "kind": "encyclopedia",
+        "quote": "Una teoría es que la danza se derivó de la danza folclórica galopa, que consiste en bailarines que actúan con jarras sobre la cabeza, y los bailarines reemplazan las jarras con botellas de vidrio."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Performances feature female dancers wearing 19th-century rural costumes with ankle-length skirts.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+        "kind": "encyclopedia",
+        "quote": "Los espectáculos de bailes de botellas presentan bailarinas vestidas con trajes rurales del siglo XIX que incluyen una falda hasta los tobillos."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Performances are accompanied by music from the Paraguayan polka genre.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+        "kind": "encyclopedia",
+        "quote": "Las actuaciones suelen ir acompañadas de música del género de la polka paraguaya."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Advanced dancers are able to balance ten or more bottles on their heads.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+        "kind": "encyclopedia",
+        "quote": "El baile puede ser realizado por individuos, parejas o grupos con cada bailarín balanceando una o dos botellas, pero los bailarines más avanzados pueden balancear diez o más botellas sobre sus cabezas."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Bottles are decorated with tricolored ribbons or flowers.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_de_la_botella",
+        "kind": "encyclopedia",
+        "quote": "Las botellas que usan los bailarines suelen estar decoradas con una cinta tricolor que recuerda a la bandera paraguaya o con flores."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Danza de la Botella"
   },
@@ -14487,10 +15179,162 @@
     "statements": 11,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 10,
     "a_source_says_otherwise": 0,
-    "on_one_source": 11,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 1,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Ekikibi is a traditional love dance of the Bakonzo people.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "O ekikibi é uma dança de amor tradicional do povo Bakonzo, que vive nas montes Ruvenzori, no oeste de Uganda e no leste da República Democrática do Congo."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The Bakonzo reside in the Rwenzori Mountains of western Uganda and eastern Democratic Republic of Congo.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "O ekikibi é uma dança de amor tradicional do povo Bakonzo, que vive nas montes Ruvenzori, no oeste de Uganda e no leste da República Democrática do Congo."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Bakonzo communities occupy the districts of Kasese, Bundibugyo, Bunyangabu, and Ntoroko.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "Bakonzo é um grupo étnico bantas localizado na região de Rwenzori em distritos que incluem; Distritos de Kasese, Bundibugyo, Bunyangabu e Ntoroko."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Ekikibi is performed during weddings and festive events to express marital affection.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "A dança é realizada durante casamentos e outras ocasiões festivas e expressa a alegria e o afeto dos noivos."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The choreography is inspired by the movement of fish in water.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "O ekikibi é baseado no movimento dos peixes na água, que o povo bakonzo observava e admirava."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Ekikibi groups typically consist of four men and four women in colorful dress.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "O ekikibi é realizado por um grupo de dançarinos, geralmente composto por quatro homens e quatro mulheres, que usam trajes e adornos coloridos."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The performance is supported by love songs alongside drums, flutes, and rattles.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "A dança é acompanhada por canções de amor, que elogiam os noivos, e por instrumentos musicais, como tambores, flautas e chocalhos."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance integrates steps, jumps, twists, and turns mimicking aquatic motion.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "A dança envolve passos rítmicos, saltos, giros e voltas, que imitam o movimento do peixe."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Dancers exchange gestures and eye contact to convey romantic emotion.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "Os dançarinos também trocam gestos e contato visual, que transmitem seus sentimentos e emoções."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The ritual honors ancestors and deities for protection and marital blessing.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Ekikibi",
+        "kind": "encyclopedia",
+        "quote": "É também uma forma de homenagear os ancestrais e os deuses, que acredita-se que abençoam a união e protegem o casal."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Ekikibi"
   },
@@ -14833,7 +15677,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Estonian folk dance"
   },
@@ -15274,7 +16119,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Faroese chain dance"
   },
@@ -15478,10 +16324,27 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The Tangomarkkinat festival in Seinäjoki has been held annually since 1985 and attracts over 100,000 participants.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Tango_de_Finlandia",
+        "kind": "encyclopedia",
+        "quote": "Uno de los puntos destacados de los veranos finlandeses es el Tangomarkkinat, o festival de tango, celebrado anualmente desde 1985 en Seinäjoki, considerada por los tangueros finlandeses como la segunda ciudad del tango después de Buenos Ai"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Finnish tango"
   },
@@ -15942,6 +16805,22 @@
     "on_one_source": 6,
     "read_on": "2026-12-20",
     "found": []
+   },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 2,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "dancebuddy - So geht tanzen lernen heute!",
+      "lesson": "i-kpOK81I48",
+      "says": "1-2 / zack-zack",
+      "count": 2
+     }
+    ],
+    "say_otherwise": []
    },
    "name": "Foxtrot"
   },
@@ -17210,7 +18089,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Gaur Maria Dance"
   },
@@ -17796,9 +18676,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The gigue was introduced to Quebec by immigrants from the British Isles in the 18th century.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Danse_québécoise",
+        "kind": "encyclopedia",
+        "quote": "C’est avec l’arrivée des vagues d’immigration issues des îles Britanniques au 19e siècle que la gigue s’installe au Québec et prend progressivement la forme qu’on lui connait aujourd’hui."
+       }
+      ]
+     }
+    ]
    },
    "name": "Gigue québécoise"
   },
@@ -18428,7 +19325,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Grida Dance"
   },
@@ -18911,10 +19809,77 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 3,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 3,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The gumboot dance is performed wearing Wellington boots.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Gumboot",
+        "kind": "encyclopedia",
+        "quote": "La danza gumboot o gumboots, también conocida en zulú como isicathulo, es una danza originaria de Sudáfrica en la que los ejecutantes que llevan puestas unas botas de goma realizan rutinas de percusión corporal en las que se incluyen los so"
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+        "kind": "encyclopedia",
+        "quote": "Le Gumboot (de l'anglais Gumboot, « botte de caoutchouc »), parfois nommé Gumboot dancing ou gumboot dance, est un type de danse africaine percussive se pratiquant à l'aide de bottes de caoutchouc."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Many steps and routines are parodies of the officers and guards who controlled the mines.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Gumboot",
+        "kind": "encyclopedia",
+        "quote": "Muchos de los pasos y rutinas son parodias de los oficiales y guardias que controlaban las minas y los cuarteles de los trabajadores."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Der Gummistiefel-Tanz entstand vermutlich Ende des 19. Jahrhunderts unter den Arbeitern in den Goldminen von Johannesburg.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+        "kind": "encyclopedia",
+        "quote": "Cette danse prend son origine au début du XIXe siècle et se développe auprès des mineurs noirs d'Afrique du Sud durant le régime d'Apartheid instauré en 1948."
+       }
+      ]
+     },
+     {
+      "says": "L’album Graceland du chanteur pop américain Paul Simon comporte un morceau intitulé Gumboots.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Gumboot",
+        "kind": "encyclopedia",
+        "quote": "En 1986 se publicó el álbum Graceland del cantante pop estadounidense Paul Simon, que contiene una canción titulada \"Gumboots\"."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Gumboot dance"
   },
@@ -19527,7 +20492,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Hanter Dro"
   },
@@ -20365,10 +21331,57 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 3,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The Chicago Multi-Cultural Dance Center is currently the only studio in the world training dancers in hiplet.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Hiplet",
+        "kind": "encyclopedia",
+        "quote": "El CMDC es actualmente el único estudio en el mundo enfocado a la formación del Hiplet."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Hiplet resembles traditional ballet combined with sharper angles and less restricted movements.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Hiplet",
+        "kind": "encyclopedia",
+        "quote": "El hiplet se parece al ballet tradicional mezclado con ángulos más agudos y menor restricción en los movimientos."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Homer Bryant helps Black dancers express their cultural identity through this art form.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+        "kind": "encyclopedia",
+        "quote": "Homer is helping black dancers express a more contemporary and culturally reflective art form that expresses who they are and where they come from."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Hiplet (dance style)"
   },
@@ -21605,10 +22618,32 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The name 'humppa' was coined by Antero Alpola for a radio show in the 1950s.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Humppa",
+        "kind": "encyclopedia",
+        "quote": "El nombre \"humppa\" fue inventado por Antero Alpola para un programa de radio durante la década de 1950."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Humppa",
+        "kind": "encyclopedia",
+        "quote": "Le nom de humppa est pour la première fois cité par Antero Alpola lors d'une émission de radio dans les années 1950."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "tempo": {
     "says": "its music runs at 110",
@@ -21745,7 +22780,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Hutsulka"
   },
@@ -22126,8 +23162,8 @@
     "witnesses": [
      {
       "teacher": "Fly with Crane",
-      "lesson": "itKgz8WXl44",
-      "says": "5-6-7-8 / 1-2-3",
+      "lesson": "G1aOC_B-XDk",
+      "says": "5-6-7-8 and 1-2-3-4",
       "count": 8
      },
      {
@@ -22170,10 +23206,102 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 5,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 1,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The word itself does not have a literal translation; it is derived from the Zulu verb -cathama, which means 'walking softly', or 'tread carefully'.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Isicathamiya",
+        "kind": "encyclopedia",
+        "quote": "La palabra en sí no tiene una traducción literal; se deriva del verbo zulú -cathama, que significa 'caminar suavemente' o 'pisar con cuidado'."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Isicathamiya",
+        "kind": "encyclopedia",
+        "quote": "Le mot lui-même n'a pas une traduction littérale ; il est dérivé du verbe zoulou -cathama, qui signifie marcher doucement, ou piétiner soigneusement."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Isicathamiya contrasts with an earlier name for Zulu a cappella singing, mbube, meaning 'lion'.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Isicathamiya",
+        "kind": "encyclopedia",
+        "quote": "Isicathamiya contrasta con un nombre anterior para el canto a capela zulú, mbube, que significa 'león'."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Isicathamiya",
+        "kind": "encyclopedia",
+        "quote": "L'isicathamiya diffère d'un autre style plus ancien a cappella zoulou, le mbube, signifiant « lion »."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Isicathamiya choirs are traditionally all male.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Isicathamiya",
+        "kind": "encyclopedia",
+        "quote": "Los coros de Isicathamiya son tradicionalmente masculinos."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Isicathamiya",
+        "kind": "encyclopedia",
+        "quote": "Les chœurs d'isicathamiya sont traditionnellement tous masculins."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The isicathamiya groups dressed in suits, with white gloves, sparkling white shirts, shiny black shoes and red socks.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Isicathamiya",
+        "kind": "encyclopedia",
+        "quote": "Los grupos de isicathamiya vestían traje, con guantes blancos, camisas blancas brillantes, zapatos negros brillantes y calcetines rojos."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Competitions were held all night long due to the number of choirs that would sign up at the start of the evening.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Isicathamiya",
+        "kind": "encyclopedia",
+        "quote": "Las competiciones se celebraban durante toda la noche debido al gran número de coros que se inscribían al comienzo de la velada."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "tempo": {
     "says": "its music runs at about 117 beats a minute (or half, or double)",
@@ -22485,10 +23613,42 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Indonesian President Sukarno banned Western music genres in 1961.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Jaipongan",
+        "kind": "encyclopedia",
+        "quote": "Il a été créé au début des années 1970 à Bandung, capitale administrative et culturelle de la province, par un chorégraphe sundanais, Gugum Gumbira, en réaction à une interdiction par le président Soekarno en 1961 de la musique occidentale,"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Jaipongan made its public debut in 1974.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Jaipongan",
+        "kind": "encyclopedia",
+        "quote": "Lancé en 1974, le jaipongan connut immédiatement un énorme succès."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Jaipongan"
   },
@@ -23129,25 +24289,37 @@
     ]
    },
    "counted": {
-    "says": "teachers count it aloud to three or six",
-    "count": 6,
-    "held_by": 1,
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 2,
+    "held_by": 3,
     "against": 1,
-    "held": false,
+    "held": true,
     "witnesses": [
-     {
-      "teacher": "Dance Insanity",
-      "lesson": "KGYQK-8WUPI",
-      "says": "1-2-3-a-4-5-6",
-      "count": 6
-     }
-    ],
-    "say_otherwise": [
      {
       "teacher": "DanceSport Explained with Mila",
       "lesson": "0axclXYBB4k",
       "says": "1-2-triple-step-triple-step",
       "count": 2
+     },
+     {
+      "teacher": "Passion4dancing",
+      "lesson": "TPm1_QrrjO0",
+      "says": "and-1-and-2-and-3-and-4",
+      "count": 4
+     },
+     {
+      "teacher": "vivaladance",
+      "lesson": "0OzqmKfx0OI",
+      "says": "1-2 / up-down-up-close",
+      "count": 2
+     }
+    ],
+    "say_otherwise": [
+     {
+      "teacher": "Dance Insanity",
+      "lesson": "KGYQK-8WUPI",
+      "says": "1-2-3-a-4-5-6",
+      "count": 6
      }
     ]
    },
@@ -26749,15 +27921,21 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "Comenius Poland Kopernik",
       "lesson": "R_IurVQ-ROU",
       "says": "1-2-3-4-5-6-7-8",
       "count": 8
+     },
+     {
+      "teacher": "ZESPÓŁ HARNAM",
+      "lesson": "px0vhULlQ78",
+      "says": "raz-i-dwa / 1-i-2",
+      "count": 2
      }
     ],
     "say_otherwise": []
@@ -27493,25 +28671,31 @@
     "found": []
    },
    "counted": {
-    "says": "teachers count it aloud to three or six",
-    "count": 3,
-    "held_by": 1,
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 2,
     "against": 1,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
-      "teacher": "kodomo kids",
-      "lesson": "hVwCKCptB4s",
-      "says": "1-2-3",
-      "count": 3
-     }
-    ],
-    "say_otherwise": [
+      "teacher": "Ballet Folklorico DFW Academy",
+      "lesson": "ZlcdCXfKILg",
+      "says": "1-2-3-4 / 5-6-7-8",
+      "count": 8
+     },
      {
       "teacher": "Sofy Amezcua",
       "lesson": "xygZjJXfMk8",
       "says": "1-2-3-4-5-6-7-8 / y se acabó",
       "count": 8
+     }
+    ],
+    "say_otherwise": [
+     {
+      "teacher": "kodomo kids",
+      "lesson": "hVwCKCptB4s",
+      "says": "1-2-3",
+      "count": 3
      }
     ]
    },
@@ -29400,7 +30584,7 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 2,
+    "held_by": 4,
     "against": 0,
     "held": true,
     "witnesses": [
@@ -29411,9 +30595,21 @@
       "count": 8
      },
      {
+      "teacher": "Funky Bros Locking",
+      "lesson": "3HvoBPfhBnU",
+      "says": "5-6-7-8",
+      "count": 8
+     },
+     {
       "teacher": "JoeyTheJAM",
       "lesson": "-l2KbyrPKBo",
       "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Locking - BS",
+      "lesson": "0VKpqF92BAc",
+      "says": "5-6-7-8 / 1-and-2-3-4-5-6-7-8",
       "count": 8
      }
     ],
@@ -29551,10 +30747,72 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 4,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "In the 18th century, Europeans associated the dance with witchcraft.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Lundu",
+        "kind": "encyclopedia",
+        "quote": "Registros da Inquisição do século XVIII revelam que os europeus inicialmente consideravam os gandus e os lundus como formas de feitiçaria."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The umbigada (belly-touch) is a key invitation gesture in the circle dance.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Lundu",
+        "kind": "encyclopedia",
+        "quote": "L'invitation peut être donnée en frappant du pied au sol face à la personne, un mouvement des hanches (umbiga) ou un coup d'épaule à gauche puis à droite."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is still practiced today in the Marajó Island region.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Lundu",
+        "kind": "encyclopedia",
+        "quote": "Le lundu, sous forme de ronde, est encore pratiqué à l'île de Marajó et dans les environs de Belém dans l'État du Pará."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Lundu is considered the ancestor of the Samba and Maxixe.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Lundu",
+        "kind": "encyclopedia",
+        "quote": "Certains musicologues estiment que le lundu, en tant que premier rythme afro-brésilien et fruit d'un mélange de cultures, est à l'origine de la samba (via le maxixe), mais ce point est controversé."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Lundu"
   },
@@ -30260,17 +31518,17 @@
     ]
    },
    "counted": {
-    "says": "teachers count it aloud to three or six",
-    "count": 3,
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 4,
     "held_by": 1,
     "against": 0,
     "held": false,
     "witnesses": [
      {
       "teacher": "Cristian Maldonado Malambo",
-      "lesson": "K4ga7LaE8Ao",
-      "says": "1-2-3-1-2",
-      "count": 3
+      "lesson": "9J5s4AQ-veU",
+      "says": "phonetic / 1-4",
+      "count": 4
      }
     ],
     "say_otherwise": []
@@ -31085,7 +32343,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Maskarada of Soule"
   },
@@ -32329,7 +33588,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -33056,10 +34316,42 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "In the 15th century the moresca was the most frequently cited dance type in written literature.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Morisca",
+        "kind": "encyclopedia",
+        "quote": "Es al siglo XV que la morisca es el baile el más mencionado en las fuentes"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Performers wore bells on their wrists and ankles and darkened their faces to emulate the noise of weapons and depict Moors.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Morisca",
+        "kind": "encyclopedia",
+        "quote": "Los bailadores en dos ordenadas oscurecen su cara y llevaban campanitas en las muñecas y a los tobillos para simular el ruido de las armas."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Moresca"
   },
@@ -33524,10 +34816,27 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 7,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The traditional murga percussion trio includes the bombo, snare drum (redoblante), and clash cymbals (platillos).",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Murga",
+        "kind": "encyclopedia",
+        "quote": "A murga é executada basicamente com instrumentos de percussão (bombo, redoblante  e platillos de entrechoque)."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Murga"
   },
@@ -33776,10 +35085,102 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 6,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 0,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Ndombolo is a Congolese dance that emerged in Kinshasa in the mid-1990s.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Ndombolo",
+        "kind": "encyclopedia",
+        "quote": "Le ndombolo est une danse congolaise apparue à Kinshasa au milieu des années 1990."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "According to guitarist Japonais Maladi, former member of Radja Kula's Station Japana, ndombolo is a slang term referring to a particularly potent variety of cannabis.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Ndombolo",
+        "kind": "encyclopedia",
+        "quote": "Selon le guitariste Japonais Maladi, ancien membre de l'orchestre Station Japana, le mot ndombolo serait de l’argot et désignerait une variété de cannabis particulièrement puissante."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "the first forms of ndombolo were collectively developed by Bouro Mpela, Séguin Mignon and Éric Ndombasi.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Ndombolo",
+        "kind": "encyclopedia",
+        "quote": "Selon les récits les plus fréquemment cités, les premières formes du ndombolo auraient été élaborées collectivement par Bouro Mpela, Séguin Mignon et Éric Ndombasi."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Bouro Mpela is frequently associated with the development of a figure known as the 'square' (équerre)",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Ndombolo",
+        "kind": "encyclopedia",
+        "quote": "Bouro Mpela est régulièrement associé à l'élaboration de la figure appelée « équerre »"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Alain Biongo was among the first to structure an animation centered on the repetition of the word ndombolo",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Ndombolo",
+        "kind": "encyclopedia",
+        "quote": "Selon plusieurs acteurs de l'époque, Alain Biongo aurait été parmi les premiers à structurer une animation articulée autour de la répétition du mot ndombolo"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The spread of ndombolo to the general public is associated with its introduction within the group Wenge Musica in 1996",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Ndombolo",
+        "kind": "encyclopedia",
+        "quote": "La diffusion du ndombolo auprès du grand public est généralement associée à son introduction au sein de Wenge Musica en 1996."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -34158,7 +35559,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Nisiotika"
   },
@@ -34170,7 +35572,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Noh"
   },
@@ -34255,10 +35658,62 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The name Oberek is derived from the Polish word for spinning.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Oberek",
+        "kind": "encyclopedia",
+        "quote": "El nombre \"oberek\" proviene de \"obracać się\" que en polaco significa \"girar\"."
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Oberek",
+        "kind": "encyclopedia",
+        "quote": "Der Name Oberek kommt von dem Verb obracać się, was die Rotation der Tänzer wiedergibt."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "It is the fastest of the five national dances of Poland.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Oberek",
+        "kind": "encyclopedia",
+        "quote": "El oberek, en su forma original, es una danza folclórica polaca y es la más rápida de las cinco danzas nacionales de Polonia."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "It is the second most popular dance in Polish-American music after the polka.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Oberek",
+        "kind": "encyclopedia",
+        "quote": "Después de la polka, ésta es la segunda danza más popular dentro de la música polaco-americana."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Oberek"
   },
@@ -34507,7 +35962,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "tempo": {
     "says": "its music runs at 104-120 bpm depending on regional variant (104 bpm for Kars omal garasaris; 120 ",
@@ -34980,10 +36436,67 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 2,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 4,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The dance originated in Bluefields, Nicaragua in the 17th century.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+        "kind": "encyclopedia",
+        "quote": "Gran Parte de la música tradicional del Palo de Mayo afro-caribeña que se originó en la ciudad de Bluefields en el siglo XVIII."
+       }
+      ]
+     },
+     {
+      "says": "The music is an electric reworking of Creole acoustic folk music called mento.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+        "kind": "encyclopedia",
+        "quote": "Durante el baile, se toca música del ritmo musical ahora conocido como Palo de Mayo que es una reelaboración eléctrica del ritmo musical criollo llamado mento (acústico folk)."
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Palo_de_Mayo",
+        "kind": "encyclopedia",
+        "quote": "Die Palo de Mayo-Musik ist eine elektrische Umarbeitung kreolischer akustischer Volksmusik, die als Mento bezeichnet wird."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Modern instruments include electric guitar, bass, and portable organ.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+        "kind": "encyclopedia",
+        "quote": "En la actualidad, un típico conjunto musical de Palo de Mayo se incluyen instrumentos musicales como tambores tap, secciones de cuerno, guitarra eléctrica, bajo eléctrico y el órgano eléctrico portátil."
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Palo_de_Mayo",
+        "kind": "encyclopedia",
+        "quote": "Zu den Instrumenten eines Palo de Mayo-Ensembles gehören Stepptanz-Trommeln (englisch tap drums), Bläsersektion, E-Gitarre, E-Bass und tragbare elektrische Orgel."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Palo de Mayo"
   },
@@ -35141,7 +36654,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Panthi"
   },
@@ -35214,10 +36728,42 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Panyembrama was created by I Wayan Berata and first performed in 1971.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Panyembrama",
+        "kind": "encyclopedia",
+        "quote": "Panyembrama est une forme de danse balinaise laïque chorégraphiée par I Wayan Berata et représentée pour la première fois en 1971."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The performance begins with dancers kneeling as if praying.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Panyembrama",
+        "kind": "encyclopedia",
+        "quote": "Pour ouvrir la danse panyembrama, les interprètes s'agenouillent, comme pour prier."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Panyembrama"
   },
@@ -35250,10 +36796,27 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Para Para is a synchronized dance that originated in Japan.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Para_Para",
+        "kind": "encyclopedia",
+        "quote": "Le Para Para (パラパラ), également écrit Para-Para ou ParaPara, est une danse de groupe synchronisé populaire au Japon."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -35449,10 +37012,122 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 6,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 2,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Pas de quatre is a French term meaning 'step of four', identifying a ballet dance for four people.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Pas_de_quatre_(ballet)",
+        "kind": "encyclopedia",
+        "quote": "Pas de quatre es un término francés usualmente referido al ballet entre cuatro bailarines, literalmente significa \"paso de cuatro\"."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Pas_de_quatre",
+        "kind": "encyclopedia",
+        "quote": "Pas de quatre est un terme utilisé pour identifier une danse de ballet exécutée par et pour quatre personnes."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "They are usually plotless dances performed as divertissements, though narrative versions also exist.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Pas_de_quatre",
+        "kind": "encyclopedia",
+        "quote": "Les pas de quatre sont généralement des danses sans intrigue exécutées comme divertissements dans le cadre d'une œuvre plus vaste ."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Jules Perrot's 1845 Pas de Quatre was danced by Lucile Grahn, Carlotta Grisi, Fanny Cerrito, and Marie Taglioni.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Pas_de_quatre_(ballet)",
+        "kind": "encyclopedia",
+        "quote": "1845: Pas de quatre, el primer ballet coreografiado por Jules Perrot con música de Cesare Pugni. Fue realizado por Lucile Grahn, Carlotta Grisi, Fanny Cerrito, y Marie Taglioni"
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Pas_de_quatre",
+        "kind": "encyclopedia",
+        "quote": "1845 : Pas de Quatre, chorégraphie de Jules Perrot, musique de Cesare Pugni. Le pas de quatre a été créé par Lucile Grahn, Carlotta Grisi, Fanny Cerrito et Marie Taglioni."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In the 1895 Swan Lake Danse des petits cygnes, four dancers with cross-linked hands perform precise, dazzling footwork.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Pas_de_quatre_(ballet)",
+        "kind": "encyclopedia",
+        "quote": "1895: Pas de quatre de los pequeños cisnes o Danza de los pequeños cisnes, en el segundo acto del ballet El lago de los cisnes, coreografía de Lev Ivanov, música de Piotr Ilich Chaikovski. Con las manos entrelazadas, las cuatro bailarinas, "
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Raymonda in 1898 included a variation for four male dancers choreographed by Marius Petipa to music by Alexander Glazunov.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Pas_de_quatre_(ballet)",
+        "kind": "encyclopedia",
+        "quote": "1898: En el ballet Raymonda, coreografía de Marius Petipa, música de Alexander Glazunov. Variation pour quatre danseurs (Variación para cuatro bailarines), en Pas classique hongrois del tercer acto. Fue interpretado por primera vez por Serg"
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Pas_de_quatre",
+        "kind": "encyclopedia",
+        "quote": "1898 : Raymonda, chorégraphie de Marius Petipa, musique d'Alexandre Glazounov. Variation pour quatre danseurs, in: Pas classique hongrois, acte 3, créé par Serge Legat, Georgi Kyasht, Nikolai Legat et Alexandre Gorski."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "José Limón based his 1949 work The Moor's Pavane on Shakespeare's Othello for a cast of four dancers.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Pas_de_quatre_(ballet)",
+        "kind": "encyclopedia",
+        "quote": "1949: La pavana del Moro, coreografía de José Limón, música de Henry Purcell. Basado en el Otelo de Shakespeare. El elenco original estaba formado por Limon (El Moro), Betty Jones (Desdémona), Lucas Hoving (Tiago) y Pauline Koner (Emilia)."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Pas_de_quatre",
+        "kind": "encyclopedia",
+        "quote": "1949 : The Moor's Pavane, chorégraphie de José Limón, musique de Henry Purcell, d'après Othello de Shakespeare. Créé par José Limón (The Moor), Betty Jones (Desdemona), Lucas Hoving (Iago) et Pauline Koner (Emilia)."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "pas de quatre"
   },
@@ -35501,10 +37176,16 @@
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 3,
-    "held_by": 1,
+    "held_by": 2,
     "against": 1,
-    "held": false,
+    "held": true,
     "witnesses": [
+     {
+      "teacher": "De Danza Por Colombia",
+      "lesson": "2rxt1eKwnw8",
+      "says": "1-2-3",
+      "count": 3
+     },
      {
       "teacher": "Edison Anchundia (Danza Patrimonial)",
       "lesson": "p2Af4_KVWqI",
@@ -36503,10 +38184,87 @@
     "statements": 9,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 9,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 4,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Plena originated in Barrio San Antón, Ponce, around 1900 and drew influence from bomba.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Plena",
+        "kind": "encyclopedia",
+        "quote": "La plus populaire est que la plena est née à Ponce, sur la côte du sud de Porto Rico, vers 1920, comme le suggère la plena populaire : San Antón."
+       }
+      ]
+     },
+     {
+      "says": "Sung lyrics were added to plena in 1907 after beginning as an instrumental genre.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Plena_(Puerto_Rico)",
+        "kind": "encyclopedia",
+        "quote": "En un primer momento, fue una expresión instrumental que se valía de guitarra, acordeón y pandero hasta que en 1907, el canto se añadió."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Singing and dancing of plena took place in bars called cafetines that frequently doubled as brothels.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Plena",
+        "kind": "encyclopedia",
+        "quote": "O canto e a dança da plena geralmente ocorriam em cafetinas, bares que frequentemente viravam bordéis e onde a socialização inter-racial e os encontros sexuais eram liberados."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Three sizes of panderetas are used in plena: the seguidor, the punteador, and the requinto.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Plena_(Puerto_Rico)",
+        "kind": "encyclopedia",
+        "quote": "La plena se comenzó a tocar con panderos e instrumentos puramente autóctonos de Borinquen como es el caso de los tambores \"seguidor\", \"punteador\" y \"quinto\" o \"requinto\", con afinaciones baja, media y alta."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Plena continues to be played throughout Puerto Rico, especially during Christmas and civic protests.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Plena",
+        "kind": "encyclopedia",
+        "quote": "A plena é tocada em toda a parte de Porto Rico, especialmente em ocasiões especiais, como a época de Natal, e como pano de fundo musical para protestos cívicos, devido ao seu uso tradicional como veículo de comentário social."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -36682,8 +38440,8 @@
      },
      {
       "teacher": "Taufiq Hidayat",
-      "lesson": "TFcO2JVApcc",
-      "says": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+      "lesson": "GunxFPICtGM",
+      "says": "5-6-7-8 and 1-2-3-4-5-6-7-8",
       "count": 8
      },
      {
@@ -36730,10 +38488,27 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Sid Vicious claimed that he invented the pogo sometime around 1976 at punk shows in the early days of London's punk scene.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Pogo_(danza)",
+        "kind": "encyclopedia",
+        "quote": "Nel documentario The Filth and the Fury, il bassista dei Sex Pistols, Sid Vicious, sostenne di aver inventato il pogo intorno al 1976, all'alba della nascita della scena punk londinese."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Pogo"
   },
@@ -37063,10 +38838,16 @@
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 3,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
+     {
+      "teacher": "ZESPÓŁ HARNAM",
+      "lesson": "NHSAXnBOIK8",
+      "says": "1-2-3 / 2-2-3",
+      "count": 3
+     },
      {
       "teacher": "Нам подходит",
       "lesson": "iJuZAITH4oc",
@@ -37129,7 +38910,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Polska (Sweden)"
   },
@@ -37248,7 +39030,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "tempo": {
     "says": "its music runs at about 100 beats a minute (or half, or double)",
@@ -37285,6 +39068,28 @@
     "on_one_source": 8,
     "read_on": "2026-12-28",
     "found": []
+   },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 2,
+    "against": 0,
+    "held": true,
+    "witnesses": [
+     {
+      "teacher": "POLO DO CONHECIMENTO",
+      "lesson": "3zgjN0Ubrkg",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Versa-Style Street Dance Company",
+      "lesson": "4inzEiYOd-8",
+      "says": "1-2",
+      "count": 2
+     }
+    ],
+    "say_otherwise": []
    },
    "tempo": {
     "says": "its music runs at 90–120",
@@ -37543,9 +39348,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 12,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The dance is performed to instruments like the udukku and thakil.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Pulikali",
+        "kind": "encyclopedia",
+        "quote": "On the fourth day of Onam celebrations (Naalaam Onam or chathayam), performers painted like tigers and leopards in bright yellow, red, and black shake their bellies and dance to the beats of instruments like the chenda and chengila."
+       }
+      ]
+     }
+    ]
    },
    "name": "Puli Kali"
   },
@@ -37697,10 +39519,87 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 5,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 1,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The Panamanian punto is a Hispanic musical genre which includes melodic and choreographic form.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+        "kind": "encyclopedia",
+        "quote": "El punto es un baile y género musical autóctono de Panamá que incluye en su estructura la forma melódica y la coreográfica."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "It is performed as an intermission between other dances or music at a party or event.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+        "kind": "encyclopedia",
+        "quote": "Se baila más bien como una demostración atractiva entre los minutos de descanso de un baile, para regalo de los ojos y goce del espíritu de la concurrencia a una fiesta."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance begins with the male kneeling with his left knee on the floor.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+        "kind": "encyclopedia",
+        "quote": "Al iniciar el baile el hombre debe estar inclinado en el piso con la rodilla izquierda en el piso y la rodilla derecha arriba y agarrándole la mano a la mujer."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The punto's characteristic 6/8 time corresponds, in terms of classical rhythms, to an iambic dipodia.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+        "kind": "encyclopedia",
+        "quote": "Su compás característico es el de 6/8, que corresponde, en términos de rítmica clásica, a una dipodia yámbica."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In the Punto de Mejorana, men move outside the circle, which is a striking difference from other dances of this type.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Punto_panameño",
+        "kind": "encyclopedia",
+        "quote": "Llama también la atención el hecho de que los varones son los que van por fuera del círculo y no las mujeres, posición que no se observa en los otros bailes de este tipo."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -38443,7 +40342,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -38678,7 +40578,7 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 2,
+    "held_by": 5,
     "against": 0,
     "held": true,
     "witnesses": [
@@ -38691,6 +40591,24 @@
      {
       "teacher": "Dancing Deb",
       "lesson": "5fVGXPYsiYY",
+      "says": "5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Dancing for Dunces",
+      "lesson": "8pCVPGGI4ow",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Fly with Crane",
+      "lesson": "Uxi56vd9PmA",
+      "says": "5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Jessie D. Chan",
+      "lesson": "0xLlzXuQbVI",
       "says": "5-6-7-8",
       "count": 8
      }
@@ -38778,15 +40696,33 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 1,
+    "held_by": 4,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "Howcast",
       "lesson": "D4_0HZ0UnGg",
       "says": "1-2-3-and-4-and-5-6-7-and-8",
       "count": 8
+     },
+     {
+      "teacher": "OneHowto",
+      "lesson": "XQJLt9I7nK4",
+      "says": "5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Sara Prada",
+      "lesson": "VAf9o6qmkKQ",
+      "says": "1-2-3-4 / 1-2-3-4-5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Yopi Quintero",
+      "lesson": "8ITZf0hkBiw",
+      "says": "1-and-2-and",
+      "count": 2
      }
     ],
     "say_otherwise": []
@@ -38869,7 +40805,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -39595,10 +41532,72 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Russian folk dance has been documented since at least the 10th century.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+        "kind": "encyclopedia",
+        "quote": "Muchas danzas rusas se conocieron a partir del siglo X."
+       },
+       {
+        "source": "https://it.wikipedia.org/wiki/Danza_popolare_russa",
+        "kind": "encyclopedia",
+        "quote": "Molte danze russe sono note almeno dal X secolo."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The color red is a central element of the costumes due to its cultural link to beauty.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+        "kind": "encyclopedia",
+        "quote": "The color red is incorporated into many of the costumes because it is associated with beauty in Russian tradition."
+       },
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+        "kind": "encyclopedia",
+        "quote": "El color rojo se incorpora en muchos de los trajes porque está asociado con la belleza en la tradición rusa."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The music for these dances is characterized by its shifting intensity between soft and aggressive.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+        "kind": "encyclopedia",
+        "quote": "Both furious and gentle music is the basis for Russian dances."
+       },
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+        "kind": "encyclopedia",
+        "quote": "La base de los bailes de danza rusa es la música suave y furiosa."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -40530,9 +42529,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "La primera grabacion discografica fue realizada por el dueto Garzon y Collazos en los anos 1980.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Sanjuanero",
+        "kind": "encyclopedia",
+        "quote": "recorded for the first time in the 1950s by the duo Garzon y Collazos."
+       }
+      ]
+     }
+    ]
    },
    "name": "Sanjuanero"
   },
@@ -41122,6 +43138,22 @@
      }
     ]
    },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Jessie D. Chan",
+      "lesson": "9_eWqyLGhio",
+      "says": "the teacher counts using standard 1-2-3-4-5-6-7-8 phrasing",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "name": "Scottish country dance"
   },
   "scottish-sword-dances": {
@@ -41130,9 +43162,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Legend suggests the dance originated with Noah, who crossed two vines and danced over them while his piper played.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Gillie_Callum",
+        "kind": "encyclopedia",
+        "quote": "Mit dem Tanz sind zahlreiche unbelegte Überlieferungen verbunden. So soll der Tanz auf Malcolm Canmore zurückgehen, der nach dem Sieg über einen von Macbeths Offizieren im Jahr 1054 sein Schwert quer über das des Besiegten legte und darüber"
+       }
+      ]
+     }
+    ]
    },
    "tempo": {
     "says": "its music runs at 104-144",
@@ -41347,6 +43396,22 @@
      }
     ]
    },
+   "counted": {
+    "says": "teachers count it aloud to three or six",
+    "count": 3,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "FOLK DEL CALZINO SPAIATO",
+      "lesson": "zBWroYxikEc",
+      "says": "1-2-3 / tacco-punta-tacco / bien parado",
+      "count": 3
+     }
+    ],
+    "say_otherwise": []
+   },
    "name": "Seguidilla"
   },
   "seis": {
@@ -41485,10 +43550,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Semba derives its name from massemba, meaning a touch of belly buttons.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Semba",
+        "kind": "encyclopedia",
+        "quote": "El nombre de Semba viene del idioma kimbundu y significa 'ombligo’, “La danza del ombligo\"."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Semba is the direct predecessor to kizomba and kuduro.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Semba",
+        "kind": "encyclopedia",
+        "quote": "O semba é um antecessor direto da kizomba e do kuduro."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -42041,9 +44138,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The dance for siguiriyas was first introduced by Vicente Escudero in 1940.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Seguiriya",
+        "kind": "encyclopedia",
+        "quote": "Der Erste, der sich an eine tänzerische Interpretation der Seguiriya wagte, war in den 1930er Jahren Vicente Escudero (1888–1980)"
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to twelve",
@@ -42173,13 +44287,75 @@
   },
   "sipi-tau": {
    "said": {
-    "statements": 13,
+    "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 4,
     "a_source_says_otherwise": 0,
-    "on_one_source": 13,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "A war dance was introduced to Tonga from Wallis and Futuna in the nineteenth century.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Kailao",
+        "kind": "encyclopedia",
+        "quote": "Toutefois, au XIXe siècle, une danse de guerre chantée fut introduite aux Tonga depuis les îles voisines Wallis et Futuna."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The Sipi Tau is performed without clubs or sticks because it was deemed more suitable for non-ceremonial environments.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Kailao",
+        "kind": "encyclopedia",
+        "quote": "Durante a década de 1980, a equipa deixou de apresentar o kailao e passou a utilizar o Sipi Tau, executado sem bastões, por ser considerado mais apropriado para o ambiente desportivo."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The current rugby union Sipi Tau lyrics were first presented at the 2011 Rugby World Cup.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Kailao",
+        "kind": "encyclopedia",
+        "quote": "A letra atualmente utilizada foi apresentada pela primeira vez durante a Copa do Mundo de Rugby de 2011."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The sequences of movement are signaled and named by a lead dancer.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Kailao",
+        "kind": "encyclopedia",
+        "quote": "La secuencia de movimientos que es realizada por el grupo es mostrada por el bailarín principal, quien da el nombre de la secuencia, y marca cuando se la debe realizar."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to five",
@@ -43599,15 +45775,21 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "Dancing Deb",
       "lesson": "kt5C7kQYe2U",
       "says": "5-6-7-8 / 1-2-3-4",
       "count": 8
+     },
+     {
+      "teacher": "Jessie D. Chan",
+      "lesson": "C3W6L8f9fGk",
+      "says": "1-2-3-4",
+      "count": 4
      }
     ],
     "say_otherwise": []
@@ -44362,10 +46544,27 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The dance is performed across an extensive area of Campania, from Caserta and the Volturno valley to Nola, Sarno, and the Amalfi coast.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Tammurriata",
+        "kind": "encyclopedia",
+        "quote": "Viene eseguita in una vasta zona che va dalla bassa valle del Volturno, il casertano, l'agro giuglianese, l'area circumvesuviana, sino all'Agro Nocerino, il nolano ed alla Costiera amalfitana."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Tammurriata"
   },
@@ -44446,10 +46645,42 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The dance is performed in line or circle formations with interlocked pinkies, or in partner formations shoulder-to-shoulder with arms around waists.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Tamzara",
+        "kind": "encyclopedia",
+        "quote": "Le tamzara se danse en ligne ou en cercle, les danseurs se tenant par le petit doigt. Il existe une version du tamzara dansée par un homme et une ou deux femmes se tenant épaule contre épaule, les bras enlaçant la taille des partenaires."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In the Sharur region of Nakhchivan, the meaning of the dance translates to 'half golden'.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Tamzara",
+        "kind": "encyclopedia",
+        "quote": "O significado desta dança, que é famosa nas aldeias de Charchibogan, Chomakhtur e outras aldeias da região de Xarur, é “Gizili tanbatan” (meio dourado) em tradução à letra"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -44787,7 +47018,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Taquirari"
   },
@@ -45498,7 +47730,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -45636,9 +47869,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Bill Brandt took a famous photograph titled 'Dancing the Lambeth Walk' showing girls dancing in high heels.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Lambeth_Walk",
+        "kind": "encyclopedia",
+        "quote": "Eins der bekanntesten Fotos des englischen Fotografen Bill Brandt trägt den Titel „East End Girl Dancing the Lambeth Walk“."
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -45954,10 +48204,72 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 3,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 3,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Tinikling originated in Palo, Leyte, prior to Spanish colonization.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Tinikling",
+        "kind": "encyclopedia",
+        "quote": "Tinikling (escrito tradicionalmente tiniclín) es un baile tradicional filipino que se originó durante la época colonial española."
+       }
+      ]
+     },
+     {
+      "says": "The dance imitates the movement of the tikling bird.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Tinikling",
+        "kind": "encyclopedia",
+        "quote": "Die Tänzer ahmen bei diesem Tanz die Bewegungen des Tikling nach, indem ihre Bewegungen den Gang dieses Vogels imitieren, wie er mit seinen langen Stelzen zwischen den Gräsern stolziert, sowie die Art, wie er über Äste rennt oder Bambusfall"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is traditionally accompanied by rondalla music.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Tinikling",
+        "kind": "encyclopedia",
+        "quote": "Tradicionalmente, se baila con la música de una rondalla, un tipo de serenata tocada por un conjunto de instrumentos de cuerda que se originó en España en la Edad Media."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is used in the United States as an aerobic exercise.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Tinikling",
+        "kind": "encyclopedia",
+        "quote": "Hoy en día, el tinikling se enseña por todo Estados Unidos. Se utiliza como un ejercicio de aeróbicos en las clases de educación física en el colegio."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Tinikling"
   },
@@ -46240,10 +48552,77 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 3,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 3,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Toprock is a standing dance technique used as an opening display in breakdancing.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Toprock",
+        "kind": "encyclopedia",
+        "quote": "Les toprocks représentent l'ensemble des pas de danses debout réalisé par les B-boys/B-girls (danseurs de breakdance) avant d'aller au sol."
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/Toprock",
+        "kind": "encyclopedia",
+        "quote": "No break dance, o toprock é uma técnica de dança onde o dançarino (breaker: b-boy ou b-girl) realiza em pé uma sequencia de passos movimentando os pés, servindo como demonstração de estilo e abertura/aquecimento para as para as manobras mai"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The style originated in New York City during the 1970s.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Toprock",
+        "kind": "encyclopedia",
+        "quote": "Sviluppatosi alla fine degli  anni 60, il Toprock è frutto dell'influenza di artisti afro-americani come James Brown, Sammy Davis Jr. e di passi derivati dalla Salsa e dalla Rumba."
+       }
+      ]
+     },
+     {
+      "says": "Toprock incorporates influences from various dance forms including salsa and tap.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Toprock",
+        "kind": "encyclopedia",
+        "quote": "Le genre mélange des pas de salsa, de danse africaine et de claquettes."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Toprock allows dancers to demonstrate rhythm and style.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Toprock",
+        "kind": "encyclopedia",
+        "quote": "permitindo demonstrar coordenação, flexibilidade, ritmo e estilo."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -46286,10 +48665,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "Gwoka was recognized by UNESCO in 2014.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Gwoka",
+        "kind": "encyclopedia",
+        "quote": "El gwoka guadalupeño fue designado como Patrimonio Cultural Inmaterial de la Humanidad por la Unesco el 26 de noviembre de 2014."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The music is played on drums made from recycled meat kegs.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Gwoka",
+        "kind": "encyclopedia",
+        "quote": "La caisse de résonance du ka est un tonneau de bois. Matériau de récupération au temps de l'esclavage, il servait à conditionner la viande salée ou le vin."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Toumblak"
   },
@@ -46298,10 +48709,32 @@
     "statements": 5,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The tourdion was frequently danced as a follow-up to the basse danse.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Tourdion",
+        "kind": "encyclopedia",
+        "quote": "The dance was accompanied frequently by the basse danse"
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Tourdion",
+        "kind": "encyclopedia",
+        "quote": "Le tourdion (ou tordion) est une danse de couple rapide, légèrement sautée, constituant l'un des éléments de la basse danse."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Tourdion"
   },
@@ -46469,10 +48902,27 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 7,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The polka expanded among Belarusians during the 1850s and assimilated into the national culture.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Polca",
+        "kind": "encyclopedia",
+        "quote": "Em 1850 a Polca chega também a Belarus, se transformando em cultura nacional."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Trasucha"
   },
@@ -46769,10 +49219,47 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The tropak is a traditional East Slavic folk dance of Russian and Ukrainian origin.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Trepak",
+        "kind": "encyclopedia",
+        "quote": "Trepak (en ruso: Трепак, en español: Trepak; en ucraniano: Трoпак, Трiпак) es una danza folclórica tradicional de Rusia y Ucrania que se extendió por el Imperio ruso."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Trepak",
+        "kind": "encyclopedia",
+        "quote": "Le trepak (russe : трeпак) ou tropak (ukrainien : трoпак) est une danse traditionnelle russe et ukrainienne."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "It was traditionally performed by itinerant blind kobzars on banduras and kobzas.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Trepak",
+        "kind": "encyclopedia",
+        "quote": "O Trepak foi uma das danças instrumentais tradicionais tocadas por músicos itinerantes cegos chamados kobzars em suas banduras e kobzas."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "tropak"
   },
@@ -47072,27 +49559,26 @@
     ]
    },
    "counted": {
-    "says": "teachers count it aloud to three or six",
-    "count": 3,
-    "held_by": 1,
-    "against": 1,
-    "held": false,
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 4,
+    "held_by": 2,
+    "against": 0,
+    "held": true,
     "witnesses": [
      {
       "teacher": "Corso Gitamo I Gypsy Dance",
-      "lesson": "lw5yWyhMZ74",
-      "says": "1-2-3",
-      "count": 3
-     }
-    ],
-    "say_otherwise": [
+      "lesson": "48TxITxpIb0",
+      "says": "1-2-3-4",
+      "count": 4
+     },
      {
       "teacher": "SergeyKuzovchikov",
       "lesson": "XicfyLrBnrU",
       "says": "1-2-3-4",
       "count": 4
      }
-    ]
+    ],
+    "say_otherwise": []
    },
    "name": "Tsyganochka"
   },
@@ -47257,7 +49743,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "tempo": {
     "says": "its music runs at 90–120",
@@ -47637,7 +50124,7 @@
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
-    "count": 8,
+    "count": 7,
     "held_by": 2,
     "against": 0,
     "held": true,
@@ -47650,9 +50137,9 @@
      },
      {
       "teacher": "Online Kizomba School",
-      "lesson": "Jj5B4Uzd6ok",
-      "says": "1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8",
-      "count": 8
+      "lesson": "1N4-Nw2k3Hc",
+      "says": "1-2-3-4-5-6-7-and",
+      "count": 7
      }
     ],
     "say_otherwise": []
@@ -47735,13 +50222,19 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 4,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "Nail Kakhramanov",
       "lesson": "C2qgSPolxes",
+      "says": "1-2-3-4",
+      "count": 4
+     },
+     {
+      "teacher": "_safarov_ali",
+      "lesson": "9i-HMG-PXK8",
       "says": "1-2-3-4",
       "count": 4
      }
@@ -47965,10 +50458,87 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 3,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 5,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The name verbunkos is derived from the German word Werbung, meaning recruitment.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Verbunkos",
+        "kind": "encyclopedia",
+        "quote": "O nome provém da palavra alemã \"Werben\" que significa \"alistar-se na Marinha\"; verbunkos é o recrutador."
+       }
+      ]
+     },
+     {
+      "says": "János Bihari was a Romani violinist who composed 84 surviving works and played at the Congress of Vienna in 1814.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Verbunkos",
+        "kind": "encyclopedia",
+        "quote": "El compositor gitano János Bihari es el más conocido compositor e intérprete de verbunkos. Se conservan 84 composiciones de su mano. Bihari fue un gran violinista durante toda su vida y tocó en la corte de Viena durante el Congreso de Viena"
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/Verbunkos",
+        "kind": "encyclopedia",
+        "quote": "O compositor cigano János Bihari é o mais conhecido compositor e intérprete de verbunkos. Há 84 composições conhecidas da sua autoria. Bihari foi um grande violinista durante toda a sua vida e tocou na corte de Viena durante o Congresso de "
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The verbunkos style heavily influenced the operas Hunyadi László and Bánk bán by Ferenc Erkel.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Verbunkos",
+        "kind": "encyclopedia",
+        "quote": "Las óperas más exitosas fueron las de Ferenc Erkel, principalmente László Hunyadi y Bánk bán, que fueron fuertemente influidas por este género."
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/Verbunkos",
+        "kind": "encyclopedia",
+        "quote": "As óperas de maior êxito foram as de Ferenc Erkel (nomeadamente as óperas László Hunyadi e Bánk bán) foram fortemente influenciadas por este género."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Béla Bartók titled the first movement of his 1938 trio Contrasts 'Verbunkos'.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Verbunkos",
+        "kind": "encyclopedia",
+        "quote": "Los Contrastes de Béla Bartók (1938), un trío para clarinete, piano y violín, consisten en tres movimientos de los cuales el primero se conoce como Verbunkos."
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/Verbunkos",
+        "kind": "encyclopedia",
+        "quote": "Os Contrastes de Béla Bartók (1938), um trio para clarinete, piano e violino consistem em três movimentos dos quais o primeiro é conhecido como Verbunkos."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Verbunkos"
   },
@@ -48102,6 +50672,22 @@
       "say_otherwise": []
      }
     ]
+   },
+   "counted": {
+    "says": "teachers count it aloud to three or six",
+    "count": 6,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "dancebuddy - So geht tanzen lernen heute!",
+      "lesson": "e_DvEcyPsik",
+      "says": "1-2-3-4-5-6",
+      "count": 6
+     }
+    ],
+    "say_otherwise": []
    },
    "tempo": {
     "says": "its music runs at 180",
@@ -48240,7 +50826,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "name": "Vira"
   },
@@ -48651,8 +51238,8 @@
     "witnesses": [
      {
       "teacher": "DanceWithAbby",
-      "lesson": "Z5ZKDmc6sNE",
-      "says": "5-6-7-8",
+      "lesson": "JafLwH2i1ig",
+      "says": "1-2-3-4-5-6-7-8",
       "count": 8
      },
      {
@@ -48975,7 +51562,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -49071,10 +51659,67 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 3,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "In 1988, West Coast Swing was pronounced the Official State Dance of California.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/West_coast_swing",
+        "kind": "encyclopedia",
+        "quote": "En 1988, el west coast swing se pronunció como el baile estatal oficial de California.​"
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/West_Coast_Swing",
+        "kind": "encyclopedia",
+        "quote": "Em 1988, West Coast Swing foi batizada como a Dança Oficial da Califórnia."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The follower travels back and forth in the slot, while the leader moves only minimally.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/West_coast_swing",
+        "kind": "encyclopedia",
+        "quote": "El follower se desplaza de un extremo al otro del slot, mientras que el leader se mueve una cantidad mínima, apartándose hacia los lados para dejar pasar al follower, que ligeramente roza contra él cada vez que lo pasa.​"
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/West_Coast_Swing",
+        "kind": "encyclopedia",
+        "quote": "Der Follower bewegt sich entlang des Slots, während der Leader stationär in der Mitte des Slots bleibt und diesen nur verlässt, um den Follower passieren zu lassen."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Skippy Blair credits Jim Bannister, editor of the Herald American newspaper in Downey, California, for suggesting the name West Coast Swing.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/West_coast_swing",
+        "kind": "encyclopedia",
+        "quote": "Blair le da crédito a Jim Bannister, editor del periódico Herald American en Downey, California, por sugerir el nombre west coast swing.​"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -49476,9 +52121,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The name originates from the juco instrument which sounds 'xuc, xuc' when played.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Xuc",
+        "kind": "encyclopedia",
+        "quote": "O nome \"xuc\", origina-se de um instrumento salvadorenho chamado juco ou juque, um instrumento de sopro típico, que soa \"xuc, xuc\" quando tocado."
+       }
+      ]
+     }
+    ]
    },
    "name": "Xuc"
   },
@@ -50125,10 +52787,27 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-31",
+    "found": [
+     {
+      "says": "The name zamba refers to the colonial term zambo, denoting mixed Amerindian and African ancestry.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Zamba_(Tanz)",
+        "kind": "encyclopedia",
+        "quote": "Der Name „Zamba“ bezieht sich auf eine koloniale Bezeichnung für Zambo (Menschen, die Nachkommen von Indianern und Afrikanern sind)."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -50821,5 +53500,5 @@
    "name": "Zydeco (dance)"
   }
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

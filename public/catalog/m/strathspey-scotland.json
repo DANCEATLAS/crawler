@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 2,
   "one_witness": 12,
-  "missing": 16
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,10 +59,11 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Dancing Deb, in a filmed lesson"
+    "the teacher Dancing Deb, in a filmed lesson",
+    "the teacher Jessie D. Chan, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -81,44 +82,45 @@
    "state": "held",
    "value": [
     {
-     "step": "Basic setting step",
+     "step": "Setting",
+     "counts": "8 counts",
+     "teacher": "Jessie D. Chan",
+     "lesson": "22H1HZ9dDkg"
+    },
+    {
+     "step": "Right hands across",
+     "counts": "8 counts",
+     "teacher": "Jessie D. Chan",
+     "lesson": "22H1HZ9dDkg"
+    },
+    {
+     "step": "Left hands across",
+     "counts": "8 counts",
+     "teacher": "Jessie D. Chan",
+     "lesson": "22H1HZ9dDkg"
+    },
+    {
+     "step": "Advance and retire",
+     "counts": "4 counts",
+     "teacher": "Jessie D. Chan",
+     "lesson": "22H1HZ9dDkg"
+    },
+    {
+     "step": "Set",
      "counts": "1-2-3-4",
-     "teacher": "Dancing Deb",
-     "lesson": "_70yAmbEeY4"
+     "teacher": "Jessie D. Chan",
+     "lesson": "C3W6L8f9fGk"
     },
     {
-     "step": "Highland Schottische step",
+     "step": "Turn",
      "counts": "1-2-3-4",
-     "teacher": "Dancing Deb",
-     "lesson": "_70yAmbEeY4"
-    },
-    {
-     "step": "Rocking step",
-     "counts": "1-2-3-4-5-6-7-8",
-     "teacher": "Dancing Deb",
-     "lesson": "kt5C7kQYe2U"
-    },
-    {
-     "step": "Setting step with extension and shake",
-     "counts": "1-2-3-4",
-     "teacher": "Dancing Deb",
-     "lesson": "kt5C7kQYe2U"
-    },
-    {
-     "step": "Strathspey Travelling Step",
-     "counts": "4/4",
-     "teacher": "Moira Stacey",
-     "lesson": "lf7ShnUZv0Q"
-    },
-    {
-     "step": "Strathspey Setting Step",
-     "counts": "4/4",
-     "teacher": "Moira Stacey",
-     "lesson": "lf7ShnUZv0Q"
+     "teacher": "Jessie D. Chan",
+     "lesson": "C3W6L8f9fGk"
     }
    ],
    "witnesses": [
     "the teacher Dancing Deb, in a filmed lesson",
+    "the teacher Jessie D. Chan, in a filmed lesson",
     "the teacher Moira Stacey, in a filmed lesson"
    ]
   },
@@ -206,11 +208,31 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Advance and retire",
+     "teachers": 1
+    },
+    {
+     "call": "Dance and turn",
+     "teachers": 1
+    },
+    {
+     "call": "Left hands across",
+     "teachers": 1
+    },
+    {
      "call": "partial full",
      "teachers": 1
     },
     {
+     "call": "Right hands across",
+     "teachers": 1
+    },
+    {
      "call": "spring",
+     "teachers": 1
+    },
+    {
+     "call": "Turn your partner",
      "teachers": 1
     }
    ],
@@ -227,7 +249,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -240,5 +268,5 @@
   "the_tradition_is_named": "United Kingdom, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

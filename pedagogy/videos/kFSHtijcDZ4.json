@@ -198,5 +198,137 @@
   ],
   "distinctive_method": "The lesson is structured as a series of labeled, sequential demonstrations without any verbal instruction or breakdown."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-31T19:49:01Z",
+  "window": {
+   "start_s": 5,
+   "end_s": 485,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:25",
+      "name": "Luh Kual",
+      "counts": "",
+      "feet": "stepping lightly between the clicking bamboo poles, alternating feet",
+      "body": "holding spears, body slightly leaned forward"
+     },
+     {
+      "t": "0:43",
+      "name": "Bawpkhai",
+      "counts": "",
+      "feet": "hopping on one foot while lifting the other knee, inside and outside the bamboo grid",
+      "body": "arms swinging overhead with rhythm, holding spears"
+     },
+     {
+      "t": "1:21",
+      "name": "Sirchhun",
+      "counts": "",
+      "feet": "tapping feet between poles, jumping in and out of squares",
+      "body": "holding spears upright, moving upper body up and down"
+     },
+     {
+      "t": "2:14",
+      "name": "Ban Phar",
+      "counts": "",
+      "feet": "stepping sideways and crossing feet over bamboo rods",
+      "body": "arms holding spears across shoulders or raised"
+     },
+     {
+      "t": "3:57",
+      "name": "Feikhak",
+      "counts": "",
+      "feet": "quick stepping with high knee lifts inside the grid",
+      "body": "arms holding spears, body upright"
+     },
+     {
+      "t": "5:58",
+      "name": "Chhunzuan",
+      "counts": "",
+      "feet": "jumping and landing with feet apart outside or inside poles",
+      "body": "holding spears, upper body swaying"
+     },
+     {
+      "t": "7:22",
+      "name": "Chhuah",
+      "counts": "",
+      "feet": "stepping out of the bamboo grid onto the ground",
+      "body": "holding spears, ending formation"
+     }
+    ],
+    "pattern": "The dancers cycle through seven distinct steps performed between rhythmic bamboo poles, advancing from basic stepping to complex jumps and exits.",
+    "cannot_tell": "Language spoken in the tutorial is Mizo, which is not translated.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2 / 1-2-3-4",
+    "steps": [
+     {
+      "t": "0:28",
+      "name": "Luh Kual",
+      "counts": "1-2",
+      "feet": "Step in and out of the bamboo frame",
+      "body": "Holding a spear, moving in a line"
+     },
+     {
+      "t": "0:44",
+      "name": "Bawpkhai",
+      "counts": "1-2",
+      "feet": "Hopping on one foot while the other is lifted",
+      "body": "Holding a spear, moving in a line"
+     },
+     {
+      "t": "1:24",
+      "name": "Sirchhun",
+      "counts": "1-2",
+      "feet": "Hopping on one foot while the other is lifted",
+      "body": "Holding a spear, moving in a line"
+     },
+     {
+      "t": "2:17",
+      "name": "Ban Phar",
+      "counts": "1-2",
+      "feet": "Hopping on one foot while the other is lifted",
+      "body": "Holding a spear, moving in a line"
+     },
+     {
+      "t": "4:00",
+      "name": "Feikhak",
+      "counts": "1-2",
+      "feet": "Hopping on one foot while the other is lifted",
+      "body": "Holding a spear, moving in a line"
+     },
+     {
+      "t": "6:01",
+      "name": "Chhunzuan",
+      "counts": "1-2",
+      "feet": "Hopping on one foot while the other is lifted",
+      "body": "Holding a spear, moving in a line"
+     },
+     {
+      "t": "7:25",
+      "name": "Chhuah",
+      "counts": "1-2",
+      "feet": "Hopping on one foot while the other is lifted",
+      "body": "Holding a spear, moving in a line"
+     }
+    ],
+    "pattern": "The dancers perform a series of steps in a line, hopping in and out of the bamboo frame as it is rhythmically opened and closed.",
+    "cannot_tell": "The exact rhythm of the music and the specific names of the steps in the local language.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

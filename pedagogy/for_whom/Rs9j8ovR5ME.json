@@ -30,6 +30,27 @@
    "said_otherwise": 1,
    "said_to_anyone": 1,
    "on": "2026-12-16"
+  },
+  {
+   "start": 600,
+   "end": 824,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 6,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any partner interaction or floor work for beginners.",
+   "made_for": "BEGINNERS",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 1,
+   "on": "2026-12-31"
   }
  ],
  "moves": [
@@ -54,10 +75,65 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "11:28",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher encourages learners to improvise and create their own step variations.",
+   "cue": "Пробуйте импровизировать",
+   "case": "These learners want to dance comfortably at home.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "11:34",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher reassures learners that the exact direction of their steps does not matter.",
+   "cue": "Абсолютно не важно куда вы шагаете",
+   "case": "These learners might feel uncoordinated or unsure of themselves.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "11:42",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher advises learners to start slowly and gradually increase their speed.",
+   "cue": "Начинайте всегда с медленного",
+   "case": "These learners are beginners who need time to process movements.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:00",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher repeats the instruction to start slowly so muscles can learn the trajectory.",
+   "cue": "Делайте медленно пока мышцы не запомнят",
+   "case": "These learners have muscles that have not yet memorized the steps.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:19",
+   "who": "",
+   "kind": "when_it_is_hard",
+   "says": "The teacher tells learners to rewind and rewatch the video if anything is unclear.",
+   "cue": "Перематывайте видео просматривайте ещё раз",
+   "case": "These learners are practicing alone at home with a recorded lesson.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 824,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "для начинающих"

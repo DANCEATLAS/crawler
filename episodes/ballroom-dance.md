@@ -1,6 +1,6 @@
 # Ballroom dance — episode pack
 
-*Status: draft · built 2026-12-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Forward walk using heel leads for Standard or toe leads for Latin
 NARRATION: Closed change step in 3/4 time for waltz
-NARRATION: Count it: 1-2-3 / slow-quick-quick / 1-to-8.
+NARRATION: Count it: 1-2-3 / 4-5-6 / slow-quick-quick.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / slow-quick-quick / 1-to-8. The meter is 3/4 and 4/4.
+NARRATION: Count: 1-2-3 / 4-5-6 / slow-quick-quick. The meter is 3/4 and 4/4.
 NARRATION: Rhythm pattern: Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,13 +125,13 @@ NARRATION: Footwork from the sources: Heel leads for new steps in Standard dance
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6 / slow-quick-quick · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Basic side-to-side chassis for Latin rumba or cha-cha
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6 / slow-quick-quick · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / slow-quick-quick / 1-to-8.
+NARRATION: Count-in: 1-2-3 / 4-5-6 / slow-quick-quick.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / slow-quick-quick / 1-to-8. The meter is 3/4 and 4/4.
+NARRATION: Count: 1-2-3 / 4-5-6 / slow-quick-quick. The meter is 3/4 and 4/4.
 NARRATION: Rhythm pattern: Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,7 +194,7 @@ NARRATION: Step 2: Closed change step in 3/4 time for waltz
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6 / slow-quick-quick · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Basic side-to-side chassis for Latin rumba or cha-cha
@@ -203,7 +203,7 @@ NARRATION: Chasse: A triple-step side movement used to transition weight across 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6 / slow-quick-quick · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -222,7 +222,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / slow-quick-quick / 1-to-8.
+NARRATION: Count-in: 1-2-3 / 4-5-6 / slow-quick-quick.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples navigate counter-clockwise around the room along a shared line of dance, avoiding collisions through floor craft.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / slow-quick-quick / 1-to-8. The meter is 3/4 and 4/4.
+NARRATION: Count: 1-2-3 / 4-5-6 / slow-quick-quick. The meter is 3/4 and 4/4.
 NARRATION: Rhythm pattern: Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,7 +266,7 @@ NARRATION: Step 2: Basic side-to-side chassis for Latin rumba or cha-cha
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6 / slow-quick-quick · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Natural Turn: A progressive turning figure moving clockwise around the floor in waltz and standard dances.
@@ -274,7 +274,7 @@ NARRATION: Chasse: A triple-step side movement used to transition weight across 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6 / slow-quick-quick · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -293,7 +293,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / slow-quick-quick / 1-to-8.
+NARRATION: Count-in: 1-2-3 / 4-5-6 / slow-quick-quick.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples navigate counter-clockwise around the room along a shared line of dance, avoiding collisions through floor craft.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3 / slow-quick-quick / 1-to-8
+Counting: 1-2-3 / 4-5-6 / slow-quick-quick
 Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: walk walk walk walk; forward side together; 1 2 3; 1-2-3; 4-5-6; slow-quick-quick; side-together-side; forward-side-together; change body weight; left leg forward; triple step
+Cues: 1-2-3; 4-5-6; slow-quick-quick; side-together-side; forward-side-together; walk walk walk walk; forward side together; 1 2 3; change body weight; left leg forward; triple step
 Common mistakes the studied teachers name: not changing weight on counts 3 and 6; rushing back into closed hold; not changing body weight on the together steps
 
 Sources (9): https://en.wikipedia.org/wiki/Ballroom_dance; https://www.wikidata.org/wiki/Q1085001; https://es.wikipedia.org/wiki/Baile_de_salón; https://fr.wikipedia.org/wiki/Danse_de_salon; https://pt.wikipedia.org/wiki/Dança_de_salão; https://it.wikipedia.org/wiki/Ballo_da_sala; https://archive.org/details/sim_after-dark_1961-07_2_7; https://archive.org/details/sim_after-dark_1961-12_2_12

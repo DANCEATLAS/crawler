@@ -2,7 +2,7 @@
  "slug": "tamzara",
  "version": 4,
  "fingerprint": "f352bb6d10e979fc",
- "asked_at": "2026-12-31T04:22:19Z",
+ "asked_at": "2026-12-31T18:36:52Z",
  "human_verified": false,
  "read_against": [
   {
@@ -31,20 +31,105 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Tamzara is an Armenian folk dance native to the Armenian Highlands.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamzara",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Armenia the dance originally had a ritual character as a wedding song and dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamzara",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is performed by Armenians, Assyrians, Azerbaijanis, Greeks, and Turks.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamzara",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2018, Azerbaijani-style Tamzara was inscribed into the UNESCO List of Intangible Cultural Heritage with Yalli dance in need of urgent safeguarding.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamzara",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "All Tamzaras feature a unique 9/8 rhythm with two accented beats at the end of each measure.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamzara",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in line or circle formations with interlocked pinkies, or in partner formations shoulder-to-shoulder with arms around waists.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamzara",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Tamzara",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le tamzara se danse en ligne ou en cercle, les danseurs se tenant par le petit doigt. Il existe une version du tamzara dansée par un homme et une ou deux femmes se tenant épaule contre épaule, les bras enlaçant la taille des partenaires."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the Sharur region of Nakhchivan, the meaning of the dance translates to 'half golden'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamzara",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Tamzara",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O significado desta dança, que é famosa nas aldeias de Charchibogan, Chomakhtur e outras aldeias da região de Xarur, é “Gizili tanbatan” (meio dourado) em tradução à letra"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 5,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Tamzara",
+   "quote": "Le tamzara, tamsara ou tanzara (en arménien Թամզարա, en azéri tənzərə, en turc tamzara, en grec tαμσαρά) est une danse traditionnelle d'origine arménienne, assyrienne, grecque et turque.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Tamzara",
+   "quote": "Tamzara (em armênio/arménio:  Թամզարա; em azeri:  Tənzərə; em grego:  Τάμσαρα or Τάμζαρα; em turco:  Tamzara) é uma dança folclórica arménia, assíria, azeri (regiões de Xarur e Naquichevão), e grega nativa da Anatólia.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://pt.wikipedia.org/wiki/Tamzara",
+   "quote": "Como a maioria das danças folclóricas da Anatólia, Tamzara é feita como uma \"Dança de Linha\" ou \"Dança de Circulo\", com um grande grupo de pessoas com os dedos mindinhos entrelaçados. No entanto, uma versão da Tamzara é feita por um homem c",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

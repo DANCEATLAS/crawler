@@ -2518,6 +2518,69 @@
     "confirmed": "gemini-3-flash-preview"
    },
    "added": "2026-12-30"
+  },
+  {
+   "line": "T2.3",
+   "asks": "What stops unverified note instructions from reaching learners today?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "line": "T2.2",
+   "asks": "How is a subject officially judged to contain nothing?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "line": "T2.2",
+   "asks": "Where are the previous monthly states stored for comparison?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "line": "R5",
+   "asks": "How can an automated system detect the exact moment encouragement turns into psychological holding?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "line": "R5",
+   "asks": "Which proven engagement features from short video platforms must be explicitly forbidden in BDF?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "line": "K1",
+   "asks": "How do people find peers who share their niche dance interest without compromising their privacy?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "line": "K1",
+   "asks": "What triggers the introduction between two learners who practice the same rare dance style?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-31"
   }
  ],
  "refused": [
@@ -3690,6 +3753,86 @@
     "confirmed": "gemini-3-flash-preview"
    },
    "on": "2026-12-30"
+  },
+  {
+   "line": "T2.3",
+   "what": "A formal check that verifies whether note instructions directly follow from the quoted source text.",
+   "said": "already on the list as O1. This is a task/solution, and it is already covered by O1.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-31"
+  },
+  {
+   "line": "T2.3",
+   "what": "How are note instructions incorporated into the mentor system once verified?",
+   "said": "This is a question about how to carry out a task.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-31"
+  },
+  {
+   "line": "T2.2",
+   "what": "A stored record of every subject that had nothing written on it during the previous check.",
+   "said": "already on the list as T2.2. This is a task/process description, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-31"
+  },
+  {
+   "line": "R5",
+   "what": "Specific markers distinguishing a healthy desire to return from compulsive engagement loops",
+   "said": "already on the list as R5.2. Restates R5.2, which already addresses distinguishing healthy passion from holding.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-31"
+  },
+  {
+   "line": "R5",
+   "what": "Rules defining when BDF's encouragement crosses into pressure or retention mechanics",
+   "said": "already on the list as R5.4. Restates R5.4, which defines the rules against retention mechanics.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-31"
+  },
+  {
+   "line": "K1",
+   "what": "A mechanism for users to signal their preferred dance styles to peers.",
+   "said": "already on the list as O2. This is a task/solution, and it is already covered by O2.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-31"
+  },
+  {
+   "line": "K1",
+   "what": "A peer-to-peer discovery channel within each dance session.",
+   "said": "already on the list as K1. This is a solution/task, not an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-31"
+  },
+  {
+   "line": "N16",
+   "what": "A weekly editorial review pass that inspects published pages, addresses quality gaps, resolves duplicates, and commits updates.",
+   "said": "already on the list as N16. The proposal describes a task/process, not a static element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-31"
   }
  ],
  "nights": [
@@ -6108,6 +6251,122 @@
     "gemini-3.1-flash-lite",
     "gemini-3-flash-preview"
    ]
+  },
+  {
+   "day": "2026-12-31",
+   "visited": [
+    {
+     "line": "T2.3",
+     "how": "gone over",
+     "needed": [
+      "A parser that checks note instructions against source text",
+      "A rule joining note instructions into the mentor system",
+      "A test that flags instructions unsupported by quoted findings",
+      "A record of all instruction notes read as a set",
+      "A control model that rejects unverified mentor instructions",
+      "A way to show note instructions in the reading list"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "T2.2",
+     "how": "gone over",
+     "needed": [
+      "A record of subjects that held nothing a month prior",
+      "A reader that checks the current state of a subject",
+      "Rules for deciding when a subject is no longer empty",
+      "A way to compare past and present states reliably",
+      "A schedule for monthly reviews of empty subjects",
+      "A standard format for the state of a subject"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "R5",
+     "how": "gone over",
+     "needed": [
+      "Definitions of manipulative techniques used in existing apps",
+      "Evidence on how inspiration differs from holding attention",
+      "Clear signs that a learner is returning by free choice",
+      "Limits on engagement features to prevent unhealthy dependence",
+      "Measures for emotional state after a session",
+      "Rules separating motivation from compulsion"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "K1",
+     "how": "gone over",
+     "needed": [
+      "A way for people interested in the same dance to discover each other",
+      "Contact details or profiles shared among learners of a specific dance style",
+      "A directory of dancers grouped by their preferred dance styles",
+      "Notification systems when someone nearby shares an interest in the same dance",
+      "Common spaces or events where learners of a specific dance can congregate",
+      "Consent mechanisms for learners to reveal their interests to peers"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    }
+   ],
+   "documents": [
+    {
+     "document": "WEEKLY_PASS.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Reading existing implementation ledgers and vision status reports",
+      "Verifying published Atlas catalogue pages for factual and cultural correctness",
+      "Searching the web for primary and scholarly sources to fill episode and dance gaps",
+      "Resolving duplicate entries and managing pipeline overrides",
+      "Appending weekly session summaries to the editorial log",
+      "Committing validated files using the repository upload interface via browser",
+      "Reviewing active profile standards and technology watch items",
+      "Maintaining compliance with non-negotiable project safety and operation rules"
+     ],
+     "returned": 1,
+     "offered": 1
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R56",
+     "how": "known"
+    },
+    {
+     "candidate": "R57",
+     "how": "known"
+    }
+   ],
+   "proposed": 15,
+   "confirmed": 7,
+   "refused": 8,
+   "control_failed": 0,
+   "new_lines": 0,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -6189,7 +6448,11 @@
   "R12": "2026-12-30",
   "V6": "2026-12-30",
   "A11.4": "2026-12-30",
-  "A11.16": "2026-12-30"
+  "A11.16": "2026-12-30",
+  "T2.3": "2026-12-31",
+  "T2.2": "2026-12-31",
+  "R5": "2026-12-31",
+  "K1": "2026-12-31"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -6289,6 +6552,13 @@
    "of": 1,
    "on": "2026-12-30",
    "by": "gemini-3.1-flash-lite"
+  },
+  "WEEKLY_PASS.md": {
+   "mark": "c79d2e9148a1",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-31",
+   "by": "gemini-3.5-flash-lite"
   }
  },
  "candidates_judged": {
@@ -6564,19 +6834,33 @@
    "on": "2026-12-30",
    "why": "T8 covers what goes wrong and how to say it so that the person goes on.",
    "as": "T8"
+  },
+  "R56": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-31",
+   "why": "The index already tracks the reasons why learners stop, which includes the threshold of failure.",
+   "as": "R10"
+  },
+  "R57": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-31",
+   "why": "The existing line covers reading the person's state, which includes physical signs of distress like panic.",
+   "as": "E5"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 326,
-   "refused": 105,
-   "confirmed": 217,
+   "proposed": 341,
+   "refused": 113,
+   "confirmed": 224,
    "thrown_out_by_a_session": 14,
    "checked": 13,
    "failed_the_control": 1
   },
   "gemini-3.1-flash-lite": {
-   "checked": 319,
+   "checked": 334,
    "failed_the_control": 2,
    "proposed": 52,
    "refused": 12,

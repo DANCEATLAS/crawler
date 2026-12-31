@@ -1,0 +1,155 @@
+{
+ "slug": "alardah-alnajdiyah",
+ "version": 4,
+ "fingerprint": "08be164caf2d775d",
+ "asked_at": "2026-12-31T20:20:10Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ardah",
+   "kind": "encyclopedia",
+   "chars": 1737
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Ardah",
+   "kind": "encyclopedia",
+   "chars": 2122
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Alardah_Alnajdiyah",
+   "kind": "encyclopedia",
+   "chars": 3018
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Ardah",
+   "kind": "encyclopedia",
+   "chars": 2148
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Ardah",
+   "kind": "encyclopedia",
+   "chars": 2264
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Ardah is performed with two rows of men opposite one another, accompanied by drums and poetry.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ardah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Alardah Alnajdiyah was inscribed on the UNESCO Intangible Cultural Heritage list in 2015.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Alardah_Alnajdiyah",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Ardah",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "It was inscribed on UNESCO's Intangible Cultural Heritage of Humanity in 2015 as Alardah Alnajdiyah."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance originated as a way to display tribal strength and boost morale before war.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ardah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Najdi Ardah is the most common variant in Saudi Arabia and is highly televised.",
+   "stands_on": "https://es.wikipedia.org/wiki/Ardah",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Ardah",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Najdi ardah is the most common variant of ardah in Saudi Arabia. It is also the most practiced and highly televised male folkloric dance in the entire country."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Participants move their bodies forward and backward and raise their swords while tilting their hands.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Ardah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The drumming sequence involves larger drums followed by smaller ones.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Alardah_Alnajdiyah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is considered a fundamental component of the cultural expression of the communities that practice it.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Alardah_Alnajdiyah",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 11,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 2,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Ardah",
+   "quote": "La danza se realiza con dos filas de hombres opuestas entre sí, cada uno de los cuales pueden o no estar empuñando una espada, y va acompañada de tambores y poesía cantada.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Ardah",
+   "quote": "A dança é executada com duas fileiras de homens opostos um ao outro, cada um dos quais pode ou não estar empunhando uma espada, e é acompanhada por tambores e poesia cantadas.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Ardah",
+   "quote": "Se llama así porque su objetivo era mostrar públicamente la fuerza de combate de una tribu y elevar la moral antes de un enfrentamiento armado.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Ardah",
+   "quote": "Foi assim chamado porque o seu objetivo era mostrar publicamente a força de combate de uma tribo e impulsionar a moral antes de um compromisso armado.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Ardah",
+   "quote": "Cuando se realiza el baile, hay una repetición de ciertos versos y canciones, seguido por el levantamiento de las espadas de los bailarines, que apoyan la mano derecha o izquierda (sólo un lado se puede inclinar) realizando varios pasos ade",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,8 +1,8 @@
 {
  "slug": "sipi-tau",
  "version": 4,
- "fingerprint": "02345f886c77158b",
- "asked_at": "2026-12-31T04:22:10Z",
+ "fingerprint": "2f94fe83b0765130",
+ "asked_at": "2026-12-31T18:35:25Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,25 +19,146 @@
    "url": "https://fr.wikipedia.org/wiki/Kailao",
    "kind": "encyclopedia",
    "chars": 2898
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kailao",
+   "kind": "encyclopedia",
+   "chars": 2694
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Kailao",
+   "kind": "encyclopedia",
+   "chars": 3943
   }
  ],
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Before the nineteenth century, there were no spoken challenges before war in Tonga, as speech was seen as weakness.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A war dance was introduced to Tonga from Wallis and Futuna in the nineteenth century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Toutefois, au XIXe siècle, une danse de guerre chantée fut introduite aux Tonga depuis les îles voisines Wallis et Futuna."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Sipi Tau pre-game challenge for the national rugby union team was written by King Taufaʻahau Tupou IV in 1994.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Tonga national rugby union team performed the kailao with clubs against Wales in 1974 before stopping in the 1980s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Sipi Tau is performed without clubs or sticks because it was deemed more suitable for non-ceremonial environments.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Durante a década de 1980, a equipa deixou de apresentar o kailao e passou a utilizar o Sipi Tau, executado sem bastões, por ser considerado mais apropriado para o ambiente desportivo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The current rugby union Sipi Tau lyrics were first presented at the 2011 Rugby World Cup.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A letra atualmente utilizada foi apresentada pela primeira vez durante a Copa do Mundo de Rugby de 2011."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Tonga national rugby league team executes an alternate Sipi Tau incorporating stomping the ground in unison.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The sequences of movement are signaled and named by a lead dancer.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kailao",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kailao",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La secuencia de movimientos que es realizada por el grupo es mostrada por el bailarín principal, quien da el nombre de la secuencia, y marca cuando se la debe realizar."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 8,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 8,
+  "same": 4,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": "the false one",
+   "source": "https://fr.wikipedia.org/wiki/Kailao",
+   "quote": "Le sipi tau, un kailao chanté tongien créé en 1994, est réalisé par les équipes nationales de rugby avant le début des rencontres. [...] Le chant original a été écrit par le roi Taufaʻahau Tupou IV.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Kailao",
+   "quote": "Aux îles Tonga avant le XIXe siècle, il n'y avait pas de chants de guerre : parler était considéré comme un signe de faiblesse lors d'une bataille.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Kailao",
+   "quote": "Le sipi tau, un kailao chanté tongien créé en 1994, est réalisé par les équipes nationales de rugby avant le début des rencontres.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Kailao",
+   "quote": "A seleção tonganesa de rugby union, conhecida como ʻIkale Tahi, executava anteriormente o kailao utilizando bastões cerimoniais, como ocorreu diante do País de Gales em 1974.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

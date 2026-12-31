@@ -2,7 +2,7 @@
  "slug": "batuque-cape-verde",
  "version": 4,
  "fingerprint": "b86536452a916a24",
- "asked_at": "2026-12-31T05:26:57Z",
+ "asked_at": "2026-12-31T18:38:59Z",
  "human_verified": false,
  "read_against": [
   {
@@ -59,20 +59,156 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Batuque is a music and dance genre originating from Cape Verde.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O Batuque (Batuku ou Batuk em crioulo cabo-verdiano) é um género musical, um património cultural e um género de dança de Cabo Verde."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le batuque (en créole capverdien batuku /bɐˈtuku/ ou batuk /bɐˈtuk/) est une danse et un genre musical capverdien."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Batuque features a polyrhythmic structure layering a 3-beat rhythm over a 2-beat rhythm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "De facto, analisando o ritmo, descobre-se que o mesmo é uma sobreposição de um ritmo de 3 tempos sobre um ritmo de 2 tempos."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En analysant le rythme on découvre qu'il s'agit d'une superposition d'un rythme à 3 temps sur un rythme à 2 temps."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performers assemble in a circular space called a terreru.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Numa sessão de batuque, um conjunto de intérpretes (quase sempre unicamente mulheres) organizam-se, havendo uma solista e um coro que desempenha a função de resposta, num cenário chamado terreru."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dans une séance de batuque, un ensemble d'interprètes (presque toujours, uniquement des femmes) s'assemblent en cercle dans un scénario qui s'appelle terreru /teˈʀeɾu/."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the galion movement, dance is executed through body swinging and alternate leg steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Neste primeiro movimento a dança é feita apenas com o oscilar do corpo, com o movimento alternado das pernas a marcar o tempo forte do ritmo."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dans ce premier mouvement, la danse est faite seulement avec l'oscillation du corps, avec le mouvement alterné des jambes marquant le tempo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the txabéta movement, the da ku tornu dance features hip swinging powered by rapid knee flexions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Neste caso, a dança (chamada da ku tornu) é feita com um requebrar das ancas, conseguido através de flexões rápidas dos joelhos, acompanhando o ritmo."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dans ce cas-ci, la danse (appelée da ku tornu /dɐ ku ˈtoɾnu/) est faite avec l'oscillation des hanches, réussie à travers des flexions rapides des genoux accompagnant le rythme."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Batuque was banned in urban centers during the Estado Novo policy.",
+   "stands_on": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Hostilizada pela administração colonial e pela Igreja, foi durante a política do Estado Novo que essa repressão foi mais forte. O batuque chegou a ser proibido nos centros urbanos"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "mais c'est pendant la politique du Estado Novo que les autorités coloniales ont réagi par rapport à ces danses et chants. Le batuque a même été interdit dans les centres urbains"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers tie a scarf (panu) around their hips to emphasize movements.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Batuque remains a living cultural tradition recognized as Cape Verdean intangible heritage.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 13,
   "names_nothing": 0,
   "from_its_own_source": 1,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 13,
+  "same": 12,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

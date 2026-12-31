@@ -110,7 +110,12 @@
     "https://arxiv.org/abs/2611.23147",
     "https://europepmc.org/article/MED/43013336",
     "https://europepmc.org/article/MED/43002740",
-    "https://arxiv.org/abs/2611.10406"
+    "https://arxiv.org/abs/2611.10406",
+    "https://europepmc.org/article/MED/43025212",
+    "https://europepmc.org/article/MED/42969978",
+    "https://europepmc.org/article/MED/43059072",
+    "https://arxiv.org/abs/2611.00436",
+    "https://arxiv.org/abs/2610.34732"
    ],
    "what_dancing_does": [
     "https://europepmc.org/article/MED/42494249",
@@ -160,7 +165,7 @@
    "makers_of_music": "2026-12-24",
    "children_and_devices": "2026-12-29",
    "natural_behaviour_with_a_person": "2026-12-30",
-   "machines_that_befriend": "2026-12-27",
+   "machines_that_befriend": "2026-12-31",
    "what_dancing_does": "2026-12-28",
    "eyes_for_movement": "2026-12-29",
    "joints_from_one_camera": "2026-12-29",
@@ -174,7 +179,7 @@
    "makers_of_music": 10,
    "children_and_devices": 15,
    "natural_behaviour_with_a_person": 15,
-   "machines_that_befriend": 10,
+   "machines_that_befriend": 15,
    "what_dancing_does": 10,
    "eyes_for_movement": 5,
    "joints_from_one_camera": 5,
@@ -188,7 +193,7 @@
    "makers_of_music": 6,
    "children_and_devices": 8,
    "natural_behaviour_with_a_person": 7,
-   "machines_that_befriend": 9,
+   "machines_that_befriend": 13,
    "what_dancing_does": 7,
    "eyes_for_movement": 3,
    "joints_from_one_camera": 1,
@@ -1251,6 +1256,70 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-31",
+    "subject": "machines_that_befriend",
+    "title": "\"Social\" artificial intelligence? When interactions with AI conversational agents feel social and why it matters",
+    "published": "2026-11-05",
+    "journal": "Current opinion in psychology",
+    "address": "https://europepmc.org/article/MED/43025212",
+    "says": "Perceived AI sociality emerges jointly from AI characteristics, human perceivers, and interaction purposes, and amplifies both the emotional support benefits and the attachment risks of human-AI interactions.",
+    "touches": "T4",
+    "how": "supports",
+    "why": "The product needs warmth without creating unhealthy dependence.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-31",
+    "subject": "machines_that_befriend",
+    "title": "The association between interpersonal alienation and problematic use of conversational AI among adolescents: A mediated network analysis of perceived anthropomorphism and AI attachment",
+    "published": "2026-11-02",
+    "journal": "Journal of behavioral addictions",
+    "address": "https://europepmc.org/article/MED/42969978",
+    "says": "Adolescent problematic conversational AI use is positively associated with interpersonal alienation, mediated by perceived anthropomorphism and AI attachment.",
+    "touches": "C1",
+    "how": "supports",
+    "why": "The law and safety rules must protect minors from machines that over-befriend.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-31",
+    "subject": "machines_that_befriend",
+    "title": "Effects of Artificial Intelligence Chatbot Interventions on Women during Pregnancy and Postpartum: A Systematic Review and Meta-analysis",
+    "published": "2026-10-31",
+    "journal": "Healthcare informatics research",
+    "address": "https://europepmc.org/article/MED/43059072",
+    "says": "AI chatbot interventions during pregnancy and postpartum improved maternal knowledge, self-efficacy, and attachment, but showed no significant effect on depression or anxiety across six studies.",
+    "touches": "P5",
+    "how": "supports",
+    "why": "Supports tailoring physical and mental care specifically for pregnancy.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-31",
+    "subject": "machines_that_befriend",
+    "title": "Affective and Functional Needs in AI Use: User Patterns and Their Relation to Real-Life Support and Well-Being",
+    "published": "2026-10-26",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2610.34732",
+    "says": "Users frequently adopt conversational AI to fulfill high levels of both functional and affective needs simultaneously, requiring support designs aligned with individual adoption profiles.",
+    "touches": "P1",
+    "how": "supports",
+    "why": "The map of needs must accommodate users seeking both practical and emotional support.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -1637,8 +1706,23 @@
     ],
     "how": "read",
     "kept": 3
+   },
+   {
+    "day": "2026-12-31",
+    "subject": "machines_that_befriend",
+    "from_the_second_index": 25,
+    "in_the_index": 50,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 5,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 4
    }
   ],
-  "turn": 18
+  "turn": 19
  }
 }

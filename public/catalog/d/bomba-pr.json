@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "bomba-pr",
  "name": "Bomba",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "bomba",
  "countries": [
   "PR"
  ],
@@ -351,15 +350,72 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "FlRmJ-ABN_c",
+   "url": "https://www.youtube.com/watch?v=FlRmJ-ABN_c",
+   "title": "Master Class de Bomba Puertorriqueña para estudiantes de El Batey",
+   "channel": "Borentinos",
+   "analysed_on": "2026-12-31",
+   "level": "mixed",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "Teacher counts and demonstrates footwork and hip movements facing the group."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Básico",
+     "counts": "1-8",
+     "description": "Basic Bomba footwork and hip movement"
+    }
+   ],
+   "cues": [
+    "Básico",
+    "Derecha",
+    "Izquierda",
+    "Cadera"
+   ],
+   "common_mistakes": [
+    "No apoya el pie porque si apoya el pie es otra cosa"
+   ],
+   "teacher_style": "The instructor guides students step-by-step through traditional Bomba footwork and body isolations while accompanied by live drummers. He combines detailed verbal instructions with rhythmic counts and physical demonstrations, breaking down movements by body part and direction.",
+   "distinctive_method": "Integrating live percussion accompaniment directly into the instructional breakdown of footwork and body isolation.",
+   "what_works": [
+    "Clear counts and verbal explanations accompanied by live drumming."
+   ],
+   "what_hinders": [
+    "Group framing can sometimes obscure individual foot placement."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a class facing drums and students, counting out loud to establish rhythm.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -369,6 +425,6 @@
   "polished": false,
   "file": "episodes/bomba-pr.json"
  },
- "fingerprint": "03fcd99ca12209b6",
- "updated": "2026-12-26"
+ "fingerprint": "2e8e643849086a3c",
+ "updated": "2026-12-31"
 }

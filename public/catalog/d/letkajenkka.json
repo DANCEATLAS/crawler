@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "letkajenkka",
  "name": "Letkajenkka",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FI"
@@ -262,15 +262,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "formation": "performance",
    "study_video": "lesson"
   },
@@ -314,9 +309,32 @@
    ],
    "steps": [
     {
-     "name": "Letkiss Basic Step",
-     "counts": "1-8 and jumps",
-     "description": "Tapping feet left and right followed by small forward and backward jumps in a line."
+     "name": "Basic step",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Step left, right, left, right, left, right, left, right in place; Arms are relaxed at sides",
+     "t": "0:47",
+     "seconds": 47
+    },
+    {
+     "name": "Forward and backward jumps",
+     "counts": "1-2-3 / 1-2-3",
+     "description": "Jump forward on 1-2-3, jump backward on 1-2-3; Arms are extended forward, palms facing forward",
+     "t": "1:05",
+     "seconds": 65
+    },
+    {
+     "name": "Crossed step",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Step left, right, left, right, left, right, left, right, crossing feet; Arms are relaxed at sides",
+     "t": "1:38",
+     "seconds": 98
+    },
+    {
+     "name": "Crossed step jumps",
+     "counts": "1-2-3",
+     "description": "Jump forward on 1-2-3; Arms are extended forward, palms facing forward",
+     "t": "1:42",
+     "seconds": 102
     }
    ],
    "cues": [
@@ -385,6 +403,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.92,
+    "from_s": 23,
+    "to_s": 503,
+    "asked_on": "2026-12-31",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -448,6 +478,6 @@
   "polished": false,
   "file": "episodes/letkajenkka.json"
  },
- "fingerprint": "bbf7a82e2edd1d50",
- "updated": "2026-12-30"
+ "fingerprint": "a869540ef75b743b",
+ "updated": "2026-12-31"
 }

@@ -1,6 +1,6 @@
 # Popping — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Fresno: shift body weight from side to side while swiveling the heels outward and inward in a windshield-wiper action, popping on each lateral stop
 NARRATION: Walkout: step forward or diagonally across the space to initiate movement while maintaining muscular rhythm and body groove
-NARRATION: Count it: boom / ca-ca-ca.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: boom / ca-ca-ca. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Straight, steady 4/4 groove with heavily accented backbeats on beats 2 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Glides, heel shifts in windshield-wiper fa
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: boom / ca-ca-ca · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Twisto-flex: rotate the head, torso, and feet in staggered sequential intervals across separate spatial planes
 NARRATION: Step 4: Neck-o-flex: turn the head and the remainder of the body in contrasting 180-degree isolations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: boom / ca-ca-ca · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,14 +140,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: confusing fillmore and strutting as steps rather than cities and concepts
+NARRATION: Teachers of this dance warn against: trying to hit everything instead of being in time
 NARRATION: Teachers of this dance warn against: overdoing the arms during vibration
-NARRATION: Teachers of this dance warn against: going from fast to slow continuously without stopping
-NARRATION: Teachers of this dance warn against: going too fast and lacking musicality
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: boom / ca-ca-ca.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: boom / ca-ca-ca. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Straight, steady 4/4 groove with heavily accented backbeats on beats 2 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -189,7 +189,7 @@ NARRATION: Step 1: Dime-stop: bring moving limbs or the entire body to an abrupt
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: boom / ca-ca-ca · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fresno: Side-to-side weight transfer with windshield-wiper heel pivots and synchronised pops
@@ -197,7 +197,7 @@ NARRATION: Twisto-flex: Staggered sequential rotation of the head, body, and fee
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: boom / ca-ca-ca · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,14 +208,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: confusing fillmore and strutting as steps rather than cities and concepts
+NARRATION: Teachers of this dance warn against: trying to hit everything instead of being in time
 NARRATION: Teachers of this dance warn against: overdoing the arms during vibration
-NARRATION: Teachers of this dance warn against: going from fast to slow continuously without stopping
-NARRATION: Teachers of this dance warn against: going too fast and lacking musicality
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: boom / ca-ca-ca.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Individual freestyle inside a circular battle cypher, stage line-up, or side-to-side lateral pathways
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
@@ -245,7 +245,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: boom / ca-ca-ca. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Straight, steady 4/4 groove with heavily accented backbeats on beats 2 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,7 +258,7 @@ NARRATION: Step 2: Dime-stop: bring moving limbs or the entire body to an abrupt
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: boom / ca-ca-ca · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Neck-o-flex: Opposing 180-degree directional isolations separating the neck and head from the torso
@@ -267,7 +267,7 @@ NARRATION: Dime-stop: A sudden, complete stop of all movement that gives the vis
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: boom / ca-ca-ca · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,14 +278,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: confusing fillmore and strutting as steps rather than cities and concepts
+NARRATION: Teachers of this dance warn against: trying to hit everything instead of being in time
 NARRATION: Teachers of this dance warn against: overdoing the arms during vibration
-NARRATION: Teachers of this dance warn against: going from fast to slow continuously without stopping
-NARRATION: Teachers of this dance warn against: going too fast and lacking musicality
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: boom / ca-ca-ca.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Individual freestyle inside a circular battle cypher, stage line-up, or side-to-side lateral pathways
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
@@ -324,10 +324,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: boom / ca-ca-ca
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: vibrate; stop; don't forget the feet; slow down; hit with your abs; focus energy in your wrist; relax hands; control and focus where you want to pop; contract; flex your muscle; keep it tight; pop your arm
-Common mistakes the studied teachers name: overdoing the arms during vibration; going from fast to slow continuously without stopping; going too fast and lacking musicality; using shoulders or elbows instead of focusing energy in the wrist; breaking the wrist into a motorcycle motion; stressed fingers; not fully contracting the muscle; moving too fast without control
+Basis: this dance. 8 tutorial(s) of this dance studied · videos studied: 8
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: stop; abre; x; step and pop; be in time; stay in the pocket; vibrate; don't forget the feet; slow down; hit with your abs; cruzamos; pisamos
+Common mistakes the studied teachers name: confusing fillmore and strutting as steps rather than cities and concepts; trying to hit everything instead of being in time; overdoing the arms during vibration; going from fast to slow continuously without stopping; going too fast and lacking musicality; not fully contracting the muscle; moving too fast without control; moving the whole arm instead of isolating the shoulder; moving the head and body in the same direction; using shoulders or elbows instead of focusing energy in the wrist; breaking the wrist into a motorcycle motion; stressed fingers
 
 Sources (7): https://en.wikipedia.org/wiki/Popping; https://www.wikidata.org/wiki/Q937440; https://es.wikipedia.org/wiki/Popping; https://fr.wikipedia.org/wiki/Popping; https://pt.wikipedia.org/wiki/Popping; https://de.wikipedia.org/wiki/Popping; https://archive.org/details/VR_19121001

@@ -2,7 +2,7 @@
  "slug": "toprock",
  "version": 4,
  "fingerprint": "28877398100ab978",
- "asked_at": "2026-12-31T04:22:43Z",
+ "asked_at": "2026-12-31T18:37:14Z",
  "human_verified": false,
  "read_against": [
   {
@@ -29,20 +29,107 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Toprock is a standing dance technique used as an opening display in breakdancing.",
+   "stands_on": "https://en.wikipedia.org/wiki/Toprock",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Toprock",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les toprocks représentent l'ensemble des pas de danses debout réalisé par les B-boys/B-girls (danseurs de breakdance) avant d'aller au sol."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Toprock",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "No break dance, o toprock é uma técnica de dança onde o dançarino (breaker: b-boy ou b-girl) realiza em pé uma sequencia de passos movimentando os pés, servindo como demonstração de estilo e abertura/aquecimento para as para as manobras mais acrobáticas do downrock"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The style originated in New York City during the 1970s.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Toprock",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Toprock",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sviluppatosi alla fine degli  anni 60, il Toprock è frutto dell'influenza di artisti afro-americani come James Brown, Sammy Davis Jr. e di passi derivati dalla Salsa e dalla Rumba."
+    }
+   ]
+  },
+  {
+   "text": "Toprock incorporates influences from various dance forms including salsa and tap.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Toprock",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Toprock",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le genre mélange des pas de salsa, de danse africaine et de claquettes."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Toprock is considered an evolution of the Uprock style.",
+   "stands_on": "https://it.wikipedia.org/wiki/Toprock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The transition from Toprock to floor movements is called a drop.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Toprock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Toprock allows dancers to demonstrate rhythm and style.",
+   "stands_on": "https://en.wikipedia.org/wiki/Toprock",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Toprock",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "permitindo demonstrar coordenação, flexibilidade, ritmo e estilo."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 9,
   "names_nothing": 0,
   "from_its_own_source": 3,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 4,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Toprock",
+   "quote": "Sviluppatosi alla fine degli  anni 60, il Toprock è frutto dell'influenza di artisti afro-americani come James Brown, Sammy Davis Jr. e di passi derivati dalla Salsa e dalla Rumba.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

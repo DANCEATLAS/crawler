@@ -215,6 +215,18 @@
    "do_not_fit": 40,
    "the_owner_said": 206,
    "day": "2026-12-30"
+  },
+  {
+   "lines": 1419,
+   "by_hand": 641,
+   "by_the_machine": 26,
+   "questions": 942,
+   "questions_by_the_machine": 135,
+   "ties": 1256,
+   "hold": 12,
+   "do_not_fit": 40,
+   "the_owner_said": 209,
+   "day": "2026-12-31"
   }
  ],
  "states": {
@@ -884,7 +896,7 @@
   "A11.22": "partial",
   "A11.23": "paper",
   "N.stage.bootstrap": "unknown",
-  "N.stage.health": "nightly",
+  "N.stage.health": "partial",
   "N.stage.audit": "nightly",
   "N.stage.discover": "nightly",
   "N.stage.research": "nightly",
@@ -892,7 +904,7 @@
   "N.stage.hero_qc": "partial",
   "N.stage.build": "nightly",
   "N.stage.teaching": "nightly",
-  "N.stage.pedagogy": "nightly",
+  "N.stage.pedagogy": "partial",
   "N.stage.footage": "nightly",
   "N.stage.pictures": "nightly",
   "N.stage.canon": "partial",
@@ -910,7 +922,8 @@
   "N.stage.survival": "nightly",
   "N.stage.films": "nightly",
   "N.stage.shelves": "nightly",
-  "N.stage.moves": "partial",
+  "N.stage.again": "nightly",
+  "N.stage.moves": "nightly",
   "N.stage.crossref": "partial",
   "N.stage.teaching_music": "nightly",
   "N.stage.music_orders": "nightly",
@@ -1278,7 +1291,7 @@
   "X.chair.rights_lawyer": "partial",
   "X.chair.privacy_officer": "partial",
   "X.chair.grant_officer": "partial",
-  "X.chair.learning_scientist": "nothing",
+  "X.chair.learning_scientist": "partial",
   "X.chair.game_designer": "nothing",
   "X.chair.bride_in_six_weeks": "nothing",
   "X.chair.grandchild_of_emigrants": "nothing",
@@ -1319,6 +1332,7 @@
   "A17.6": "nothing",
   "A18": "nothing",
   "A16.9": "nothing",
+  "A16.10": "paper",
   "O14.23": "paper",
   "O14.24": "nightly",
   "O14.25": "nightly",
@@ -1331,6 +1345,7 @@
   "X10.5": "partial",
   "X10.6": "partial",
   "X10.7": "nothing",
+  "X10.7.1": "partial",
   "L6.1": "nothing",
   "L7.1": "nothing",
   "X15": "partial",
@@ -1497,6 +1512,7 @@
   "O5.2": "paper",
   "O5.3": "partial",
   "O5.4": "partial",
+  "O5.5": "paper",
   "X15.23": "paper",
   "N.hole.J38": "gap",
   "X1.5.1": "nothing",
@@ -1606,6 +1622,7 @@
   "N.open.63": "gap",
   "N.open.64": "gap",
   "N.open.65": "gap",
+  "N.open.66": "gap",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
   "T12.m2": "unknown",
@@ -1634,69 +1651,6 @@
   "A11.16.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-14",
-   "id": "W11.m1",
-   "how": "changed",
-   "from": "unknown",
-   "to": "nothing"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "D1",
-   "how": "better",
-   "from": "paper",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "R5.1",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.hole.J13",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.research",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.hero_qc",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.pedagogy",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.canon",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.free_music",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
   {
    "day": "2026-12-14",
    "id": "N.stage.tempo",
@@ -5824,6 +5778,69 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-31",
+   "id": "N.stage.health",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-31",
+   "id": "N.stage.pedagogy",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-31",
+   "id": "N.stage.again",
+   "how": "new",
+   "to": "nightly",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-31",
+   "id": "N.stage.moves",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-31",
+   "id": "X.chair.learning_scientist",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-31",
+   "id": "A16.10",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-31",
+   "id": "X10.7.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-31",
+   "id": "O5.5",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-31",
+   "id": "N.open.66",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

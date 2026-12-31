@@ -2,7 +2,7 @@
  "slug": "waacking",
  "name": "Waacking",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-11-07T16:11:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -278,7 +278,7 @@
       "Footwork from the sources: Rhythmic stepping and weight shifts supporting torso orientation, influenced by jazz and club social steps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -321,7 +321,9 @@
      "duration_s": 60,
      "narration": [
       "Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression",
-      "Teachers of this dance warn against: going outwards instead of staying close to the ears"
+      "Teachers of this dance warn against: moving the head while performing the overhead move",
+      "Teachers of this dance warn against: flexing the hands too much",
+      "Teachers of this dance warn against: back should not be bent like that but should be nice and straight"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -421,7 +423,7 @@
       "Step 2: Rotational Overhead Sweep: continuous circular winding of arms around the crown and neck"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -467,7 +469,9 @@
      "duration_s": 60,
      "narration": [
       "Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression",
-      "Teachers of this dance warn against: going outwards instead of staying close to the ears"
+      "Teachers of this dance warn against: moving the head while performing the overhead move",
+      "Teachers of this dance warn against: flexing the hands too much",
+      "Teachers of this dance warn against: back should not be bent like that but should be nice and straight"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -567,7 +571,7 @@
       "Step 2: Rhythmic Extension: extending arms explosively outward to music accents before returning to overhead rotation"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -610,7 +614,9 @@
      "duration_s": 60,
      "narration": [
       "Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression",
-      "Teachers of this dance warn against: going outwards instead of staying close to the ears"
+      "Teachers of this dance warn against: moving the head while performing the overhead move",
+      "Teachers of this dance warn against: flexing the hands too much",
+      "Teachers of this dance warn against: back should not be bent like that but should be nice and straight"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -788,29 +794,33 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "6 tutorial(s) of this dance studied",
+  "videos_studied": 6,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror",
+   "views used by most teachers: front, mirror, side",
    "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "repetitions per step: about 8"
   ],
   "cues": [
-   "down",
-   "back",
-   "out",
-   "up",
-   "hold the position",
-   "hit the points",
-   "from the start",
-   "roll your arm up",
-   "touch your hand to the shoulder",
-   "push it away",
-   "hit the back of your shoulder"
+   "hit the back of your shoulder",
+   "hit the back of your shoulders",
+   "keep your head still",
+   "keep your elbows fixed",
+   "keep your hands relaxed",
+   "roll it up",
+   "waack out",
+   "roll from your elbows",
+   "this video is mirrored for you to easily follow",
+   "pay attention in all the waacking drills",
+   "practice this a few times",
+   "down"
   ],
   "common_mistakes": [
+   "moving the head while performing the overhead move",
+   "flexing the hands too much",
+   "back should not be bent like that but should be nice and straight",
    "going outwards instead of staying close to the ears"
   ],
   "segment_order": [
@@ -818,12 +828,47 @@
    "context",
    "breakdown",
    "full_demo",
+   "slow_practice",
    "music_practice",
    "follow_along",
-   "slow_practice",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Bolo / Overhead",
+    "counts": "5-6-7-8",
+    "description": "Rapid, rotational arm sweeps over the head, hitting the back of the shoulders."
+   },
+   {
+    "name": "single arm roll",
+    "counts": "1",
+    "description": "roll the arm up"
+   },
+   {
+    "name": "waack bolo",
+    "counts": "5-6-7-8",
+    "description": "one arm waacks out while the other does an overhead roll"
+   },
+   {
+    "name": "alternate arm rolls",
+    "counts": "1-2-3-4",
+    "description": "one arm rolls back while the other goes down"
+   },
+   {
+    "name": "Jump and arm roll",
+    "counts": "1-2",
+    "description": "Jump on both legs with arms going up"
+   },
+   {
+    "name": "Homies",
+    "counts": "3 and 4 and",
+    "description": "Alternating arms going back hitting the shoulder and coming to center"
+   },
+   {
+    "name": "Battle turn",
+    "counts": "1-2-3-4",
+    "description": "Cross leg step with arm sweep and turn into a pose"
+   },
    {
     "name": "Lines and Overheads",
     "counts": "5-6-7-8",
@@ -839,11 +884,6 @@
     "name": "Waacking pose and arm rolls",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
-   },
-   {
-    "name": "Single Arm Roll",
-    "counts": "1-2-3-4",
-    "description": "A rotational arm movement that involves rolling the arm up and hitting the back of the shoulder."
    }
   ]
  },
@@ -862,6 +902,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "920a9c789effaeb105601b3484dd81e96926553a3bf9fc0a123e52d6b2dd9556",
+ "input_fingerprint": "49283fee9cee50c6b4f0885231f46f571cfb9d1004f2306c4fa9788bfdf194d2",
  "hero_checked": "pass"
 }

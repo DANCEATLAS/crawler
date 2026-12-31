@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "krakowiakk",
  "name": "Krakowiak",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PL"
@@ -283,15 +283,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -371,6 +366,134 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "px0vhULlQ78",
+   "url": "https://www.youtube.com/watch?v=px0vhULlQ78",
+   "title": "KRAKOWIAK - NAUKA TAŃCA KRAKOWIAKA - AKADEMIA \"HARNAM\" - ĆWICZENIA NA ŚRODKU SALI",
+   "channel": "ZESPÓŁ HARNAM",
+   "analysed_on": "2026-12-31",
+   "level": "intermediate",
+   "language": "pl",
+   "counting_scheme": "raz-i-dwa / 1-i-2",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Teachers introduce themselves and the dance style (Krakowiak)."
+    },
+    {
+     "t": "0:49",
+     "seconds": 49,
+     "segment": "full_demo",
+     "note": "Demonstration of the 16-bar Krakowiak combination by both instructors."
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "breakdown",
+     "note": "Breakdown of the male part step by step with counts."
+    },
+    {
+     "t": "2:49",
+     "seconds": 169,
+     "segment": "breakdown",
+     "note": "Breakdown of the female part step by step with counts."
+    },
+    {
+     "t": "4:32",
+     "seconds": 272,
+     "segment": "music_practice",
+     "note": "Demonstration of the combination in pairs to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kroki marszu / march steps",
+     "counts": "1 i 2 / 1 i 2",
+     "description": "Three walking steps starting left, ending with weight on the left and right foot raised slightly.; Hands on hips.",
+     "t": "01:43",
+     "seconds": 103
+    },
+    {
+     "name": "Przeskok w obrocie / leap with turn",
+     "counts": "1 i 2 / 1 i 2",
+     "description": "Leap turning to the left, landing on the left foot.; Left arm raises in upper scoop, right hand on hip.",
+     "t": "01:54",
+     "seconds": 114
+    },
+    {
+     "name": "Porębiańska w prawo / Porebianska step right",
+     "counts": "1 i 2 / 2 i 2 / 3 i 2 / 4 i 2",
+     "description": "Four accented steps starting with the right foot, stepping sideways and crossing.; Arms change from cross in front to open second position.",
+     "t": "02:04",
+     "seconds": 124
+    }
+   ],
+   "cues": [
+    "raz i dwa",
+    "trzy kroki marszu",
+    "przybiciak",
+    "zeskok",
+    "obrót"
+   ],
+   "teacher_style": "The instructors deliver a clear, structured breakdown of traditional Krakowiak steps, alternating between male and female solos. They emphasize posture, arm positioning, and the distinction between male and female dynamics in Polish folk dance.",
+   "distinctive_method": "Structuring the tutorial by first showing a joint demo, then separating the instructor into solo male and solo female technique breakdowns, and finishing with a paired musical run-through.",
+   "what_works": [
+    "Clear separation between male and female part explanations",
+    "Counting aloud with the movements",
+    "Full demonstration before and after breakdown"
+   ],
+   "what_hinders": [
+    "No slow-motion replay of complex footwork during breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 50,
+     "end_s": 109,
+     "topic": "movement",
+     "observation": "Both teachers demonstrate the full combination facing front with upper body and footwork coordination.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer subtleties due to wide skirts and dark shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 129,
+     "end_s": 248,
+     "topic": "teaching",
+     "observation": "Male instructor breaks down the male variation while standing alone, counting out loud and demonstrating steps.",
+     "viewpoint": "front",
+     "cannot_infer": "subtle floor friction or exact ankle alignment",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 249,
+     "end_s": 343,
+     "topic": "teaching",
+     "observation": "Female instructor breaks down the female variation while standing alone, counting out loud and demonstrating turns.",
+     "viewpoint": "front",
+     "cannot_infer": "precise spotting technique during turns",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.6,
+    "from_s": 69,
+    "to_s": 549,
+    "asked_on": "2026-12-31",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -439,6 +562,6 @@
   "polished": false,
   "file": "episodes/krakowiakk.json"
  },
- "fingerprint": "40eaa6bf1ef0b61c",
- "updated": "2026-12-26"
+ "fingerprint": "ff8c489a8339cbc2",
+ "updated": "2026-12-31"
 }

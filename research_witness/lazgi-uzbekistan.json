@@ -1,0 +1,123 @@
+{
+ "slug": "lazgi-uzbekistan",
+ "version": 4,
+ "fingerprint": "a687002941d40193",
+ "asked_at": "2026-12-31T19:23:59Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lazgi",
+   "kind": "encyclopedia",
+   "chars": 4176
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Lazgi",
+   "kind": "encyclopedia",
+   "chars": 1357
+  },
+  {
+   "url": "https://doi.org/10.1080/23311983.2026.2722608",
+   "kind": "study",
+   "chars": 1838,
+   "index": "doaj",
+   "title": "Dance, ontology, and national identity in the metamodern cultural paradigm"
+  },
+  {
+   "url": "https://doi.org/10.3390/app112311568",
+   "kind": "study",
+   "chars": 1249,
+   "index": "doaj",
+   "title": "Methodology of 3D Scanning of Intangible Cultural Heritage—The Example of Lazgi Dance"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Lazgi was inscribed on the UNESCO Representative List of Intangible Cultural Heritage of Humanity on December 13, 2019.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "President Shavkat Mirziyoyev decreed a biennial Lazgi International Dance Festival in Khiva city starting in 2022.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lazgi music is performed in a 6/8 meter with a lively rhythm and continuous acceleration.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Khorezm traditional Lazgi dance features 8 distinct instrumental and regional types.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Lazgi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In Corasmia sono 9 tipi di danza, vale a dire levigati (ideale) Lazgi (uzbeka. «Qayroq lazgisi»), per la somma di Lazgi Dutar (uzbeko. «Dutor lazgisi»), per la somma di Lazgi surnay uzbeko. «Surnay lazgisi», ecc."
+    }
+   ]
+  },
+  {
+   "text": "Lazgi contrasts with the calm, slow dances of Bukhara and Samarkand by being extremely fiery and energetic.",
+   "stands_on": "https://it.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by bent legs, shoulder shivers, and hand shaking with bells.",
+   "stands_on": "https://it.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 1,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://doi.org/10.3390/app112311568",
+   "quote": "The present methodology was verified on the basis of the Lazgi dance, included in the UNESCO ICH list.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Lazgi",
+   "quote": "Il canto è composto da un piccolo ingresso e 3 parti.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

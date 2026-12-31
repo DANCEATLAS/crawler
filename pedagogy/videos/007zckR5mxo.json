@@ -1,0 +1,131 @@
+{
+ "youtube_id": "007zckR5mxo",
+ "slug": "charleston",
+ "dance": "Charleston",
+ "title": "How to Do Happy Feet | Classic Charleston Tutorial",
+ "channel": "Secrets of Solo",
+ "analysed_at": "2026-12-31T19:30:19Z",
+ "url": "https://www.youtube.com/watch?v=007zckR5mxo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides calm and detailed explanations with precise anatomical corrections. She uses structured breakdowns and vivid imagery to guide posture and body lines.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "full_demo",
+    "note": "Demonstrates the full happy feet Charleston routine with music."
+   },
+   {
+    "t": "0:23",
+    "segment": "intro",
+    "note": "Introduces herself and the routine."
+   },
+   {
+    "t": "0:33",
+    "segment": "breakdown",
+    "note": "Explains default position and opening feet right and left."
+   },
+   {
+    "t": "1:13",
+    "segment": "breakdown",
+    "note": "Shows close-up of footwork and weight distribution."
+   },
+   {
+    "t": "1:46",
+    "segment": "layering",
+    "note": "Adds knee movement and upper body styling."
+   },
+   {
+    "t": "4:24",
+    "segment": "music_practice",
+    "note": "Practices the steps with music."
+   }
+  ],
+  "counting_scheme": "1-and / 7-8-1-and",
+  "cues": [
+   "Open up default",
+   "Heels outside, toes touching"
+  ],
+  "metaphors": [
+   "feeling of being a puppet"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Attempting to lift the shoulder instead of rolling it and extending the rib cage"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Happy Feet",
+    "counts": "1 and",
+    "description": "Alternating opening and closing toes and heels with bent knees."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Close-up foot camera angles",
+    "Clear distinction between common mistakes and correct execution"
+   ],
+   "what_hinders": [
+    "Some verbal descriptions of diagonal lines can be abstract"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:35",
+    "text": "This is our default position."
+   },
+   {
+    "t": "1:19",
+    "text": "That would be the principle we're going to be working with."
+   },
+   {
+    "t": "4:30",
+    "text": "If you grab the feeling of being a puppet in this movement."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 33,
+    "end_s": 42,
+    "topic": "teaching",
+    "observation": "Teacher stands facing front and explains foot placement for the default position.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 113,
+    "end_s": 116,
+    "topic": "movement",
+    "observation": "Close-up on feet showing ball and heel weight placement.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "full body posture",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Emphasizing horizontal body extension and rib cage placement over vertical shoulder lifts."
+ },
+ "attempts": 1
+}

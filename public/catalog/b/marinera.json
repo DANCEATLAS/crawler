@@ -245,7 +245,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -255,47 +255,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "barefoot, while men dress as chalanes with cotton ponchos, wide-brimmed straw hats",
+     "second": "barefoot; man wears a maroon suit, dark shoes, and a white wide-brimmed hat"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "circling and turning around each other",
+     "second": "circling each other"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "without touching",
+     "second": "without continuous physical contact"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright, elegant posture",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "white handkerchief",
+     "second": "holding a handkerchief in one hand"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "punta y taco",
+     "second": "foot taps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -319,11 +343,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "drums",
+     "second": "percussion"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -333,7 +361,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -345,14 +373,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 4,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 2,
+   "not_compared": 1,
    "one": 2
   }
  },
  "more": "d/marinera.json",
- "updated": "2026-12-29"
+ "updated": "2026-12-31"
 }

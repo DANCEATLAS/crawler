@@ -1,18 +1,64 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Ensemble performance in group formation facing opponents, led by a designated caller directing call-and-response vocal timing.",
+          "source": "https://en.wikipedia.org/wiki/Kailao"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Group formation facing the opposing team; movements and formation changes directed by a lead dancer",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None (collective ensemble performing in unison)",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Unified, thunderous downward foot stamping onto the ground executed by the collective team.",
+          "name": "Stomping in unison"
+        }
+      ],
+      "tempo_feel": "Vigorous, fierce, and martial",
+      "what_to_avoid": "Using ceremonial pate kailao wooden sticks on a sports field, which was abandoned in the 1980s."
+    },
+    "music_profile": {
+      "instruments": [
+        "unaccompanied voice",
+        "slit drum (in ancestral Kailao)",
+        "tin box percussive container (in ancestral Kailao)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "fierce",
+        "defiant",
+        "martial",
+        "intense",
+        "disciplined"
+      ],
+      "musical_form": "Call-and-response strophic chant",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Unaccompanied male choral chanting characterized by a piercing solo call answered by explosive, guttural group shouts and rhythmic unisons.",
+      "tempo_bpm": "",
+      "vocal_style": "Antiphonal spoken and shouted chant, featuring call-and-response between lead soloist and choir"
+    },
     "teaching": {
       "basic_steps": [],
-      "formation": "Group standing in rows facing opponents, led by a front leader",
-      "level_notes": "Beginners should learn the chant's words and call-and-response pattern, then practice coordinated gestures under a leader's guidance.",
-      "rhythm": "Call-and-response chant with a strong, steady tempo set by the leader",
-      "technique": "Technique not described in sources"
+      "formation": "Compact squad line or block facing opposing team; lead caller out front",
+      "level_notes": "Execution requires vocal power, precise call-and-response discipline, and synchronized posturing under the lead caller's signals.",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b9fd416a83d7692067f38bba7cd3233271d3c06ed0608412ed04e39455a6175e",
+  "fingerprint": "0e6f1cd716798b2be5a16d5015af32cff63babce7f8201e32ba80788ce8e28e7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -20,9 +66,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -31,14 +77,16 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: Are there cultural protocol restrictions on teaching or staging Sipi Tau chants outside of Tongan sporting and cultural delegations? Evidence needed: Consultation with the Tonga Rugby Union, cultural elders, or Tongan Ministry of Tourism and Cultural Affairs."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork mechanics, body stances, and arm gestures executed during the rugby union and rugby league versions of Sipi Tau? Evidence needed: Frame-by-frame analysis of verified pre-match archival broadcast footage and team cultural rehearsal recordings."
     ]
   },
   "id": "atlas:sipi-tau",
@@ -49,7 +97,26 @@
   ],
   "music_options": [],
   "name": "Sipi Tau",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "114d891ba33a3d9a",
+      "next_evidence": "Frame-by-frame analysis of verified pre-match archival broadcast footage and team cultural rehearsal recordings.",
+      "question": "What are the precise footwork mechanics, body stances, and arm gestures executed during the rugby union and rugby league versions of Sipi Tau?",
+      "source": "https://en.wikipedia.org/wiki/Kailao",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources do not supply step-by-step physical movement notation, counts, or postural cues required to teach or evaluate movement execution."
+    },
+    {
+      "domain": "review",
+      "id": "a1e4b88064a40fdc",
+      "next_evidence": "Consultation with the Tonga Rugby Union, cultural elders, or Tongan Ministry of Tourism and Cultural Affairs.",
+      "question": "Are there cultural protocol restrictions on teaching or staging Sipi Tau chants outside of Tongan sporting and cultural delegations?",
+      "source": "https://fr.wikipedia.org/wiki/Kailao",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensures interactive pedagogical platforms do not breach cultural protocol regarding martial chants and national royal texts."
+    }
+  ],
   "research_file": "research_results/sipi-tau.json",
   "runtime_active": false,
   "scope": {
@@ -64,7 +131,9 @@
     "https://en.wikipedia.org/wiki/Kailao",
     "https://www.wikidata.org/wiki/Q2540967",
     "https://es.wikipedia.org/wiki/Kailao",
-    "https://fr.wikipedia.org/wiki/Kailao"
+    "https://fr.wikipedia.org/wiki/Kailao",
+    "https://pt.wikipedia.org/wiki/Kailao",
+    "https://it.wikipedia.org/wiki/Kailao"
   ],
   "state": "researching",
   "video_evidence": [

@@ -1,0 +1,133 @@
+{
+ "slug": "reggada",
+ "version": 4,
+ "fingerprint": "4665506d8f9ce689",
+ "asked_at": "2026-12-31T19:25:35Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Reggada",
+   "kind": "encyclopedia",
+   "chars": 1063
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Reggada",
+   "kind": "encyclopedia",
+   "chars": 1424
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Reggada",
+   "kind": "encyclopedia",
+   "chars": 753
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Reggada is a traditional dance and musical genre specific to the Amazigh tribes of northeastern Morocco.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reggada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance derives from historical Amazigh war dances celebrating victory over enemies.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reggada",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Reggada",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Reggada es parte de las tradiciones de danza de guerra entre las tribus bereberes Aït Iznasen que celebran la victoria sobre sus enemigos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers perform shoulder movements, weapon or stick handling, and floor strikes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reggada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Reggada shares close similarities with the Allaoui musical genre of eastern Morocco.",
+   "stands_on": "https://es.wikipedia.org/wiki/Reggada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performances are led by local masters known as jeques who play music and dance.",
+   "stands_on": "https://es.wikipedia.org/wiki/Reggada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first movement of the related alaoui tradition is called dakhla or raggada, meaning entrance or dormant.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Reggada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The zammar instrument is a double-horned flute characteristic of Africa.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reggada",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Reggada",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Estos maestros tocan música y bailan usando varios instrumentos tradicionales como Bendri, Ghaita y Zmmar, que es una especie de flauta con dos cuernos que se encuentra típicamente en África."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Reggada",
+   "quote": "Reggada es un género musical bereber marroquí y una danza de guerra tradicional de las tribus Beni Znassen/Aït Iznasen del noreste de Marruecos (en la provincia de berkane, aïn reggada)",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Reggada",
+   "quote": "Los bailarines mueven los hombros, un rifle o un palo y golpean la ingle contra el suelo al ritmo de los tambores.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Reggada",
+   "quote": "Other forms of the same dance are found in Algeria and Libya.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

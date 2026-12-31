@@ -2,7 +2,7 @@
  "slug": "marinera-nortena",
  "name": "Marinera Norteña",
  "pack_version": "e2",
- "built_at": "2026-12-29T18:27:20Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-11-19T19:40:21Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -789,6 +789,9 @@
    "repetitions per step: about 2"
   ],
   "cues": [
+   "adelante atrs",
+   "punta adelante punta atrs",
+   "pa-pa",
    "vuelta y contravuelta",
    "hago el ocho",
    "media luna",
@@ -797,9 +800,6 @@
    "fuga principal",
    "cepillo",
    "remate",
-   "adelante atrs",
-   "punta adelante punta atrs",
-   "pa-pa",
    "barriguita metida"
   ],
   "common_mistakes": [
@@ -815,6 +815,16 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Tijeras",
+    "counts": "1-2",
+    "description": "A crossing leg movement where the feet alternate between front and back positions."
+   },
+   {
+    "name": "Tijeras con zapateo",
+    "counts": "1-2",
+    "description": "The basic tijeras step with added rhythmic tapping (zapateo) on the floor."
+   },
    {
     "name": "Posición inicial",
     "counts": "",
@@ -854,16 +864,6 @@
     "name": "Remate",
     "counts": "",
     "description": "Final sequence leading to the closing pose."
-   },
-   {
-    "name": "Tijeras",
-    "counts": "1-2",
-    "description": "A crossing leg movement where the feet alternate between front and back positions."
-   },
-   {
-    "name": "Tijeras con zapateo",
-    "counts": "1-2",
-    "description": "The basic tijeras step with added rhythmic tapping (zapateo) on the floor."
    }
   ]
  },
@@ -883,6 +883,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "952e9de15bd2a9be49ef61f7e97a44875dc91f00e7cdaa95ee4cfe685e1cf0ec",
+ "input_fingerprint": "1a731539bc52c98c332ab252fc91b1c7d742879e335fe63419b5958b8fab8ec9",
  "hero_checked": "pass"
 }

@@ -1,0 +1,103 @@
+{
+ "slug": "tinya-palla",
+ "version": 4,
+ "fingerprint": "e1e1dca5e75b6292",
+ "asked_at": "2026-12-31T19:26:20Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tinya_palla",
+   "kind": "encyclopedia",
+   "chars": 481
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Tinya_palla",
+   "kind": "encyclopedia",
+   "chars": 1787
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Tinya palla is a traditional dance of Inca origin from Pomabamba Province in Ancash, Peru.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tinya_palla",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Women in the dance represent Inca princesses.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tinya_palla",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Tinya_palla",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tinya palla (Quechua tinya a kind of drum, palla  dame, lady, mature woman of the Inca nobility / a Peruvian folk dance with women representing Inca princesses)"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance unfolds across four stages: pasacalle, escaramuza, mudanzas, and chimaychi.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tinya_palla",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The characters include a gurikuq, a cuadrilla with a capitana, six pallas, a yunca, and two musicians playing flauta and caja.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tinya_palla",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2009, the National Institute of Culture declared Tinya palla a National Cultural Heritage of Peru by Resolution Directoral Nacional No. 491/INC-2009.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tinya_palla",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance originates from a myth where princesses searched for soldiers punished by the god Kon by being turned into sand, stones, and black cats.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tinya_palla",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://en.wikipedia.org/wiki/Tinya_palla",
+   "quote": "Tinya palla (Quechua tinya a kind of drum, palla  dame, lady, mature woman of the Inca nobility / a Peruvian folk dance with women representing Inca princesses) or wiqru palla (Quechua wiqru twisted, bent) is a traditional dance of the Poma",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

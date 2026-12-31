@@ -1,0 +1,132 @@
+{
+ "slug": "uprock",
+ "version": 4,
+ "fingerprint": "b56e566c2c75a079",
+ "asked_at": "2026-12-31T20:18:36Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Uprock",
+   "kind": "encyclopedia",
+   "chars": 13435
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Uprockin",
+   "kind": "encyclopedia",
+   "chars": 6644
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Uprock",
+   "kind": "encyclopedia",
+   "chars": 1777
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Rock dance evolved in New York in the late 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uprock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance consists of foot shuffles, spins, turns, drops, and a four-point jerk.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uprock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The underlying philosophy of Rocking was to undermine the opponent with hand gestures called burns.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uprock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Although moves emulate fighting, physical contact is never allowed.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uprock",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Uprock",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Prendendo spunto dalle lotte violente fra gang, l'Uprock simula un combattimento fra due avversari senza però alcuno scontro fisico."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Opposing dancers can face off in a line formation called the Apache Line.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uprock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was created by Rubber Band and Apache in Bushwick, Brooklyn.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Uprockin",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Uprockin",
+   "quote": "surgiu em Brooklyn (Nova Iorque) em 1967",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Uprock",
+   "quote": "L'Uprock (o The Rock Dance) è uno stile di danza nato nel 1968 a Brooklyn (New York) ad opera di Apache e Rubber Band Man.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Uprockin",
+   "quote": "A dança foi baseada na salsa e Latin Hustle, com movimentos dos dançarinos Fred Astaire e Gene Kelly, com embaralhamento dos pés, giros, quedas, estilo livre.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Uprockin",
+   "quote": "Uprockin, inicialmente chamado Rocking ou Rock Dance, também conhecido como Brooklyn Rock ou Burning, é uma dança de rua que simula uma luta",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://it.wikipedia.org/wiki/Uprock",
+   "quote": "L'Uprock (o The Rock Dance) è uno stile di danza nato nel 1968 a Brooklyn (New York) ad opera di Apache e Rubber Band Man.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

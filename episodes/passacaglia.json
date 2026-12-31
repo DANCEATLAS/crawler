@@ -2,7 +2,7 @@
  "slug": "passacaglia",
  "name": "passacaglia",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-31T18:30:04Z",
  "researched_at": "2026-11-30T23:14:32Z",
  "qc_score": 9.0,
  "status": "draft",
@@ -770,17 +770,17 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "un dos",
+   "simple",
+   "adelante",
+   "atrs",
+   "giramos",
    "1 2 3 4",
    "derecha izquierda",
    "adelante atrs",
    "uno dos tres cuatro",
    "sin parar",
-   "y ahora de regreso",
-   "un dos",
-   "simple",
-   "adelante",
-   "atrs",
-   "giramos"
+   "y ahora de regreso"
   ],
   "common_mistakes": [
    "hacer los merengues"
@@ -793,6 +793,31 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Marcha Simple",
+    "counts": "1-2",
+    "description": "Basic marching step keeping two accents"
+   },
+   {
+    "name": "Cadereio Lateral con Asento",
+    "counts": "1-2-3-4",
+    "description": "Lateral hip movement with an accent on the fourth count"
+   },
+   {
+    "name": "Va y Ven con Giro",
+    "counts": "1-2-3-4",
+    "description": "Moving forward and backward with a turn"
+   },
+   {
+    "name": "Paseillo",
+    "counts": "1-2-3-4",
+    "description": "Walking side to side in a figure-eight pattern"
+   },
+   {
+    "name": "Zig Zag o Cruzado",
+    "counts": "1-2-3-4",
+    "description": "Crossing step moving left and right"
+   },
    {
     "name": "Paso básico",
     "counts": "1-2-3-4",
@@ -817,31 +842,6 @@
     "name": "Paseíllo",
     "counts": "8",
     "description": "Moving in a small circle to the right and left using basic steps."
-   },
-   {
-    "name": "Trenzado",
-    "counts": "3",
-    "description": "Crossing legs alternately behind and to the side."
-   },
-   {
-    "name": "Marcha Simple",
-    "counts": "1-2",
-    "description": "Basic marching step keeping two accents"
-   },
-   {
-    "name": "Cadereio Lateral con Asento",
-    "counts": "1-2-3-4",
-    "description": "Lateral hip movement with an accent on the fourth count"
-   },
-   {
-    "name": "Va y Ven con Giro",
-    "counts": "1-2-3-4",
-    "description": "Moving forward and backward with a turn"
-   },
-   {
-    "name": "Paseillo",
-    "counts": "1-2-3-4",
-    "description": "Walking side to side in a figure-eight pattern"
    }
   ]
  },
@@ -867,6 +867,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "69c378b21c7d96cc468ed325566ff59d5461833809adcfd516b42137b882fc99",
+ "input_fingerprint": "144f9122438f2b616842f271e96c76bfeb8b2169607c31cd5567e77dd3deb203",
  "hero_checked": "pass"
 }

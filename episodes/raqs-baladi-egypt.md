@@ -1,6 +1,6 @@
 # Baladi (Raqs Baladi) — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; two or more connections
 
@@ -80,7 +80,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand with knees softly bent, weight grounded through both feet.
 NARRATION: Execute heavy vertical hip drops by contracting the lateral waist while keeping shoulders level.
-NARRATION: Count it: 4-3-2-1.
+NARRATION: Count it: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 4-3-2-1. The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r. The meter is 4/4.
 NARRATION: Rhythm pattern: Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,14 +123,14 @@ NARRATION: Footwork from the sources: Stationary foot positioning with small wei
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Isolate pelvic tilts forward and backward in time with the primary drum beats.
 NARRATION: Step 4: Perform small stationary hip shimmies without raising arms high above the head.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,14 +142,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff knees, floating lightweight posture, overly high classical arm positions, or wide across-the-floor travels.
+NARRATION: Teachers of this dance warn against: struggling with the steps at first
 NARRATION: Teachers of this dance warn against: hurt knees
 NARRATION: Teachers of this dance warn against: stiff upper body
-NARRATION: Teachers of this dance warn against: weak ankles
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 4-3-2-1.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 4-3-2-1. The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r. The meter is 4/4.
 NARRATION: Rhythm pattern: Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,7 +193,7 @@ NARRATION: Step 2: Execute heavy vertical hip drops by contracting the lateral w
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Isolate pelvic tilts forward and backward in time with the primary drum beats.
@@ -203,7 +203,7 @@ NARRATION: Baladi Taqsim Shimmy: A continuous, earthy hip shimmy executed while 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,14 +215,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff knees, floating lightweight posture, overly high classical arm positions, or wide across-the-floor travels.
+NARRATION: Teachers of this dance warn against: struggling with the steps at first
 NARRATION: Teachers of this dance warn against: hurt knees
 NARRATION: Teachers of this dance warn against: stiff upper body
-NARRATION: Teachers of this dance warn against: weak ankles
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 4-3-2-1.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer maintaining a compact, stationary spatial footprint with minimal stage traversal.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 4-3-2-1. The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r. The meter is 4/4.
 NARRATION: Rhythm pattern: Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,7 +266,7 @@ NARRATION: Step 2: Perform small stationary hip shimmies without raising arms hi
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Baladi Hip Drop: A heavy vertical drop of one hip accentuating the dominant Dum beat of the tabla.
@@ -274,7 +274,7 @@ NARRATION: Baladi Taqsim Shimmy: A continuous, earthy hip shimmy executed while 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -286,14 +286,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff knees, floating lightweight posture, overly high classical arm positions, or wide across-the-floor travels.
+NARRATION: Teachers of this dance warn against: struggling with the steps at first
 NARRATION: Teachers of this dance warn against: hurt knees
 NARRATION: Teachers of this dance warn against: stiff upper body
-NARRATION: Teachers of this dance warn against: weak ankles
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 4-3-2-1.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer maintaining a compact, stationary spatial footprint with minimal stage traversal.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 4-3-2-1
+Counting: the teacher does not use a formal counting scheme, instead r
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: grow tall; tuck and roll; open and expand; roll it up; step forward and back; shift side to side; draw a circle with one hip; bend your knees slightly; keep your pelvis tucked in
-Common mistakes the studied teachers name: hurt knees; stiff upper body; weak ankles; struggling with the steps at first
+Cues: step forward and back; shift side to side; draw a circle with one hip; bend your knees slightly; keep your pelvis tucked in; grow tall; tuck and roll; open and expand; roll it up
+Common mistakes the studied teachers name: struggling with the steps at first; hurt knees; stiff upper body; weak ankles
 
 Sources (4): https://en.wikipedia.org/wiki/Baladi; https://www.wikidata.org/wiki/Q804596; https://de.wikipedia.org/wiki/Baladi; https://it.wikipedia.org/wiki/Baladi

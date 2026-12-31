@@ -1,6 +1,6 @@
 # Nihon Buyo — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; teaching steps written out
 
@@ -106,7 +106,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: none used · repetitions: 3
@@ -171,7 +171,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: none used · repetitions: 3
@@ -237,7 +237,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: none used · repetitions: 3
@@ -303,10 +303,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
+Basis: this dance. 7 tutorial(s) of this dance studied · videos studied: 7
 Counting: none used
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: right foot half step back; right knee down; align both knees; fix the hem; left hand holds obi; right hand pulls fan; place in front; form a triangle with hands
-Common mistakes the studied teachers name: 足がばらつく (feet are scattered); 内股になる (becoming pigeon-toed); ハイヒールになる (becoming like a high heel); none mentioned; 足先を大きく開いたり内側に入れ込んだりすること; 足を全部上げてしまうこと; 足の間に隙間が空いているように見えること; 足の指が反り返ってしまうこと; 着物の乱れ; 背中が猫背にならないように; このようなお辞儀にならないように
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
+Cues: right foot half step back; right knee down; align both knees; fix the hem; left hand holds obi; right hand pulls fan; place in front; form a triangle with hands; kamae no te; akeru te; ukeru te; sekai
+Common mistakes the studied teachers name: 足がばらつく (feet are scattered); 内股になる (becoming pigeon-toed); ハイヒールになる (becoming like a high heel); none mentioned; 力が入って開かない; 扇子を前にだけ開ける; 扇子を閉じる時にピンと真っ直ぐにならない; 足の指が反り返ってしまうこと; 着物の乱れ; the teacher points out that the hand should not be stiff or overly straight in certain positions; the teacher notes that the hand should not be bent or curved incorrectly; 足先を大きく開いたり内側に入れ込んだりすること
 
 Sources (4): https://en.wikipedia.org/wiki/Nihon-buy%C5%8D; https://www.wikidata.org/wiki/Q1303389; https://fr.wikipedia.org/wiki/Nihon-buyō; https://de.wikipedia.org/wiki/Nihon_Buyō

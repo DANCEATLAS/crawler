@@ -1,0 +1,114 @@
+{
+ "slug": "tebe-dance",
+ "version": 4,
+ "fingerprint": "0f59f3a9a739b748",
+ "asked_at": "2026-12-31T19:26:02Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tebe_dance",
+   "kind": "encyclopedia",
+   "chars": 1290
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Tebe-Tebe_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 1416
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Tebe dance is a traditional dance originating from East Nusa Tenggara, Indonesia and East Timor.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tebe_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Tebe dance is performed by men and women holding hands while singing in unison poems and rhymes that contain praise, criticism or requests, while stomping their feet according to the rhythm of the song.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tebe_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "According to historical records, in ancient times it was carried out when the Meo (war soldier) returned from the battlefield carrying the enemy's head, then staked it in the middle and then surrounded it all night, and usually for 3 or 4 days.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tebe_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Der Tanz wird von allen Ethnien Osttimors zelebriert.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tebe-Tebe_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Zehn bis zwanzig Männer und Frauen tanzen zusammen im Kreis mit gleichzeitigen Links- und Rechtsbewegungen sowie Vorwärts- und Rückwärtsbewegungen.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tebe-Tebe_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dazu spielen die Tänzerinnen Handtrommeln, die Babadok genannt und über die Schulter gehängt werden.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tebe-Tebe_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Der Tebe Bot wird von Erwachsenen bei Zeremonien die ganze Nacht hindurch getanzt.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tebe-Tebe_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Tebe-Tebe_(Tanz)",
+   "quote": "Der Tebe-Tebe (auch Tebedai oder Tebe Dahur, in Indonesien Tebe) ist ein Tanz in Osttimor und in den Regierungsbezirken Belu und Malaka im indonesischen Teil von Westtimor.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Tebe-Tebe_(Tanz)",
+   "quote": "Zehn bis zwanzig Männer und Frauen tanzen zusammen im Kreis mit gleichzeitigen Links- und Rechtsbewegungen sowie Vorwärts- und Rückwärtsbewegungen.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Tebe_dance",
+   "quote": "The Tebe dance, which is one of the cultures of East Nusa Tenggara, is usually performed at night, during traditional weddings or other events.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

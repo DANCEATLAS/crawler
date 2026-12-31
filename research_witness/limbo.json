@@ -1,0 +1,170 @@
+{
+ "slug": "limbo",
+ "version": 4,
+ "fingerprint": "5cf62b6eb705d5eb",
+ "asked_at": "2026-12-31T19:24:08Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+   "kind": "encyclopedia",
+   "chars": 6937
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Limbo_(juego)",
+   "kind": "encyclopedia",
+   "chars": 1137
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Limbo_(danse)",
+   "kind": "encyclopedia",
+   "chars": 974
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Limbo_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 1923
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Limbo_(ballo)",
+   "kind": "encyclopedia",
+   "chars": 1433
+  },
+  {
+   "url": "https://escholarship.org/uc/item/85w679q0#main",
+   "kind": "study",
+   "chars": 1532,
+   "index": "doaj",
+   "title": "Nancy Huston’s Polyglot Texts: Linguistic Limits and Transgressions"
+  },
+  {
+   "url": "https://theses.hal.science/tel-03541702v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "The borderland between wakefulness and sleep, a doorway into creativity / La frontière entre éveil et sommeil, une porte d’entrée vers la créativité"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ649430",
+   "kind": "study",
+   "chars": 428,
+   "index": "eric",
+   "title": "The Evening Dance Program at Camp."
+  },
+  {
+   "url": "https://doi.org/10.2966/scrip.050108.168",
+   "kind": "study",
+   "chars": 779,
+   "index": "doaj",
+   "title": "Corporate Counsel's New Dance Partner: \"Criminal Lawyers Teach the Limbo Dance\""
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ829609",
+   "kind": "study",
+   "chars": 753,
+   "index": "eric",
+   "title": "Dancing with Lassitude: A Dramaturgy from Limbo"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Limbo originated as an event at wakes in Tobago.",
+   "stands_on": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Julia Edwards popularized limbo internationally in the 1950s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers must pass under a horizontal bar with their backs facing the floor without touching the bar or ground.",
+   "stands_on": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Shemika Charles set a female world record by passing under an 8.5-inch bar on September 16, 2010.",
+   "stands_on": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dennis Walston holds the male world record clearing a 15 cm bar in March 1991.",
+   "stands_on": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Limbo dates back to the mid-to-late 1800s in Tobago.",
+   "stands_on": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Julia Edwards introduced fire and human bars to limbo performances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Limbo_(juego)",
+   "quote": "El baile surge originalmente como evento en los velatorios en Trinidad y Tobago",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Limbo_(juego)",
+   "quote": "fue popularizado por la pionera del baile Julia Edward​ (conocida como la Primera Señora de Limbo) y su compañía, quien apareció en varias películas, y visitó ampliamente el Caribe, Europa, América del Norte y del Sur, Asia y África en los ",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Limbo_(juego)",
+   "quote": "El 16 de septiembre de 2010, ella logró exitosamente bailar bajo una barra de solo 21.5 cm (8.5 pulgadas) sobre el suelo.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Limbo_(Tanz)",
+   "quote": "Weltrekordhalter im Limbo ist der US-Amerikaner Dennis Walston, der 1991 eine Lattenhöhe von 15 Zentimetern meisterte.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 1,
+  "eric": 5
+ }
+}

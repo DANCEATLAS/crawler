@@ -1,6 +1,6 @@
 # Wititi — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; signature moves; the music & instruments section; notable figures; lineage; two or more connections; teaching steps written out
 
@@ -92,7 +92,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -103,13 +103,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -126,7 +126,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -154,7 +154,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -165,13 +165,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -188,7 +188,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupes with rows of male and female couples.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -215,7 +215,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -226,13 +226,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -249,7 +249,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupes with rows of male and female couples.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -286,9 +286,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
-Cues: pequeos trotes sin despegar el pie; el coqueteo con los hombros; paso de la vuelta; izquierda izquierda izquierda; habla choche; paparapa
+Counting: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: izquierda izquierda izquierda; habla choche; paparapa; pequeos trotes sin despegar el pie; el coqueteo con los hombros; paso de la vuelta
 Common mistakes the studied teachers name: tocamos el suelo con los talones
 
 Sources (7): https://en.wikipedia.org/wiki/Carnaval_de_Oruro; https://www.wikidata.org/wiki/Q1500828; https://es.wikipedia.org/wiki/Carnaval_de_Oruro; https://fr.wikipedia.org/wiki/Carnaval_d'Oruro; https://pt.wikipedia.org/wiki/Carnaval_de_Oruro; https://ich.unesco.org/en/RL/01056; https://archive.org/details/RCD45

@@ -1,6 +1,6 @@
 # Lavani — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
 
@@ -299,7 +299,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: 1 and 2 and 3 and 4; 5 6 7 go; flat feet; one two three start; one two three four five six seven eight; ek pair ko samne nikalenge; ek pair ko piche karenge; pair ko pura rakhenge; hath kamar pe ulte karke; piche wale pair se thap denge; samne wale pair ko uthayenge
+Cues: 1 and 2 and 3 and 4; 5 6 7 go; flat feet; ek pair ko samne nikalenge; ek pair ko piche karenge; pair ko pura rakhenge; hath kamar pe ulte karke; piche wale pair se thap denge; samne wale pair ko uthayenge; one two three start; one two three four five six seven eight
 Common mistakes the studied teachers name: doing dipping on toes instead of flat feet; bending knees incorrectly during slides and hurting knees; knees opening too wide while sitting on the floor; edi utha ke nahi rakhenge; pair ko pura rakhenge
 
 Sources (2): https://en.wikipedia.org/wiki/Lavani; https://www.wikidata.org/wiki/Q2722134

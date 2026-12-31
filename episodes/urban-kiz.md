@@ -1,6 +1,6 @@
 # Urban Kiz — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -75,7 +75,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Tap step: Place 10-20% of body weight on the moving foot.
 NARRATION: Gradual weight transfer: Shift remaining weight to the tapped foot.
-NARRATION: Count it: 1-2-3-4-5-6-7.
+NARRATION: Count it: poum-pa-la-poum.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7.
+NARRATION: Count: poum-pa-la-poum.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -113,17 +113,17 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Tap step: Place 10-20% of body weight on the moving foot.
 NARRATION: Step 2: Gradual weight transfer: Shift remaining weight to the tapped foot.
 NARRATION: Footwork from the sources: Uses the '&-principle': tap (10-20% weight) followed by a gradual weight transfer.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: poum-pa-la-poum · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Linear movement: Travel along a straight path.
 NARRATION: Step 4: Perpendicular turn: Change direction at a 90-degree angle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: poum-pa-la-poum · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -135,14 +135,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid grounded, knee-bent posture typical of traditional Kizomba.
-NARRATION: Teachers of this dance warn against: hanging around the neck like a koala bear
-NARRATION: Teachers of this dance warn against: pushing too much and losing balance
-NARRATION: Teachers of this dance warn against: making the slide too big
+NARRATION: Teachers of this dance warn against: stuck arm when stepping out for a salida
+NARRATION: Teachers of this dance warn against: stepping under shoulders instead of under hips
+NARRATION: Teachers of this dance warn against: lifting partner's leg instead of foot connection and straight up
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7.
+NARRATION: Count-in: poum-pa-la-poum.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -171,7 +171,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7.
+NARRATION: Count: poum-pa-la-poum.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -181,10 +181,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tap step: Place 10-20% of body weight on the moving foot.
 NARRATION: Step 2: Gradual weight transfer: Shift remaining weight to the tapped foot.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: poum-pa-la-poum · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Linear movement: Travel along a straight path.
@@ -194,7 +194,7 @@ NARRATION: Perpendicular turns: Changing direction at sharp 90-degree angles.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: poum-pa-la-poum · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -206,14 +206,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid grounded, knee-bent posture typical of traditional Kizomba.
-NARRATION: Teachers of this dance warn against: hanging around the neck like a koala bear
-NARRATION: Teachers of this dance warn against: pushing too much and losing balance
-NARRATION: Teachers of this dance warn against: making the slide too big
+NARRATION: Teachers of this dance warn against: stuck arm when stepping out for a salida
+NARRATION: Teachers of this dance warn against: stepping under shoulders instead of under hips
+NARRATION: Teachers of this dance warn against: lifting partner's leg instead of foot connection and straight up
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7.
+NARRATION: Count-in: poum-pa-la-poum.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear paths; directional changes at perpendicular angles.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -242,7 +242,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7.
+NARRATION: Count: poum-pa-la-poum.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -252,10 +252,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Linear movement: Travel along a straight path.
 NARRATION: Step 2: Perpendicular turn: Change direction at a 90-degree angle.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: poum-pa-la-poum · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The &-principle: A step that begins with a tap (10-20% weight) followed by a gradual transfer of body weight.
@@ -263,7 +263,7 @@ NARRATION: Perpendicular turns: Changing direction at sharp 90-degree angles.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: poum-pa-la-poum · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -275,14 +275,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid grounded, knee-bent posture typical of traditional Kizomba.
-NARRATION: Teachers of this dance warn against: hanging around the neck like a koala bear
-NARRATION: Teachers of this dance warn against: pushing too much and losing balance
-NARRATION: Teachers of this dance warn against: making the slide too big
+NARRATION: Teachers of this dance warn against: stuck arm when stepping out for a salida
+NARRATION: Teachers of this dance warn against: stepping under shoulders instead of under hips
+NARRATION: Teachers of this dance warn against: lifting partner's leg instead of foot connection and straight up
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7.
+NARRATION: Count-in: poum-pa-la-poum.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear paths; directional changes at perpendicular angles.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -319,10 +319,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: keep the connection with the foot; transfer the weight; lead with upper body; you opening your partner; you block your partner; search the contact; push for doing the pivot; straight up; go in; keep your partner
-Common mistakes the studied teachers name: hanging around the neck like a koala bear; pushing too much and losing balance; making the slide too big; stuck arm when stepping out for a salida; stepping under shoulders instead of under hips; lifting partner's leg instead of foot connection and straight up; not finishing salida and keeping partner on the side
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
+Counting: poum-pa-la-poum
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 2
+Cues: straight up; go in; keep your partner; you opening your partner; you block your partner; search the contact; push for doing the pivot; touch for me; turn her; close your food; change your weight; shift to the right
+Common mistakes the studied teachers name: stuck arm when stepping out for a salida; stepping under shoulders instead of under hips; lifting partner's leg instead of foot connection and straight up; not finishing salida and keeping partner on the side; putting weight too early on the touch step; moving during the dead time close; hanging around the neck like a koala bear; pushing too much and losing balance; making the slide too big
 
 Sources (2): https://en.wikipedia.org/wiki/Urban_Kiz; https://www.wikidata.org/wiki/Q30674423

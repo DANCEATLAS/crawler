@@ -1,6 +1,6 @@
 # Cajun music — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); posture, arms and hands; the how-it-is-danced section; the costume & setting section; teaching steps written out
 
@@ -306,6 +306,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: follow the feet; side step; two-steps one way two steps the other; cross kick on the spot; shuffle forward half turn; grapevine to the left; kick ball change
+Cues: cross kick on the spot; shuffle forward half turn; grapevine to the left; kick ball change; follow the feet; side step; two-steps one way two steps the other
 
 Sources (8): https://en.wikipedia.org/wiki/Cajun_music; https://www.wikidata.org/wiki/Q1026089; https://es.wikipedia.org/wiki/Música_cajún; https://fr.wikipedia.org/wiki/Musique_cadienne; https://pt.wikipedia.org/wiki/Música_cajun; https://de.wikipedia.org/wiki/Cajun-Musik; https://archive.org/details/1983festivalofam00fest; https://archive.org/details/ERIC_ED296931

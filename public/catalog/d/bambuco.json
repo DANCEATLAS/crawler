@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bambuco",
  "name": "Bambuco",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CO"
@@ -140,6 +140,27 @@
    "soft_fail": []
   },
   "tutorials": [
+   {
+    "youtube_id": "kovvBvgnL7U",
+    "title": "video tutorial pasos de bambuco desde casa",
+    "channel": "Cultura Arboledas",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "Apc_ecm-oUI",
+    "title": "¡Baila Colombia! Aprendamos los pasos básicos del bambuco.",
+    "channel": "San MateoV",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "hknQaIPAb9U",
+    "title": "video tutorial pasos de  bambuco",
+    "channel": "Cultura Arboledas",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
    {
     "youtube_id": "9gXQBOmXCNw",
     "title": "Región Andina-Pasos Básicos del Bambuco",
@@ -350,17 +371,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -548,6 +564,140 @@
    }
   },
   {
+   "youtube_id": "Apc_ecm-oUI",
+   "url": "https://www.youtube.com/watch?v=Apc_ecm-oUI",
+   "title": "¡Baila Colombia! Aprendamos los pasos básicos del bambuco.",
+   "channel": "San MateoV",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "5-6-7-8 / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance."
+    },
+    {
+     "t": "1:19",
+     "seconds": 79,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic 3/4 step."
+    },
+    {
+     "t": "2:40",
+     "seconds": 160,
+     "segment": "breakdown",
+     "note": "The teacher explains the invitation step."
+    },
+    {
+     "t": "4:19",
+     "seconds": 259,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'perseguida' step."
+    },
+    {
+     "t": "5:26",
+     "seconds": 326,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'coqueteos' step."
+    },
+    {
+     "t": "7:02",
+     "seconds": 422,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'arrodillada' step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso de tres cuartos",
+     "counts": "1-2-3",
+     "description": "Three steps starting with the right foot forward, then left in place, then right back to place."
+    },
+    {
+     "name": "Invitación",
+     "counts": "1-2-3-4",
+     "description": "The man approaches the woman with an 'escobillado' step, and she decides whether to accept or reject."
+    },
+    {
+     "name": "Perseguida",
+     "counts": "1-2-3",
+     "description": "The man chases the woman using the basic 3/4 step while she moves away."
+    },
+    {
+     "name": "Coqueteos",
+     "counts": "1-2-3-4",
+     "description": "A playful exchange of glances and movements using the 'pique' step."
+    },
+    {
+     "name": "Arrodillada",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "The man kneels while the woman circles him holding the handkerchief."
+    }
+   ],
+   "cues": [
+    "pie derecho adelante",
+    "pie izquierdo en el puesto",
+    "hacerlo en casa",
+    "parar el video"
+   ],
+   "images": [
+    "como si patearan un balón",
+    "como si se estuviera rindiendo a los pies de ella"
+   ],
+   "common_mistakes": [
+    "none mentioned"
+   ],
+   "safety": [
+    "none mentioned"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements alongside a partner. She maintains an encouraging tone, frequently reminding students to practice at their own pace.",
+   "distinctive_method": "The teacher uses a partner to demonstrate the courtship narrative of the dance, emphasizing the interaction between the dancers.",
+   "what_works": [
+    "The teacher breaks down complex movements into smaller, manageable parts.",
+    "The use of a partner allows for a clear demonstration of the interaction between dancers."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown of the footwork, which could make it difficult for beginners to follow."
+   ],
+   "evidence": [
+    {
+     "start_s": 132,
+     "end_s": 146,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 3/4 step by stepping forward with the right foot, then in place with the left, then back to place with the right.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 301,
+     "end_s": 318,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'escobillado' step by sliding the foot forward and then back with a small jump.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 433,
+     "end_s": 457,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'perseguida' step by moving in a circle while performing the 3/4 step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "b9COPHYcx4M",
    "url": "https://www.youtube.com/watch?v=b9COPHYcx4M",
    "title": "Aprende a bailar bambuco con Bienestar",
@@ -636,6 +786,239 @@
    }
   },
   {
+   "youtube_id": "hknQaIPAb9U",
+   "url": "https://www.youtube.com/watch?v=hknQaIPAb9U",
+   "title": "video tutorial pasos de  bambuco",
+   "channel": "Cultura Arboledas",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the dance."
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "context",
+     "note": "Teacher explains the cultural significance of the Bambuco."
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the three basic steps."
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the 3/4 contradanza step."
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the escobillado step."
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the cruzado step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "3/4 de contradanza",
+     "counts": "1-2-3",
+     "description": "Lateral steps with a mark."
+    },
+    {
+     "name": "escobillado",
+     "counts": "1-2-3",
+     "description": "Dragging the foot from back to front."
+    },
+    {
+     "name": "cruzado",
+     "counts": "1-2-3",
+     "description": "Crossing the foot on a diagonal."
+    }
+   ],
+   "cues": [
+    "derecha al lado",
+    "izquierda atrás",
+    "marco nuevamente",
+    "arrastrar la tierra"
+   ],
+   "images": [
+    "arrastrar la tierra"
+   ],
+   "teacher_style": "The teacher provides a clear, structured introduction to the dance's cultural significance and basic steps. He uses a calm, instructional tone, demonstrating each movement with precision and repeating them for clarity.",
+   "distinctive_method": "The teacher explicitly links the dance steps to their cultural origins, such as the 'arrastrar la tierra' (dragging the earth) metaphor for the escobillado step.",
+   "what_works": [
+    "Clear verbal explanations",
+    "Repetition of steps",
+    "Simple, slow-paced demonstrations"
+   ],
+   "what_hinders": [
+    "Lack of music to practice with",
+    "Limited camera angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a brick wall and speaks directly to the camera.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 50,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the 3/4 contradanza step by moving laterally.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 136,
+     "end_s": 146,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the escobillado step by dragging his foot.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 202,
+     "end_s": 212,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the cruzado step by crossing his foot on a diagonal.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "kovvBvgnL7U",
+   "url": "https://www.youtube.com/watch?v=kovvBvgnL7U",
+   "title": "video tutorial pasos de bambuco desde casa",
+   "channel": "Cultura Arboledas",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance."
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic footwork using a 3/4 count."
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "other",
+     "note": "The teacher introduces the use of a stick as a prop for practice."
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "slow_practice",
+     "note": "The teacher practices the footwork slowly with the prop."
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "full_demo",
+     "note": "The teacher and two students perform the dance steps to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pasos de bambuco",
+     "counts": "1-2-3",
+     "description": "A basic step involving a rhythmic weight transfer."
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "1-2-3"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements herself. She maintains a professional and encouraging tone throughout the tutorial.",
+   "distinctive_method": "The teacher uses a physical prop (a stick) on the floor to help students visualize and maintain correct foot placement during the learning process.",
+   "what_works": [
+    "Clear verbal counting",
+    "Use of a prop to guide foot placement"
+   ],
+   "what_hinders": [
+    "Limited camera angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and introduces the lesson.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic footwork by shifting weight between feet.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher uses a stick on the floor to guide her foot placement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "The teacher and students perform the dance steps to music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "mbrtEKJiKo4",
    "url": "https://www.youtube.com/watch?v=mbrtEKJiKo4",
    "title": "TUTORIAL DE BAMBUCO ANTIOQUEÑO... DANZA PAISA",
@@ -687,11 +1070,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/bambuco.json"
  },
- "fingerprint": "01a1110a4ebaf5ed",
- "updated": "2026-12-30"
+ "fingerprint": "218120095a053f32",
+ "updated": "2026-12-31"
 }

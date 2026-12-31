@@ -111,6 +111,13 @@
   },
   "tutorials": [
    {
+    "youtube_id": "kFSHtijcDZ4",
+    "title": "LVṬ - Ramkalsiam Cheraw (Tutorial Video)",
+    "channel": "Lalhnam Vohbik Ṭhalai",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "EOiUWg3M08g",
     "title": "Cheraw Dance / Bamboo Dance. Step by Step. Kantluang.",
     "channel": "Albert Tlau",
@@ -362,7 +369,7 @@
    }
   ],
   "via": {
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "study_video": "lesson"
   }
  },
@@ -501,6 +508,158 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "kFSHtijcDZ4",
+   "url": "https://www.youtube.com/watch?v=kFSHtijcDZ4",
+   "title": "LVṬ - Ramkalsiam Cheraw (Tutorial Video)",
+   "channel": "Lalhnam Vohbik Ṭhalai",
+   "analysed_on": "2026-12-31",
+   "level": "mixed",
+   "language": "Mizo",
+   "counting_scheme": "the rhythm is dictated by the bamboo clappers, not by verbal",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "intro",
+     "note": "The leader introduces the video and the dance."
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Step 1: Luh Kual"
+    },
+    {
+     "t": "0:42",
+     "seconds": 42,
+     "segment": "breakdown",
+     "note": "Step 2: Bawpkhai"
+    },
+    {
+     "t": "1:21",
+     "seconds": 81,
+     "segment": "breakdown",
+     "note": "Step 3: Sirchhun"
+    },
+    {
+     "t": "2:14",
+     "seconds": 134,
+     "segment": "breakdown",
+     "note": "Step 4: Ban Phar"
+    },
+    {
+     "t": "3:57",
+     "seconds": 237,
+     "segment": "breakdown",
+     "note": "Step 5: Feikhak"
+    },
+    {
+     "t": "5:58",
+     "seconds": 358,
+     "segment": "breakdown",
+     "note": "Step 6: Chhunzuan"
+    },
+    {
+     "t": "7:22",
+     "seconds": 442,
+     "segment": "breakdown",
+     "note": "Step 7: Chhuah"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Luh Kual",
+     "description": "Dancers hop in and out of the bamboo grid."
+    },
+    {
+     "name": "Bawpkhai",
+     "description": "Dancers perform a specific hopping pattern between the bamboo."
+    },
+    {
+     "name": "Sirchhun",
+     "description": "Dancers execute a series of hops and steps in the grid."
+    },
+    {
+     "name": "Ban Phar",
+     "description": "Dancers move through the grid with arms extended."
+    },
+    {
+     "name": "Feikhak",
+     "description": "Dancers perform a specific footwork pattern."
+    },
+    {
+     "name": "Chhunzuan",
+     "description": "Dancers move through the grid with a specific rhythm."
+    },
+    {
+     "name": "Chhuah",
+     "description": "Dancers exit the grid in a specific sequence."
+    }
+   ],
+   "teacher_style": "The teacher introduces each step by name before the group performs it. The instruction is entirely visual, relying on the dancers to demonstrate the steps without verbal explanation.",
+   "distinctive_method": "The lesson is structured as a series of labeled, sequential demonstrations without any verbal instruction or breakdown.",
+   "what_works": [
+    "Clear labeling of each step",
+    "Repetitive demonstration of the steps"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation",
+    "No slow-motion breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 28,
+     "end_s": 38,
+     "topic": "movement",
+     "observation": "Dancers hop in and out of the bamboo grid in rhythm.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Dancers perform a specific hopping pattern between the bamboo.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 124,
+     "end_s": 134,
+     "topic": "movement",
+     "observation": "Dancers execute a series of hops and steps in the grid.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 217,
+     "end_s": 227,
+     "topic": "movement",
+     "observation": "Dancers move through the grid with arms extended.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 400,
+     "end_s": 410,
+     "topic": "movement",
+     "observation": "Dancers perform a specific footwork pattern.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -553,6 +712,6 @@
   "polished": false,
   "file": "episodes/cheraw.json"
  },
- "fingerprint": "d02d4c2c00787d55",
- "updated": "2026-12-26"
+ "fingerprint": "572be623dde73628",
+ "updated": "2026-12-31"
 }

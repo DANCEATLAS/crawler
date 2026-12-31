@@ -1,6 +1,6 @@
 # Irish set dance — episode pack
 
-*Status: draft · built 2026-12-29 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the costume & setting section
 
@@ -133,6 +133,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: throwing all of your weight to try to get the rhythm
+NARRATION: Teachers of this dance warn against: putting weight on the stamp foot
+NARRATION: Teachers of this dance warn against: leaning to the side or forward/backward instead of finding balance
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -196,6 +198,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: throwing all of your weight to try to get the rhythm
+NARRATION: Teachers of this dance warn against: putting weight on the stamp foot
+NARRATION: Teachers of this dance warn against: leaning to the side or forward/backward instead of finding balance
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -259,6 +263,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: throwing all of your weight to try to get the rhythm
+NARRATION: Teachers of this dance warn against: putting weight on the stamp foot
+NARRATION: Teachers of this dance warn against: leaning to the side or forward/backward instead of finding balance
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -300,10 +306,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 5-6-7-8 / 1-2-3
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: tip down tip down pull back out 123; tip treble and a treble and hop back 23; over 23; tip treble in the front and in the back; jump down treble hop back; lift rock 23; treble step; hop back; tip step tip hop heel down; hop rock
-Common mistakes the studied teachers name: throwing all of your weight to try to get the rhythm
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Cues: hop back; treble step; tip step tip hop heel down; hop rock; tip down tip down pull back out 123; tip treble and a treble and hop back 23; over 23; tip treble in the front and in the back; jump down treble hop back; lift rock 23; hop up hop back; tip down brush cut heel step
+Common mistakes the studied teachers name: throwing all of your weight to try to get the rhythm; putting weight on the stamp foot; leaning to the side or forward/backward instead of finding balance; slamming all weight down on the wrong foot during slow rocks; failing to lift high on the lifted pieces; kicking too high and losing traditional elegance
 
 Sources (2): https://en.wikipedia.org/wiki/Irish_set_dancing; https://www.wikidata.org/wiki/Q19902510

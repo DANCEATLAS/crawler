@@ -1,6 +1,6 @@
 # Passinho do Jamal — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step laterally to one side while swinging the matching arm in rhythm
 NARRATION: Step laterally to the opposite side with matching arm swing
-NARRATION: Count it: pisa-pisa-pisa-marcha.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: pisa-pisa-pisa-marcha.
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Syncopated electronic brega funk beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Lateral steps moving one step left, one st
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute three quick returning steps while keeping arms synchronized with the foot rhythm
 NARRATION: Step 4: Maintain a light body sway through the upper torso without heavy hip movements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,14 +141,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step
-NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
 NARRATION: Teachers of this dance warn against: moving the opposite arm naturally as when running or walking instead of same-side arm and leg
 NARRATION: Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos
+NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: pisa-pisa-pisa-marcha.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: pisa-pisa-pisa-marcha.
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Syncopated electronic brega funk beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 2: Step laterally to the opposite side with matching arm swing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute three quick returning steps while keeping arms synchronized with the foot rhythm
@@ -201,7 +201,7 @@ NARRATION: Dois prum lado e dois pro outro: Lateral two-step side movement coord
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,14 +213,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step
-NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
 NARRATION: Teachers of this dance warn against: moving the opposite arm naturally as when running or walking instead of same-side arm and leg
 NARRATION: Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos
+NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: pisa-pisa-pisa-marcha.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Flexible space usage; performed in small spots, linear group fronts, or open street spaces
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -250,7 +250,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: pisa-pisa-pisa-marcha.
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Syncopated electronic brega funk beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,14 +264,14 @@ NARRATION: Step 2: Maintain a light body sway through the upper torso without he
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dois prum lado e dois pro outro: Lateral two-step side movement coordinated with swinging arm gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,14 +283,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step
-NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
 NARRATION: Teachers of this dance warn against: moving the opposite arm naturally as when running or walking instead of same-side arm and leg
 NARRATION: Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos
+NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: pisa-pisa-pisa-marcha.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Flexible space usage; performed in small spots, linear group fronts, or open street spaces
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: pisa-pisa-pisa-marcha
+Counting: 1-2-3
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 8
-Cues: marcha soldado cabea de papel; pisa e marcha; subiu perna direita; mesmo lado; mata barata; marcha; 1 2 3; p chapado; pisa; marca; troca
-Common mistakes the studied teachers name: moving same arm and leg instead of opposite; moving the opposite arm naturally as when running or walking instead of same-side arm and leg; andar com braço esquerdo e perna esquerda separados em vez de juntos
+Cues: mesmo lado; mata barata; marcha; 1 2 3; p chapado; pisa; marca; troca; marcha soldado cabea de papel; pisa e marcha; subiu perna direita
+Common mistakes the studied teachers name: moving the opposite arm naturally as when running or walking instead of same-side arm and leg; andar com braço esquerdo e perna esquerda separados em vez de juntos; moving same arm and leg instead of opposite
 
 Sources (3): https://en.wikipedia.org/wiki/Passinho_do_Jamal; https://www.wikidata.org/wiki/Q140274899; https://pt.wikipedia.org/wiki/Passinho_do_Jamal

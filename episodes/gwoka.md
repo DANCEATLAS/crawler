@@ -1,6 +1,6 @@
 # Gwoka — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Enter the lawonn circle facing the drum ensemble
 NARRATION: Engage the rhythmic ostinato maintained by the boula drums
-NARRATION: Count it: 1-and-2 / 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-and-2 / 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, and 4/4 depending on the rhythm.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, and 4/4 depending on the rhythm.
 NARRATION: Rhythm pattern: Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Rhythm-specific foot patterns matching the
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute improvisational footwork, torso accents, or pelvic movements reflecting the selected rhythm
 NARRATION: Step 4: Signal cues and pauses directly to the makè drummer to draw matching sonic phrases
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,7 +145,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-and-2 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +173,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-and-2 / 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, and 4/4 depending on the rhythm.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, and 4/4 depending on the rhythm.
 NARRATION: Rhythm pattern: Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -187,7 +187,7 @@ NARRATION: Step 2: Engage the rhythmic ostinato maintained by the boula drums
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute improvisational footwork, torso accents, or pelvic movements reflecting the selected rhythm
@@ -197,7 +197,7 @@ NARRATION: Padjanbèl cane cut: Mimetic agricultural footwork reflecting the mot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,7 +213,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-and-2 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo improvisation inside the lawonn (circular open space) positioned directly opposite the percussionists
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -241,7 +241,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-and-2 / 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, and 4/4 depending on the rhythm.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, and 4/4 depending on the rhythm.
 NARRATION: Rhythm pattern: Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -255,14 +255,14 @@ NARRATION: Step 2: Signal cues and pauses directly to the makè drummer to draw 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Woulé mimicry: Creole waltz stepping mimicking European ballroom dancing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,7 +278,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-and-2 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo improvisation inside the lawonn (circular open space) positioned directly opposite the percussionists
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-and-2 / 1-2-3-4-5-6-7-8
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: 1 et 2; demi-pointe; le pied bien  plat; just keep moving; keep it going; ecoutez bien; on fait a
+Cues: ecoutez bien; on fait a; 1 et 2; demi-pointe; le pied bien  plat; just keep moving; keep it going
 Common mistakes the studied teachers name: lâcher le corps trop pour le coup
 
 Sources (5): https://en.wikipedia.org/wiki/Gwo_ka; https://www.wikidata.org/wiki/Q2915789; https://fr.wikipedia.org/wiki/Gwoka; https://es.wikipedia.org/wiki/Gwoka; https://ich.unesco.org/en/RL/00991

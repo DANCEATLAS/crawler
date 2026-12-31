@@ -1,6 +1,6 @@
 # Gloving — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Finger rolls: Sequentially curling and uncurling fingers to create a wave effect.
 NARRATION: Liquid paths: Moving the hands in fluid, interconnected lines.
-NARRATION: Count it: the teacher does not use a formal counting scheme, but inste.
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher does not use a formal counting scheme, but inste. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,14 +126,14 @@ NARRATION: Footwork from the sources: Minimal; the dancer typically remains stat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tutting boxes: Creating 90-degree angles with fingers and wrists.
 NARRATION: Step 4: Strobe hits: Timing a sharp movement or 'pop' with a musical beat or light flash.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,14 +145,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid blocking the lights with the palms; ensure movements are large enough to be seen but contained within the viewer's field of vision.
-NARRATION: Teachers of this dance warn against: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions
-NARRATION: Teachers of this dance warn against: having palms facing outward to the sides instead of directly toward the viewer receiving the light show
 NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
+NARRATION: Teachers of this dance warn against: relying on tilting the hands instead of clean finger motion
+NARRATION: Teachers of this dance warn against: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher does not use a formal counting scheme, but inste.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher does not use a formal counting scheme, but inste. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +196,7 @@ NARRATION: Step 2: Liquid paths: Moving the hands in fluid, interconnected lines
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tutting boxes: Creating 90-degree angles with fingers and wrists.
@@ -206,7 +206,7 @@ NARRATION: Liquiding: Fluid, wave-like movements of the hands and arms.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,14 +218,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid blocking the lights with the palms; ensure movements are large enough to be seen but contained within the viewer's field of vision.
-NARRATION: Teachers of this dance warn against: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions
-NARRATION: Teachers of this dance warn against: having palms facing outward to the sides instead of directly toward the viewer receiving the light show
 NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
+NARRATION: Teachers of this dance warn against: relying on tilting the hands instead of clean finger motion
+NARRATION: Teachers of this dance warn against: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher does not use a formal counting scheme, but inste.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Intimate, focused on the 'box' of space directly in front of the viewer.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher does not use a formal counting scheme, but inste. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,7 +269,7 @@ NARRATION: Step 2: Strobe hits: Timing a sharp movement or 'pop' with a musical 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Finger-tutting: Creating geometric shapes and right angles using the fingers.
@@ -277,7 +277,7 @@ NARRATION: Liquiding: Fluid, wave-like movements of the hands and arms.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -289,14 +289,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid blocking the lights with the palms; ensure movements are large enough to be seen but contained within the viewer's field of vision.
-NARRATION: Teachers of this dance warn against: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions
-NARRATION: Teachers of this dance warn against: having palms facing outward to the sides instead of directly toward the viewer receiving the light show
 NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
+NARRATION: Teachers of this dance warn against: relying on tilting the hands instead of clean finger motion
+NARRATION: Teachers of this dance warn against: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher does not use a formal counting scheme, but inste.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Intimate, focused on the 'box' of space directly in front of the viewer.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
-Counting: the teacher does not use a formal counting scheme, but inste
+Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full
-Cues: l-shaped sort of tut; roll it outwards; close it; bend your wrist as far back as possible; pinky out; index out; pointer to pinky; rotate over; point the thumb out; hit him; flip it; throw it
-Common mistakes the studied teachers name: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions; having palms facing outward to the sides instead of directly toward the viewer receiving the light show; rushing the finger rolls before building muscle memory; relying on tilting the hands instead of clean finger motion
+Cues: open one finger at a time; make sure your pinkies are connected; don't rush them; arc them in their face; hit him; flip it; throw it; l-shaped sort of tut; roll it outwards; close it; bend your wrist as far back as possible; pinky out
+Common mistakes the studied teachers name: rushing the finger rolls before building muscle memory; relying on tilting the hands instead of clean finger motion; not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions; having palms facing outward to the sides instead of directly toward the viewer receiving the light show
 
 Sources (2): https://en.wikipedia.org/wiki/Gloving; https://www.wikidata.org/wiki/Q19571960

@@ -2,7 +2,7 @@
  "slug": "tinikling-philippines",
  "version": 4,
  "fingerprint": "908057a0ee8624ab",
- "asked_at": "2026-12-31T04:22:36Z",
+ "asked_at": "2026-12-31T18:37:08Z",
  "human_verified": false,
  "read_against": [
   {
@@ -36,20 +36,101 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Tinikling originated in Palo, Leyte, prior to Spanish colonization.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tinikling",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tinikling (escrito tradicionalmente tiniclín) es un baile tradicional filipino que se originó durante la época colonial española."
+    }
+   ]
+  },
+  {
+   "text": "The dance imitates the movement of the tikling bird.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tinikling",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Tänzer ahmen bei diesem Tanz die Bewegungen des Tikling nach, indem ihre Bewegungen den Gang dieses Vogels imitieren, wie er mit seinen langen Stelzen zwischen den Gräsern stolziert, sowie die Art, wie er über Äste rennt oder Bambusfallen ausweicht, die von den Reisbauern aufgestellt wurden."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Similar bamboo dances exist in other Asian regions, suggesting a pre-Hispanic origin.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tinikling",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is traditionally accompanied by rondalla music.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Tinikling",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tradicionalmente, se baila con la música de una rondalla, un tipo de serenata tocada por un conjunto de instrumentos de cuerda que se originó en España en la Edad Media."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers wear traditional clothing such as the Balintawak or barong Tagalog.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tinikling",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is used in the United States as an aerobic exercise.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tinikling",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tinikling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Hoy en día, el tinikling se enseña por todo Estados Unidos. Se utiliza como un ejercicio de aeróbicos en las clases de educación física en el colegio."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 5,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 3,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Tinikling",
+   "quote": "Bei dem Tanz tragen die Mädchen traditionell einheimische Kleidung wie den Balintawak (ein volkstümliches Kleid) und einen Patadiong (einen Rock). Die Jungen tragen ein Barong Tagalog (ein traditionelles Festgewand) und lange rote Hosen",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -1,0 +1,137 @@
+{
+ "slug": "khevsuruli",
+ "version": 4,
+ "fingerprint": "4515da5a03e24c3d",
+ "asked_at": "2026-12-31T21:10:22Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "kind": "encyclopedia",
+   "chars": 10229
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Khevsuruli is a mountain dance that involves themes of love, courage, respect for women, toughness, competition, skill, beauty, and colorfulness.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance starts with a flirting couple, followed by the arrival of a second man seeking the woman's hand.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danse commence par une idylle entre deux jeunes gens ; de manière inattendue, un deuxième jeune homme apparaît, cherchant également la main de la jeune femme."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The conflict is temporarily halted by the woman's veil.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le combat s’arrête lorsque la jeune femme jette son voile sur les combattants"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The fighting stops when the veil is thrown, but resumes once the woman leaves.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "mais reprend dès qu’elle quitte les lieux."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is highly technical and requires significant practice.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The combatants use swords and shields.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les deux camps s’attaquent violemment avec des épées et se défendent avec des boucliers."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The finale of the dance is open-ended.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La dernière scène reste ouverte, personne ne connaitra l’issue de la danse."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 5,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+   "quote": "La danse Khevsourouli (ხევსურული, « khevsourienne ») vient de la région montagneuse de Khevsourétie, située au Nord de la Géorgie.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

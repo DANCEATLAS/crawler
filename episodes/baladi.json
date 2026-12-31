@@ -2,7 +2,7 @@
  "slug": "baladi",
  "name": "Baladi",
  "pack_version": "e2",
- "built_at": "2026-12-30T18:49:44Z",
+ "built_at": "2026-12-31T18:30:03Z",
  "researched_at": "2026-12-05T19:10:45Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -321,6 +321,7 @@
      "duration_s": 60,
      "narration": [
       "Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic",
+      "Teachers of this dance warn against: doing a hip circle with both hips instead of leading with one hip",
       "Teachers of this dance warn against: the teacher notes that the tricky part of the hip circle is needing to face the front"
      ],
      "on_screen": [
@@ -464,6 +465,7 @@
      "duration_s": 60,
      "narration": [
       "Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic",
+      "Teachers of this dance warn against: doing a hip circle with both hips instead of leading with one hip",
       "Teachers of this dance warn against: the teacher notes that the tricky part of the hip circle is needing to face the front"
      ],
      "on_screen": [
@@ -608,6 +610,7 @@
      "duration_s": 60,
      "narration": [
       "Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic",
+      "Teachers of this dance warn against: doing a hip circle with both hips instead of leading with one hip",
       "Teachers of this dance warn against: the teacher notes that the tricky part of the hip circle is needing to face the front"
      ],
      "on_screen": [
@@ -804,30 +807,31 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "5 tutorial(s) of this dance studied",
+  "videos_studied": 5,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
+   "views used by most teachers: front, side, back",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
-   "step out",
-   "figure eight",
-   "step in",
-   "hip hit",
-   "shimmy up",
+   "mirror me",
+   "push the hips forward",
    "doom-doom tech doom tech",
    "one and three",
    "doom-doom",
    "go down",
-   "hip twist and heel tap",
-   "dip down on the right hip",
-   "hip drop kick"
+   "push this hip forward",
+   "swing the leg back",
+   "switch the legs",
+   "step out",
+   "figure eight",
+   "step in"
   ],
   "common_mistakes": [
+   "doing a hip circle with both hips instead of leading with one hip",
    "the teacher notes that the tricky part of the hip circle is needing to face the front"
   ],
   "segment_order": [
@@ -835,29 +839,25 @@
    "context",
    "full_demo",
    "breakdown",
-   "music_practice",
-   "slow_practice"
+   "layering",
+   "slow_practice",
+   "music_practice"
   ],
   "steps_as_taught": [
    {
-    "name": "Horizontal Figure Eight",
+    "name": "hip circle step",
     "counts": "1-2",
-    "description": "A figure eight movement of the hips on a horizontal plane."
+    "description": "stepping to the side with a pronounced hip circle leading with the hip"
    },
    {
-    "name": "Travel Step",
-    "counts": "1-2",
-    "description": "A step out and in while performing a figure eight."
+    "name": "padaboure",
+    "counts": "1-2-3-4",
+    "description": "traveling step common in Baladi and belly dance combinations"
    },
    {
-    "name": "Side Step",
+    "name": "omis",
     "counts": "1-2",
-    "description": "A step to the side with a hip lift."
-   },
-   {
-    "name": "Hip Circle",
-    "counts": "1-2",
-    "description": "A circular movement of the hips."
+    "description": "hip circles on the spot"
    },
    {
     "name": "Single hip drop",
@@ -875,19 +875,24 @@
     "description": "Heavy hip bumps to the side on the doom sounds"
    },
    {
-    "name": "Hip Twist and Heel Tap",
-    "counts": "1-2-3-4",
-    "description": "Hip twist followed by a heel tap with arm positioning."
+    "name": "travel step",
+    "counts": "1-and-2",
+    "description": "steps forward and pushes the hip forward with a twist"
    },
    {
-    "name": "Hip Drop Kick",
-    "counts": "1-2-3-4",
-    "description": "Drop the hip and kick the leg alternately four times."
+    "name": "camel walk",
+    "counts": "1-and-2",
+    "description": "swings the leg back and travels back"
    },
    {
-    "name": "Hip Circle",
-    "counts": "1-2-3-4",
-    "description": "Circular hip movement while stepping forward."
+    "name": "side step",
+    "counts": "1-and-2",
+    "description": "steps to the side while pushing the hip up"
+   },
+   {
+    "name": "figure 8 walk",
+    "counts": "1-and-2",
+    "description": "figure 8 movement while walking"
    }
   ]
  },
@@ -905,6 +910,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0ed5af0437f52a5b366699ad3912d687a0652ac5a8ce3b9f73ba269cb40a38a7",
+ "input_fingerprint": "ea7e49c49b842d9ac9225999c15e8007882ce334614da725248cfd92662482a1",
  "hero_checked": null
 }

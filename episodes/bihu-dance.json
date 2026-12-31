@@ -2,7 +2,7 @@
  "slug": "bihu-dance",
  "name": "Bihu",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-31T18:30:03Z",
  "researched_at": "2026-12-02T04:04:45Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -320,9 +320,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
-      "Teachers of this dance warn against: moving shoulders and back instead of hips",
-      "Teachers of this dance warn against: bending the knees too much while breaking the waist"
+      "Teachers of this dance warn against: bending the knees too much while breaking the waist",
+      "Teachers of this dance warn against: moving too roughly instead of smoothly",
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -464,9 +464,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
-      "Teachers of this dance warn against: moving shoulders and back instead of hips",
-      "Teachers of this dance warn against: bending the knees too much while breaking the waist"
+      "Teachers of this dance warn against: bending the knees too much while breaking the waist",
+      "Teachers of this dance warn against: moving too roughly instead of smoothly",
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -607,9 +607,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
-      "Teachers of this dance warn against: moving shoulders and back instead of hips",
-      "Teachers of this dance warn against: bending the knees too much while breaking the waist"
+      "Teachers of this dance warn against: bending the knees too much while breaking the waist",
+      "Teachers of this dance warn against: moving too roughly instead of smoothly",
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -797,8 +797,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -807,9 +807,10 @@
    "repetitions per step: about 8"
   ],
   "cues": [
+   "1 2 3 4 5 6 7 8",
+   "tak dighan tak grani tighan tak tak",
    "kokal bhanga",
    "hori gita",
-   "1 2 3 4 5 6 7 8",
    "sereki pak",
    "pakhila pak",
    "mourai sali dhora",
@@ -817,10 +818,10 @@
    "hauli pak"
   ],
   "common_mistakes": [
-   "placing hands on the sides of the waist instead of the back",
-   "moving shoulders and back instead of hips",
    "bending the knees too much while breaking the waist",
-   "moving too roughly instead of smoothly"
+   "moving too roughly instead of smoothly",
+   "placing hands on the sides of the waist instead of the back",
+   "moving shoulders and back instead of hips"
   ],
   "segment_order": [
    "intro",
@@ -833,13 +834,18 @@
   "steps_as_taught": [
    {
     "name": "Kokal bhanga",
-    "counts": "1-2-3-4",
-    "description": "Basic Bihu hip movement with correct hand placement at the lower back."
+    "counts": "1-8",
+    "description": "Waist breaking movement in Bihu dance"
+   },
+   {
+    "name": "Digholia Seu",
+    "counts": "tak-dighan-tak-grani-tighan-tak-tak",
+    "description": "A rhythmic sequence of steps and vocalizations."
    },
    {
     "name": "Kokal bhanga",
-    "counts": "1-8",
-    "description": "Waist breaking movement in Bihu dance"
+    "counts": "1-2-3-4",
+    "description": "Basic Bihu hip movement with correct hand placement at the lower back."
    },
    {
     "name": "Sereki Pak",
@@ -887,6 +893,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3be00994d219f86fc67fe675eee102c2183c6639eb6ae58398f744531d45d4c6",
+ "input_fingerprint": "be55020ec3b3cc37a32ffb65b3b55367e2911e2fa4343dae1d434d2d14129cae",
  "hero_checked": null
 }

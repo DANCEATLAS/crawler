@@ -1,6 +1,6 @@
 # Randai — episode pack
 
-*Status: draft · built 2026-12-27 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures
 
@@ -325,7 +325,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: ikuti saya; posisinya adalah; gerak gelek; 1-2-3; hop; jalan; belakang; tepuk; bawah
+Cues: 1-2-3; hop; jalan; belakang; tepuk; bawah; ikuti saya; posisinya adalah; gerak gelek
 Common mistakes the studied teachers name: striking too high on the galembong which reduces sound volume; bending the body or spine incorrectly instead of keeping it flat; bending the raised leg incorrectly instead of keeping it sideways and flat; stepping out of alignment in the circular formation; incorrect posture during low silat stances
 
 Sources (3): https://en.wikipedia.org/wiki/Randai; https://www.wikidata.org/wiki/Q2737124; https://fr.wikipedia.org/wiki/Randai

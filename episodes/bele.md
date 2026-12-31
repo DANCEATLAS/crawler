@@ -1,6 +1,6 @@
 # Bèlè — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-31 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -146,6 +146,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
 NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
+NARRATION: Teachers of this dance warn against: not keeping the rhythm
+NARRATION: Teachers of this dance warn against: not using the skirt correctly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -214,6 +216,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
 NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
+NARRATION: Teachers of this dance warn against: not keeping the rhythm
+NARRATION: Teachers of this dance warn against: not using the skirt correctly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -283,6 +287,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
 NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
+NARRATION: Teachers of this dance warn against: not keeping the rhythm
+NARRATION: Teachers of this dance warn against: not using the skirt correctly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,10 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: heel and back; arms go close and open; bend a knee
-Common mistakes the studied teachers name: keeping knees straight limits hip movement
+Cues: heel and back; arms go close and open; bend a knee; it's all about the pulse; watch my foot; heels in toes out; keep the rhythm
+Common mistakes the studied teachers name: keeping knees straight limits hip movement; not keeping the rhythm; not using the skirt correctly
 
 Sources (3): https://en.wikipedia.org/wiki/B%C3%A9l%C3%A9; https://www.wikidata.org/wiki/Q2929369; https://fr.wikipedia.org/wiki/Bèlè

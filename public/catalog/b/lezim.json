@@ -235,7 +235,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -245,47 +245,63 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "concentric circles",
+     "second": "circle formation"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright and athletic",
+     "second": "Upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "strike the chain against the wood",
+     "second": "striking them together"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "forward marches",
+     "second": "forward lunges"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -309,18 +325,26 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "the dance (wooden idiophone)",
+     "second": "the dance jingles"
+    }
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "prevent injury during vigorous striking",
+     "second": "injuries hone ke chances hote hai"
+    },
     "grades": [
      "core.avoid",
      "teach.what_goes_wrong"
@@ -328,14 +352,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 5,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 3,
+   "not_compared": 0,
    "one": 2
   }
  },
  "more": "d/lezim.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

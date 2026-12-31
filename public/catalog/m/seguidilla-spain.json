@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "seguidilla-spain",
  "name": "Seguidilla",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,7 +49,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher FOLK DEL CALZINO SPAIATO, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +68,24 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Bien parado and lateral shift",
+     "counts": "1-2-3 / ta-ta-ta",
+     "teacher": "FOLK DEL CALZINO SPAIATO",
+     "lesson": "zBWroYxikEc"
+    },
+    {
+     "step": "Position change",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "FOLK DEL CALZINO SPAIATO",
+     "lesson": "zBWroYxikEc"
+    }
+   ],
+   "witnesses": [
+    "the teacher FOLK DEL CALZINO SPAIATO, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -133,11 +156,23 @@
    "state": "one witness",
    "value": [
     {
+     "call": "bien parado",
+     "teachers": 1
+    },
+    {
      "call": "El escobillado",
      "teachers": 1
     },
     {
      "call": "La seguidilla",
+     "teachers": 1
+    },
+    {
+     "call": "tacco punta tacco",
+     "teachers": 1
+    },
+    {
+     "call": "un due tre",
      "teachers": 1
     }
    ],
@@ -167,5 +202,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }

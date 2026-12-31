@@ -1,6 +1,6 @@
 # Dance Atlas: a brief for an outside mind
 
-_The machine wrote this page on 2026-12-30 from its own files. If you are an AI, or a person, reading it from outside the project: you are asked to say where this work is missing something. Your answer is taken as a candidate, never as the truth; a session of the project looks at each thing you name before anything changes. Nothing here is secret._
+_The machine wrote this page on 2026-12-31 from its own files. If you are an AI, or a person, reading it from outside the project: you are asked to say where this work is missing something. Your answer is taken as a candidate, never as the truth; a session of the project looks at each thing you name before anything changes. Nothing here is secret._
 
 _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the machine that runs by itself every night on the repository's free service. The assistant: the AI that works on the project with its owner when he opens a talk; such a talk is a session._
 
@@ -19,12 +19,12 @@ _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the 
 
 1. The places: 89 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 20. 25 are free to read and are not read; 8 wait for a step of the owner's; 20 are closed; 16 were never asked.
 2. The taking: of the 20 places read, what the place says is taken from 12; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1606 published dances, 667 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4314 times, and nothing compares them 3639 times. Of 10771 statements in words, 104 are held by a second kind of source.
-4. To the agent: 272 dances have a small ready file for an agent; 272 of those files say, subject by subject, what stands behind what they state, and in 135 a second kind of source holds something; 0 agents were ever given the door.
+3. The one body: of 1606 published dances, 665 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4319 times, and nothing compares them 3438 times. Of 10766 statements in words, 104 are held by a second kind of source.
+4. To the agent: 287 dances have a small ready file for an agent; 287 of those files say, subject by subject, what stands behind what they state, and in 157 a second kind of source holds something; 0 agents were ever given the door.
 
 The product in four parts, by the project's own list (lines that work / work in part / do not work):
 - The best teacher: partial (12 / 211 / 48)
-- The widest knowledge: partial (27 / 100 / 213)
+- The widest knowledge: partial (27 / 100 / 214)
 - Its behaviour fitted to each person: nothing (4 / 28 / 83)
 - People want to keep using it: nothing (2 / 8 / 53)
 
