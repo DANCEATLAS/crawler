@@ -185,6 +185,11 @@ class Again(TemporaryProject):
                 self.assertIn("watch", [k for k, _ in called])                                              # and the round went on
             else:
                 self.assertEqual((called[0], rec["counters"]["turns_body"], rec["counters"]["body_questions"]), (("body", "2026-12-31"), 1, 40))
+        del called[:]                                                                                   # by hand the round does not ask the whole body: a session's trial is not the night's
+        with patch.object(A.time, "time", side_effect=clock.time), patch.object(A.time, "sleep", side_effect=clock.sleep), patch.dict(A.STAGES, self.stages(clock, {}, called)), \
+                patch.object(A, "body_read_tonight", return_value=False), patch.object(B, "night", side_effect=night):
+            rec = A.run(night_began=None, minutes=20)
+        self.assertEqual((("body", "2026-12-31") in called or any(k == "body" for k, _ in called), rec["counters"].get("turns_body")), (False, None))
         # what it reads of the night: a trial of that day, asked by the night itself, read by two
         self.save(B.BODY_FILE, {"trials": [{"on": "2026-12-31", "asked_by": B.BY_HAND, "windows_read_by_two": 1}, {"on": "2026-12-30", "asked_by": "the night itself", "windows_read_by_two": 1}]})
         self.assertFalse(A.body_read_tonight(".", "2026-12-31"))
