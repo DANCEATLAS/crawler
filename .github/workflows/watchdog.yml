@@ -4,6 +4,7 @@ name: watchdog
 on:
   schedule:
     - cron: "41 */6 * * *"
+    - cron: "11 0-5 * * *"   # the hours in which the round at dawn may be started (the last step below); each such run takes seconds
   workflow_dispatch:
 permissions:
   actions: write
@@ -75,3 +76,26 @@ jobs:
           else
             echo "this week's report exists; delivery requires separate verification"
           fi
+      - name: The round at dawn — what the night left of the day's free answers is spent before the day begins again
+        # 1 January 2027. The first night that ran the round (pipeline/again.py) used 252 of its 310 minutes and 567 of the day's
+        # thousand or so free answers, with 1,231 films of lessons waiting: some 430 answers were left when the readers' day began
+        # again at 08:00 UTC. A second, short round spends them. It is started from here and not by a schedule of the night's own
+        # workflow, so that it can never stand in the night's way: this watchdog is outside the night's queue, and it starts the
+        # round only when a night has ended since yesterday, no round has run today, nothing is running or waiting, and the hour
+        # is before 06:00 UTC (a round of 75 minutes started later would take the coming night's answers). The round itself leaves
+        # a hundred answers of each reader aside. When GitHub starts this watchdog late, no round runs that day: nothing is lost.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          HOUR=$(date -u +%H); TODAY=$(date -u +%F); YESTERDAY=$(date -u -d "yesterday" +%F)
+          if [ "$HOUR" -ge 6 ]; then echo "not the hour for the round at dawn (it is started between 00:00 and 06:00 UTC)"; exit 0; fi
+          MSGS=$(gh api "repos/$REPO/commits?per_page=80" --jq '.[].commit.message' 2>/dev/null || echo "not read")
+          if [ "$MSGS" = "not read" ]; then echo "the commits were not read: no round is started"; exit 0; fi
+          if ! echo "$MSGS" | grep -qxE "pipeline: daily ($YESTERDAY|$TODAY)"; then echo "no night has ended since yesterday: there is nothing to follow"; exit 0; fi
+          if echo "$MSGS" | grep -qx "pipeline: again $TODAY"; then echo "a round has already run today"; exit 0; fi
+          NIGHT=$(gh run list --repo "$REPO" --workflow atlas_daily.yml --limit 5 --json status --jq '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo "not read")
+          CRAWL=$(gh run list --repo "$REPO" --workflow crawl.yml --limit 3 --json status --jq '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo "not read")
+          if [ "$NIGHT" != "0" ] || [ "$CRAWL" != "0" ]; then echo "a run is active, waiting, or was not read (night: $NIGHT, crawl: $CRAWL): no round is started beside it"; exit 0; fi
+          echo "starting the round at dawn"
+          gh workflow run atlas_daily.yml --repo "$REPO" -f stage=again -f only=75 || echo "GitHub did not take the request"
