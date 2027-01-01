@@ -545,7 +545,7 @@ class HeroRuleTests(TemporaryProject):
             crawler.main()
         self.assertEqual(tried, [("new", {}), ("nearest", {}), ("near", {"ko": "near"})])       # the dance never tried, then two of the wave, one item from the line first; "done" was looked for under this rule already
         cache, report = jload("crawler_cache.json"), jload("pipeline_state/crawl_report.json")["hero"]
-        self.assertEqual((cache["near"]["rule"], cache["near"]["tried_at"], cache["far"].get("rule"), cache["nearest"]["hero_video_youtube_id"], cache["nearest"]["rule"]), (3, today, None, "v-nearest", 3))
+        self.assertEqual((cache["near"]["rule"], cache["near"]["tried_at"], cache["far"].get("rule"), cache["nearest"]["hero_video_youtube_id"], cache["nearest"]["rule"]), (crawler.HERO_RULE, today, None, "v-nearest", crawler.HERO_RULE))
         self.assertEqual((report["tried"], report["found"], report["once_more_under_the_new_search"], report["still_waiting_for_it"], report["looked_for_with_a_name_in_its_own_language"],
                           report["searches_it_may_ask"], report["videos_left_out_by_reason"]), (3, 1, 2, 1, 1, crawler.HERO_SEARCHES, {"too short or too long": 4}))
         self.assertNotIn("crowd_score", jload("hero_results.json")["has"])                   # the score kept beside a film chosen under the older rules leaves the stored file
@@ -553,8 +553,32 @@ class HeroRuleTests(TemporaryProject):
             crawler.main()
         self.assertEqual(tried[3:], [("far", {})])                # the one left of the wave; its address is a wider article, whose names are not the dance's; nobody is asked twice under one rule
 
+    def test_what_the_first_crawl_under_the_rule_showed_by_name(self):
+        # 1 January 2027, the first crawl under rule 3 (twelve dances, five films), read by name; rule 4 the same day.
+        dance = {"slug": "kumha-pyakhan-dance", "name": "Kumha Pyakhan dance", "country": "Nepal, India", "aliases": []}
+        asked = []
+        def search(q, keys, n=20):
+            asked.append(q); return ["plain", "named", "said"]
+        items = [video("plain", "Kumha Pyakhan at the palace square"), video("named", "Kumha Pyakhan: a masked dance of the valley"), video("said", "The Kumha Pyakhan dance, filmed whole")]
+        with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_own", side_effect=search), patch.object(crawler, "videos", return_value=items):
+            got = crawler.pick_hero(dance, None)
+        self.assertEqual(asked, ["Kumha Pyakhan dance performance"])                       # the word dance once, and the first of its countries would come next
+        self.assertEqual([v["youtube_id"] for v in got["video_stack"]], ["named", "said"])  # the name without the word counts only in a title that speaks of dancing
+        self.assertEqual((crawler.without_the_word_dance("Kumha Pyakhan dance"), crawler.without_the_word_dance("Eisa"), crawler.without_the_word_dance("Hat dance")), ("kumha pyakhan", None, None))
+        with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_own", return_value=[]), patch.object(crawler, "videos", return_value=[]):
+            asked.clear()
+            with patch.object(crawler, "search_own", side_effect=lambda q, keys, n=20: asked.append(q) or []):
+                crawler.pick_hero({"slug": "maya-dance", "name": "Maya dance", "country": "Guatemala, Mexico, Belize, Honduras"}, None)
+        self.assertEqual(asked, ["Maya dance performance", "Maya Guatemala dance"])
+        # the film the rule gave the Hungarian dance: a man reacting to a piece by Brahms. A reaction, and a work of music named by its number or its key, is no film of a dance
+        left = {}
+        music = [video("react", "Hip-Hop Fan Reacts to Johannes Brahms -- Hungarian Dance No.5"), video("piece", "Hungarian Dance No 5 in G Minor"), video("dance", "Hungarian dance: the csardas of a village ensemble")]
+        with patch.object(crawler, "videos", return_value=music):
+            out = crawler.evaluate(["react", "piece", "dance"], ["hungarian dance"], None, left)
+        self.assertEqual(([c["id"] for c in out], left), (["dance"], {"a music video, a song or a film": 2}))
+
     def test_the_films_have_a_share_of_the_days_searches_and_a_search_that_broke_writes_nothing(self):
-        self.assertEqual((crawler.HERO_RULE, crawler.HERO_SEARCHES, crawler.API_SEARCH_MAX), (3, 20, 80))       # the lessons keep sixty of the day's eighty
+        self.assertEqual((crawler.HERO_RULE, crawler.HERO_SEARCHES, crawler.API_SEARCH_MAX), (4, 20, 80))       # the lessons keep sixty of the day's eighty
         self.save("dance_list.json", [dict(slug=s, name=s, publish=True, has_hero=False, wikipedia="https://en.wikipedia.org/wiki/" + s) for s in ("a", "b", "c", "d")])
         self.save("crawler_cache.json", {}); self.save("hero_results.json", {})
         counter = [0]
