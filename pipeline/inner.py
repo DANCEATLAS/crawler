@@ -34,6 +34,7 @@ taught to anyone yet. What an agent can do with a file is not assumed: it is exa
 import glob
 import os
 import re
+from math import gcd
 
 from .common import Report, jload, jsave, today
 
@@ -142,7 +143,55 @@ def tunes_of(doc):
             "which_of_them_the_dance's_own_teachers_play": "not known: they are joined by their kind", "played_to_a_learner": 0}
 
 
-def film_of(slug, name, counted, lessons, windows, day, tempo=None, tunes=None):
+DUPLE = ("2/2", "2/4", "4/4")          # a bar of two or four beats, each beat a note of its own: a count of two, four or eight is reckoned on it
+TRIPLE = ("3/4",)                      # a bar of three beats: a count of three or six
+
+
+def tie(count, metres, heard=()):
+    """How a count of the dance sits on the bars of its music, from three witnesses of three kinds (1 January 2027; the list, A11.27.1; the gap G1).
+
+    count: the count its teachers say aloud (`the_count`). metres: the metres the dance's written sources name. heard: lessons of this dance in which
+    two readers heard a teacher count over the music and gave the same phrase and the same length of a count (pipeline/beat.py).
+    The trial of 31 December, read by name, said what each witness is good for: two readers of one family hear a teacher's phrase and pulse the
+    same, and both took the phrase for the bar (a waltz, six beats in a bar). So the bar is never taken from a reader: it is the metre the written
+    sources name, and the count is set on it by arithmetic. That is done only where the arithmetic has one answer: a count of two, four or eight on
+    a bar of two or four beats, a count of three or six on a bar of three. A metre of eighths (6/8, 7/8, 9/8) is left: whether a count there is an
+    eighth or a beat of several is heard, not reckoned. Where the count and the metre do not fit, that is said, with both.
+    The pulse (one count to one beat) is `heard` when a lesson of the dance was heard so; until then it is `taken`, and the tie is not held."""
+    from .crossref import family
+    if not isinstance(count, dict) or not count.get("count"):
+        return None
+    fam, metres = family(count["count"]), sorted(set(metres or ()))
+    pulse = [h for h in heard or () if isinstance(h, dict) and h.get("a_count_lasts") == "one beat"]
+    other = [h for h in heard or () if isinstance(h, dict) and h.get("a_count_lasts") and h.get("a_count_lasts") != "one beat"]
+    base = {"tied": False, "the_count": fam, "the_metre_its_sources_name": metres}
+    if not metres:
+        return dict(base, why="the dance's written sources name no metre: the bar is not known")
+    said = int(count["count"])
+    if fam == "to two, four or eight" and all(m in DUPLE for m in metres):
+        phrase, per_bar = (8 if said == 7 else said), {m: (2 if m != "4/4" else 4) for m in metres}        # a teacher's seven is an eight with a silent beat
+    elif fam == "to three or six" and all(m in TRIPLE for m in metres):
+        phrase, per_bar = said, {m: 3 for m in metres}
+    elif any(m.endswith(("/8", "/16")) for m in metres) and len(metres) == 1:
+        return dict(base, why="the metre is written in eighths (%s): whether a count is an eighth or a beat of several is heard, not reckoned, and no rule here reckons it" % metres[0])
+    elif len(metres) > 1 and not (all(m in DUPLE for m in metres) or all(m in TRIPLE for m in metres)):
+        return dict(base, why="the sources name metres of more than one kind (%s): which the counted dance is danced to is not known" % ", ".join(metres))
+    else:
+        return dict(base, why="the count (%s) does not sit on the metre the sources name (%s): one of the two is to be read again" % (fam[3:], ", ".join(metres)))
+    if other:
+        return dict(base, why="a lesson of this dance was heard with a count that lasts %s, not one beat: the reckoning does not hold for it" % other[0]["a_count_lasts"])
+    bars = {m: (phrase // n if phrase % n == 0 else "%d/%d" % (phrase // gcd(phrase, n), n // gcd(phrase, n))) for m, n in per_bar.items()}
+    return {"tied": True, "the_count": fam, "the_metre_its_sources_name": metres, "a_phrase_is_counts": phrase, "a_count_is": "one beat",
+            "the_pulse_is": "heard" if pulse else "taken",
+            "heard_in": [{"lesson": h.get("lesson"), "teacher": h.get("teacher")} for h in pulse][:4],
+            "bars_in_a_phrase": bars, "counts_on_the_first_beat_of_a_bar": {m: list(range(1, phrase + 1, n)) for m, n in per_bar.items()},
+            "the_witnesses": {"the count": "%d teacher%s" % (count.get("teachers_who_count_it_so") or 0, "" if (count.get("teachers_who_count_it_so") or 0) == 1 else "s"),
+                              "the bar": "the dance's written sources", "the pulse": ("two readers of %d lesson%s" % (len(pulse), "" if len(pulse) == 1 else "s")) if pulse else "none: one count to a beat is taken, not heard"},
+            "held": bool(count.get("held") and pulse),
+            "not_from_the_readers": "the beats in a bar and the speed: two readers of one family gave a waltz six beats in a bar (31 December 2026)"}
+
+
+def film_of(slug, name, counted, lessons, windows, day, tempo=None, tunes=None, metres=None, heard=None):
     """One dance's inner film from what is held about it; None when nothing is."""
     doc = {"contract": CONTRACT, "slug": slug, "name": name, "updated": day, "what_this_is": WHAT,
            "the_count": None, "the_steps": [], "the_rows": [], "the_music": None, "the_tunes": tunes_of(tunes),
@@ -158,6 +207,10 @@ def film_of(slug, name, counted, lessons, windows, day, tempo=None, tunes=None):
                             "teachers_who_count_otherwise": counted.get("against") or 0, "held": bool(counted.get("held")),
                             "witnesses": [{"teacher": str(w.get("teacher") or "").strip(), "lesson": w.get("lesson"), "says": w.get("says")}
                                           for w in (counted.get("witnesses") or [])[:6] if isinstance(w, dict)]}
+    bar = tie(doc["the_count"], metres, heard) if doc["the_count"] else None
+    if bar:
+        doc["the_clock"]["the_count_on_the_bars"] = bar
+        doc["the_clock"]["a_count_is_tied_to_a_beat_of_the_music"] = bool(bar.get("held"))       # held: two teachers' count, the written metre, and the pulse heard in a lesson
     for lesson in lessons:
         steps = steps_of(lesson)
         if steps:
@@ -205,7 +258,11 @@ def film_of(slug, name, counted, lessons, windows, day, tempo=None, tunes=None):
         missing.append("how fast the music is")
     elif not doc["the_music"]["held"]:
         missing.append("whether a second witness gives the same speed of the music: " + ("a measure says otherwise" if doc["the_music"]["a_measure_says_otherwise"] else "one witness is all there is"))
-    missing.append("how a count of the dance sits on the beats of its music: which beat is the one")
+    if not bar or not bar.get("tied"):
+        missing.append("how a count of the dance sits on the beats of its music: which beat is the one" + ("; " + bar["why"] if bar and bar.get("why") else ""))
+    elif not bar.get("held"):
+        missing.append("whether a count of this dance is one beat of its music: " + ("it was heard so, and one teacher's count is all there is" if bar["the_pulse_is"] == "heard"
+                       else "the count is set on the bars of the metre its sources name, and no lesson of it was heard with the music"))
     if doc["the_tunes"]:
         missing.append("which of the tunes joined to this file the dance's own teachers play, and how they sound: a player makes the sound from the notes, and nobody has heard it")
     else:
@@ -235,11 +292,22 @@ def run(root="."):
     for w in ((jload(P(TRIAL), {}) or {}).get("windows") or []):
         if isinstance(w, dict) and w.get("slug") in taught:
             windows.setdefault(w["slug"], []).append(w)
+    from .near import load_docs
+    from .tunes import tie as joined_to_tunes
+    metres = {s: (joined_to_tunes(d) or {}).get("metres") or [] for s, d in load_docs(root).items() if s in taught}        # the metres a dance's own research names
+    heard = {}
+    for trial in ((jload(P("pipeline_state", "beat_trial.json"), {}) or {}).get("trials") or []):                             # lessons two readers heard the same (pipeline/beat.py)
+        for w in (trial.get("windows") or []) if isinstance(trial, dict) else []:
+            if isinstance(w, dict) and (w.get("agree") or {}).get("tied") and w.get("slug") in taught:
+                first = next(iter((w.get("readings") or {}).values()), None) or {}
+                if not any(h["lesson"] == w.get("youtube_id") for h in heard.get(w["slug"], [])):
+                    heard.setdefault(w["slug"], []).append({"lesson": w.get("youtube_id"), "teacher": w.get("teacher"), "a_count_lasts": first.get("a_count_lasts"), "counts_in_a_phrase": first.get("counts_in_a_phrase")})
     os.makedirs(P(FOLDER), exist_ok=True)
     index, made = {}, set()
     for slug in sorted(taught):
         doc = film_of(slug, taught[slug].get("name") or slug, (counted.get(slug) or {}).get("counted"), lessons.get(slug) or [], windows.get(slug) or [], day,
-                      tempo=(counted.get(slug) or {}).get("tempo"), tunes=jload(P("public", "catalog", "tunes", slug + ".json"), None))
+                      tempo=(counted.get(slug) or {}).get("tempo"), tunes=jload(P("public", "catalog", "tunes", slug + ".json"), None),
+                      metres=metres.get(slug), heard=heard.get(slug))
         if not doc:
             continue
         before = jload(P(FOLDER, slug + ".json"), None)
@@ -268,7 +336,12 @@ def run(root="."):
         rep.inc("with_the_speed_of_the_music", 1 if doc["the_music"] else 0)
         rep.inc("with_a_speed_of_the_music_two_witnesses_hold", 1 if doc["the_music"] and doc["the_music"]["held"] else 0)
         rep.inc("with_music_that_may_be_played_and_slowed", 1 if doc["the_tunes"] else 0)
-        rep.inc("with_a_count_tied_to_a_beat_of_the_music", 0)
+        bar = doc["the_clock"].get("the_count_on_the_bars") or {}
+        rep.inc("with_a_count_set_on_the_bars_of_its_metre", 1 if bar.get("tied") else 0)
+        rep.inc("of_them_with_a_count_two_teachers_hold", 1 if bar.get("tied") and doc["the_count"] and doc["the_count"]["held"] else 0)
+        rep.inc("with_a_count_whose_metre_no_source_names", 1 if bar and not bar.get("tied") and not bar.get("the_metre_its_sources_name") else 0)
+        rep.inc("with_a_count_that_does_not_sit_on_its_metre", 1 if bar and not bar.get("tied") and "does not sit" in str(bar.get("why")) else 0)
+        rep.inc("with_a_count_tied_to_a_beat_of_the_music", 1 if bar.get("held") else 0)
     for path in glob.glob(P(FOLDER, "*.json")):         # a dance that left the list, or whose teaching is now withheld, keeps no file
         if os.path.basename(path)[:-5] not in made:
             os.remove(path)
@@ -276,7 +349,8 @@ def run(root="."):
     counts = dict(rep.counters) if isinstance(getattr(rep, "counters", None), dict) else {}
     jsave(P(INDEX), {"contract": CONTRACT, "updated": day, "what_this_is": WHAT, "file": "inner/{slug}.json",
                      "counts": {k: v for k, v in counts.items() if not k.startswith("files_")}, "with_joints_measured_from_a_film": 0, "dances": index})
-    rep.note("inner films: %d dances; a count two teachers hold for %d; steps two readers wrote the same for %d; rows count by count for %d; a whole pattern drawn for %d; tunes written as notes for %d; a count tied to a beat for 0; joints for 0"
+    rep.note("inner films: %d dances; a count two teachers hold for %d; steps two readers wrote the same for %d; rows count by count for %d; a whole pattern drawn for %d; tunes written as notes for %d; a count set on the bars of the metre its sources name for %d (two teachers hold the count of %d), and tied with the pulse heard for %d; joints for 0"
              % (len(index), counts.get("with_a_count_two_teachers_hold", 0), counts.get("with_steps_two_readers_wrote_the_same", 0),
-                counts.get("with_rows_count_by_count", 0), counts.get("with_a_whole_pattern_drawn_as_frames", 0), counts.get("with_music_that_may_be_played_and_slowed", 0)))
+                counts.get("with_rows_count_by_count", 0), counts.get("with_a_whole_pattern_drawn_as_frames", 0), counts.get("with_music_that_may_be_played_and_slowed", 0),
+                counts.get("with_a_count_set_on_the_bars_of_its_metre", 0), counts.get("of_them_with_a_count_two_teachers_hold", 0), counts.get("with_a_count_tied_to_a_beat_of_the_music", 0)))
     return rep.finish()

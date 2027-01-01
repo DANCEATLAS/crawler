@@ -223,6 +223,28 @@ class Again(TemporaryProject):
         self.assertEqual(R.stages_of("again"), ["again"])
         self.assertLess(A.UNTIL_MINUTE + 40, 310 + 1)                                                           # the workflow's own limit for the night's step, with room for a last turn and the last stages
 
+    def test_the_round_at_dawn_is_started_from_outside_the_nights_queue_and_only_when_nothing_is_in_its_way(self):
+        # 1 January 2027, from the record of the first night that ran the round: 252 of 310 minutes and 567 of some 1,000 answers. The clock is lengthened,
+        # and the answers the night leaves are spent by a second round before the readers' day begins again (08:00 UTC).
+        self.assertEqual((A.UNTIL_MINUTE, A.OWN_MINUTES, A.AT_DAWN_MINUTES, A.DAY_BEGINS_UTC), (270, 200, 75, 8))
+        here = os.path.dirname(os.path.dirname(os.path.abspath(R.__file__)))
+        dog = open(os.path.join(here, ".github", "workflows", "watchdog.yml"), encoding="utf-8").read()
+        night = open(os.path.join(here, ".github", "workflows", "atlas_daily.yml"), encoding="utf-8").read()
+        self.assertIn("gh workflow run atlas_daily.yml --repo \"$REPO\" -f stage=again -f only=%d" % A.AT_DAWN_MINUTES, dog)
+        self.assertNotIn("concurrency", dog)                                       # the watchdog is outside the night's queue: a run of it can never take a waiting night's place
+        self.assertIn("group: atlas-pipeline", night)
+        self.assertEqual(night.count("- cron:"), 1)                                # and the night's own workflow has one schedule, the night
+        step = dog[dog.index("The round at dawn"):]
+        for guard in ('if [ "$HOUR" -ge 6 ]', 'pipeline: daily ($YESTERDAY|$TODAY)', 'pipeline: again $TODAY', '[ "$NIGHT" != "0" ] || [ "$CRAWL" != "0" ]'):
+            self.assertIn(guard, step)
+        self.assertLess((6 * 60 + 15 + A.AT_DAWN_MINUTES) / 60.0, A.DAY_BEGINS_UTC)  # started at the last minute, with a quarter of an hour to set up, it ends before the day begins again
+        # by hand, or at dawn, the round runs for the number given as its word
+        turn = lambda: (20, {"video_ok": 30, "video_not_a_lesson": 10, "llm_requests": 40, "llm_unanswered": 0}, [])
+        rec, called, _ = self.round({"watch": [turn() for _ in range(9)], "pairs": [(8, {"tonight_read": 10}, []) for _ in range(9)]}, by_hand=A.AT_DAWN_MINUTES, body_read=False)
+        self.assertLessEqual(rec["counters"]["minutes"], A.AT_DAWN_MINUTES + A.WATCH_MINUTES)       # no turn begins after its clock; the last may run over
+        self.assertGreater(len(called), 3)
+        self.assertNotIn("body", [name for name, _ in called])                     # the whole body is the night's own question, never the dawn's
+
     def test_a_turn_is_the_stages_own_function_with_the_rounds_numbers(self):
         from . import music, pairs, pedagogy, witness
         seen = {}

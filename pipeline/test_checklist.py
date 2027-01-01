@@ -128,6 +128,52 @@ class Undone(Base):
         self.assertEqual((pic["grew_by"], pic["last_grew_on"]), (None, None))
 
 
+class Gaps(Base):
+    """Rule 20 of the ledger (the owner, 31 December 2026): "you need to define the gaps for me, and you need to define how you close them"."""
+    GAP = {"id": "G1", "state": "open", "whose": "the machine's", "missing": "No count is tied to a beat.", "closes_by": "The tie by arithmetic.", "closed_when": "`inner` counts a tie.",
+           "lines": ["T1"], "opened": "2026-12-31"}
+
+    def faults(self, *gaps, **more):
+        return [f for f in self.read(source([line("T1", "T")], the_gaps=list(gaps), **more))[1]]
+
+    def test_a_gap_says_what_is_missing_how_it_is_closed_when_it_counts_as_closed_and_whose_it_is(self):
+        self.assertEqual(self.faults(self.GAP), [])
+        for key, says in (("missing", "what is missing"), ("closes_by", "how it is closed"), ("closed_when", "when it counts as closed"), ("whose", "whose it is")):
+            self.assertEqual(self.faults(dict(self.GAP, **{key: "  "})), ["the gap G1 does not say " + says])
+        self.assertEqual(self.faults(dict(self.GAP, state="nearly")), ["the gap G1 has a state the list does not know: 'nearly'"])
+        self.assertEqual(self.faults(dict(self.GAP, opened=None)), ["the gap G1 does not say the day it was written"])
+        self.assertEqual(self.faults(self.GAP, self.GAP), ["a gap with no id of its own: 'G1'"])
+
+    def test_a_gap_stands_on_lines_of_the_list(self):
+        self.assertEqual(self.faults(dict(self.GAP, lines=[])), ["the gap G1 stands on no line of the list"])
+        self.assertEqual(self.faults(dict(self.GAP, lines=["T1", "T9", "T"])), ["the gap G1 points at 'T9', which is not on the list"])
+
+    def test_a_wall_has_a_name_and_a_closed_gap_says_the_day_and_what_closed_it(self):
+        self.assertEqual(self.faults(dict(self.GAP, state="walled")), ["the gap G1 is called walled and names no wall"])
+        self.assertEqual(self.faults(dict(self.GAP, state="walled", wall="No free reader gives it.")), [])
+        self.assertEqual(self.faults(dict(self.GAP, state="closed")), ["the gap G1 is called closed and does not say the day and what closed it"])
+        self.assertEqual(self.faults(dict(self.GAP, state="closed", closed_on="2026-12-31")), ["the gap G1 is called closed and does not say the day and what closed it"])
+        self.assertEqual(self.faults(dict(self.GAP, state="closed", closed_on="2026-12-31", closed_by="A test holds it; a crawl was read by name.")), [])
+        self.assertEqual(self.faults(self.GAP, told_the_owner_last={"on": "2026-12-31", "said": ""}), ["what the owner was told last does not say the day and what was said"])
+
+    def test_the_pages_give_every_gap_whole_in_the_order_it_is_worked_and_keep_the_closed_ones(self):
+        doc = source([line("T1", "T")], the_gaps=[dict(self.GAP, id="G2", state="walled", wall="No free reader gives it.", whose="the technology's"), dict(self.GAP, moved=[{"on": "2026-12-31", "says": "A trial was read by name."}]),
+                                                 dict(self.GAP, id="G3", state="closed", closed_on="2026-12-31", closed_by="A test holds it.")],
+                     told_the_owner_last={"on": "2026-12-31", "said": "The gaps, and from him nothing."})
+        short, long = "\n".join(C.gaps_page(doc)), "\n".join(C.gaps_page(doc, long=True))
+        self.assertIn("- **G1 · open · the machine's.** No count is tied to a beat. **Closes by:** The tie by arithmetic. **Closed when:** `inner` counts a tie.", short)
+        self.assertIn("- **G2 · walled · the technology's.** No count is tied to a beat. **The wall:** No free reader gives it.", short)        # a wall is named on the page read in full
+        self.assertIn("- **G2 · walled · the technology's.** No count is tied to a beat. **Closes by:** The tie by arithmetic. **Closed when:** `inner` counts a tie. **The wall:** No free reader gives it.", long)
+        self.assertLess(short.index("**G2 "), short.index("**G1 "))                         # the order of the source is the order they are worked
+        self.assertIn("- **G3** No count is tied to a beat. Closed on 2026-12-31 by: A test holds it.", short)
+        self.assertLess(short.index("**G1 "), short.index("**Closed, and by what:**"))
+        self.assertIn("**What the owner was told last (2026-12-31):** The gaps, and from him nothing.", short)
+        self.assertNotIn("A trial was read by name", short)                               # what moved, by day, is in the long list only
+        self.assertIn("  - 2026-12-31: A trial was read by name.", long)
+        self.assertIn("  - stands on: T1; written 2026-12-31", long)
+        self.assertEqual(C.gaps_page(source([line("T1", "T")])), [])
+
+
 class Faults(Base):
     def test_the_faults_of_the_source_are_said(self):
         doc = source([line("T1", "T"), line("T1", "T"), line("T2", "Z"), line("T3", "T", "splendid", **{"with": ["T9"]}), {"id": "T4", "parent": "T", "state": "nothing", "text": ""}],
@@ -217,6 +263,12 @@ class TheRealList(Base):
         with open(path, encoding="utf-8") as fh:
             self.doc = json.load(fh)
         self.lines, self.faults, self.pic, self.detail = self.read(self.doc, ROOT)
+        # 31 December 2026: the page was measured here without the road from crumbs to the agent, which the night adds (some 1,500 characters): the suite held a shorter page than the one written
+        try:
+            with open(os.path.join(ROOT, "public", "catalog", "places.json"), encoding="utf-8") as fh:
+                self.detail["road"] = (json.load(fh) or {}).get("the_road_in_words") or []
+        except Exception:
+            self.detail["road"] = []
 
     def test_the_source_has_no_fault(self):
         self.assertEqual(self.faults, [])
@@ -241,6 +293,17 @@ class TheRealList(Base):
         self.assertLess(len(page), C.WHOLE_LIMIT, "the page is longer than a session reads in full: shorten it, or write in the list that it is no longer read in full (N10.1)")
         # it opens with what the product is for, and it is not counted among the documents a session has to read for the list
         self.assertLess(page.index("## What it is for"), page.index("## Every line kept by hand"))
+        # 31 December 2026 (rule 20): the gaps stand second, each whole, with what the owner was told last
+        gaps = self.doc.get("the_gaps") or []
+        self.assertGreater(len(gaps), 10)
+        self.assertLess(page.index("## What it is for"), page.index("## The gaps, and how each is closed"))
+        self.assertLess(page.index("## The gaps, and how each is closed"), page.index("## The product as it stands"))
+        for g in gaps:
+            self.assertIn("**%s" % g["id"], page)
+            for key in ("missing",) + {"closed": (), "walled": ("wall",)}.get(g["state"], ("closes_by", "closed_when")):
+                self.assertIn(g[key], page, "%s: %s" % (g["id"], key))
+        self.assertIn("**What the owner was told last (", page)
+        self.assertTrue(any(g["state"] == "closed" for g in gaps) and any(g["state"] == "walled" for g in gaps))
 
     def test_the_page_does_not_grow_by_itself_in_the_night(self):
         # The night runs the self-test first, and the self-test holds the page under its limit. Two parts of the page are fed by the machine
@@ -253,7 +316,7 @@ class TheRealList(Base):
         moved = dict(self.detail, moved=list(self.detail.get("moved") or []) + [{"id": "A%d" % n, "how": "better", "from": "nothing", "to": "partial", "day": "2026-12-15"} for n in range(300)])
         grown = C.whole(self.doc, many, self.pic, moved, "2026-12-16")
         self.assertLess(len(grown) - len(base), 2500)
-        self.assertIn("and %d more: `CHECKLIST.md` has each" % (len([l for l in many.values() if l.get("machine")]) - C.PROPOSED_ON_THE_PAGE), grown)
+        self.assertIn("`CHECKLIST.md` has each (the gaps say who judges them)", grown)          # 31 December 2026: the proposals are counted on the page and written out in the long list
         self.assertLess(len(grown), C.WHOLE_LIMIT)
 
     def test_lines_that_work_side_by_side_are_given_on_one_line_and_none_is_lost(self):
@@ -268,12 +331,14 @@ class TheRealList(Base):
         self.assertEqual((C.headline("A short line"), len(C.headline(long)) <= C.LINE_ON_THE_PAGE + 2, C.headline(long).endswith(" …"), C.headline(long)[:-2] in long), ("A short line", True, True, True))
         self.assertTrue(all("**%s** " % i in page for i, l in self.lines.items() if not l.get("bound") and not l.get("machine")))
 
-    def test_lines_of_which_nothing_exists_are_given_together_by_their_first_words_and_none_is_lost(self):
+    def test_lines_of_which_nothing_exists_are_given_together_by_what_they_are_called_and_none_is_lost(self):
         # 22 December 2026: the page stood at 79,056 of 80,000 characters and the day's lines did not fit. What stands on the page changed, not the limit.
         page = C.whole(self.doc, self.lines, self.pic, self.detail, "2026-12-22")
         # 31 December 2026: the same again (78,813). Each folded row ended by saying where the lines are written out; the page's head says it once, and the rows no longer do.
+        # 31 December 2026, 12:34: the gaps took the room (rule 20). Such lines are given by what they are called, as the lines that work are; their first words left the page.
         rows = [r for r in page.split("\n") if "lines of which nothing exists or is known)" in r]
         self.assertNotIn("known; `CHECKLIST.md` has each", page)
+        self.assertTrue(all(" …" not in r and ";" not in r for r in rows))
         self.assertGreater(len(rows), 15)
         for r in rows:
             self.assertTrue(r.strip().startswith("- [ ] **"))

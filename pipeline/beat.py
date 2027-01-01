@@ -37,10 +37,16 @@ SPEED_WITHIN = 0.10         # two readers' speeds of the music are the same when
 KEPT = 20                   # trials kept in the file
 BY_HAND = "a session, by hand"
 LENGTHS = ("one beat", "two beats", "half a beat", "uneven", "cannot tell")
-GATE = ("A count is tied to a beat for a lesson when two readers of different models both hear a count spoken over music and give the same number "
-        "of counts in a phrase, the same length of a count against the pulse and the same beats in a bar. It is held for a dance when two lessons "
-        "of different teachers are tied and say the same. A trial passes when that holds for nine lessons of ten in which both readers hear a "
-        "count over music; and before the night takes the question, a session reads a trial by name against what is known of each dance.")
+GATE = ("A lesson's count is heard on the music when two readers of different models both hear a count spoken over music and give the same number "
+        "of counts in a phrase, the same length of a count against the pulse and the same first word. What they say of the beats in a bar and of the "
+        "speed is kept beside it and ties nothing: the bar is taken from the dance's written sources and the speed from the music itself. It is held "
+        "for a dance when two lessons of different teachers are heard so and say the same. A trial passes when that holds for nine lessons of ten in "
+        "which both readers hear a count over music; and before the night takes the question, a session reads a trial by name against what is known of each dance.")
+# 31 December 2026, the first trial on the real service, read by name (run 195: 8 lessons of 4 dances). The gate as first written asked the two
+# readers for the same beats in a bar, and tied a lesson of the Viennese waltz in which both gave six beats in a bar: the dance has three. Each
+# reader took the phrase the teacher counts for the bar. And each gave two different films of the bachata one speed (108 and 108; 134 and 136):
+# a speed said, not heard. What the two did witness, and what agreed with what is known of both dances, was the phrase, the pulse and the first word.
+READERS_DO_NOT_WITNESS = ("beats_in_a_bar", "beats_a_minute")
 
 BEAT_SYSTEM = """You hear and see a part of a dance lesson. Answer ONLY from what you hear and see in this part. Do not answer from what you know of any dance.
 Return one JSON object and nothing else:
@@ -172,7 +178,7 @@ def agree(a, b):
         lo, hi = sorted((a["beats_a_minute"], b["beats_a_minute"]))
         out["speeds_within_a_tenth"] = (hi - lo) <= SPEED_WITHIN * hi
         out["one_speed_is_twice_the_other"] = abs(hi - 2 * lo) <= SPEED_WITHIN * hi
-    out["tied"] = bool(both and out["same_counts_in_a_phrase"] and out["same_length_of_a_count"] and out["same_beats_in_a_bar"])
+    out["tied"] = bool(both and out["same_counts_in_a_phrase"] and out["same_length_of_a_count"] and out["same_word_on_the_strong_beat"] is not False)       # not the bar: READERS_DO_NOT_WITNESS
     return out
 
 
@@ -200,12 +206,12 @@ def ask(llm, model, row):
 
 
 def held_for_dances(windows):
-    """Dances of the trial for which two lessons of different teachers are tied and say the same: counts in a phrase, the length of a count, beats in a bar."""
+    """Dances of the trial for which two lessons of different teachers are tied and say the same: counts in a phrase and the length of a count (not the bar)."""
     by = defaultdict(list)
     for w in windows:
         if (w.get("agree") or {}).get("tied"):
             a = list(w["readings"].values())[0]
-            by[w["slug"]].append((w["teacher"], (a["counts_in_a_phrase"], a["a_count_lasts"], a["beats_in_a_bar"])))
+            by[w["slug"]].append((w["teacher"], (a["counts_in_a_phrase"], a["a_count_lasts"])))
     return sorted(s for s, rows in by.items() if len({t for t, _ in rows}) >= 2 and len({what for _, what in rows}) == 1)
 
 

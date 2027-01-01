@@ -106,7 +106,7 @@ class ReturnsTests(TemporaryProject):
         self.assertEqual(p["recordings_to_look_up"]["says"], "dances whose named recordings wait to be looked up in the catalogue: 210 wait; the night worked 60 and 1 arrived; at this pace and with no more arriving, 4 nights")
         self.assertEqual((p["dances_for_the_second_witness"]["waits"], p["dances_for_the_second_witness"]["worked_last_night"], p["dances_for_the_second_witness"]["arrived_last_night"]), (432, 72, None))   # no night before kept it
         self.assertEqual((p["shelves_to_read"]["waits"], p["shelves_to_read"]["nights_at_this_pace"]), (433, 2))
-        for key, waits, why in (("free_recordings_to_read", 756, "no reader of a recording is built"), ("counts_to_tie_to_a_beat", 501, "nothing ties a count to a beat"),
+        for key, waits, why in (("free_recordings_to_read", 756, "no reader of a recording is built"), ("counts_to_tie_to_a_beat", 501, "a count is tied when a lesson of the dance is heard with its music and its sources name the bar; the hearing is run by hand and is not yet in the night"),
                                 ("places_to_read", 41, "a place is read only after a session reads its terms and writes its reader"), ("candidates_to_judge", 70, "only a session judges a candidate")):
             self.assertEqual((p[key]["waits"], p[key]["whose"], p[key]["worked_last_night"], p[key]["says"].endswith("nothing works them: " + why)), (waits, returns.SESSION, None, True))
         self.assertNotIn("pictures_to_find", p)                                                      # no record counts it: it is left out, not written as none

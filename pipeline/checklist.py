@@ -46,10 +46,13 @@ THE_PRODUCT, THE_GATE = "L0", "L1"
 MACHINE = ("pipeline_state", "checklist_machine.json")    # what the list's own nightly work proposed (checklist_work.py); never written here
 RANK = {"unknown": 0, "nothing": 0, "gap": 0, "paper": 1, "partial": 2, "nightly": 3, "kept": 3, "proven": 4}
 MOVES_KEPT = 600
+NOT_MADE_ON_THE_PAGE = 90                                # characters of a line of which nothing exists or is known, on that page (31 December 2026: the gaps took the room; rule 20)
+GAP_STATES = ("open", "closing", "walled", "closed")       # the gaps (rule 20 of the ledger): open, the way is built and the record is awaited, a wall with a name stands in it, closed
+GAP_SAYS = ("missing", "closes_by", "closed_when", "whose")  # what every gap says; a gap that lacks one is a fault of the source, and the suite refuses it
 WHOLE = "VISION_AND_LIST.md"                              # the page made to be read in full at the start of every session (rule 19 of the ledger)
 WHOLE_LIMIT = 80000                                      # characters. Chosen by a session on 16 December 2026 from that day's page: what a session reads at its start and still has room to work in
-MOVED_ON_THE_PAGE = 10                                   # lines of "what moved" on that page; the rest are counted
-PROPOSED_ON_THE_PAGE = 5                                 # lines the machine proposed that the page writes out; the rest are counted
+MOVED_ON_THE_PAGE = 5                                    # lines of "what moved" on that page; the rest are counted
+PROPOSED_ON_THE_PAGE = 0                                 # lines the machine proposed that the page writes out; the rest are counted
 FOLD_FROM = 3                                            # so many lines that work, side by side under one line with nothing beneath them, are given on one line by what they are called
 NOT_MADE = ("nothing", "unknown")                        # 22 December 2026: lines of which nothing exists, or nothing is known, are given the same way, each by its first words
 FIRST_WORDS = 30                                         # characters of a not-made line on that page (34 until 31 December 2026, when the page stood at 79,340). The page stood at 79,056 of its 80,000 and the day's lines did not fit: what stands on the
@@ -389,7 +392,82 @@ def read_lines(doc, world, machine=None):
         for id_ in d.get("lines") or []:
             if id_ not in lines and id_ not in domains:
                 faults.append("the document %s points at %r, which is not on the list" % (d.get("file") or d.get("what"), id_))
+    faults.extend(gap_faults(doc, lines, domains))
     return lines, faults
+
+
+def gap_faults(doc, lines, domains=()):
+    """What is wrong with the gaps as they are written (rule 20 of the ledger; the owner, 31 December 2026: "you need to define the gaps for me,
+    and you need to define how you close them"; never "oops, I forgot": "that is why we built you a ledger").
+
+    A gap says what is missing, how it is closed, when it counts as closed and whose it is; it stands on lines of the list; a wall has a name;
+    a closed gap says the day and what closed it, and stays on the list. Nothing here judges whether a gap is true: that is read by name."""
+    faults, seen = [], set()
+    for g in doc.get("the_gaps") or []:
+        if not isinstance(g, dict) or not g.get("id") or g.get("id") in seen:
+            faults.append("a gap with no id of its own: %r" % ((g.get("id") if isinstance(g, dict) else g),))
+            continue
+        id_ = g["id"]
+        seen.add(id_)
+        for need in GAP_SAYS:
+            if not str(g.get(need) or "").strip():
+                faults.append("the gap %s does not say %s" % (id_, {"missing": "what is missing", "closes_by": "how it is closed", "closed_when": "when it counts as closed", "whose": "whose it is"}[need]))
+        if g.get("state") not in GAP_STATES:
+            faults.append("the gap %s has a state the list does not know: %r" % (id_, g.get("state")))
+        if g.get("state") == "walled" and not str(g.get("wall") or "").strip():
+            faults.append("the gap %s is called walled and names no wall" % id_)
+        if g.get("state") == "closed" and not (g.get("closed_on") and str(g.get("closed_by") or "").strip()):
+            faults.append("the gap %s is called closed and does not say the day and what closed it" % id_)
+        if not g.get("opened"):
+            faults.append("the gap %s does not say the day it was written" % id_)
+        if not g.get("lines"):
+            faults.append("the gap %s stands on no line of the list" % id_)
+        for l in g.get("lines") or []:
+            if l not in lines and l not in domains:
+                faults.append("the gap %s points at %r, which is not on the list" % (id_, l))
+    told = doc.get("told_the_owner_last")
+    if told is not None and not (isinstance(told, dict) and told.get("on") and str(told.get("said") or "").strip()):
+        faults.append("what the owner was told last does not say the day and what was said")
+    return faults
+
+
+def gaps_page(doc, long=False):
+    """The gaps as both pages give them: every gap that is not closed, whole, in the order they are worked; then the closed ones, each with its day.
+
+    The page read in full gives what is missing, how it is closed and when it counts as closed. CHECKLIST.md adds what moved, by day, and what each stands on."""
+    gaps = [g for g in doc.get("the_gaps") or [] if isinstance(g, dict) and g.get("id")]
+    if not gaps:
+        return []
+    out = ["## The gaps, and how each is closed", "",
+           "_Rule 20 of the ledger. Read before anything else, with what the owner was told last. Work is named by the gap it closes; after every action what closed, moved or opened is written here "
+           "(`the_gaps` in `pipeline_state/checklist.json`); an answer to the owner is these and nothing else. In the order they are worked. "
+           "**open**: not begun, or begun and not built; **closing**: the way is built and the record is awaited; **walled**: the wall is named%s._" % (
+               "" if long else " (how each wall is measured and when it falls: `CHECKLIST.md`)"), ""]
+    for g in gaps:
+        if g.get("state") == "closed":
+            continue
+        head = "- **%s · %s · %s.** %s" % (g["id"], g.get("state"), str(g.get("whose") or "").rstrip("."), g.get("missing"))
+        ways = " **Closes by:** %s **Closed when:** %s" % (g.get("closes_by"), g.get("closed_when"))
+        wall = " **The wall:** %s" % g["wall"] if g.get("wall") else ""
+        row = head + ways + wall if long or g.get("state") != "walled" else head + wall     # a wall is measured, not worked: the page read in full names it, and the long list says how it is measured and when it falls
+        out.append(row)
+        if long:
+            if g.get("lines"):
+                out.append("  - stands on: %s; written %s" % (", ".join(g["lines"]), g.get("opened")))
+            for m in g.get("moved") or []:
+                out.append("  - %s: %s" % (m.get("on"), m.get("says")))
+    closed = [g for g in gaps if g.get("state") == "closed"]
+    if closed:
+        out.append("")
+        out.append("**Closed, and by what:**")
+        for g in closed:
+            out.append("- **%s** %s Closed on %s by: %s" % (g["id"], g.get("missing"), g.get("closed_on"), g.get("closed_by")))
+    told = doc.get("told_the_owner_last")
+    if isinstance(told, dict) and told.get("said"):
+        out.append("")
+        out.append("**What the owner was told last (%s):** %s" % (told.get("on"), told["said"]))
+    out.append("")
+    return out
 
 
 def children_of(lines):
@@ -594,6 +672,7 @@ def markdown(doc, lines, pic, detail, faults, day):
         for n, step in enumerate(doc["how_it_grows_by_itself"], 1):
             add("%d. %s" % (n, step))
         add("")
+    w.extend(gaps_page(doc, long=True))
     add("## The product, as the owner defined it")
     add("")
     if THE_PRODUCT in lines:
@@ -767,16 +846,16 @@ def markdown(doc, lines, pic, detail, faults, day):
     return "\n".join(w).rstrip() + "\n"
 
 
-def headline(text):
+def headline(text, limit=None):
     """A line as the page gives it: whole, or its first LINE_ON_THE_PAGE characters cut at a word. Every line is on the page; the long tail of a long line is in CHECKLIST.md."""
-    text = str(text or "")
-    if len(text) <= LINE_ON_THE_PAGE:
+    text, limit = str(text or ""), limit or LINE_ON_THE_PAGE
+    if len(text) <= limit:
         return text
-    return text[:LINE_ON_THE_PAGE].rsplit(" ", 1)[0].rstrip(",;:( ") + " …"
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:( ") + " …"
 
 
 def first_words(text):
-    """A line by its first words, cut at a word: how the page names a line of which nothing exists yet."""
+    """A line by its first words, cut at a word: how the page named a line of which nothing exists, from 22 to 31 December 2026. The page now gives such lines by what they are called."""
     text = str(text or "").strip()
     if len(text) <= FIRST_WORDS:
         return text.rstrip(".")
@@ -815,6 +894,7 @@ def whole(doc, lines, pic, detail, day):
         else:
             add("**%s.** %s" % (title, says))
         add("")
+    out.extend(gaps_page(doc))
     by_hand = [l for l in lines.values() if not l.get("bound") and not l.get("machine")]
     counted = [l for l in lines.values() if l.get("bound")]
     proposed = [l for l in lines.values() if l.get("machine")]
@@ -843,7 +923,7 @@ def whole(doc, lines, pic, detail, day):
         for n, says in enumerate(detail["road"]):
             add("%d. %s" % (n + 1, says))
         add("")
-    if detail.get("walls"):
+    if detail.get("walls") and not doc.get("the_gaps"):   # 31 December 2026: the gaps carry the walls, each with its name and whose it is to move (rule 20)
         add("**The walls, and whose each is to move**")
         for wall in detail["walls"]:
             add("- %s _%s_" % (wall.get("wall"), str(wall.get("whose") or "").capitalize()))
@@ -852,10 +932,11 @@ def whole(doc, lines, pic, detail, day):
     add("")
     add(", ".join("%s: %d" % (how, n) for how, n in (pic.get("moved_in_the_last_7_days") or {}).items()) or "nothing")
     recent = [m for m in reversed(detail.get("moved") or []) if m.get("how") in ("better", "worse") and days_between(m.get("day"), day) is not None and days_between(m.get("day"), day) <= 7]
-    for m in recent[:MOVED_ON_THE_PAGE]:
+    fell = [m for m in recent if m.get("how") == "worse"]      # 31 December 2026: the page writes out the lines that fell back (each is a gap opening); those that rose are counted
+    for m in fell[:MOVED_ON_THE_PAGE]:
         add("- %s: **%s** from %s to %s (%s)" % (m["how"], m["id"], m.get("from"), m.get("to"), m.get("day")))
-    if len(recent) > MOVED_ON_THE_PAGE:
-        add("- and %d more: `CHECKLIST.md` has each" % (len(recent) - MOVED_ON_THE_PAGE))
+    if len(recent) > len(fell[:MOVED_ON_THE_PAGE]):
+        add("- and %d more: `CHECKLIST.md` has each" % (len(recent) - len(fell[:MOVED_ON_THE_PAGE])))
     add("")
     add("## What waits for a session")
     add("")
@@ -863,7 +944,7 @@ def whole(doc, lines, pic, detail, day):
     for l in proposed[:PROPOSED_ON_THE_PAGE]:
         add("  - **%s** %s" % (l["id"], headline(l["text"])))
     if len(proposed) > PROPOSED_ON_THE_PAGE:
-        add("  - and %d more: `CHECKLIST.md` has each" % (len(proposed) - PROPOSED_ON_THE_PAGE))
+        add("  - and %d more: `CHECKLIST.md` has each" % (len(proposed) - PROPOSED_ON_THE_PAGE) if PROPOSED_ON_THE_PAGE else "  - `CHECKLIST.md` has each (the gaps say who judges them)")
     waiting = detail.get("waiting")
     add("- Candidates of the red team waiting for a judgement: %d." % (len(waiting) if isinstance(waiting, (list, tuple)) else int(waiting or 0)))
     add("- Lines never gone over by a session: %d." % int(pic.get("never_gone_over_by_a_session") or 0))
@@ -876,10 +957,11 @@ def whole(doc, lines, pic, detail, day):
     add("## Every line kept by hand (%d), by domain" % len(by_hand))
     add("")
     add("`[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. "
-        "A line longer than %d characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. "
+        "A line longer than %d characters (one of which nothing exists or is known: %d) is cut here at a word and ends in …; `CHECKLIST.md` has it whole. "
         "Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called. "
-        "Lines of which nothing exists or nothing is known, standing the same way, are given together too, each by its first words: "
-        "read the domain in `CHECKLIST.md`, in full, before working in it." % LINE_ON_THE_PAGE)
+        "Lines of which nothing exists or nothing is known, standing the same way, are given together too, by what they are called "
+        "(31 December 2026: their first words gave way to the gaps above, which say which of them are worked now): "
+        "read the domain in `CHECKLIST.md`, in full, before working in it." % (LINE_ON_THE_PAGE, NOT_MADE_ON_THE_PAGE))
     parents = {l.get("parent") for l in by_hand if l.get("parent")}
     folds = lambda l: l["state"] in WORKS and l["id"] not in parents and bool(l.get("parent"))
     blank = lambda l: l["state"] in NOT_MADE and l["id"] not in parents and bool(l.get("parent"))
@@ -904,10 +986,10 @@ def whole(doc, lines, pic, detail, day):
             while blank(l) and k + len(run_) < len(theirs) and blank(theirs[k + len(run_)]) and theirs[k + len(run_)].get("parent") == l.get("parent"):
                 run_.append(theirs[k + len(run_)])
             if len(run_) >= FOLD_FROM:
-                add("%s- [ ] %s (%d lines of which nothing exists or is known)" % (indent, "; ".join("**%s** %s" % (x["id"], first_words(x["text"])) for x in run_), len(run_)))
+                add("%s- [ ] %s (%d lines of which nothing exists or is known)" % (indent, " ".join("**%s**" % x["id"] for x in run_), len(run_)))
                 k += len(run_)
                 continue
-            add("%s- %s **%s** %s" % (indent, box(l), l["id"], headline(l["text"])))
+            add("%s- %s **%s** %s" % (indent, box(l), l["id"], headline(l["text"], NOT_MADE_ON_THE_PAGE if l["state"] in NOT_MADE else None)))
             k += 1
         add("")
     add("## The lines the machine counts (%d), by kind" % len(counted))
@@ -974,6 +1056,8 @@ def run(root="."):
                          "red_team_candidates_waiting": detail["waiting"]}
     out["documents"] = {"in_the_repository": doc.get("documents"), "outside": doc.get("outside_the_repository")}
     out["the_owner_said"] = doc.get("the_owner_said")
+    out["the_gaps"] = doc.get("the_gaps") or []
+    out["told_the_owner_last"] = doc.get("told_the_owner_last")
     out["lines"] = [OrderedDict((k, l[k]) for k in ("id", "parent", "domain", "text", "state", "figure", "not_understood", "asked_by_the_machine", "with", "with_by_the_machine", "added", "examined", "forecast", "bound", "broken", "machine", "why", "from") if l.get(k) not in (None, [], ""))
                     for l in lines.values()]
     save_if_changed(os.path.join(cat, "checklist.json"), out, day)
@@ -1001,6 +1085,8 @@ def run(root="."):
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(page)
     rep.inc("page_read_in_full_characters", len(page))
+    for state_ in GAP_STATES:
+        rep.inc("gaps_" + state_, sum(1 for g in doc.get("the_gaps") or [] if isinstance(g, dict) and g.get("state") == state_))
     if len(page) > WHOLE_LIMIT:
         rep.note("the page made to be read in full (%s) is %d characters, over the %d a session chose: it is no longer read in full by rule" % (WHOLE, len(page), WHOLE_LIMIT))
     rep.inc("lines", pic["lines"])

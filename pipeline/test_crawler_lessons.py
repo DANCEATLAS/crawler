@@ -374,10 +374,10 @@ class LookedForAgainTests(TemporaryProject):
 
     def test_after_a_namesake_the_hero_search_names_the_country_first(self):
         asked = []
-        def search_ids(q, keys, n=14):
+        def search_own(q, keys, n=20):                                         # 1 January 2027: every search for a film is asked through the service's own interface and counted
             asked.append(q); return ["x"]
         dance = {"slug": "waka-waka", "name": "Waka Waka", "country": "Bolivia"}
-        with patch.object(crawler, "search_ids", side_effect=search_ids), patch.object(crawler, "evaluate", return_value=[]):
+        with patch.object(crawler, "search_own", side_effect=search_own), patch.object(crawler, "evaluate", return_value=[]):
             with patch.object(crawler, "HERO_BLOCKLIST", {"waka-waka": {"P1": {"reason": "another_dance: a flash mob to a pop song"}}}):
                 crawler.pick_hero(dance, None)
             with patch.object(crawler, "HERO_BLOCKLIST", {"waka-waka": {"P1": {"reason": "not_poster"}}}):
@@ -471,68 +471,130 @@ class LookedForAgainTests(TemporaryProject):
 
 
 class HeroRuleTests(TemporaryProject):
-    """The film search of 14 December 2026 (crawler.py, HERO_RULE 2). 410 dances stood at "all filtered": the same English
-    words every three weeks, the reason written nowhere, and the name in a language of the dance's country on file and unused."""
+    """The search for a dance's own film (crawler.py, HERO_RULE). 14 December 2026, rule 2: 410 dances stood at "all filtered", the same English
+    words every three weeks, the reason written nowhere, and the name in a language of the dance's country on file and unused.
+    1 January 2027, rule 3: no figure of likes, views or comments is read (the owner's rule of 22 December; kept for lessons from 31 December and
+    not here). A film is a candidate by what it says of itself, and it is held until the check that looks at it has passed it."""
     DANCE = {"slug": "geommu", "name": "Geommu", "country": "South Korea", "aliases": [], "wikipedia": "https://en.wikipedia.org/wiki/Geommu"}
 
-    def test_a_small_film_whose_title_names_the_dance_is_kept_and_every_other_is_counted_by_its_reason(self):
-        items = [video("small", "Geommu - sword dance at the village feast", likes=12), video("few", "Geommu, filmed by a visitor", likes=2),
+    def test_a_film_is_a_candidate_by_its_own_title_and_kind_and_every_other_is_counted_by_its_reason(self):
+        items = [video("small", "Geommu - sword dance at the village feast", likes=2), video("plain", "Geommu, filmed by a visitor", likes=0),
                  video("other", "A feast in Jinju", likes=900, comments=40), video("song", "Geommu (official music video)", likes=900, comments=40, category="10"),
-                 video("shut", "Geommu on stage", likes=900, comments=40, embeddable=False), video("known", "Geommu, the national troupe", likes=900, comments=40),
+                 video("shut", "Geommu on stage", likes=900, comments=40, embeddable=False), video("long", "Geommu, the whole festival", seconds=2400, likes=900, comments=40),
                  video("told", "A sword dance of Korea", likes=900, comments=40, description="This is geommu, as danced in Jinju.")]
         left = {}
         with patch.object(crawler, "videos", return_value=items):
             out = crawler.evaluate([i["id"] for i in items], ["geommu"], None, left)
-        self.assertEqual({c["id"]: c["small"] for c in out}, {"known": False, "told": False, "small": True})
-        self.assertEqual(left, {"fewer than 5 likes": 1, "its title and description do not name the dance": 1, "a music video, a song or a film": 1, "may not be shown inside a page": 1})
+        self.assertEqual([c["id"] for c in out], ["small", "plain"])                       # a title that also speaks of dancing first; then the search's own order
+        self.assertEqual(left, {"its title and description do not name the dance": 1, "a music video, a song or a film": 1, "may not be shown inside a page": 1, "too short or too long": 1,
+                                "its description names the dance and its title does not": 1})
+        self.assertTrue(all(set(c) == {"id", "title", "channel", "own", "hd", "speaks_of_dancing", "place"} for c in out))     # no score and no figure is kept beside a candidate
 
-    def test_a_dance_is_looked_for_by_its_own_language_name_only_when_the_first_searches_gave_nothing(self):
-        korean = video("k", "진주 검무 공연", likes=300, comments=9)
-        plain = video("e", "A festival evening", likes=300, comments=9)
+    def test_no_figure_of_likes_views_or_comments_changes_what_is_chosen_and_none_is_asked_for(self):
+        def pick(**figures):
+            items = [video("first", "Geommu at the village feast", **figures.get("first", {})), video("second", "Geommu in the evening", **figures.get("second", {}))]
+            with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_own", return_value=["first", "second"]), patch.object(crawler, "videos", return_value=items):
+                return crawler.pick_hero(self.DANCE, None)
+        quiet, loud = pick(), pick(second={"likes": 90000, "comments": 4000, "views": 5000000}, first={"likes": 0, "comments": 0, "views": 3})
+        self.assertEqual((quiet["hero_video_youtube_id"], loud["hero_video_youtube_id"], quiet["status"], quiet["challengers"]), ("first", "first", "named_in_its_title", ["second"]))
+        self.assertNotIn("crowd_score", quiet)
         asked = []
-        def ytdlp(q, n=20):
-            asked.append(q); return ["k"]
-        with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_ids", return_value=["e"]), patch.object(crawler, "_ytdlp_search", side_effect=ytdlp), \
-                patch.object(crawler, "videos", side_effect=lambda ids, keys: [v for v in (korean, plain) if v["id"] in ids]), patch.object(crawler, "comments", return_value=[]):
+        with patch.object(crawler, "api", side_effect=lambda path, params, keys: asked.append((path, params["part"])) or {"items": []}):
+            crawler.videos(["a"], None)
+        self.assertEqual(asked, [("videos", "snippet,contentDetails,status")])            # the part that holds likes, views and the number of comments is not asked for
+        here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        for name in ("crawler.py", os.path.join("pipeline", "hero_qc.py")):
+            with open(os.path.join(here, name), encoding="utf-8") as fh:
+                src = fh.read()
+            for word in ("likeCount", "viewCount", "commentCount", "statistics"):
+                self.assertNotIn(word, src, "%s reads %s" % (name, word))
+
+    def test_a_dance_is_looked_for_by_its_own_language_name_only_when_the_first_searches_gave_nothing_and_every_search_is_counted(self):
+        korean, plain = video("k", "진주 검무 공연"), video("e", "A festival evening")
+        asked = []
+        def search(q, keys, n=20):
+            asked.append(q); return ["k"] if q == "검무" else ["e"]
+        with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_own", side_effect=search), \
+                patch.object(crawler, "videos", side_effect=lambda ids, keys: [v for v in (korean, plain) if v["id"] in ids]):
             found = crawler.pick_hero(self.DANCE, None, {"ko": "검무"})
             none = crawler.pick_hero(self.DANCE, None)                           # no name in a language of its country: the atlas's names only
-        self.assertEqual((found["hero_video_youtube_id"], found["status"], found["own_language_names"], asked), ("k", "crowd_wisdom_confident", ["검무"], ["검무"]))
+        self.assertEqual((found["hero_video_youtube_id"], found["status"], found["own_language_names"], asked[:3]),
+                         ("k", "named_in_its_title", ["검무"], ["Geommu dance performance", "Geommu South Korea dance", "검무"]))
         self.assertEqual((none["status"], none["reason"], none["left_out"], none["asked"]),
                          ("blank", "all_filtered", {"its title and description do not name the dance": 2}, ["Geommu dance performance", "Geommu South Korea dance"]))
-
-    def test_a_small_film_is_offered_only_when_no_film_passes_the_popular_rule(self):
-        small, known = video("small", "Geommu at the village feast", likes=12), video("known", "Geommu, the national troupe", likes=900, comments=40)
-        def pick(items):
-            with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_ids", return_value=[i["id"] for i in items]), patch.object(crawler, "search_own", return_value=[]), \
-                    patch.object(crawler, "videos", return_value=items), patch.object(crawler, "comments", return_value=[]):
-                return crawler.pick_hero(self.DANCE, None)
-        self.assertEqual((pick([small, known])["hero_video_youtube_id"], pick([small, known])["status"]), ("known", "crowd_wisdom_confident"))
-        self.assertEqual((pick([small])["hero_video_youtube_id"], pick([small])["status"]), ("small", "crowd_wisdom_small"))
+        # a search that was not asked is not "no film exists": it raises, and the loop writes nothing for the dance
+        with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "API_SEARCHES", [crawler.API_SEARCH_MAX]), patch.object(crawler, "videos", return_value=[]):
+            with self.assertRaises(crawler.SearchesUsed):
+                crawler.pick_hero(self.DANCE, None)
 
     def test_the_dances_that_found_nothing_under_the_older_search_are_looked_for_once_more_nearest_the_line_first(self):
         today = crawler.time.strftime("%Y-%m-%d")
         slugs = ["far", "near", "nearest", "has", "done", "new"]
         self.save("dance_list.json", [dict(slug=s, name=s, publish=True, has_hero=(s == "has"), wikipedia="https://en.wikipedia.org/wiki/" + ("Dances_of_a_region" if s == "far" else s)) for s in slugs])
         blank = {"status": "blank", "reason": "all_filtered", "tried_at": today}
-        self.save("crawler_cache.json", {"far": blank, "near": blank, "nearest": blank, "done": dict(blank, rule=2)})
-        self.save("hero_results.json", {})
+        self.save("crawler_cache.json", {"far": blank, "near": blank, "nearest": blank, "done": dict(blank, rule=crawler.HERO_RULE)})
+        self.save("hero_results.json", {"has": {"hero_video_youtube_id": "old", "status": "crowd_wisdom_confident", "crowd_score": 4411}})
         self.save("native_names.json", {"near": {"at": today, "names": {"ko": "near"}}, "far": {"at": today, "names": {"ko": "a wider thing"}}})
         self.save("pipeline_state/active_ready.json", {"profiles": {"far": {"missing": ["a", "b", "c"]}, "near": {"missing": ["a", "b"]}, "nearest": {"missing": ["hero_video"]}}})
         tried = []
         def pick_hero(d, keys, native=None):
             tried.append((d["slug"], native))
-            return {"status": "crowd_wisdom_small", "hero_video_youtube_id": "v-" + d["slug"]} if d["slug"] == "nearest" else {"status": "blank", "reason": "all_filtered", "left_out": {"fewer than 5 likes": 2}}
-        with patch.object(crawler, "YT_KEYS", ["k"]), patch.object(crawler, "MODE", "hero"), patch.object(crawler, "pick_hero", side_effect=pick_hero), \
+            return {"status": "named_in_its_title", "hero_video_youtube_id": "v-" + d["slug"]} if d["slug"] == "nearest" else {"status": "blank", "reason": "all_filtered", "left_out": {"too short or too long": 2}}
+        with patch.object(crawler, "YT_KEYS", ["k"]), patch.object(crawler, "MODE", "hero"), patch.object(crawler, "pick_hero", side_effect=pick_hero), patch.object(crawler, "API_SEARCHES", [0]), \
                 patch.dict("os.environ", {"HERO_WAVE": "2"}), patch("builtins.print"):
             crawler.main()
         self.assertEqual(tried, [("new", {}), ("nearest", {}), ("near", {"ko": "near"})])       # the dance never tried, then two of the wave, one item from the line first; "done" was looked for under this rule already
         cache, report = jload("crawler_cache.json"), jload("pipeline_state/crawl_report.json")["hero"]
-        self.assertEqual((cache["near"]["rule"], cache["near"]["tried_at"], cache["far"].get("rule"), cache["nearest"]["hero_video_youtube_id"]), (2, today, None, "v-nearest"))
+        self.assertEqual((cache["near"]["rule"], cache["near"]["tried_at"], cache["far"].get("rule"), cache["nearest"]["hero_video_youtube_id"], cache["nearest"]["rule"]), (3, today, None, "v-nearest", 3))
         self.assertEqual((report["tried"], report["found"], report["once_more_under_the_new_search"], report["still_waiting_for_it"], report["looked_for_with_a_name_in_its_own_language"],
-                          report["found_as_a_small_film"], report["videos_left_out_by_reason"]), (3, 1, 2, 1, 1, 1, {"fewer than 5 likes": 4}))
-        with patch.object(crawler, "YT_KEYS", ["k"]), patch.object(crawler, "MODE", "hero"), patch.object(crawler, "pick_hero", side_effect=pick_hero), patch("builtins.print"):
+                          report["searches_it_may_ask"], report["videos_left_out_by_reason"]), (3, 1, 2, 1, 1, crawler.HERO_SEARCHES, {"too short or too long": 4}))
+        self.assertNotIn("crowd_score", jload("hero_results.json")["has"])                   # the score kept beside a film chosen under the older rules leaves the stored file
+        with patch.object(crawler, "YT_KEYS", ["k"]), patch.object(crawler, "MODE", "hero"), patch.object(crawler, "pick_hero", side_effect=pick_hero), patch.object(crawler, "API_SEARCHES", [0]), patch("builtins.print"):
             crawler.main()
         self.assertEqual(tried[3:], [("far", {})])                # the one left of the wave; its address is a wider article, whose names are not the dance's; nobody is asked twice under one rule
+
+    def test_the_films_have_a_share_of_the_days_searches_and_a_search_that_broke_writes_nothing(self):
+        self.assertEqual((crawler.HERO_RULE, crawler.HERO_SEARCHES, crawler.API_SEARCH_MAX), (3, 20, 80))       # the lessons keep sixty of the day's eighty
+        self.save("dance_list.json", [dict(slug=s, name=s, publish=True, has_hero=False, wikipedia="https://en.wikipedia.org/wiki/" + s) for s in ("a", "b", "c", "d")])
+        self.save("crawler_cache.json", {}); self.save("hero_results.json", {})
+        counter = [0]
+        def pick_hero(d, keys, native=None):
+            if d["slug"] == "a":
+                raise OSError("the service did not answer")
+            counter[0] += 12
+            return {"status": "blank", "reason": "all_filtered", "left_out": {}}
+        with patch.object(crawler, "YT_KEYS", ["k"]), patch.object(crawler, "MODE", "hero"), patch.object(crawler, "pick_hero", side_effect=pick_hero), patch.object(crawler, "API_SEARCHES", counter), patch("builtins.print"):
+            crawler.main()
+        cache, report = jload("crawler_cache.json"), jload("pipeline_state/crawl_report.json")
+        self.assertEqual(sorted(cache), ["b", "c"])                                          # "a" broke: nothing is written, it is looked for tomorrow; "d" was not asked: the share was used
+        self.assertEqual(report["stops"], ["hero stop: its share of the day's searches is used (20 of 80); the rest wait for tomorrow"])
+        self.assertEqual((report["hero"]["tried"], report["hero"]["searches_it_asked"]), (2, 24))
+
+    def test_a_short_film_is_chosen_by_what_it_says_of_itself_in_the_searchs_own_order(self):
+        items = [video("loud", "Everyone is dancing", views=90000000, likes=4000000, comments=90000), video("named", "Sample Step challenge, the first one", views=12, likes=0),
+                 video("lyric", "Sample Step (lyric video)", views=90000000, likes=4000000)]
+        with patch.object(crawler, "search_ids", return_value=["loud", "named", "lyric"]), patch.object(crawler, "videos", return_value=items):
+            got = crawler.viral_eval({"slug": "sample-step", "name": "Sample Step"}, None)
+        self.assertEqual((got["hero_video_youtube_id"], [v["youtube_id"] for v in got["video_stack"]], got["status"]), ("named", ["named"], "crawled"))
+        self.assertTrue("views" not in got and all("views" not in v for v in got["video_stack"]))
+
+
+class AFilmChosenByItsTitleIsHeldUntilItIsLookedAt(unittest.TestCase):
+    """pipeline/build_catalog.py, film_is_held (1 January 2027). A film was shown as soon as the crawl chose it and looked at afterwards; its likes
+    stood for the look. With no figure read, the look comes first."""
+    def test_a_film_of_the_new_rule_is_shown_only_when_the_check_passed_that_film_with_a_picture_seen(self):
+        from . import build_catalog as B
+        new, old = {"hero_video_youtube_id": "n", "rule": 3, "status": "named_in_its_title", "video_stack": [{"youtube_id": "n"}]}, {"hero_video_youtube_id": "o", "rule": 2, "status": "crowd_wisdom_confident"}
+        seen = {"hero": "n", "verdict": "pass", "vision": {"dance_visible": True}, "checked_at": "2027-01-02"}
+        self.assertEqual([B.film_is_held(new, e) for e in ({}, dict(seen, vision=None), dict(seen, verdict="weak"), dict(seen, hero="another"), seen)], [True, True, True, True, False])
+        self.assertEqual([B.film_is_held(old, {}), B.film_is_held({}, {}), B.film_is_held({"hero_video_youtube_id": "x"}, {}), B.film_is_held({"hero_video_youtube_id": "x", "rule": "three"}, {})], [False, False, False, False])
+        waits, shown, before = {"name": "A", "hero_video_youtube_id": "bundled"}, {"name": "A"}, {"name": "A"}
+        B.attach_media("a", waits, {"a": new}, {}, {})
+        B.attach_media("a", shown, {"a": new}, {"a": seen}, {})
+        B.attach_media("a", before, {"a": old}, {}, {})
+        self.assertEqual((waits.get("hero_video_youtube_id"), waits.get("hero_source"), "hero_qc" in waits), ("bundled", None, False))       # the dance keeps what it had
+        self.assertEqual((shown["hero_video_youtube_id"], shown["hero_source"], shown["hero_qc"]["verdict"]), ("n", "crawler:named_in_its_title", "pass"))
+        self.assertEqual(before["hero_video_youtube_id"], "o")                                   # a film chosen under the older rules was on the page already
 
 
 class OneRulingForTheCrawl(unittest.TestCase):

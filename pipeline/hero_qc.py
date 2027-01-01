@@ -50,17 +50,16 @@ def video_meta(ids):
     for i in range(0, len(ids), 50):
         batch = ids[i:i + 50]
         try:
-            j = _api("videos", {"part": "snippet,contentDetails,statistics,status", "id": ",".join(batch), "maxResults": "50"})
+            j = _api("videos", {"part": "snippet,contentDetails,status", "id": ",".join(batch), "maxResults": "50"})     # 1 January 2027: likes and views are not asked for; no check read them
         except Exception as e:
             warn("video_meta", e)
             continue
         for it in j.get("items", []):
-            sn, cd, st, stt = it.get("snippet", {}), it.get("contentDetails", {}), it.get("statistics", {}), it.get("status", {})
+            sn, cd, stt = it.get("snippet", {}), it.get("contentDetails", {}), it.get("status", {})
             out[it["id"]] = {"title": sn.get("title", ""), "channel": sn.get("channelTitle", ""), "desc": (sn.get("description") or "")[:500],
                              "category": str(sn.get("categoryId", "")), "live": sn.get("liveBroadcastContent"), "tags": sn.get("tags") or [],
                              "duration": _isodur(cd.get("duration")), "hd": cd.get("definition") == "hd", "dimension": cd.get("dimension"),
                              "embeddable": bool(stt.get("embeddable")), "privacy": stt.get("privacyStatus"), "made_for_kids": stt.get("madeForKids"),
-                             "views": int(st.get("viewCount", 0) or 0), "likes": int(st.get("likeCount", 0) or 0),
                              "thumb": ((sn.get("thumbnails") or {}).get("maxres") or (sn.get("thumbnails") or {}).get("high") or {}).get("url")}
     return out
 
@@ -192,7 +191,7 @@ def check_video(vid, dance, meta, llm, use_vision=True):
         verdict = "weak"
     else:
         verdict = "pass"
-    return {"verdict": verdict, "hard_fail": hard_fail, "soft_fail": soft_fail, "checks": checks, "vision": vision, "meta": {k: m[k] for k in ("title", "channel", "duration", "hd", "views", "likes")}}
+    return {"verdict": verdict, "hard_fail": hard_fail, "soft_fail": soft_fail, "checks": checks, "vision": vision, "meta": {k: m[k] for k in ("title", "channel", "duration", "hd")}}
 
 def requeue_gone(hq, heroes, films):
     """A hero the video service no longer knows goes to the front of the queue (2 December 2026). `films.py` asks about

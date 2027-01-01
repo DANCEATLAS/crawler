@@ -100,7 +100,10 @@ class Beat(TemporaryProject):
         got = B.agree(a, b)
         self.assertEqual((got["both_hear_a_count_over_music"], got["same_counts_in_a_phrase"], got["same_length_of_a_count"], got["same_beats_in_a_bar"],
                           got["same_word_on_the_strong_beat"], got["speeds_within_a_tenth"], got["one_speed_is_twice_the_other"], got["tied"]), (True, True, True, True, True, True, False, True))
-        self.assertEqual((B.agree(a, B.tidy(heard(counts=4)))["tied"], B.agree(a, B.tidy(heard(lasts="two beats")))["tied"], B.agree(a, B.tidy(heard(bar=3)))["tied"]), (False, False, False))
+        self.assertEqual((B.agree(a, B.tidy(heard(counts=4)))["tied"], B.agree(a, B.tidy(heard(lasts="two beats")))["tied"]), (False, False))
+        # 31 December 2026, read by name: both readers gave a waltz six beats in a bar. The bar they say is kept and ties nothing, whether they agree on it or not.
+        other_bar = B.agree(a, B.tidy(heard(bar=3)))
+        self.assertEqual((other_bar["same_beats_in_a_bar"], other_bar["tied"], B.READERS_DO_NOT_WITNESS), (False, True, ("beats_in_a_bar", "beats_a_minute")))
         half = B.agree(a, B.tidy(heard(speed=90)))
         self.assertEqual((half["speeds_within_a_tenth"], half["one_speed_is_twice_the_other"], half["tied"]), (False, True, True))     # the speed is said beside the tie, not inside it
         unsure = B.agree(B.tidy(heard(lasts="cannot tell")), B.tidy(heard(lasts="cannot tell")))
