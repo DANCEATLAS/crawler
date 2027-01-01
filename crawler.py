@@ -73,7 +73,15 @@ TUT_HARD=["cultural appropriation","misrepresents","inappropriate","disrespectfu
 # name comes from the title of the dance's Wikipedia article in the languages of its country (other_names).
 TUT_RULE=4   # 4 (31 December 2026): the searches in a dance's own language are asked through the video service's own interface (search_own); an outside downloader asked them until 21 December and nothing since. 3 (30 November): the dance's name in the languages of its country
 WIDER_RULE=3   # the rule under which a wider article's names were once taken for a dance's own (see _wider)
-HERO_RULE=2   # the film search: 1 until 14 December 2026 (the atlas's names, English words, 50 likes and a comment); 2 adds the dance's own-language name and the small film whose title names the dance
+HERO_RULE=3   # the film search: 1 until 14 December 2026 (the atlas's names, English words, 50 likes and a comment); 2 adds the dance's own-language name and the small film whose title names the dance
+# 3 (1 January 2027): no figure of likes, views or comments is asked for or read. The owner's rule of 22 December 2026 (and the video service's rules for
+# developers: nothing is derived from what its interface gives) was kept for lessons from 31 December and not here: a film of a dance was let in by fifty
+# likes and a comment, or by five likes, left out by a ratio of likes to views, and put in order by a score of all three, which was kept beside the film.
+# 237 listed dances had no film, and 272 films whose own title names the dance had been left out for fewer than five likes. Now a film is a candidate by
+# what it says of itself: its own title names the dance, it is not a music video, a song or a film, it may be shown inside a page, and it is between
+# fifteen seconds and thirty-three minutes long. The order is the search's own, a title that also speaks of dancing first. Nothing here judges what
+# the film shows: a film chosen under this rule is held until the check that looks at it has passed it (pipeline/build_catalog.py, attach_media).
+HERO_SEARCHES=int(os.environ.get("HERO_SEARCHES","20"))   # of the day's searches (API_SEARCH_MAX), the share the films of dances may ask; the lessons have the rest
 LEVELS=[("advanced",re.compile(r"\badvanced\b|\bpro\b|\bexpert\b",re.I)),("intermediate",re.compile(r"intermediate|level\s*2|improver",re.I)),("beginner",re.compile(r"beginner|basics|for\s*beginners|level\s*1|\bintro\b|\beasy\b|first\s*lesson",re.I))]
 
 def norm(s): return str(s or "").lower()
@@ -178,7 +186,9 @@ def _ytdlp_search(q,n=20):
 
 # 70, not 80, since 31 December 2026: a search costs 100 of the service's 10,000 units a day, and the night after the crawl reads the teachers' shelves
 # through the same key (about 1,000 units, pipeline/shelves.py). Until that day the crawl asked a handful of its eighty.
-API_SEARCHES=[0]; API_SEARCH_MAX=int(os.environ.get("API_SEARCH_MAX","70"))
+# 80 again since 1 January 2027, read from three nights' records: the shelves spent 1,073, 1,011 and 990 units and the night's two other searches 200,
+# so eighty searches leave some 750 of the day's units. Twenty of the eighty are the films' share (HERO_SEARCHES); the lessons keep sixty.
+API_SEARCHES=[0]; API_SEARCH_MAX=int(os.environ.get("API_SEARCH_MAX","80"))
 class SearchesUsed(LookupError):
     """The day's searches of the video service are used: what was not asked waits for tomorrow."""
 def search_own(q,keys,n=20):
@@ -201,7 +211,7 @@ def search_ids(q,keys,n=14):
 
 def videos(ids,keys):
     if not ids: return []
-    return api("videos",{"part":"snippet,statistics,contentDetails,status","id":",".join(ids)},keys).get("items",[])
+    return api("videos",{"part":"snippet,contentDetails,status","id":",".join(ids)},keys).get("items",[])   # 1 January 2027: the part that holds likes, views and the number of comments is not asked for
 
 def comments(vid,keys,n=100):
     """22 December 2026: closed. Until this day the crawl asked the video service for the comments under a lesson, counted
@@ -211,45 +221,26 @@ def comments(vid,keys,n=100):
     study that watches the film decides whether it teaches the dance (pipeline/closed.py)."""
     return []
 
-SMALL_LIKES=5   # a film whose own title names the dance and that few people have seen: this many likes are enough to be looked at (14 December 2026)
 def evaluate(ids,names,keys,left=None):
-    """left: a dict that counts, by its first reason, each video left out. Until 14 December 2026 the reason was written
-    nowhere, and 410 dances stood at "all filtered" with nobody able to say by which filter."""
-    out=[]
+    """The candidates for a dance's own film, by what each film says of itself (rule 3 of the film search, 1 January 2027). Nothing of likes, views or
+    comments is read. left: a dict that counts, by its first reason, each video left out: until 14 December 2026 the reason was written nowhere, and
+    410 dances stood at "all filtered" with nobody able to say by which filter.
+    A film whose description names the dance and whose title does not is left out: only its popularity had let it in, and nothing of its own says
+    what it shows. The order is the search's own; a title that also speaks of dancing comes first, and among equals a sharp picture."""
+    out=[]; place={v:n for n,v in enumerate(ids)}
     def no(why):
         if left is not None: left[why]=left.get(why,0)+1
     for it in videos(ids,keys):
-        sn=it.get("snippet",{}); st=it.get("statistics",{}); cd=it.get("contentDetails",{})
+        sn=it.get("snippet",{}); cd=it.get("contentDetails",{})
         t=sn.get("title",""); desc=sn.get("description",""); ch=sn.get("channelTitle",""); cat=str(sn.get("categoryId",""))
-        likes=int(st.get("likeCount",0) or 0); ncom=int(st.get("commentCount",0) or 0); views=int(st.get("viewCount",0) or 0)
         D=isodur(cd.get("duration")); emb=bool(it.get("status",{}).get("embeddable")); hd=(cd.get("definition")=="hd")
-        lvr=(likes/views) if views>0 else 0.0; healthy=(views<5000) or (lvr>=0.004)
-        nt=norm(t); nd=norm(desc)
-        relevant=name_in(nt,names) or name_in(nd,names)
-        base=relevant and cat!="10" and not MOVIE.search(t+" "+ch) and not SONGHARD.search(t+" "+ch) and emb and 15<=D<=2000 and healthy
-        ok=base and likes>50 and ncom>0
-        own=name_in(nt,names); strong=bool(STRONG.search(t))
-        # A small dance has small films: nobody commented, forty people liked it. Its own title names the dance, and it
-        # passes every other filter. It is kept as "small" and offered only when no film passes the popular rule; the
-        # check that looks at the film (pipeline/hero_qc.py) and the study that watches it decide, as for every film.
-        small=base and not ok and own and likes>=SMALL_LIKES
-        qual=(1.25 if hd else 1.0)*(1.0+min(lvr*8,0.6))
-        score=(ncom*12+likes+views*0.0005)*(1 if (strong or own) else 0.4)*qual
-        if ok or small: out.append({"id":it["id"],"title":t,"channel":ch,"own":own,"hd":hd,"lvr":round(lvr,4),"score":score,"small":small})
-        elif not relevant: no("its title and description do not name the dance")
+        nt=norm(t); own=name_in(nt,names)
+        if not own: no("its description names the dance and its title does not" if name_in(norm(desc),names) else "its title and description do not name the dance")
         elif cat=="10" or MOVIE.search(t+" "+ch) or SONGHARD.search(t+" "+ch): no("a music video, a song or a film")
         elif not emb: no("may not be shown inside a page")
         elif not 15<=D<=2000: no("too short or too long")
-        elif not healthy: no("few likes for its views")
-        else: no("few likes or no comments, and its title does not name the dance" if not own else "fewer than "+str(SMALL_LIKES)+" likes")
-    out.sort(key=lambda c:-c["score"]); return out
-
-def verify(name,cs):
-    if not cs: return True
-    dc=sum(1 for c in cs if DANCE_OK.search(c)); ss=sum(1 for c in cs if SONG_SIG.search(c))
-    if dc==0 and ss>=2: return False
-    if ss>dc*2 and dc<2: return False
-    return True
+        else: out.append({"id":it["id"],"title":t,"channel":ch,"own":True,"hd":hd,"speaks_of_dancing":bool(STRONG.search(t)),"place":place.get(it["id"],len(place))})
+    out.sort(key=lambda c:(0 if c["speaks_of_dancing"] else 1,0 if c["hd"] else 1,c["place"])); return out
 
 HERO_BLOCKLIST=None
 
@@ -272,28 +263,23 @@ def pick_hero(dance,keys,native=None):
     namesake=any("another_dance" in str((v or {}).get("reason") or "") for v in (HERO_BLOCKLIST.get(dance.get("slug")) or {}).values() if isinstance(v,dict))
     qs=[name+" dance performance"]
     if dance.get("country"): qs=([name+" "+dance["country"]+" dance"]+qs) if namesake else (qs+[name+" "+dance["country"]+" dance"])
-    cands=[]; small=[]; left={}; asked=[]
-    def look(ids):
-        got=[c for c in evaluate(ids,names,keys,left) if c["id"] not in blocked]
-        small.extend(c for c in got if c.get("small"))
-        return [c for c in got if not c.get("small")]
+    cands=[]; left={}; asked=[]
+    def look(ids): return [c for c in evaluate(ids,names,keys,left) if c["id"] not in blocked]
+    # every search here is asked through the service's own interface and counted (search_own): one that was not asked, or did not answer, raises,
+    # so that "nobody was asked" is never kept as "no film exists" (until 1 January 2027 such a dance was written as all filtered and waited three weeks)
     for q in qs:
-        asked.append(q); cands=look(search_ids(q,keys))
+        asked.append(q); cands=look(search_own(q,keys,25))
         if cands: break
     if not cands:
-        for l in lesson_languages(dance.get("country"),native):   # the dance's own name, in the languages of its country. Closed since 21 December 2026 (see _ytdlp_search): these searches find nothing until they are asked through the API
-            asked.append(native[l]); cands=look(_ytdlp_search(native[l],20))
+        for l in lesson_languages(dance.get("country"),native):   # the dance's own name, in the languages of its country
+            asked.append(native[l]); cands=look(search_own(native[l],keys,25))
             if cands: break
-    if not cands:   # nothing passes the popular rule: the films whose own title names the dance, the most liked first
-        seen=set(); cands=[c for c in sorted(small,key=lambda c:-c["score"]) if not (c["id"] in seen or seen.add(c["id"]))]
-    for c in cands[:3]:
-        if verify(name,comments(c["id"],keys,20)):
-            status="crowd_wisdom_small" if c.get("small") else ("crowd_wisdom_confident" if c["own"] else "crowd_wisdom_weak")
-            stack=[c]+[x for x in cands if x["id"]!=c["id"]]
-            video_stack=[{"youtube_id":s["id"],"role":("hero" if i==0 else "rendition"),"title":no_contact(s["title"])[:140],"channel":s["channel"],"hd":s.get("hd",False)} for i,s in enumerate(stack[:4])]
-            return dict({"status":status,"hero_video_youtube_id":c["id"],"title":no_contact(c["title"]),"channel":c["channel"],"crowd_score":round(c["score"]),"video_stack":video_stack,"challengers":[x["id"] for x in cands if x["id"]!=c["id"]][:2]},
-                        **({"own_language_names":list(dict.fromkeys(native.values()))[:6]} if native else {}))   # the check that looks at the film reads its title against these too (pipeline/hero_qc.py)
-    return {"status":"blank","reason":"failed" if cands else "all_filtered","left_out":left,"asked":asked[:6]}
+    if cands:
+        c=cands[0]
+        video_stack=[{"youtube_id":x["id"],"role":("hero" if i==0 else "rendition"),"title":no_contact(x["title"])[:140],"channel":x["channel"],"hd":x.get("hd",False)} for i,x in enumerate(cands[:4])]
+        return dict({"status":"named_in_its_title","hero_video_youtube_id":c["id"],"title":no_contact(c["title"]),"channel":c["channel"],"video_stack":video_stack,"challengers":[x["id"] for x in cands[1:3]]},
+                    **({"own_language_names":list(dict.fromkeys(native.values()))[:6]} if native else {}))   # the check that looks at the film reads its title against these too (pipeline/hero_qc.py)
+    return {"status":"blank","reason":"all_filtered","left_out":left,"asked":asked[:6]}
 
 LEVEL_FIRST={"beginner":0,"general":1,"intermediate":2,"advanced":3}   # for one dance a lesson for beginners first (the same order as pipeline/shelves.py; a test holds the two together)
 LESSONS_A_SEARCH=3   # candidates one search of a dance may bring: the study watches each before anything is shown
@@ -355,23 +341,20 @@ def viral_eval(seed,keys):
     ids=[]
     for q in qs[:2]: ids+=search_ids(q,keys,12)
     ids=list(dict.fromkeys(ids))[:24]
-    cands=[]
-    for it in videos(ids,keys):
-        sn=it.get("snippet",{}); st=it.get("statistics",{}); cd=it.get("contentDetails",{})
+    cands=[]; place={v:n for n,v in enumerate(ids)}
+    for it in videos(ids,keys):   # 1 January 2027: by what the film says of itself, in the search's own order; no figure of views, likes or comments is read or kept
+        sn=it.get("snippet",{}); cd=it.get("contentDetails",{})
         t=sn.get("title",""); ch=sn.get("channelTitle","")
-        D=isodur(cd.get("duration")); emb=bool(it.get("status",{}).get("embeddable")); hd=(cd.get("definition")=="hd")
-        views=int(st.get("viewCount",0) or 0); likes=int(st.get("likeCount",0) or 0); ncom=int(st.get("commentCount",0) or 0)
-        lvr=(likes/views) if views>0 else 0.0
+        D=isodur(cd.get("duration")); emb=bool(it.get("status",{}).get("embeddable"))
         nt=norm(t)
-        rel=(norm(name) in nt) or (song and norm(song) in nt) or ("challenge" in nt) or ("tiktok" in nt) or ("dance" in nt)
+        rel=(norm(name) in nt) or bool(song and norm(song) in nt)
         bad=re.search(r"(\blyric|audio\s*only|karaoke|official\s*music\s*video|sped\s*up|slowed|reverb)",t,re.I)
-        ok=rel and emb and not bad and 6<=D<=900 and views>10000 and lvr>=0.003
-        if ok: cands.append({"id":it["id"],"title":t[:140],"channel":ch,"views":views,"score":(views+likes*20+ncom*50)*(1.2 if hd else 1.0)})
-    cands.sort(key=lambda c:-c["score"])
+        if rel and emb and not bad and 6<=D<=900: cands.append({"id":it["id"],"title":t[:140],"channel":ch,"place":place.get(it["id"],len(place))})
+    cands.sort(key=lambda c:c["place"])
     if not cands: return None
     top=cands[0]
-    return {"hero_video_youtube_id":top["id"],"hero_brief":top["title"],"channel":top["channel"],"views":top["views"],
-            "video_stack":[{"youtube_id":c["id"],"role":("hero" if i==0 else "rendition"),"title":no_contact(c["title"]),"channel":c["channel"],"views":c["views"]} for i,c in enumerate(cands[:4])],
+    return {"hero_video_youtube_id":top["id"],"hero_brief":top["title"],"channel":top["channel"],
+            "video_stack":[{"youtube_id":c["id"],"role":("hero" if i==0 else "rendition"),"title":no_contact(c["title"]),"channel":c["channel"]} for i,c in enumerate(cands[:4])],
             "status":"crawled"}
 
 def jload(p,d):
@@ -444,23 +427,30 @@ def main():
             names=(hnames.get(d.get("slug")) or {}).get("names") or {}
             return names if (isinstance(names,dict) and own_article(d,names)) else {}
         print("hero: "+str(len(todo))+" to try ("+str(sum(1 for d in todo if cache.get(d.get('slug')) is None))+" never tried, "+str(len(wave[:HERO_WAVE]))+" once more under rule "+str(HERO_RULE)+" of "+str(len(wave))+" waiting)")
-        left_all={}; small_found=0; own_asked=0; h_start=time.time(); HERO_MINUTES=int(os.environ.get("HERO_MAX_MINUTES","45"))
+        left_all={}; own_asked=0; hbroke=0; h_start=time.time(); HERO_MINUTES=int(os.environ.get("HERO_MAX_MINUTES","45"))
+        for kept in list(out.values())+list(cache.values()):   # the score of likes, views and comments kept beside a film chosen under the older rules
+            if isinstance(kept,dict): kept.pop("crowd_score",None)
         for d in todo:
             if done>=B_HERO: break
             if time.time()-h_start>HERO_MINUTES*60: stopped("hero",str(HERO_MINUTES)+" minutes used, the rest wait for tomorrow"); break   # the night waits for the crawl to end
-            try: res=pick_hero(d,keys,_hnative(d)); done+=1
+            if API_SEARCHES[0]>=HERO_SEARCHES: stopped("hero","its share of the day's searches is used ("+str(HERO_SEARCHES)+" of "+str(API_SEARCH_MAX)+"); the rest wait for tomorrow"); break
+            try: res=pick_hero(d,keys,_hnative(d)); done+=1; hbroke=0
             except RuntimeError as e: stopped("hero",str(e)); break
-            except Exception as e: res={"status":"error","reason":str(e)[:80]}
+            except SearchesUsed as e: stopped("hero",str(e)+"; the rest wait for tomorrow"); break
+            except Exception as e:   # a search that broke or did not answer is not "no film exists": nothing is written, and the dance is looked for again tomorrow
+                print("hero err "+str(d.get("slug"))+" "+str(e)[:60]); hbroke+=1
+                if hbroke>=5: stopped("hero","five searches in a row broke or gave nothing; the rest wait for tomorrow"); break
+                continue
             if isinstance(res,dict):
                 res["tried_at"]=today; res["rule"]=HERO_RULE
                 for k,v in (res.get("left_out") or {}).items(): left_all[k]=left_all.get(k,0)+v
-                small_found+=1 if res.get("status")=="crowd_wisdom_small" else 0; own_asked+=1 if _hnative(d) else 0
+                own_asked+=1 if _hnative(d) else 0
             cache[d["slug"]]=res
             if res.get("hero_video_youtube_id"): out[d["slug"]]=res; wrote+=1; print("HERO ok "+d["slug"]+" "+res["hero_video_youtube_id"])
             jsave("crawler_cache.json",cache); jsave("hero_results.json",out)
         print("hero: +"+str(wrote)+" ("+str(len(out))+" total)")
         REPORT["hero"]={"to_try":len(todo),"tried":done,"found":wrote,"once_more_under_the_new_search":len(wave[:HERO_WAVE]),"still_waiting_for_it":max(0,len(wave)-HERO_WAVE),
-                        "looked_for_with_a_name_in_its_own_language":own_asked,"found_as_a_small_film":small_found,"videos_left_out_by_reason":left_all}
+                        "looked_for_with_a_name_in_its_own_language":own_asked,"searches_it_asked":API_SEARCHES[0],"searches_it_may_ask":HERO_SEARCHES,"videos_left_out_by_reason":left_all}
 
     if MODE in ("all","tutorial"):
         tcache=jload("tutorial_cache.json",{}); tout=jload("tutorial_results.json",{}); done=0; wrote=0; skipped=0
