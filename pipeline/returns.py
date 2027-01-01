@@ -404,7 +404,7 @@ def piles(runs, last, lessons_waiting, before=None, crawl=None):
     pile("free_recordings_to_read", "free recordings gathered and read by nothing", less(newest(("free_music", "candidates_so_far")), newest(("free_music", "candidates_read_so_far"))), 0, SESSION,
          "no reader of a recording is built")
     pile("counts_to_tie_to_a_beat", "dances with a count that is tied to no beat of the music",
-         less(newest(("inner", "with_a_count")), newest(("inner", "with_a_count_tied_to_a_beat_of_the_music"))), 0, SESSION, "nothing ties a count to a beat")
+         less(newest(("inner", "with_a_count")), newest(("inner", "with_a_count_tied_to_a_beat_of_the_music"))), 0, SESSION, "a count is tied when a lesson of the dance is heard with its music and its sources name the bar; the hearing is run by hand and is not yet in the night")
     pile("places_to_read", "places that are free to read, or never asked, and not read", None if newest(("places", "places_open")) is None else newest(("places", "places_open")) + (newest(("places", "places_unknown")) or 0),
          0, SESSION, "a place is read only after a session reads its terms and writes its reader")
     pile("candidates_to_judge", "candidates the red team named that wait for a judgement", newest(("redteam", "candidates_waiting_for_a_judgement")), 0, SESSION, "only a session judges a candidate")

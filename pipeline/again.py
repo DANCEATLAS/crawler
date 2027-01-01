@@ -25,8 +25,13 @@ It asks nothing new of anybody: the same free lanes, the same services, the same
 import os, re, time, datetime
 from .common import Report, load_state, jload, log, today
 
-UNTIL_MINUTE = 265          # of the night: no turn begins after it. The step may take 310; the stages after the round took five minutes on 30 December, and a turn may run over
-OWN_MINUTES = 170           # the round's own most, for a night that comes early to it
+UNTIL_MINUTE = 270          # of the night: no turn begins after it. The step may take 310; the stages after the round took five minutes on 30 December, and a turn may run over.
+                            # 265 until 1 January 2027; the stages after the round took two minutes on the first night that ran it
+OWN_MINUTES = 200           # the round's own most, for a night that comes early to it. 170 until 1 January 2027: on the first night (31 December) the night came to its round
+                            # at minute 85 and this clock ended the round at minute 252 with four stages still taking turns and 58 minutes of the night unused.
+                            # What the night still leaves of the day's answers (some 430 of 1,000 that night) is spent by a round at dawn, started by the watchdog
+                            # (.github/workflows/watchdog.yml) between midnight and 06:00 UTC, before the readers' day begins again at 08:00
+AT_DAWN_MINUTES = 75        # that round's length: the number the watchdog gives as its word
 BY_HAND_MINUTES = 20          # a run by hand has no night before it: this long, or the number given as its word
 DAY_BEGINS_UTC = 8            # the provider's free day begins again at midnight on its own coast
 A_CHEAP_MODEL_ANSWERS = 500   # a day, each (measured 24 and 30 November and 21 December 2026; the forecast F5.7 watches it)

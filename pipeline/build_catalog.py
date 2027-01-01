@@ -74,6 +74,23 @@ def _flag(cc):
         return None
     return "".join(chr(0x1F1E6 + ord(c.upper()) - ord("A")) for c in cc)
 
+HELD_FROM_RULE = 3      # of the film search (crawler.py, HERO_RULE): from this rule on a film is chosen with no figure of likes, views or comments
+
+
+def film_is_held(h, e):
+    """A dance's own film chosen under the rule of 1 January 2027 is shown only when the check that looks at it has passed it, that very film, with a
+    picture of it seen by a model. Until that day a film was shown as soon as the crawl chose it and looked at afterwards; its likes stood for the look.
+    A film chosen under the older rules is shown as before: it was on the page already."""
+    h, e = h or {}, e or {}
+    if not h.get("hero_video_youtube_id"):
+        return False
+    try:
+        new_rule = int(h.get("rule") or 0) >= HELD_FROM_RULE
+    except (TypeError, ValueError):
+        new_rule = False
+    return new_rule and not (e.get("hero") == h["hero_video_youtube_id"] and e.get("verdict") == "pass" and bool(e.get("vision")))
+
+
 def attach_media(slug, style, heroes, hero_qc, tutorials, studied=None):
     """Attach crawler results after research has established the final sacred flags.
 
@@ -82,7 +99,10 @@ def attach_media(slug, style, heroes, hero_qc, tutorials, studied=None):
     """
     h = heroes.get(slug) or {}
     e = hero_qc.get(slug) or {}
-    if h.get("hero_video_youtube_id"):
+    held = film_is_held(h, e)
+    if held:
+        pass        # chosen by its title alone and not yet looked at: the dance keeps what it had, and the film waits for the check (pipeline/hero_qc.py)
+    elif h.get("hero_video_youtube_id"):
         style["hero_video_youtube_id"] = h["hero_video_youtube_id"]
         if h.get("video_stack"):
             style["video_stack"] = h["video_stack"]
@@ -91,7 +111,7 @@ def attach_media(slug, style, heroes, hero_qc, tutorials, studied=None):
         style["hero_video_youtube_id"] = None
         if e.get("namesake"):   # the video showed another thing of the same name, and the stack was found by the same name
             style.pop("video_stack", None)
-    if e:
+    if e and not held:
         style["hero_qc"] = {k: e.get(k) for k in ("verdict", "checked_at", "soft_fail")}
     t = tutorials.get(slug) or {}
     if style.get("_is_sacred") or style.get("is_sacred") or style.get(restriction.HELD):
@@ -342,6 +362,7 @@ def run(include_review=False):
     # Final pass: new and original entries receive the same media treatment.
     for slug, st in styles.items():
         attach_media(slug, st, heroes, hq, tutorials, studied)
+        counters["films_held_until_looked_at"] += 1 if film_is_held(heroes.get(slug), hq.get(slug)) else 0
     # retired: existing app dances whose research+QC concluded duplicate/reject AND judge says reject (conservative: only explicit duplicates)
     for slug, q in qindex.items():
         qc = jload(os.path.join(QC_DIR, slug + ".json")) or {}

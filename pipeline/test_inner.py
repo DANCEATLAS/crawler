@@ -68,6 +68,42 @@ class WhatEntersAFilm(unittest.TestCase):
         for words in ("one teacher's count", "name different feet", "a body cannot do them", "how fast the music is", "which beat is the one", "none is joined", "the hands, the head, the face", "joints of the body"):
             self.assertIn(words, told)
 
+    def test_a_count_is_set_on_the_bars_of_the_metre_the_sources_name_and_held_only_with_the_pulse_heard(self):
+        # 1 January 2027 (the gap G1). The trial of 31 December, read by name: two readers hear a teacher's phrase and pulse the same and both take the
+        # phrase for the bar. So the bar is the metre the written sources name, the count is set on it by arithmetic where that has one answer,
+        # and the tie is held only when a lesson of the dance was heard with its music.
+        eight = {"says": "teachers count it aloud to two, four or eight", "count": 7, "teachers_who_count_it_so": 4, "held": True}
+        six = {"says": "teachers count it aloud to three or six", "count": 6, "teachers_who_count_it_so": 2, "held": True}
+        heard = [{"lesson": "n4E", "teacher": "A club", "a_count_lasts": "one beat", "counts_in_a_phrase": 6}]
+        salsa, waltz = I.tie(eight, ["4/4"]), I.tie(six, ["3/4"], heard)
+        self.assertEqual((salsa["tied"], salsa["a_phrase_is_counts"], salsa["bars_in_a_phrase"], salsa["counts_on_the_first_beat_of_a_bar"], salsa["the_pulse_is"], salsa["held"]),
+                         (True, 8, {"4/4": 2}, {"4/4": [1, 5]}, "taken", False))                 # a teacher's seven is an eight with a silent beat; nobody heard the pulse: not held
+        self.assertEqual((waltz["tied"], waltz["bars_in_a_phrase"], waltz["counts_on_the_first_beat_of_a_bar"], waltz["the_pulse_is"], waltz["held"], waltz["heard_in"]),
+                         (True, {"3/4": 2}, {"3/4": [1, 4]}, "heard", True, [{"lesson": "n4E", "teacher": "A club"}]))
+        self.assertEqual(waltz["the_witnesses"], {"the count": "2 teachers", "the bar": "the dance's written sources", "the pulse": "two readers of 1 lesson"})
+        self.assertFalse(I.tie(dict(six, held=False), ["3/4"], heard)["held"])                       # one teacher's count, heard: set on the bars, and not held
+        tango = I.tie(eight, ["2/4", "4/4"])
+        self.assertEqual((tango["bars_in_a_phrase"], tango["counts_on_the_first_beat_of_a_bar"]["2/4"]), ({"2/4": 4, "4/4": 2}, [1, 3, 5, 7]))
+        self.assertEqual(I.tie(dict(eight, count=2), ["4/4"])["bars_in_a_phrase"], {"4/4": "1/2"})     # a count of two on a bar of four: half a bar
+        # where the arithmetic has no one answer, nothing is tied and the reason is said
+        for count, metres, words in ((eight, [], "name no metre"), (eight, ["6/8"], "written in eighths (6/8)"), (six, ["3/4", "6/8"], "more than one kind (3/4, 6/8)"),
+                                     (six, ["4/4"], "the count (three or six) does not sit on the metre the sources name (4/4)"), ({"count": 12, "held": True}, ["7/8"], "written in eighths (7/8)")):
+            got = I.tie(count, metres)
+            self.assertEqual(got["tied"], False)
+            self.assertIn(words, got["why"])
+        self.assertIn("lasts two beats", I.tie(six, ["3/4"], [{"lesson": "x", "a_count_lasts": "two beats"}])["why"])     # a lesson heard otherwise refutes the reckoning
+        self.assertIsNone(I.tie(None, ["4/4"]))
+        # in the file: the clock carries the tie, says what is not from the readers, and the file says what is still not known
+        doc = I.film_of("waltz", "Waltz", dict(six, held_by=2, witnesses=[]), [], [], "2027-01-01", metres=["3/4"], heard=heard)
+        self.assertEqual((doc["the_clock"]["a_count_is_tied_to_a_beat_of_the_music"], doc["the_clock"]["the_count_on_the_bars"]["a_count_is"]), (True, "one beat"))
+        self.assertIn("a waltz six beats in a bar", doc["the_clock"]["the_count_on_the_bars"]["not_from_the_readers"])
+        self.assertNotIn("which beat is the one", " | ".join(doc["not_known_yet"]))
+        taken = I.film_of("waltz", "Waltz", dict(six, held_by=2, witnesses=[]), [], [], "2027-01-01", metres=["3/4"])
+        self.assertEqual(taken["the_clock"]["a_count_is_tied_to_a_beat_of_the_music"], False)
+        self.assertIn("no lesson of it was heard with the music", " | ".join(taken["not_known_yet"]))
+        none = I.film_of("waltz", "Waltz", dict(six, held_by=2, witnesses=[]), [], [], "2027-01-01", metres=["6/8"])
+        self.assertIn("which beat is the one; the metre is written in eighths (6/8)", " | ".join(none["not_known_yet"]))
+
     def test_the_speed_of_the_music_is_joined_with_its_witnesses_and_the_clock_is_counts(self):
         count = {"says": "to three", "count": 3, "held_by": 2, "held": True, "witnesses": []}
         doc = I.film_of("waltz", "Waltz", count, [], [], "2026-12-27", tempo={"says": "its music runs at 84-90", "beats_a_minute": [84, 90], "held_by": 1, "against": 0, "held": False})
