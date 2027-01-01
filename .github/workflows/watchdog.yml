@@ -4,7 +4,11 @@ name: watchdog
 on:
   schedule:
     - cron: "41 */6 * * *"
-    - cron: "11 0-5 * * *"   # the hours in which the round at dawn may be started (the last step below); each such run takes seconds
+    # For the round at dawn (the last step below), which is started between 00:00 and 06:00 UTC. Read on 1 January 2027 from this
+    # watchdog's own runs: written for 00:41, 06:41, 12:41 and 18:41 UTC, it started at 07:12 to 07:38 and at 19:52 to 22:56 (and on
+    # two days at 13:40 and 13:55): two or three of its four runs a day, each seven to ten hours after its written hour. So the
+    # written hours for the dawn are 15:11 to 20:11. A run that starts outside the dawn's hours does nothing there; each takes seconds.
+    - cron: "11 15-20 * * *"
   workflow_dispatch:
 permissions:
   actions: write

@@ -232,6 +232,7 @@ class Again(TemporaryProject):
         night = open(os.path.join(here, ".github", "workflows", "atlas_daily.yml"), encoding="utf-8").read()
         self.assertIn("gh workflow run atlas_daily.yml --repo \"$REPO\" -f stage=again -f only=%d" % A.AT_DAWN_MINUTES, dog)
         self.assertNotIn("concurrency", dog)                                       # the watchdog is outside the night's queue: a run of it can never take a waiting night's place
+        self.assertIn('- cron: "11 15-20 * * *"', dog)                             # written seven to ten hours before the dawn: so late does the service start this repository's schedules (read 1 January 2027)
         self.assertIn("group: atlas-pipeline", night)
         self.assertEqual(night.count("- cron:"), 1)                                # and the night's own workflow has one schedule, the night
         step = dog[dog.index("The round at dawn"):]
