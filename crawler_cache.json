@@ -1578,15 +1578,15 @@
   "status": "blank",
   "reason": "all_filtered",
   "left_out": {
-   "its title and description do not name the dance": 39,
-   "few likes or no comments, and its title does not name the dance": 1
+   "its title and description do not name the dance": 49,
+   "its description names the dance and its title does not": 1
   },
   "asked": [
    "Ai Georgis dance performance",
    "Ai Georgis Greece dance"
   ],
-  "tried_at": "2026-12-14",
-  "rule": 2
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "adowa-dance": {
   "status": "crowd_wisdom_confident",
@@ -19885,7 +19885,7 @@
    "Drui Ireland dance"
   ],
   "tried_at": "2027-01-01",
-  "rule": 3
+  "rule": 4
  },
  "duke-of-perth": {
   "status": "crowd_wisdom_small",
@@ -22129,21 +22129,46 @@
   "tried_at": "2026-11-22"
  },
  "yup-ik-dance": {
-  "status": "blank",
-  "reason": "all_filtered",
-  "left_out": {
-   "fewer than 5 likes": 3,
-   "a music video, a song or a film": 7,
-   "its title and description do not name the dance": 24,
-   "few likes or no comments, and its title does not name the dance": 4,
-   "too short or too long": 2
-  },
-  "asked": [
-   "Yup'ik dance dance performance",
-   "Yup'ik dance United States (Alaska) dance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "beU485Bxqxs",
+  "title": "Yup'ik drumming and dancing at AFN",
+  "channel": "Anchorage Daily News",
+  "video_stack": [
+   {
+    "youtube_id": "beU485Bxqxs",
+    "role": "hero",
+    "title": "Yup'ik drumming and dancing at AFN",
+    "channel": "Anchorage Daily News",
+    "hd": true
+   },
+   {
+    "youtube_id": "jrP3rC3envw",
+    "role": "rendition",
+    "title": "Seal boy dance (yuraq) Yup’ik dancing",
+    "channel": "Martin Paul",
+    "hd": true
+   },
+   {
+    "youtube_id": "1D-EkTxtAp4",
+    "role": "rendition",
+    "title": "Yup'ik Dancing - Ladies Stand Up Song",
+    "channel": "uisok907",
+    "hd": true
+   },
+   {
+    "youtube_id": "m77RRqlptek",
+    "role": "rendition",
+    "title": "Mount Edgecumbe Yup'ik Dancers",
+    "channel": "tundratech",
+    "hd": true
+   }
   ],
-  "tried_at": "2026-12-14",
-  "rule": 2
+  "challengers": [
+   "jrP3rC3envw",
+   "1D-EkTxtAp4"
+  ],
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "akdagmadeni-halay": {
   "status": "crowd_wisdom_small",
@@ -25113,18 +25138,46 @@
   "tried_at": "2026-11-28"
  },
  "poorakkali": {
-  "status": "blank",
-  "reason": "failed",
-  "left_out": {
-   "may not be shown inside a page": 3,
-   "too short or too long": 1,
-   "fewer than 5 likes": 3
-  },
-  "asked": [
-   "Poorakkali dance performance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "7R8YBz4qlxE",
+  "title": "Poorakkali Performance in Kerala (പൂരക്കളി)|| Rythmic Ritual Dance Performance || Pooram Festival",
+  "channel": "DAVID THE LITTLE CHAMP",
+  "video_stack": [
+   {
+    "youtube_id": "7R8YBz4qlxE",
+    "role": "hero",
+    "title": "Poorakkali Performance in Kerala (പൂരക്കളി)|| Rythmic Ritual Dance Performance || Pooram Festival",
+    "channel": "DAVID THE LITTLE CHAMP",
+    "hd": true
+   },
+   {
+    "youtube_id": "pOQwCn5jSTg",
+    "role": "rendition",
+    "title": "Poorakkali Performance in Kerala (പൂരക്കളി)",
+    "channel": "Binoy",
+    "hd": true
+   },
+   {
+    "youtube_id": "xlgzNuTeZvI",
+    "role": "rendition",
+    "title": "India Dance: Deep ke chaaron or yuddh-jaisa nritya! | Poorakkali, North Malabar, Kerala",
+    "channel": "Rhythmera",
+    "hd": true
+   },
+   {
+    "youtube_id": "dEb5SxJjQ8M",
+    "role": "rendition",
+    "title": "കല്യോട്ട് പെരുങ്കളിയാട്ടം 2019 - പൂരക്കളി | POORAKKALI - A Traditional Dance form",
+    "channel": "Explore with Akshay",
+    "hd": true
+   }
   ],
-  "tried_at": "2026-12-14",
-  "rule": 2
+  "challengers": [
+   "pOQwCn5jSTg",
+   "xlgzNuTeZvI"
+  ],
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "povrateno": {
   "status": "blank",
@@ -26316,18 +26369,39 @@
   "tried_at": "2026-11-30"
  },
  "classical-indian-dance": {
-  "status": "blank",
-  "reason": "all_filtered",
-  "left_out": {
-   "its title and description do not name the dance": 31,
-   "a music video, a song or a film": 8
-  },
-  "asked": [
-   "Classical Indian dance dance performance",
-   "Classical Indian dance India dance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "THXy7orjLO4",
+  "title": "Akademi presents APOTHEOSIS: Indian classical dance at the British Museum",
+  "channel": "British Museum Events",
+  "video_stack": [
+   {
+    "youtube_id": "THXy7orjLO4",
+    "role": "hero",
+    "title": "Akademi presents APOTHEOSIS: Indian classical dance at the British Museum",
+    "channel": "British Museum Events",
+    "hd": true
+   },
+   {
+    "youtube_id": "R5mhNH-syXU",
+    "role": "rendition",
+    "title": "Aayat Dance | Bajirao Mastani | Indian Classical (Kathak) Contemporary Fusion Choreography",
+    "channel": "dancewithSL",
+    "hd": true
+   },
+   {
+    "youtube_id": "0Vzm2gM4uIY",
+    "role": "rendition",
+    "title": "Indian Classical Dance | Amrapali  | Sunil Dutt, Vyjayanthimala | Shankar - Jaikishan",
+    "channel": "Red Chillies Entertainment",
+    "hd": true
+   }
   ],
-  "tried_at": "2026-12-14",
-  "rule": 2
+  "challengers": [
+   "R5mhNH-syXU",
+   "0Vzm2gM4uIY"
+  ],
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "coladeira": {
   "status": "crowd_wisdom_confident",
@@ -27056,15 +27130,14 @@
   "status": "blank",
   "reason": "all_filtered",
   "left_out": {
-   "its title and description do not name the dance": 49,
-   "its description names the dance and its title does not": 1
+   "its title and description do not name the dance": 50
   },
   "asked": [
-   "Kumha Pyakhan dance dance performance",
-   "Kumha Pyakhan dance Nepal dance"
+   "Kumha Pyakhan dance performance",
+   "Kumha Pyakhan Nepal dance"
   ],
   "tried_at": "2027-01-01",
-  "rule": 3
+  "rule": 4
  },
  "kushan-dance": {
   "status": "crowd_wisdom_confident",
@@ -28190,17 +28263,46 @@
   "tried_at": "2026-11-30"
  },
  "ukusina": {
-  "status": "blank",
-  "reason": "failed",
-  "left_out": {
-   "its title and description do not name the dance": 13,
-   "fewer than 5 likes": 4
-  },
-  "asked": [
-   "Ukusina dance performance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "TzdRwv62ves",
+  "title": "The Traditional Zulu Dance “Ukusina”",
+  "channel": "Power Of Africa ",
+  "video_stack": [
+   {
+    "youtube_id": "TzdRwv62ves",
+    "role": "hero",
+    "title": "The Traditional Zulu Dance “Ukusina”",
+    "channel": "Power Of Africa ",
+    "hd": true
+   },
+   {
+    "youtube_id": "D0pxpWZgWlI",
+    "role": "rendition",
+    "title": "Zulu school dance ukusina 1",
+    "channel": "PURE AFRICAN",
+    "hd": true
+   },
+   {
+    "youtube_id": "rIqySMSHPyA",
+    "role": "rendition",
+    "title": "Traditional dance = ukusina (Zulu language) #ArfrikanCulture",
+    "channel": "Radebe Blue 🌎",
+    "hd": true
+   },
+   {
+    "youtube_id": "offT4-VTyN0",
+    "role": "rendition",
+    "title": "The cutest Zulu ukusina dance #southafrica #zuludance",
+    "channel": "Thinking Africa",
+    "hd": true
+   }
   ],
-  "tried_at": "2026-12-14",
-  "rule": 2
+  "challengers": [
+   "D0pxpWZgWlI",
+   "rIqySMSHPyA"
+  ],
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "umxhentso": {
   "status": "crowd_wisdom_weak",
@@ -29449,17 +29551,46 @@
   "tried_at": "2026-12-02"
  },
  "maya-dance": {
-  "status": "blank",
-  "reason": "all_filtered",
-  "left_out": {
-   "its title and description do not name the dance": 50
-  },
-  "asked": [
-   "Maya dance dance performance",
-   "Maya dance Guatemala, Mexico, Belize, Honduras dance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "FkO71VtqWzU",
+  "title": "MAYA - FULL DANCE PERFORMANCE | BB7 | BIGG BOSS TAMIL SEASON 7 | MAYA SUNDARAKRISHNAN",
+  "channel": "American Mappillai",
+  "video_stack": [
+   {
+    "youtube_id": "FkO71VtqWzU",
+    "role": "hero",
+    "title": "MAYA - FULL DANCE PERFORMANCE | BB7 | BIGG BOSS TAMIL SEASON 7 | MAYA SUNDARAKRISHNAN",
+    "channel": "American Mappillai",
+    "hd": true
+   },
+   {
+    "youtube_id": "ln6YrGeFwUI",
+    "role": "rendition",
+    "title": "💥Maya dance#bigboss#shorts",
+    "channel": "JOYCE  IN  VOICE",
+    "hd": true
+   },
+   {
+    "youtube_id": "XYZCbuPxHX8",
+    "role": "rendition",
+    "title": "maya dance in bigboss",
+    "channel": "Praveena தமிழ் vlog",
+    "hd": true
+   },
+   {
+    "youtube_id": "2a0pE9kIkE8",
+    "role": "rendition",
+    "title": "Qayamat Qayamat ❤️ Maya Magar Viral Dance | Ashiq Hai Kon O Tum Ashiq Ho Jiski Dj Maya Magar Dance ",
+    "channel": "SUMAN Music ",
+    "hd": true
+   }
+  ],
+  "challengers": [
+   "ln6YrGeFwUI",
+   "XYZCbuPxHX8"
   ],
   "tried_at": "2027-01-01",
-  "rule": 3
+  "rule": 4
  },
  "mitzvah-tantz": {
   "status": "crowd_wisdom_confident",
@@ -29505,18 +29636,46 @@
   "tried_at": "2026-12-02"
  },
  "nayadikali": {
-  "status": "blank",
-  "reason": "failed",
-  "left_out": {
-   "its title and description do not name the dance": 15,
-   "fewer than 5 likes": 2,
-   "few likes or no comments, and its title does not name the dance": 1
-  },
-  "asked": [
-   "Nayadikali dance performance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "vFjYlg90Rrk",
+  "title": "Nayadikkali",
+  "channel": "Explore with lyyy",
+  "video_stack": [
+   {
+    "youtube_id": "vFjYlg90Rrk",
+    "role": "hero",
+    "title": "Nayadikkali",
+    "channel": "Explore with lyyy",
+    "hd": true
+   },
+   {
+    "youtube_id": "9oi6kcJpz60",
+    "role": "rendition",
+    "title": "#Thechikottukavu vela2022#Thirayattam#Nayadikali#peramangalam#Thrissur#tsrmedia",
+    "channel": "TSR MEDIA",
+    "hd": true
+   },
+   {
+    "youtube_id": "GCY4gMCMBck",
+    "role": "rendition",
+    "title": "Nadanpaattu(നാടൻപാട്ട്) ( Nayadikalipaattu ) ganga sowrav and team",
+    "channel": "Athul Tales",
+    "hd": true
+   },
+   {
+    "youtube_id": "kzL6rkpFGtg",
+    "role": "rendition",
+    "title": "NAYADIKALIനായടികളി",
+    "channel": "ABHISHEK PNS",
+    "hd": true
+   }
   ],
-  "tried_at": "2026-12-14",
-  "rule": 2
+  "challengers": [
+   "9oi6kcJpz60",
+   "GCY4gMCMBck"
+  ],
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "piva": {
   "status": "crowd_wisdom_small",
@@ -29872,20 +30031,39 @@
   "rule": 2
  },
  "mayan-deer-dance": {
-  "status": "blank",
-  "reason": "all_filtered",
-  "left_out": {
-   "its title and description do not name the dance": 36,
-   "fewer than 5 likes": 1,
-   "may not be shown inside a page": 1,
-   "too short or too long": 2
-  },
-  "asked": [
-   "Mayan Deer Dance dance performance",
-   "Mayan Deer Dance Guatemala dance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "g4hG7py2Eac",
+  "title": "Performance of Mayan Deer Dance in Coban, Guatemala #shorts",
+  "channel": "CultureCurrent Commentary",
+  "video_stack": [
+   {
+    "youtube_id": "g4hG7py2Eac",
+    "role": "hero",
+    "title": "Performance of Mayan Deer Dance in Coban, Guatemala #shorts",
+    "channel": "CultureCurrent Commentary",
+    "hd": true
+   },
+   {
+    "youtube_id": "q-BQ-9zXn7w",
+    "role": "rendition",
+    "title": "san roman Mayan deer dance",
+    "channel": "Teodolfo Cho",
+    "hd": true
+   },
+   {
+    "youtube_id": "0ypPEJwOliE",
+    "role": "rendition",
+    "title": "Mayan Deer Dance",
+    "channel": "Viviana Vargas",
+    "hd": false
+   }
   ],
-  "tried_at": "2026-12-14",
-  "rule": 2
+  "challengers": [
+   "q-BQ-9zXn7w",
+   "0ypPEJwOliE"
+  ],
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "mexican-cumbia": {
   "status": "crowd_wisdom_confident",
@@ -30225,17 +30403,22 @@
   "tried_at": "2026-12-03"
  },
  "banjar-mask-dance": {
-  "status": "blank",
-  "reason": "all_filtered",
-  "left_out": {
-   "its title and description do not name the dance": 50
-  },
-  "asked": [
-   "Banjar mask dance dance performance",
-   "Banjar mask dance Indonesia dance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "fhx-fCcu-4E",
+  "title": "Kullu Manali Banjar mask festival...",
+  "channel": "Kullu Manali culture.",
+  "video_stack": [
+   {
+    "youtube_id": "fhx-fCcu-4E",
+    "role": "hero",
+    "title": "Kullu Manali Banjar mask festival...",
+    "channel": "Kullu Manali culture.",
+    "hd": true
+   }
   ],
+  "challengers": [],
   "tried_at": "2027-01-01",
-  "rule": 3
+  "rule": 4
  },
  "bump": {
   "status": "blank",
@@ -32266,19 +32449,46 @@
   "rule": 2
  },
  "dance-in-sri-lanka": {
-  "status": "blank",
-  "reason": "all_filtered",
-  "left_out": {
-   "its title and description do not name the dance": 48,
-   "a music video, a song or a film": 1,
-   "its description names the dance and its title does not": 1
-  },
-  "asked": [
-   "Dance in Sri Lanka dance performance",
-   "Dance in Sri Lanka Sri Lanka dance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "LjL2VlfftfU",
+  "title": "Sri Lankan  Fusion Dance  | kandyan Dance | low country dance | Beat Drummers @dancewithrangika822",
+  "channel": "Rivega Dance Studio",
+  "video_stack": [
+   {
+    "youtube_id": "LjL2VlfftfU",
+    "role": "hero",
+    "title": "Sri Lankan  Fusion Dance  | kandyan Dance | low country dance | Beat Drummers @dancewithrangika822",
+    "channel": "Rivega Dance Studio",
+    "hd": true
+   },
+   {
+    "youtube_id": "MqNmhNTnmY4",
+    "role": "rendition",
+    "title": "Sri Lankan Traditional Dance",
+    "channel": "Team Nruthya",
+    "hd": true
+   },
+   {
+    "youtube_id": "hdDMl5Pa2FQ",
+    "role": "rendition",
+    "title": "Sri Lankan Cultural Dance 🇱🇰🕺💃 #srilanka #dance #srilankanculture #trending  @Thirdeyememories",
+    "channel": "Third Eye Memories",
+    "hd": true
+   },
+   {
+    "youtube_id": "IBjxc8SS0N8",
+    "role": "rendition",
+    "title": "Giri Devi | පහතරට ගිරිදේවි | Sri Lankan Traditional Dance | Thathsarani Jayawickrama",
+    "channel": "Thathsarani Jayawickrama",
+    "hd": true
+   }
+  ],
+  "challengers": [
+   "MqNmhNTnmY4",
+   "hdDMl5Pa2FQ"
   ],
   "tried_at": "2027-01-01",
-  "rule": 3
+  "rule": 4
  },
  "dance-in-thailand": {
   "status": "crowd_wisdom_confident",
@@ -34300,18 +34510,25 @@
   "rule": 2
  },
  "baishou-dance": {
-  "status": "blank",
-  "reason": "all_filtered",
-  "left_out": {
-   "its title and description do not name the dance": 32,
-   "fewer than 5 likes": 6
-  },
-  "asked": [
-   "Baishou Dance dance performance",
-   "Baishou Dance China dance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "W0Co0CFzEJE",
+  "title": "Unitree Humanoid Robot Dancing | Tujia Baishou Folk Dance 🤖✨ #Unitree #BaishouDance #TujiaDance",
+  "channel": "Technical Guru G 2.0",
+  "video_stack": [
+   {
+    "youtube_id": "W0Co0CFzEJE",
+    "role": "hero",
+    "title": "Unitree Humanoid Robot Dancing | Tujia Baishou Folk Dance 🤖✨ #Unitree #BaishouDance #TujiaDance",
+    "channel": "Technical Guru G 2.0",
+    "hd": true
+   }
   ],
-  "tried_at": "2026-12-15",
-  "rule": 2
+  "challengers": [],
+  "own_language_names": [
+   "Danse Baishou"
+  ],
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "bhojpuri-folk-songs-in-mauritius-geet-gawai": {
   "status": "crowd_wisdom_confident",
@@ -35241,19 +35458,46 @@
   "rule": 2
  },
  "angama": {
-  "status": "blank",
-  "reason": "all_filtered",
-  "left_out": {
-   "a music video, a song or a film": 6,
-   "its title and description do not name the dance": 20,
-   "fewer than 5 likes": 4
-  },
-  "asked": [
-   "Angama dance performance",
-   "Angama Japan dance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "O0GE11Izca4",
+  "title": "Angamaly Ammayees - Ladies Comedy Group Dance | Perth",
+  "channel": "Angamaly Cultural Community - ACC Perth",
+  "video_stack": [
+   {
+    "youtube_id": "O0GE11Izca4",
+    "role": "hero",
+    "title": "Angamaly Ammayees - Ladies Comedy Group Dance | Perth",
+    "channel": "Angamaly Cultural Community - ACC Perth",
+    "hd": true
+   },
+   {
+    "youtube_id": "IgomDXMpVU0",
+    "role": "rendition",
+    "title": "Theeyame - Dance 16th batch | Ernakulam Medical College Zestia #dance Angamaly diaries LJP",
+    "channel": "EMC Media",
+    "hd": true
+   },
+   {
+    "youtube_id": "mNuepG6zB4A",
+    "role": "rendition",
+    "title": "Angamaly upajilla kalolsavam folk dance | LP section 1st prize #competition #subjilla",
+    "channel": "Sisira's Sivatarang Nrithakalakshethra",
+    "hd": true
+   },
+   {
+    "youtube_id": "7lh7l6DJ3KM",
+    "role": "rendition",
+    "title": "ReUNYT  Dance - Third Batch Reunion - Viswajyothi School Angamaly",
+    "channel": "Third Batch of Viswajyothi School",
+    "hd": true
+   }
   ],
-  "tried_at": "2026-12-16",
-  "rule": 2
+  "challengers": [
+   "IgomDXMpVU0",
+   "mNuepG6zB4A"
+  ],
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "beguine-dance-antilles": {
   "status": "crowd_wisdom_confident",
@@ -35836,21 +36080,46 @@
   "rule": 2
  },
  "turkey-dance": {
-  "status": "blank",
-  "reason": "all_filtered",
-  "left_out": {
-   "few likes or no comments, and its title does not name the dance": 1,
-   "its title and description do not name the dance": 21,
-   "fewer than 5 likes": 1,
-   "few likes for its views": 5,
-   "a music video, a song or a film": 7
-  },
-  "asked": [
-   "Turkey Dance United States dance",
-   "Turkey Dance dance performance"
+  "status": "named_in_its_title",
+  "hero_video_youtube_id": "BXxL1RaLGF0",
+  "title": "The Turkey Dance! | THANKSGIVING SONG for Kids! | Brain Break | Dance Along",
+  "channel": "BrainBreak Academy",
+  "video_stack": [
+   {
+    "youtube_id": "BXxL1RaLGF0",
+    "role": "hero",
+    "title": "The Turkey Dance! | THANKSGIVING SONG for Kids! | Brain Break | Dance Along",
+    "channel": "BrainBreak Academy",
+    "hd": true
+   },
+   {
+    "youtube_id": "BYE2KN-4E-M",
+    "role": "rendition",
+    "title": "Rat dance, United States vs Turkey #shorts",
+    "channel": "vsfactory",
+    "hd": true
+   },
+   {
+    "youtube_id": "0uu31DhqxCE",
+    "role": "rendition",
+    "title": "Ozan Anac & Paulette Bleam / Turkey- USA - World Latin Dance Cup 2012 Salsa Amateur 2nd place",
+    "channel": "albert torresTV",
+    "hd": true
+   },
+   {
+    "youtube_id": "QE04Y1IHSi4",
+    "role": "rendition",
+    "title": "CUTEST Dance Duo on Turkey's Got Talent 2020 | Kids Got Talent",
+    "channel": "Kids Got Talent",
+    "hd": true
+   }
   ],
-  "tried_at": "2026-12-17",
-  "rule": 2
+  "challengers": [
+   "BYE2KN-4E-M",
+   "0uu31DhqxCE"
+  ],
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "angelica": {
   "status": "blank",
@@ -37648,16 +37917,17 @@
   "status": "blank",
   "reason": "all_filtered",
   "left_out": {
-   "a music video, a song or a film": 2,
-   "its title and description do not name the dance": 23,
-   "too short or too long": 1
+   "a music video, a song or a film": 3,
+   "its title and description do not name the dance": 41,
+   "its description names the dance and its title does not": 4,
+   "too short or too long": 2
   },
   "asked": [
    "Irish stepdance dance performance",
    "Irish stepdance Ireland dance"
   ],
-  "tried_at": "2026-12-23",
-  "rule": 2
+  "tried_at": "2027-01-01",
+  "rule": 4
  },
  "hora-romania": {
   "status": "crowd_wisdom_weak",

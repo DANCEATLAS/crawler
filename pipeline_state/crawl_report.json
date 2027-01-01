@@ -1,39 +1,40 @@
 {
  "stops": [
   "hero stop: its share of the day's searches is used (20 of 80); the rest wait for tomorrow",
-  "tut stop: all keys exhausted (quota)"
+  "tut stop: the day's searches of the video service are used; the rest wait for tomorrow"
  ],
  "hero": {
-  "to_try": 42,
-  "tried": 12,
-  "found": 5,
+  "to_try": 40,
+  "tried": 16,
+  "found": 12,
   "once_more_under_the_new_search": 40,
-  "still_waiting_for_it": 197,
+  "still_waiting_for_it": 194,
   "looked_for_with_a_name_in_its_own_language": 2,
   "searches_it_asked": 20,
   "searches_it_may_ask": 20,
   "videos_left_out_by_reason": {
-   "its title and description do not name the dance": 316,
-   "a music video, a song or a film": 29,
-   "its description names the dance and its title does not": 2
+   "its title and description do not name the dance": 189,
+   "a music video, a song or a film": 4,
+   "its description names the dance and its title does not": 5,
+   "too short or too long": 2
   }
  },
  "lessons": {
   "due": 675,
-  "looked_at": 0,
-  "found": 0,
-  "second_looks": 0,
-  "one_more_lesson": 0,
+  "looked_at": 11,
+  "found": 2,
+  "second_looks": 7,
+  "one_more_lesson": 10,
   "without_a_wider_articles_names": 0,
-  "asked_in_their_own_language_only": 0
+  "asked_in_their_own_language_only": 1
  },
  "viral": {
   "found": 0
  },
- "at": "2027-01-01T07:39:57Z",
+ "at": "2027-01-01T16:39:18Z",
  "mode": "all",
  "searches": {
-  "asked": 28,
+  "asked": 80,
   "it_may_ask": 80
  }
 }
