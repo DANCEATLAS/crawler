@@ -73,7 +73,7 @@ TUT_HARD=["cultural appropriation","misrepresents","inappropriate","disrespectfu
 # name comes from the title of the dance's Wikipedia article in the languages of its country (other_names).
 TUT_RULE=4   # 4 (31 December 2026): the searches in a dance's own language are asked through the video service's own interface (search_own); an outside downloader asked them until 21 December and nothing since. 3 (30 November): the dance's name in the languages of its country
 WIDER_RULE=3   # the rule under which a wider article's names were once taken for a dance's own (see _wider)
-HERO_RULE=3   # the film search: 1 until 14 December 2026 (the atlas's names, English words, 50 likes and a comment); 2 adds the dance's own-language name and the small film whose title names the dance
+HERO_RULE=4   # the film search: 1 until 14 December 2026 (the atlas's names, English words, 50 likes and a comment); 2 adds the dance's own-language name and the small film whose title names the dance
 # 3 (1 January 2027): no figure of likes, views or comments is asked for or read. The owner's rule of 22 December 2026 (and the video service's rules for
 # developers: nothing is derived from what its interface gives) was kept for lessons from 31 December and not here: a film of a dance was let in by fifty
 # likes and a comment, or by five likes, left out by a ratio of likes to views, and put in order by a score of all three, which was kept beside the film.
@@ -81,6 +81,16 @@ HERO_RULE=3   # the film search: 1 until 14 December 2026 (the atlas's names, En
 # what it says of itself: its own title names the dance, it is not a music video, a song or a film, it may be shown inside a page, and it is between
 # fifteen seconds and thirty-three minutes long. The order is the search's own, a title that also speaks of dancing first. Nothing here judges what
 # the film shows: a film chosen under this rule is held until the check that looks at it has passed it (pipeline/build_catalog.py, attach_media).
+# 4 (the same day, from the first crawl under rule 3, read by name: twelve dances, five films). Three things it showed. A dance the atlas calls
+# "Kumha Pyakhan dance" was asked for as "Kumha Pyakhan dance dance performance" and found only in titles that say the word dance after its name:
+# it is asked for by its name, and a title that names it without that word counts when the title itself speaks of dancing. A dance of four countries
+# was asked for with all four in the search: the first is asked. And the Hungarian dance was given a film of a man reacting to a piece by Brahms:
+# a reaction, and a work of music named by its number or its key, is not a film of a dance. (That film was never shown: it waited for the check.)
+NOT_A_DANCE_FILM=re.compile(r"(\breact(s|ed|ing|ions?)?\b|\b(op|opus|no)\.?\s*\d+\b|\bin [a-g](\s|-)?(sharp|flat)?\s*(minor|major)\b|\bconcerto\b|\bsonata\b|\bbrahms\b)",re.I)
+def without_the_word_dance(name):
+    """"Kumha Pyakhan dance" -> "kumha pyakhan"; None when nothing of a name is left."""
+    core=re.sub(r"\s+dances?$","",norm(name)).strip()
+    return core if core and core!=norm(name) and (len(core)>=4 or UNSPACED.search(core)) else None
 HERO_SEARCHES=int(os.environ.get("HERO_SEARCHES","20"))   # of the day's searches (API_SEARCH_MAX), the share the films of dances may ask; the lessons have the rest
 LEVELS=[("advanced",re.compile(r"\badvanced\b|\bpro\b|\bexpert\b",re.I)),("intermediate",re.compile(r"intermediate|level\s*2|improver",re.I)),("beginner",re.compile(r"beginner|basics|for\s*beginners|level\s*1|\bintro\b|\beasy\b|first\s*lesson",re.I))]
 
@@ -221,12 +231,13 @@ def comments(vid,keys,n=100):
     study that watches the film decides whether it teaches the dance (pipeline/closed.py)."""
     return []
 
-def evaluate(ids,names,keys,left=None):
+def evaluate(ids,names,keys,left=None,loose=()):
     """The candidates for a dance's own film, by what each film says of itself (rule 3 of the film search, 1 January 2027). Nothing of likes, views or
     comments is read. left: a dict that counts, by its first reason, each video left out: until 14 December 2026 the reason was written nowhere, and
     410 dances stood at "all filtered" with nobody able to say by which filter.
     A film whose description names the dance and whose title does not is left out: only its popularity had let it in, and nothing of its own says
-    what it shows. The order is the search's own; a title that also speaks of dancing comes first, and among equals a sharp picture."""
+    what it shows. The order is the search's own; a title that also speaks of dancing comes first, and among equals a sharp picture.
+    loose: the dance's names without the word "dance" (rule 4): such a name counts only in a title that itself speaks of dancing."""
     out=[]; place={v:n for n,v in enumerate(ids)}
     def no(why):
         if left is not None: left[why]=left.get(why,0)+1
@@ -234,9 +245,9 @@ def evaluate(ids,names,keys,left=None):
         sn=it.get("snippet",{}); cd=it.get("contentDetails",{})
         t=sn.get("title",""); desc=sn.get("description",""); ch=sn.get("channelTitle",""); cat=str(sn.get("categoryId",""))
         D=isodur(cd.get("duration")); emb=bool(it.get("status",{}).get("embeddable")); hd=(cd.get("definition")=="hd")
-        nt=norm(t); own=name_in(nt,names)
+        nt=norm(t); own=name_in(nt,names) or (bool(loose) and bool(STRONG.search(t)) and name_in(nt,list(loose)))
         if not own: no("its description names the dance and its title does not" if name_in(norm(desc),names) else "its title and description do not name the dance")
-        elif cat=="10" or MOVIE.search(t+" "+ch) or SONGHARD.search(t+" "+ch): no("a music video, a song or a film")
+        elif cat=="10" or MOVIE.search(t+" "+ch) or SONGHARD.search(t+" "+ch) or NOT_A_DANCE_FILM.search(t): no("a music video, a song or a film")
         elif not emb: no("may not be shown inside a page")
         elif not 15<=D<=2000: no("too short or too long")
         else: out.append({"id":it["id"],"title":t,"channel":ch,"own":True,"hd":hd,"speaks_of_dancing":bool(STRONG.search(t)),"place":place.get(it["id"],len(place))})
@@ -261,10 +272,13 @@ def pick_hero(dance,keys,native=None):
     # a video taken down because it showed another thing of the same name (a pop song, a drill): the name alone finds the
     # namesake again, so the search that names the country goes first
     namesake=any("another_dance" in str((v or {}).get("reason") or "") for v in (HERO_BLOCKLIST.get(dance.get("slug")) or {}).values() if isinstance(v,dict))
-    qs=[name+" dance performance"]
-    if dance.get("country"): qs=([name+" "+dance["country"]+" dance"]+qs) if namesake else (qs+[name+" "+dance["country"]+" dance"])
+    said=re.sub(r"\s+dances?$","",name,flags=re.I).strip() or name   # the name as it is asked for: the search adds the word dance once
+    loose=[x for x in dict.fromkeys(without_the_word_dance(n) for n in names) if x and x not in names]
+    country=(dance.get("country") or "").split(",")[0].strip()      # a dance of several countries is asked for with the first
+    qs=[said+" dance performance"]
+    if country: qs=([said+" "+country+" dance"]+qs) if namesake else (qs+[said+" "+country+" dance"])
     cands=[]; left={}; asked=[]
-    def look(ids): return [c for c in evaluate(ids,names,keys,left) if c["id"] not in blocked]
+    def look(ids): return [c for c in evaluate(ids,names,keys,left,loose) if c["id"] not in blocked]
     # every search here is asked through the service's own interface and counted (search_own): one that was not asked, or did not answer, raises,
     # so that "nobody was asked" is never kept as "no film exists" (until 1 January 2027 such a dance was written as all filtered and waited three weeks)
     for q in qs:
