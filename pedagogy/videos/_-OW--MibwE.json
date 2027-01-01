@@ -132,7 +132,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-31T05:03:59Z",
+  "asked_at": "2027-01-01T19:17:29Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -146,25 +146,43 @@
     "counting": "1-2-3-4-5-6-7-8",
     "steps": [
      {
+      "t": "5:53",
+      "name": "Bèlè Péché",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Heels down, toes up, stepping in rhythm with the pulse",
+      "body": "Facing partner, clapping hands in rhythm"
+     }
+    ],
+    "pattern": "Face partner, step and clap to the pulse in repeating 8-count phrases",
+    "cannot_tell": "The exact foot placements beyond heels down/toes up",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
       "t": "6:03",
-      "name": "Heel tap",
+      "name": "Heel touch",
       "counts": "1-2",
-      "feet": "Tap heel to the floor, then step on the same foot",
-      "body": "Clap hands to the rhythm"
+      "feet": "Heel touches the ground, then weight shifts to that foot",
+      "body": "Arms move in a clapping motion"
      },
      {
       "t": "7:37",
       "name": "Basic step",
-      "counts": "1-8",
-      "feet": "Step in place, alternating feet",
-      "body": "Hold the skirt with both hands and move it to the rhythm"
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step forward and back, alternating feet",
+      "body": "Holding the skirt and moving it to the rhythm"
      }
     ],
-    "pattern": "The basic step is a continuous, alternating foot movement in place, accompanied by rhythmic skirt manipulation.",
-    "cannot_tell": "The exact speed of the dance as the music is not clearly audible.",
+    "pattern": "The basic step is a repetitive forward and back motion, alternating feet, while holding and moving the skirt.",
+    "cannot_tell": "The exact speed of the dance and the specific cultural context of the steps beyond what is mentioned.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.0
  }
 }

@@ -1,6 +1,6 @@
 # Carolina shag — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): instruments; a verified recording to listen to; licensed images (3 needed); posture, arms and hands
 
@@ -313,7 +313,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-and-2, 3-and-4, 5-6
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: keep your knees flexible not stiff; weight forward on the balls of your feet; start a new step on count 1; one and two; three and four; rock step; step touch; forward forward back; back stay stay rock step; left-right-left; right-left-right; rock-step
+Cues: keep your knees flexible not stiff; weight forward on the balls of your feet; start a new step on count 1; forward forward back; back stay stay rock step; left-right-left; right-left-right; rock-step; forward-forward-back; back-stay-stay; one and two; three and four
 Common mistakes the studied teachers name: bouncing hands up and down; getting the partner out of alignment and balance during turns; standing too close to your partner; bouncy, up-and-down, ballistic movement; not maintaining tension; hand placement too low
 
 Sources (2): https://en.wikipedia.org/wiki/Carolina_shag; https://www.wikidata.org/wiki/Q5044924

@@ -440,6 +440,109 @@
    }
   },
   {
+   "youtube_id": "HRXUIkuhpl8",
+   "url": "https://www.youtube.com/watch?v=HRXUIkuhpl8",
+   "title": "آموزش تکنیک رقص کلاسیک ایرانی – بخش سوم | Persian Dance Tutorial Part 3",
+   "channel": "iamladydivine",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "Persian",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Demonstration of the dance combination"
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "intro",
+     "note": "Greeting and introduction to the tutorial"
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "breakdown",
+     "note": "Explanation of the ABC step and circular movement"
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "Demonstrating circling around a central object"
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "breakdown",
+     "note": "Adding arm movements and hand wrist twists"
+    },
+    {
+     "t": "3:57",
+     "seconds": 237,
+     "segment": "layering",
+     "note": "Combining arms and legs together"
+    }
+   ],
+   "steps": [
+    {
+     "name": "ABC move (needle step / needle move)",
+     "counts": "1-2-3",
+     "description": "Opening one foot to the side shoulder width and following with a needle step."
+    },
+    {
+     "name": "Doll turn",
+     "counts": "1-2-3-4",
+     "description": "Turning in a circle on toes with knees straight."
+    }
+   ],
+   "cues": [
+    "پای یک دو سه",
+    "چرخ عرووسکی",
+    "مرکز دایره",
+    "شانه هاتون حتما پایین باشه"
+   ],
+   "images": [
+    "چرخ عروسکی (doll turn)"
+   ],
+   "teacher_style": "The instructor patiently guides viewers through combinations of Persian classical dance steps, breaking them down into structured segments with counts and spatial directions. She works alongside an assistant in a mirrored studio, demonstrating footwork and arm placements clearly.",
+   "distinctive_method": "Using a physical object (purple marker) on the floor to visually establish the center of a circle during turn practice.",
+   "what_works": [
+    "Visual demonstration with an assistant in front of a mirror",
+    "Step-by-step breakdown from footwork to arm integration"
+   ],
+   "what_hinders": [
+    "Lack of musical accompaniment during the instructional breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 12,
+     "topic": "movement",
+     "observation": "Dancer performing fluid arm and foot movements in front of a studio mirror",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 31,
+     "end_s": 49,
+     "topic": "teaching",
+     "observation": "Teacher explaining and demonstrating foot placement while facing forward with an assistant",
+     "viewpoint": "front",
+     "cannot_infer": "precise muscular tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "NAwGgLgT-c8",
    "url": "https://www.youtube.com/watch?v=NAwGgLgT-c8",
    "title": "آموزش تکنیک رقص کلاسیک ایرانی – بخش ششم | Persian Dance Tutorial Part 6",
@@ -1147,6 +1250,6 @@
   "polished": false,
   "file": "episodes/classical-persian-dance.json"
  },
- "fingerprint": "7df60bb2bfe8897e",
- "updated": "2026-12-31"
+ "fingerprint": "a21d42c4f56ae55d",
+ "updated": "2027-01-01"
 }

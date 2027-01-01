@@ -1,0 +1,124 @@
+{
+ "slug": "catalan-rumba",
+ "version": 4,
+ "fingerprint": "e784045205ccaceb",
+ "asked_at": "2027-01-01T18:58:57Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Catalan_rumba",
+   "kind": "encyclopedia",
+   "chars": 1999
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Rumba_catalana",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Rumba_catalane",
+   "kind": "encyclopedia",
+   "chars": 946
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Rumba_catalana",
+   "kind": "encyclopedia",
+   "chars": 3409
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Catalan rumba developed in Barcelona's Romani community beginning in the 1950s and 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Catalan_rumba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The style is set in 4/4 time and uses acoustic guitar, bongos, güiro, vocalists, and handclaps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Catalan_rumba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cheap cassette tapes sold at roadside gas stations served as an important medium for spreading the genre.",
+   "stands_on": "https://en.wikipedia.org/wiki/Catalan_rumba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Catalan rumba formed the grand finale of the 1992 Summer Olympics closing ceremony in Barcelona.",
+   "stands_on": "https://en.wikipedia.org/wiki/Catalan_rumba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ventilador technique consists of striking the guitar's wooden body while simultaneously strumming its strings.",
+   "stands_on": "https://es.wikipedia.org/wiki/Rumba_catalana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Parliament of Catalonia declared Catalan rumba a Heritage of Cultural and Musical Interest in 2015.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rumba_catalane",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre originated as an urban, festive, and dancing expression in popular Barcelona neighborhoods.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Rumba_catalana",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Catalan_rumba",
+   "quote": "the hand is percussing the guitar's body while simultaneously strumming its strings",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Rumba_catalana",
+   "quote": "A rumba catalã é um gênero musical criado pela comunidade cigana de Barcelona, na década de 1950.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Catalan_rumba",
+   "quote": "The Catalan rumba originated in the Romani communities  in the Gràcia, carrer (street) de la Cera del Raval and Hostafrancs neighborhoods.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,7 +2,7 @@
  "slug": "electric-slide",
  "name": "Electric Slide",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-11-17T19:20:33Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -309,8 +309,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: struggling with the turn when facing a different wall",
-      "Teachers of this dance warn against: landing with a flat foot instead of a tap when touching"
+      "Teachers of this dance warn against: landing with a flat foot instead of a tap when touching",
+      "Teachers of this dance warn against: struggling with the turn when facing a different wall"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -450,8 +450,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: struggling with the turn when facing a different wall",
-      "Teachers of this dance warn against: landing with a flat foot instead of a tap when touching"
+      "Teachers of this dance warn against: landing with a flat foot instead of a tap when touching",
+      "Teachers of this dance warn against: struggling with the turn when facing a different wall"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -592,8 +592,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: struggling with the turn when facing a different wall",
-      "Teachers of this dance warn against: landing with a flat foot instead of a tap when touching"
+      "Teachers of this dance warn against: landing with a flat foot instead of a tap when touching",
+      "Teachers of this dance warn against: struggling with the turn when facing a different wall"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -769,18 +769,18 @@
    "take four steps back",
    "step touch",
    "step and kick",
-   "right behind right touch",
-   "left behind left touch",
-   "back together back touch",
-   "step and turn",
    "right left right tap",
    "left right left tap",
    "walk back two three tap",
-   "forward tap back tap"
+   "forward tap back tap",
+   "right left right scuff",
+   "right behind right touch",
+   "left behind left touch",
+   "back together back touch"
   ],
   "common_mistakes": [
-   "struggling with the turn when facing a different wall",
-   "landing with a flat foot instead of a tap when touching"
+   "landing with a flat foot instead of a tap when touching",
+   "struggling with the turn when facing a different wall"
   ],
   "segment_order": [
    "intro",
@@ -812,34 +812,34 @@
     "description": "Step touch forward and back, then step and kick."
    },
    {
-    "name": "Grapevine Right",
-    "counts": "1-2-3-4",
-    "description": "Step right, cross left behind, step right, touch left."
-   },
-   {
-    "name": "Grapevine Left",
-    "counts": "1-2-3-4",
-    "description": "Step left, cross right behind, step left, touch right."
-   },
-   {
-    "name": "Back Walks",
-    "counts": "1-2-3-4",
-    "description": "Walk back right, left, right, touch left."
-   },
-   {
-    "name": "Rock Steps",
-    "counts": "1-2-3-4",
-    "description": "Rock forward left, touch right, rock back right, touch left."
-   },
-   {
-    "name": "Step Scuff Turn",
-    "counts": "1-2",
-    "description": "Step forward and scuff right foot while making a quarter turn."
-   },
-   {
     "name": "Grapevine right",
     "counts": "1-2-3-4",
     "description": "Step right, cross left behind, step right, tap left."
+   },
+   {
+    "name": "Grapevine left",
+    "counts": "1-2-3-4",
+    "description": "Step left, cross right behind, step left, tap right."
+   },
+   {
+    "name": "Walk back",
+    "counts": "1-2-3-4",
+    "description": "Walk back right, left, right, and tap left."
+   },
+   {
+    "name": "Forward and back taps",
+    "counts": "1-2-3-4",
+    "description": "Step forward tap, step back tap."
+   },
+   {
+    "name": "Turn and scuff",
+    "counts": "1-2-3-4",
+    "description": "Turn with three steps and scuff or step into the next grapevine."
+   },
+   {
+    "name": "Grapevine Right",
+    "counts": "1-2-3-4",
+    "description": "Step right, cross left behind, step right, touch left."
    }
   ]
  },
@@ -862,6 +862,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "50a54705c0278af812b118b4b3728c38b9b22766363d5db334622054054f29fd",
+ "input_fingerprint": "b6ad38ff5be45186cd5084ee2774e539787fafc63f221f7fc69dfbe8cb6616b7",
  "hero_checked": "pass"
 }

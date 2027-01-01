@@ -2,7 +2,7 @@
  "slug": "nayadikali",
  "name": "Nayadikali",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-11-30T22:59:46Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -62,7 +62,7 @@
      "This is Nayadikali. Ancient to present day."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (vFjYlg90Rrk)",
      "Title card: Nayadikali · India · Ancient to present day"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Ittingalikutty Dance, Bamboo Tapping."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (vFjYlg90Rrk)",
      "Captions name each signature move as it appears",
      "Formation: Small groups (1-5 people) moving in house courtyards or temple grounds"
     ],
@@ -266,7 +266,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "vFjYlg90Rrk",
+   "checked_by_vision_model": true,
+   "title": "Nayadikkali"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -317,7 +321,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -329,6 +332,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "61e4647c6ec8ce02dd4ac560ace41b00167d2e8d33a101d34905bf976e825cdc",
- "hero_checked": null
+ "input_fingerprint": "9d703daf6307574aa0fddaa6bc4a88bfeb7e883ea9a9b4db5b3abd838feca9fb",
+ "hero_checked": "pass"
 }

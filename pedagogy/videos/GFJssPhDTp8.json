@@ -1,0 +1,118 @@
+{
+ "youtube_id": "GFJssPhDTp8",
+ "slug": "hasapiko",
+ "dance": "Hasapiko",
+ "title": "Hasapiko i tabakiera, danza greca , Tutorial in italiano con Juancarlos Battilani",
+ "channel": "Juan Carlos Battilani",
+ "analysed_at": "2027-01-01T19:26:40Z",
+ "url": "https://www.youtube.com/watch?v=GFJssPhDTp8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down the footwork step by step while facing the camera and counting aloud. He then practices with the group of students in a line.",
+  "language": "Italian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:07",
+    "segment": "intro",
+    "note": "Teacher introduces the dance Hasapiko i tabakiera."
+   },
+   {
+    "t": "0:17",
+    "segment": "breakdown",
+    "note": "Teacher explains the footwork step by step."
+   },
+   {
+    "t": "1:08",
+    "segment": "slow_practice",
+    "note": "Teacher practices the steps slowly with the students."
+   },
+   {
+    "t": "1:35",
+    "segment": "music_practice",
+    "note": "Students practice the dance to music with the teacher."
+   }
+  ],
+  "counting_scheme": "1-2-3 / 1-2-3-4-5-6",
+  "cues": [
+   "1 2 3",
+   "1 2 3 4 5 6",
+   "sinistra",
+   "destra"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Hasapiko i tabakiera basic",
+    "counts": "1-2-3 1-2-3 1-2 1-2 1-2-3-4-5-6",
+    "description": "Cross steps and flexions moving left and right"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal counts and slow demonstration before dancing to music"
+   ],
+   "what_hinders": [
+    "No rear-view demonstration angle provided"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:17",
+    "text": "comincia con degli incroci del destro sul sinistro tre volte"
+   },
+   {
+    "t": "0:38",
+    "text": "e verso il centro faremo cross di destro cross di sinistro"
+   },
+   {
+    "t": "1:36",
+    "text": "e questa non è la presa greca facciamo una presa comoda"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 7,
+    "end_s": 25,
+    "topic": "teaching",
+    "observation": "Teacher stands in front of camera explaining footwork with hand gestures",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact foot placement details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 108,
+    "end_s": 126,
+    "topic": "movement",
+    "observation": "Teacher demonstrates footwork progression slowly counting aloud",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining detailed verbal breakdown of counts followed immediately by group line practice with music."
+ },
+ "attempts": 1
+}

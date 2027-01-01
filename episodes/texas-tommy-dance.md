@@ -1,6 +1,6 @@
 # Texas Tommy (dance) — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -143,8 +143,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.
 NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
-NARRATION: Teachers of this dance warn against: holding the follower's hand too tightly
-NARRATION: Teachers of this dance warn against: stopping the momentum
+NARRATION: Teachers of this dance warn against: over-rotating during turns
+NARRATION: Teachers of this dance warn against: losing vertical body alignment
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -213,8 +213,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.
 NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
-NARRATION: Teachers of this dance warn against: holding the follower's hand too tightly
-NARRATION: Teachers of this dance warn against: stopping the momentum
+NARRATION: Teachers of this dance warn against: over-rotating during turns
+NARRATION: Teachers of this dance warn against: losing vertical body alignment
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -284,8 +284,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.
 NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
-NARRATION: Teachers of this dance warn against: holding the follower's hand too tightly
-NARRATION: Teachers of this dance warn against: stopping the momentum
+NARRATION: Teachers of this dance warn against: over-rotating during turns
+NARRATION: Teachers of this dance warn against: losing vertical body alignment
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -332,7 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-and-4-5-6-7-and-8
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: long long and low; flick the wrist; connect underneath the wrist; keep moving; pass the hand; catch her; just step step steps; keep body in a vertical alignment
-Common mistakes the studied teachers name: trying to put the hand behind the back too early or into a standard handshake position; holding the follower's hand too tightly; stopping the momentum; over-rotating during turns; losing vertical body alignment
+Cues: long long and low; flick the wrist; connect underneath the wrist; just step step steps; keep body in a vertical alignment; keep moving; pass the hand; catch her
+Common mistakes the studied teachers name: trying to put the hand behind the back too early or into a standard handshake position; over-rotating during turns; losing vertical body alignment; holding the follower's hand too tightly; stopping the momentum
 
 Sources (3): https://en.wikipedia.org/wiki/Texas_Tommy_(dance); https://www.wikidata.org/wiki/Q7708173; https://fr.wikipedia.org/wiki/Texas_Tommy

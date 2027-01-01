@@ -1,0 +1,156 @@
+{
+ "slug": "estampie-france",
+ "version": 4,
+ "fingerprint": "b0d9eecd89501b0b",
+ "asked_at": "2027-01-01T19:49:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Estampie",
+   "kind": "encyclopedia",
+   "chars": 8293
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Estampie",
+   "kind": "encyclopedia",
+   "chars": 3924
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Estampie",
+   "kind": "encyclopedia",
+   "chars": 4865
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Estampida",
+   "kind": "encyclopedia",
+   "chars": 1284
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Estampie",
+   "kind": "encyclopedia",
+   "chars": 4216
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The estampie is the first known genre of medieval dance music that survives today.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estampie",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest example is 'Kalenda maya' by the troubadour Raimbaut de Vaqueiras.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estampie",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Estampie",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El ejemplo de esta forma musical más antiguo del que tenemos noticia es la canción \"Kalenda maya\", cuya autoría se atribuye al trovador Raimbaut de Vaqueiras (1180-1207) con la melodía de una estampida interpretada por juglares franceses."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music is structured into repeated sections called puncta with open and closed endings.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estampie",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Estampie",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Consta de cuatro a siete secciones, llamadas puncta, cada una de los cuales se repite, siguiendo el patrón: aa, bb, cc, etc. Diferentes finales –ouvert (abierta) y clos (cerrada)– corresponden tanto a la primera aparición de cada punctum como a la segunda"
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Estampida",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A estampida era constituída de diversas Puncta (partes ou seções; o número de punctas podia variar entre 4 e 7, dependendo da peça), todas se repetindo uma vez: na primeira, a puncta terminava em cadência ouvert (aberta), e na repetição, em uma cadência clos (fechada)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The vielle was the primary instrument used for performing estampies.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estampie",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name likely refers to the stamping of feet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estampie",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Estampie",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'étymologie du terme est contestée et plusieurs pistes sont ouvertes, dont stampen en germanique (frapper du pied ou piler dans un mortier) et stampir en provençal (battre du pied)."
+    },
+    {
+     "source": "https://es.wikipedia.org/wiki/Estampie",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Por su parte, el nombre francés estampie deriva de estamper, que puede aludir a estampar (dar una patada en el suelo), retumbar o girar."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was considered complex enough to distract youth from immoral thoughts.",
+   "stands_on": "https://en.wikipedia.org/wiki/Estampie",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Latin term stantipes suggests a stationary foot.",
+   "stands_on": "https://es.wikipedia.org/wiki/Estampie",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 5,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Estampie",
+   "quote": "Kalenda Maya, une chanson du troubadour Raimbaut de Vaqueiras est regardée comme un possible contrafactum de ce type, si l'on en croit la vida de l'auteur qui raconte que Raimbaut ajouta ces paroles à une estampie jouée en sa présence par d",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://de.wikipedia.org/wiki/Estampie",
+   "quote": "während die im Mittellateinischen begegnende Form stantipes in der Wortbildung unklar ist und offenbar aus „stare“ (stehen) und „pes“ (Fuß) zusammengesetzt ist.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

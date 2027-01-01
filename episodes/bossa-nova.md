@@ -1,6 +1,6 @@
 # Bossa Nova — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Beat that Whispered to the World
 NARRATION: This is Bossa Nova. Late 1950s to mid-1960s.
-ON SCREEN: Hero video, first 10 seconds (mstoVRRhGd4)
+ON SCREEN: Hero video, first 10 seconds (01kRxGCiJqE)
 ON SCREEN: Title card: Bossa Nova · Brazil · Late 1950s to mid-1960s
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed with 'soft' knees to facilitate a sideways swa
 NARRATION: It features approximately ten simple step patterns, including a basic 8-beat sequence: step forward, tap, step back, step together, then repeat with the opposite foot.
 NARRATION: It can be danced solo or as a pair.
 NARRATION: Watch for Bossa Nova Sway, The Belly Wave.
-ON SCREEN: Hero video full screen, 30–45 s (mstoVRRhGd4)
+ON SCREEN: Hero video full screen, 30–45 s (01kRxGCiJqE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step).
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward with the left foot
 NARRATION: Tap the right foot
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,14 +126,14 @@ NARRATION: Footwork from the sources: An 8-beat pattern involving forward steps,
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step back with the right foot
 NARRATION: Step 4: Step together with the left foot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,7 +193,7 @@ NARRATION: Step 1: Repeat the sequence starting with the right foot
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bossa Nova Sway: A side-to-side hip and torso movement enabled by soft, bouncing knees.
@@ -201,7 +201,7 @@ NARRATION: The Belly Wave: One hand on the abdomen while the other waves at wais
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +218,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,7 +262,7 @@ NARRATION: Step 2: Repeat the sequence starting with the right foot
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bossa Nova Sway: A side-to-side hip and torso movement enabled by soft, bouncing knees.
@@ -270,7 +270,7 @@ NARRATION: The Belly Wave: One hand on the abdomen while the other waves at wais
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,7 +287,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -316,7 +316,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically associated with the beach culture and urban apartments of Rio's South Zone (Copacabana and Ipanema). The setting is intimate—nightclubs, small apartments, or quiet lounges—rather than large dance halls. There is no specific traditional costume, as it reflected the modern, casual-chic fashion of the 1950s and 60s Brazilian middle class.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'mstoVRRhGd4', 'checked_by_vision_model': False, 'title': 'Bossa Nova Dance School (Greece)@9th Salsa Spring Festival 2018, Greece'}
+Hero video: {'youtube_id': '01kRxGCiJqE', 'checked_by_vision_model': False, 'title': 'Bossa Nova Dance Steps'}
 Images: 1 licensed — Kotivalo / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: Ed's Little Bossa — https://archive.org/details/eds-little-bossa
 Motifs: Nylon guitar strings vibrating in close-up, Black and white footage of Ipanema beach in 1960, The 'Alley of the Bottles' (Beco das Garrafas) neon signs, Shadows of dancers swaying against an apartment wall
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7-8
+Counting: 5-6-7-8 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: back; tempo progression: slow → full; repetitions per step: about 3
-Cues: side together side touch; side together side kick; side cross side kick; behind side cross; rumba forward rumba back; sailor quarter turn; step lock step hold; diagonal lock steps; left together; left touch; right together; right kick
+Cues: left together; left touch; right together; right kick; step cross side kick; behind side cross hold; side together side touch; side together side kick; side cross side kick; behind side cross; rumba forward rumba back; sailor quarter turn
 Common mistakes the studied teachers name: some people want to go out to the right; line dances start on the right, but remember in this dance you want the weight in the right, go out to the left to star
 
 Sources (6): https://en.wikipedia.org/wiki/Bossa_nova; https://www.wikidata.org/wiki/Q486263; https://pt.wikipedia.org/wiki/Bossa_nova; https://es.wikipedia.org/wiki/Bossa_nova; https://fr.wikipedia.org/wiki/Bossa_nova; https://de.wikipedia.org/wiki/Bossa_Nova

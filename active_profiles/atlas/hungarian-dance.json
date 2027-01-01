@@ -1,87 +1,102 @@
 {
   "candidate_material": {
     "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
+      "feedback_rules": [
+        {
+          "description": "Differentiating individual improvisational motif variation from failure to land closing formulae on the eighth measure of a pont.",
+          "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Mastering the two-step motif (csárdáslépés) during the slow lassú section of the couple dance.",
+          "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance"
+        },
+        {
+          "description": "Executing the lippentős knee-bending half-turn within couple turning figures.",
+          "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance"
+        },
+        {
+          "description": "Constructing an eight-measure pont in the legényes male dance concluded with a set closing formula.",
+          "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Rhythmic precision to sustain improvisation within rigid eight-measure periods without losing tempo.",
+          "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Suite-like táncciklus performed in couples with the same partner for thirty to sixty minutes without pause.",
+          "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance"
+        },
+        {
+          "description": "Unaccompanied women's singing circle dance (karikázó) performed in unison during fasting periods or dance intervals.",
+          "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance"
+        }
+      ]
     },
     "movement_profile": {
-      "arms_and_hands": "Graceful gesticulation and postures; implement dances involve skillful manipulation of sticks or weapons.",
-      "difficulty": "advanced",
-      "footwork": "Intricate and rhythmic; includes the two-step csárdáslépés and the knee-bending lippentős.",
-      "formation_and_space": "Ranges from closed circles and chains to solo improvisational spaces and couple formations.",
-      "hips_and_torso": "not described in sources",
-      "levels_and_jumps": "Includes acrobatic steps, leaps, and 'jumping' dances (ugrós).",
-      "partnering": "Couples often stay together for an entire 30-60 minute cycle; features turning and playful releases.",
-      "posture": "Balanced and upright; described as being 'freed of the physical bonds of gravitation' during leaps.",
+      "arms_and_hands": "Manipulation of implements such as sticks, crooks, axes, or brooms in pastoral dances; hands held in chain or circle formations",
+      "difficulty": "intermediate",
+      "footwork": "Two-step csárdáslépés; jumping steps in ugrós; intricate legényes motifs concluding with formulaic closing steps; knee bending in lippentős",
+      "formation_and_space": "Closed circles (karikázó, körcsárdás), linear chain dances (héjsza), solo male space, and circular couple turning (forgós-forgatós)",
+      "hips_and_torso": "Half-turning rotations accompanied by knee bending (lippentős)",
+      "levels_and_jumps": "Jumping movements in ugrós and acrobatic fighting actions in implement and weapon dances",
+      "partnering": "Couples remain together throughout the dance cycle; partners turn together, execute half-turns, and incorporate playful partner releases",
+      "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "The characteristic two-step motif of the national dance.",
+          "description": "A foundational two-step movement characteristic of the slow csárdás.",
           "name": "Csárdáslépés"
         },
         {
-          "description": "A half-turn accompanied by a rhythmic bending of the knee.",
+          "description": "A half-turn motif executed with a distinct bending of the knee.",
           "name": "Lippentős"
         },
         {
-          "description": "A structured sequence of motifs fitting an eight-measure musical phrase.",
+          "description": "An intricate eight-measure movement sequence structured with a precise closing formula.",
           "name": "Pont"
         }
       ],
-      "tempo_feel": "Starts with 'insouciance' in slower tempos, building to 'flame-whirling' speed.",
-      "what_to_avoid": "Avoid strict, rigid choreography; the dance requires individual ingenuity and mood-driven improvisation."
+      "tempo_feel": "Progresses from restrained, steady slow tempos (lassú, ritka) to rapid, virtuosic pacing (friss, sűrű)",
+      "what_to_avoid": "Avoid breaking the strict eight-measure musical structure during improvisational male dances."
     },
     "music_profile": {
       "instruments": [
-        "Sticks",
-        "Shepherds' crooks",
-        "Axes",
-        "Brooms (percussive implement)"
+        "Unison singing voices (karikázó)"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
         "energetic",
-        "improvisatory",
-        "enthusiastic",
-        "combative",
-        "joyful"
+        "rhythmic",
+        "improvisational",
+        "vigorous",
+        "martial"
       ],
-      "musical_form": "Suite-like ordering (táncciklus) moving from slow to fast.",
-      "reference_recordings": [
-        {
-          "artist": "Brahms",
-          "title": "Hungarian Dance No. 5"
-        },
-        {
-          "artist": "Brahms",
-          "title": "Hungarian Dance No. 6"
-        },
-        {
-          "artist": "Schubert",
-          "title": "Divertissement hongroise"
-        }
-      ],
-      "rhythm_pattern": "Organized into eight-measure periods called pont.",
-      "sound_description": "The music is characterized by a strong rhythmic pulse that allows for military-grade timekeeping. It features an archaic melodic layer linked to Finno-Ugric traditions, often transitioning from slow, melancholic sections to rapid, high-energy finales.",
-      "tempo_bpm": "Varies from slow (lassú) to fast (friss) within a cycle.",
-      "vocal_style": "Unison singing (in Karikázó) and shouted rhymes (táncszó)."
+      "musical_form": "Multi-part dance cycle (táncciklus) moving without pause from slow (lassú) to fast (friss) tempos; eight-measure phrases (pont)",
+      "reference_recordings": [],
+      "rhythm_pattern": "Eight-measure musical periods called pont; vocal rhythmic dance rhymes (táncszó) locked to the beat",
+      "sound_description": "Music for Hungarian dance ranges from unaccompanied unison singing by women in circular chain dances to dynamic instrumental dance suites organized into eight-measure periods. The soundscape is punctuated by dancers shouting rhythmic verses called táncszó directly against the meter.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Unison female folk singing (in karikázó) and short rhymed verses shouted to the rhythm (táncszó)"
     },
     "teaching": {
       "basic_steps": [
-        "Csárdáslépés: A fundamental two-step motif used in the Csárdás.",
-        "Lippentős: A half-turn performed with a distinct bending of the knee.",
-        "Pont: An eight-measure period of motifs used in the Legényes to match musical phrasing.",
-        "Partner Release: A playful movement in couple dances where the partner is momentarily let go.",
-        "Closing Formulae: Specific rhythmic steps used to conclude a 'pont' in male solo dances."
+        "Csárdáslépés (two-step motif executed during the slow couple dance)",
+        "Lippentős (half-turn movement combined with bending of the knee)",
+        "Pont (eight-measure improvisational phrase concluded with set closing formulae)",
+        "Playful release of partner during turning couple figures"
       ],
-      "formation": "Varies by type: circles (Karikázó), solo male (Legényes), or couples (Csárdás).",
-      "level_notes": "Beginners start with the basic two-step csárdáslépés; advanced dancers master up to 30 complex motifs for the legényes.",
-      "rhythm": "Exceptionally well-developed sense of rhythm; often organized into eight-measure periods."
+      "formation": "Unison singing circle (karikázó), solo male or group line/semicircle (verbunk, legényes), turning couple pairs (csárdás, forgós-forgatós), and implement duel formations (botoló)",
+      "level_notes": "Beginners typically learn core csárdáslépés footwork in couple turning formations or simple motifs in singing circle dances before advancing to intricate eight-measure improvisational legényes phrases.",
+      "rhythm": "Strict eight-measure periods (pont) in male dances; shouted rhythmic rhymes (táncszó) locked to the musical meter"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a66d945265bc42693453fc51dcb20ef23785c78e402d2482504b15c7950623e5",
+  "fingerprint": "47a3a7dc835171f954639f30604409edfe6d2140fd51a38a0dcd00e911309c96",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -89,9 +104,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
+      "movement: posture",
       "music_structure: meter",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the specific rhythmic meters for the 'lassú' and 'friss' sections of the Csárdás? Evidence needed: https://en.wikipedia.org/wiki/Hungarian_folk_dance"
+      "Investigate: What are the exact musical meters and standard tempos for the lassú and friss csárdás sections? Evidence needed: Ethnomusicological field recordings and analyses published by the Research Centre for the Humanities Institute for Musicology."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -107,7 +122,7 @@
     ],
     "video": [
       "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: What are the specific visual markers of the 30 different motifs in the Legényes? Evidence needed: https://en.wikipedia.org/wiki/Hungarian_folk_dance"
+      "Investigate: How are the step-by-step weight transfers and leg slaps coordinated in Transylvanian legényes pont motifs? Evidence needed: Archival dance film footage collected by László Lajtha and Sándor Gönyey from the early 1920s."
     ]
   },
   "id": "atlas:hungarian-dance",
@@ -120,22 +135,22 @@
   "name": "Hungarian dance",
   "open_questions": [
     {
-      "domain": "video",
-      "id": "b476489047e8e6b6",
-      "next_evidence": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
-      "question": "What are the specific visual markers of the 30 different motifs in the Legényes?",
+      "domain": "research",
+      "id": "cc7a717da0d0d840",
+      "next_evidence": "Ethnomusicological field recordings and analyses published by the Research Centre for the Humanities Institute for Musicology.",
+      "question": "What are the exact musical meters and standard tempos for the lassú and friss csárdás sections?",
       "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
       "status": "candidate_unreviewed",
-      "why_needed": "To provide accurate visual feedback in an interactive system, the system must distinguish between these intricate motifs."
+      "why_needed": "Choreographic and interactive instruction engines need explicit time signatures and tempo ranges to build timing grids."
     },
     {
-      "domain": "research",
-      "id": "a54c018c8e9bbb1f",
-      "next_evidence": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
-      "question": "What are the specific rhythmic meters for the 'lassú' and 'friss' sections of the Csárdás?",
+      "domain": "video",
+      "id": "f41a9dd7f72880af",
+      "next_evidence": "Archival dance film footage collected by László Lajtha and Sándor Gönyey from the early 1920s.",
+      "question": "How are the step-by-step weight transfers and leg slaps coordinated in Transylvanian legényes pont motifs?",
       "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
       "status": "candidate_unreviewed",
-      "why_needed": "A composer or rhythm-detection algorithm needs the exact meter to recreate or track the dance."
+      "why_needed": "Accurate computer vision tracking and unit validation require detailed breakdowns of fast footwork motifs."
     }
   ],
   "research_file": "research_results/hungarian-dance.json",

@@ -1,0 +1,106 @@
+{
+ "slug": "freilekhs",
+ "version": 4,
+ "fingerprint": "42dac7f25fc558f0",
+ "asked_at": "2027-01-01T20:39:19Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://fr.wikipedia.org/wiki/Klezmer",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Klezmer",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Klezmer",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Klezmer",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Freylekhs is an 8/8 circle dance in the klezmer tradition.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Klezmer",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The accompaniment features a traditional oom-pah bass rhythm.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Klezmer",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Freilekhs is noted as the most popular of all klezmer dances.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Klezmer",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Klezmer repertoire primarily consists of dance music for weddings and celebrations.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Klezmer",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Klezmer",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Interpretada por los klezmorim (músicos o agrupaciones musicales profesionales), la música klezmer constaba principalmente de melodías de baile y muestras de piezas instrumentales para bodas y otras celebraciones en sus principios"
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Klezmer",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Das Repertoire besteht vor allem aus Musik zur Begleitung von Hochzeiten und anderen Festen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Early recordings document klezmer performance history from the early 20th century.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Klezmer",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 2,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

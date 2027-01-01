@@ -1,0 +1,120 @@
+{
+ "slug": "hivinau-french-polynesia",
+ "version": 4,
+ "fingerprint": "6a888b7b7d322f01",
+ "asked_at": "2027-01-01T18:59:21Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hivinau",
+   "kind": "encyclopedia",
+   "chars": 781
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Hivinau",
+   "kind": "encyclopedia",
+   "chars": 894
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The hivinau is a dance from Tahiti where the dancers turn in pairs around the orchestra.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name hivinau probably derived from a yell by the officers of any passing European ship: 'Heave now!'",
+   "stands_on": "https://en.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance has two circles, one of men, another of women, turning around the centre axis where the orchestra sits.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Every time a male and female dancer meet each other, they turn to each other, yell: 'Hiri, haʻa, haʻa'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The group leader, or ra'atira, acts as a conductor who recites a narrative in a strong voice, to which the dancers respond.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The costumes and orchestration, based on percussion with the occasional addition of a ukulele, are the same as for the 'ote'a.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 3,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Hivinau",
+   "quote": "C'est une danse joyeuse et mixte, où les danseurs évoluent en cercles concentriques, tourbillonnent et s'entrecroisent.",
+   "why": "no"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Hivinau",
+   "quote": "C'est une danse joyeuse et mixte, où les danseurs évoluent en cercles concentriques, tourbillonnent et s'entrecroisent.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Hivinau",
+   "quote": "Le chef de groupe, ra'atira, a un rôle de meneur, et déclame d'une voix forte le récit, auquel les danseurs répondent par des Hiria ha'a, hiria ha'a ha'a distinctifs du hivinau.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Hivinau",
+   "quote": "Every time a male and female dancer meet each other, they turn to each other, yell: \"Hiri, haʻa, haʻa\" and may perform some knee or hip shakes respectively.",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Hivinau",
+   "quote": "The dance has two circles, one of men, another of women, turning around the centre axis where the orchestra sits, as whether the anchor is to be heaved.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}

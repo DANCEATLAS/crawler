@@ -1,6 +1,6 @@
 # Breaking (B-boying) — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -118,7 +118,7 @@ NEEDS: tempo
 NARRATION: Step 1: Toprock (standing rhythm steps)
 NARRATION: Step 2: Drop (transition to the floor)
 NARRATION: Footwork from the sources: Toprock involves two-step patterns; Downrock (footwork) uses hands as pivots while legs move in circular patterns (e.g., 6-step)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
@@ -141,8 +141,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)
 NARRATION: Teachers of this dance warn against: pushing with the right hand instead of bringing shoulders to the left
-NARRATION: Teachers of this dance warn against: letting the left leg touch the floor instead of keeping it in the air
-NARRATION: Teachers of this dance warn against: dropping to the side of the foot
+NARRATION: Teachers of this dance warn against: leaning back instead of staying in a squat with no hands
+NARRATION: Teachers of this dance warn against: not keeping chest close towards knees
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -188,7 +188,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Toprock (standing rhythm steps)
 NARRATION: Step 2: Drop (transition to the floor)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
@@ -214,8 +214,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)
 NARRATION: Teachers of this dance warn against: pushing with the right hand instead of bringing shoulders to the left
-NARRATION: Teachers of this dance warn against: letting the left leg touch the floor instead of keeping it in the air
-NARRATION: Teachers of this dance warn against: dropping to the side of the foot
+NARRATION: Teachers of this dance warn against: leaning back instead of staying in a squat with no hands
+NARRATION: Teachers of this dance warn against: not keeping chest close towards knees
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -261,7 +261,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Six-step (foundational floor footwork pattern)
 NARRATION: Step 2: Freeze (ending pose)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
@@ -285,8 +285,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)
 NARRATION: Teachers of this dance warn against: pushing with the right hand instead of bringing shoulders to the left
-NARRATION: Teachers of this dance warn against: letting the left leg touch the floor instead of keeping it in the air
-NARRATION: Teachers of this dance warn against: dropping to the side of the foot
+NARRATION: Teachers of this dance warn against: leaning back instead of staying in a squat with no hands
+NARRATION: Teachers of this dance warn against: not keeping chest close towards knees
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -330,10 +330,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 9 tutorial(s) of this dance studied · videos studied: 9
+Basis: this dance. 16 tutorial(s) of this dance studied · videos studied: 16
 Counting: the teacher does not use a formal counting scheme, instead u
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 5
-Cues: step; let your boogie lose; kick; cross; change; open; 5-6-7-8; hold your horses; slide on your feet; grab something; kick up with the right leg; bring your shoulders to the left
-Common mistakes the studied teachers name: pushing with the right hand instead of bringing shoulders to the left; letting the left leg touch the floor instead of keeping it in the air; dropping to the side of the foot; dropping the heel; dragging the feet; thinking small spaces are a detriment to practice; keeping the knee loose instead of fully tensioned
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 3
+Cues: step; let your boogie lose; slide on your feet; grab something; kick up with the right leg; bring your shoulders to the left; kick; cross; change; open; always stay on your toes; always land on the leg you cc'd with
+Common mistakes the studied teachers name: pushing with the right hand instead of bringing shoulders to the left; leaning back instead of staying in a squat with no hands; not keeping chest close towards knees; going too sloppy when drilling; not landing on heels when out and toes when in; dropping to the side of the foot; dropping the heel; dragging the feet; letting the left leg touch the floor instead of keeping it in the air; thinking small spaces are a detriment to practice; making freezes predictable by sticking only to standard handstand or baby freeze positions; keeping the knee loose instead of fully tensioned
 
 Sources (6): https://en.wikipedia.org/wiki/Breakdancing; https://www.wikidata.org/wiki/Q169737; https://es.wikipedia.org/wiki/Breakdance; https://fr.wikipedia.org/wiki/Breakdance; https://pt.wikipedia.org/wiki/Breakdance; https://de.wikipedia.org/wiki/Breakdance

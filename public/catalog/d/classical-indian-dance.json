@@ -35,13 +35,27 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Indian_classical_dance",
   "wikidata_qid": "Q1990304",
   "unesco": false,
-  "hero_video_youtube_id": "mFQip4yUPJk",
+  "hero_video_youtube_id": "THXy7orjLO4",
   "video_stack": [
    {
-    "youtube_id": "mFQip4yUPJk",
+    "youtube_id": "THXy7orjLO4",
     "role": "hero",
-    "title": "\"NAINOWALE NE\" - Chaya Kumar and Shivani Bhagwan Choreography |Padmavaat| Classical Indian Dance",
-    "channel": "BFunk",
+    "title": "Akademi presents APOTHEOSIS: Indian classical dance at the British Museum",
+    "channel": "British Museum Events",
+    "hd": true
+   },
+   {
+    "youtube_id": "R5mhNH-syXU",
+    "role": "rendition",
+    "title": "Aayat Dance | Bajirao Mastani | Indian Classical (Kathak) Contemporary Fusion Choreography",
+    "channel": "dancewithSL",
+    "hd": true
+   },
+   {
+    "youtube_id": "0Vzm2gM4uIY",
+    "role": "rendition",
+    "title": "Indian Classical Dance | Amrapali  | Sunil Dutt, Vyjayanthimala | Shankar - Jaikishan",
+    "channel": "Red Chillies Entertainment",
     "hd": true
    }
   ],
@@ -61,11 +75,13 @@
   "teaching_held": {
    "why": "own"
   },
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:named_in_its_title",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-14T17:38:12Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2027-01-01T18:07:56Z",
+   "soft_fail": [
+    "named"
+   ]
   },
   "related_slugs": [
    "bharatanatyam",
@@ -75,20 +91,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "published",
     "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
  "teaching_withheld": "Traditionally performed as a religious art inside or near Hindu temple sanctums as a form of 'margi' (spiritual path) to liberate the soul.",
- "fingerprint": "0b406fa4ff56c7bc",
- "updated": "2026-12-26"
+ "fingerprint": "3b04974b05179745",
+ "updated": "2027-01-01"
 }

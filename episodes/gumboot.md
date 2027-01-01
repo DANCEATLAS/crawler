@@ -1,6 +1,6 @@
 # Gumboot — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -121,7 +121,7 @@ NEEDS: tempo
 NARRATION: Step 1: Stomp right heel firmly onto the floor to sound the heavy boot rubber.
 NARRATION: Step 2: Slap the outer right boot calf with the open palm of the right hand.
 NARRATION: Footwork from the sources: Stomping, heel strikes, and weight shifts executing precise syncopated patterns in rubber boots.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -188,7 +188,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stomp right heel firmly onto the floor to sound the heavy boot rubber.
 NARRATION: Step 2: Slap the outer right boot calf with the open palm of the right hand.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -258,7 +258,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slap the inner left boot ankle with the left hand while standing on the right leg.
 NARRATION: Step 2: Execute a synchronized double stomp (right-left) to establish a baseline meter.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: hosaka; double double; and out and out and in and in
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 2
+Cues: ha-ho-ha; d-d-d; hosaka; double double; and out and out and in and in; right clap clap left; double; one two three; back front front front
 
 Sources (5): https://en.wikipedia.org/wiki/Gumboot_dance; https://www.wikidata.org/wiki/Q1434111; https://es.wikipedia.org/wiki/Gumboot; https://fr.wikipedia.org/wiki/Gumboot_(danse); https://de.wikipedia.org/wiki/Gummistiefel-Tanz

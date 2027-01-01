@@ -2,7 +2,7 @@
  "slug": "irish-set-dance",
  "name": "Irish set dance",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-21T20:52:11Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -318,8 +318,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: throwing all of your weight to try to get the rhythm",
-      "Teachers of this dance warn against: putting weight on the stamp foot",
-      "Teachers of this dance warn against: leaning to the side or forward/backward instead of finding balance"
+      "Teachers of this dance warn against: slamming all weight down on the wrong foot during slow rocks",
+      "Teachers of this dance warn against: failing to lift high on the lifted pieces"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -460,8 +460,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: throwing all of your weight to try to get the rhythm",
-      "Teachers of this dance warn against: putting weight on the stamp foot",
-      "Teachers of this dance warn against: leaning to the side or forward/backward instead of finding balance"
+      "Teachers of this dance warn against: slamming all weight down on the wrong foot during slow rocks",
+      "Teachers of this dance warn against: failing to lift high on the lifted pieces"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -603,8 +603,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: throwing all of your weight to try to get the rhythm",
-      "Teachers of this dance warn against: putting weight on the stamp foot",
-      "Teachers of this dance warn against: leaning to the side or forward/backward instead of finding balance"
+      "Teachers of this dance warn against: slamming all weight down on the wrong foot during slow rocks",
+      "Teachers of this dance warn against: failing to lift high on the lifted pieces"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -741,25 +741,25 @@
   ],
   "cues": [
    "hop back",
-   "treble step",
-   "tip step tip hop heel down",
-   "hop rock",
    "tip down tip down pull back out 123",
    "tip treble and a treble and hop back 23",
    "over 23",
    "tip treble in the front and in the back",
    "jump down treble hop back",
    "lift rock 23",
-   "hop up hop back",
-   "tip down brush cut heel step"
+   "tip hop down",
+   "double treble up",
+   "switch your feet",
+   "lift rock 2 3",
+   "and rock 2 3"
   ],
   "common_mistakes": [
    "throwing all of your weight to try to get the rhythm",
-   "putting weight on the stamp foot",
-   "leaning to the side or forward/backward instead of finding balance",
    "slamming all weight down on the wrong foot during slow rocks",
    "failing to lift high on the lifted pieces",
-   "kicking too high and losing traditional elegance"
+   "kicking too high and losing traditional elegance",
+   "putting weight on the stamp foot",
+   "leaning to the side or forward/backward instead of finding balance"
   ],
   "segment_order": [
    "intro",
@@ -771,18 +771,6 @@
    "music_practice"
   ],
   "steps_as_taught": [
-   {
-    "name": "Treble steps",
-    "counts": "1-2-3-4",
-    "description": "treble on the right foot, treble on the left foot, treble on the right foot, treble on the left foot; arms by the sides, facing front",
-    "t": "1:11"
-   },
-   {
-    "name": "Skips",
-    "counts": "1-2-3",
-    "description": "knee lift left, knee lift left, straight knee lift left and kick right toe piece into front left heel and hop back; arms by the sides, facing front",
-    "t": "1:56"
-   },
    {
     "name": "Out 123s",
     "counts": "1-2-3",
@@ -804,24 +792,36 @@
     "description": "A step involving crossing one foot over the other."
    },
    {
-    "name": "Hop",
-    "counts": "1",
-    "description": "A small jump on one foot."
+    "name": "Step Lilt Front",
+    "counts": "1-2-3-4",
+    "description": "Traditional set dance step starting with tip hop down and double treble up."
    },
    {
-    "name": "Tip",
-    "counts": "1",
-    "description": "A light tap of the toe on the floor."
+    "name": "Treble steps",
+    "counts": "1-2-3-4",
+    "description": "treble on the right foot, treble on the left foot, treble on the right foot, treble on the left foot; arms by the sides, facing front",
+    "t": "1:11"
    },
    {
-    "name": "Brush",
-    "counts": "1",
-    "description": "A sweeping motion of the foot across the floor."
+    "name": "Skips",
+    "counts": "1-2-3",
+    "description": "knee lift left, knee lift left, straight knee lift left and kick right toe piece into front left heel and hop back; arms by the sides, facing front",
+    "t": "1:56"
    },
    {
-    "name": "Cut",
-    "counts": "1",
-    "description": "A quick change of weight from one foot to the other."
+    "name": "Tip hop",
+    "counts": "5-6-7-8",
+    "description": "Tip and hop sequence"
+   },
+   {
+    "name": "Switch",
+    "counts": "1-2",
+    "description": "Switch feet with stamps"
+   },
+   {
+    "name": "Double hop 23 hop back",
+    "counts": "1-2-3-4",
+    "description": "Double hop followed by 23 and hop back"
    }
   ]
  },
@@ -843,6 +843,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "02dfd38cb94e5200d27c10e8f2fe69b44a968c1db9ef8661366484c532faa4a4",
+ "input_fingerprint": "5115c5d6beda8fadb864ae34ec82dc252bb7444658936b47d5fe59f254e0a631",
  "hero_checked": "pass"
 }

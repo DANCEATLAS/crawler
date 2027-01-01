@@ -1,0 +1,163 @@
+{
+ "slug": "beguine-dance-antilles",
+ "version": 4,
+ "fingerprint": "197beb9330f7bce4",
+ "asked_at": "2027-01-01T21:29:54Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Beguine_(dance)",
+   "kind": "encyclopedia",
+   "chars": 789
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Beguine",
+   "kind": "encyclopedia",
+   "chars": 1727
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Beguine",
+   "kind": "encyclopedia",
+   "chars": 1325
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Beguine",
+   "kind": "encyclopedia",
+   "chars": 1227
+  },
+  {
+   "url": "https://doi.org/10.4000/etudescaribeennes.11858",
+   "kind": "study",
+   "chars": 2134,
+   "index": "doaj",
+   "title": "La culture musicale de la biguine martiniquaise à l’aune du XXIe siècle : mémoire et avenir. La question de la continuité masquée, du bèlè à la biguine"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The beguine is a dance and music form, similar to a slow rhumba.",
+   "stands_on": "https://en.wikipedia.org/wiki/Beguine_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Beguine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El beguine es un baile, en un ritmo semejante a una rumba lenta"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance originated in the 19th century in the French Antilles.",
+   "stands_on": "https://de.wikipedia.org/wiki/Beguine",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Beguine is derived from the French verb meaning to flirt or woo.",
+   "stands_on": "https://de.wikipedia.org/wiki/Beguine",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cole Porter's song 'Begin the Beguine' helped popularize the dance beyond the Caribbean.",
+   "stands_on": "https://en.wikipedia.org/wiki/Beguine_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Beguine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El ritmo se popularizó mundialmente cuando Cole Porter escribió la canción \"Begin the Beguine\"."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Beguine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Fu Cole Porter che, con il brano Begin the Beguine, scritto nel 1935 per il musical di Broadway Jubilee e portato al successo nel 1938 con un adattamento orchestrale, fece conoscere il ballo al di fuori dei Caraibi."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "There are two types of Beguine: one derived from the contredanse and the other of African-American matrix.",
+   "stands_on": "https://it.wikipedia.org/wiki/Beguine",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Beguine is a fusion of local, Latin, and French rhythms.",
+   "stands_on": "https://es.wikipedia.org/wiki/Beguine",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 13,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 3,
+  "otherwise": 0,
+  "part": 4,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Beguine",
+   "quote": "Mit Beguine bezeichnen die Tänzer vor allem aber eine der Rumba ähnliche langsame Musik",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Beguine_(dance)",
+   "quote": "It was popular in the 1930s, coming from the islands of Guadeloupe and Martinique",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Beguine",
+   "quote": "que fue popular en los años 1930. Es originario de las islas Guadalupe y Martinica.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Beguine_(dance)",
+   "quote": "in the local Antillean Creole language, beke or begue means a White man  while beguine is the female form.",
+   "why": "no"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Beguine",
+   "quote": "En el creole de Martinica beke o begue significa \"persona blanca\" y beguine es la forma femenina de begue.",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Beguine_(dance)",
+   "quote": "It is a combination of Latin folk dance and French ballroom dance",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

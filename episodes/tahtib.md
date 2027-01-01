@@ -1,6 +1,6 @@
 # Tahtib (Tahteeb) — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; teaching steps written out
 

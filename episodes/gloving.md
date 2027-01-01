@@ -1,6 +1,6 @@
 # Gloving — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -145,9 +145,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid blocking the lights with the palms; ensure movements are large enough to be seen but contained within the viewer's field of vision.
-NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
-NARRATION: Teachers of this dance warn against: relying on tilting the hands instead of clean finger motion
 NARRATION: Teachers of this dance warn against: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions
+NARRATION: Teachers of this dance warn against: having palms facing outward to the sides instead of directly toward the viewer receiving the light show
+NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -218,9 +218,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid blocking the lights with the palms; ensure movements are large enough to be seen but contained within the viewer's field of vision.
-NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
-NARRATION: Teachers of this dance warn against: relying on tilting the hands instead of clean finger motion
 NARRATION: Teachers of this dance warn against: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions
+NARRATION: Teachers of this dance warn against: having palms facing outward to the sides instead of directly toward the viewer receiving the light show
+NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -289,9 +289,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid blocking the lights with the palms; ensure movements are large enough to be seen but contained within the viewer's field of vision.
-NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
-NARRATION: Teachers of this dance warn against: relying on tilting the hands instead of clean finger motion
 NARRATION: Teachers of this dance warn against: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions
+NARRATION: Teachers of this dance warn against: having palms facing outward to the sides instead of directly toward the viewer receiving the light show
+NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -336,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full
-Cues: open one finger at a time; make sure your pinkies are connected; don't rush them; arc them in their face; hit him; flip it; throw it; l-shaped sort of tut; roll it outwards; close it; bend your wrist as far back as possible; pinky out
-Common mistakes the studied teachers name: rushing the finger rolls before building muscle memory; relying on tilting the hands instead of clean finger motion; not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions; having palms facing outward to the sides instead of directly toward the viewer receiving the light show
+Cues: open one hand; close; reverse; l-shaped sort of tut; roll it outwards; close it; bend your wrist as far back as possible; pinky out; index out; open one finger at a time; make sure your pinkies are connected; don't rush them
+Common mistakes the studied teachers name: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions; having palms facing outward to the sides instead of directly toward the viewer receiving the light show; rushing the finger rolls before building muscle memory; relying on tilting the hands instead of clean finger motion
 
 Sources (2): https://en.wikipedia.org/wiki/Gloving; https://www.wikidata.org/wiki/Q19571960

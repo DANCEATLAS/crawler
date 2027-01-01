@@ -398,7 +398,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -408,47 +408,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "comfortable, durable clothing",
+     "second": "casual black outfits"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Partnered",
+     "second": "couple dancing"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Lead-follow communication",
+     "second": "lead and follow"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "lead-follow communication",
+     "second": "partner connection with one or two-hand holds"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "triple steps",
+     "second": "triple steps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -474,11 +498,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Drums",
+     "second": "percussion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -499,14 +527,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 6,
    "otherwise": 0,
-   "read": 2,
-   "not_compared": 9,
+   "read": 3,
+   "not_compared": 1,
    "one": 2
   }
  },
  "more": "d/swing.json",
- "updated": "2026-12-29"
+ "updated": "2027-01-01"
 }

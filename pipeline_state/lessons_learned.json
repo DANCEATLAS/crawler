@@ -1,34 +1,34 @@
 {
- "updated_at": "2026-12-31T17:19:07Z",
- "qc_records_considered": 1586,
+ "updated_at": "2027-01-01T17:34:22Z",
+ "qc_records_considered": 1408,
  "gate_failures": [
   [
    "not_duplicate",
-   164
+   149
   ],
   [
    "sections_filled",
-   159
+   137
   ],
   [
    "banned_phrasing",
-   145
+   127
   ],
   [
    "insight_concrete",
-   66
+   63
   ],
   [
    "citations",
-   61
-  ],
-  [
-   "country",
-   45
+   60
   ],
   [
    "profile_long_len",
-   43
+   42
+  ],
+  [
+   "country",
+   42
   ],
   [
    "sources",
@@ -36,59 +36,59 @@
   ],
   [
    "sacred_handled",
-   25
+   20
   ],
   [
-   "tagline_len",
-   5
+   "region",
+   4
   ]
  ],
  "reasons": [
   [
    "sacred",
-   319
+   284
   ],
   [
    "not_a_dance",
-   277
+   234
   ],
   [
    "not_duplicate",
-   164
+   149
   ],
   [
    "sections_filled",
-   159
+   137
   ],
   [
    "banned_phrasing",
-   145
-  ],
-  [
-   "doubts=1",
-   66
+   127
   ],
   [
    "insight_concrete",
-   66
+   63
   ],
   [
    "citations",
-   61
+   60
   ],
   [
-   "country",
-   45
+   "doubts=1",
+   59
   ],
   [
    "profile_long_len",
-   43
+   42
+  ],
+  [
+   "country",
+   42
   ]
  ],
  "judge_notes": [
   [
    "judge notes mention 'missing'",
-   18
+   17
   ],
   [
    "judge notes mention 'unsupported'",
@@ -96,7 +96,7 @@
   ],
   [
    "judge notes mention 'thin'",
-   15
+   14
   ],
   [
    "judge notes mention 'generic'",
@@ -107,23 +107,23 @@
    2
   ],
   [
-   "judge notes mention 'placeholder'",
-   2
-  ],
-  [
-   "doubt: The claim that the dance is a 'living tradition in Malaysia' is not explicitly supported by the provided evidence quote,",
+   "doubt: Specific towns like Álora as the single point of origin, while plausible, rely on unverified claims in the evidence bloc",
    1
   ],
   [
-   "doubt: The specific statistic of 20,000 members for the Hanayagi-ryu school is not supported by the available quote in the evid",
+   "doubt: Claims regarding La Argentina and La Argentinita involve unsupported assertions about their specific repertoire and perf",
    1
   ],
   [
-   "doubt: The profile treats a grammatical term ('adjective') as if it were a dance tradition based solely on a sentence found in ",
+   "doubt: The claim that the dance has a lineage tracing back to ancient Greek dances dedicated to Athena is a speculative theory ",
    1
   ],
   [
-   "doubt: The claim that the song's structure derives from the 11th-century French 'cossante' or 'cosaute' is a speculative musico",
+   "doubt: Profile states origin in Trabzon, whereas evidence points to Giresun (though both are on the Black Sea coast and sources",
+   1
+  ],
+  [
+   "doubt: Unlike the standardized European versions which followed rigid five-part structures such as 'Le Pantalon' or 'L'été', th",
    1
   ]
  ],
@@ -138,11 +138,11 @@
   ],
   [
    "licensed images (3 needed)",
-   1067
+   1068
   ],
   [
    "licensed reference footage",
-   1063
+   1062
   ],
   [
    "meter",
@@ -150,7 +150,7 @@
   ],
   [
    "two or more connections",
-   644
+   643
   ],
   [
    "teaching steps written out",
@@ -158,7 +158,7 @@
   ],
   [
    "what to avoid / common mistakes",
-   395
+   388
   ],
   [
    "notable figures",
@@ -170,18 +170,19 @@
   ],
   [
    "instruments",
-   313
+   312
   ],
   [
    "signature moves",
-   309
+   308
   ]
  ],
  "avoid": [
-  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (159 pages in 30 days)",
-  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (145 pages in 30 days)",
-  "the insight line was vague — put a person, a place, a year or a number in it (66 pages in 30 days)",
-  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (61 pages in 30 days)"
+  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (137 pages in 30 days)",
+  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (127 pages in 30 days)",
+  "the insight line was vague — put a person, a place, a year or a number in it (63 pages in 30 days)",
+  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (60 pages in 30 days)",
+  "profile_long was too short — 600 to 1200 words of continuous prose from the sections (42 pages in 30 days)"
  ],
  "help_most": [
   {
@@ -196,12 +197,12 @@
   },
   {
    "gap": "licensed images (3 needed)",
-   "pages": 1067,
+   "pages": 1068,
    "what_helps": "a Wikimedia Commons category or file link in an editor note"
   },
   {
    "gap": "licensed reference footage",
-   "pages": 1063,
+   "pages": 1062,
    "what_helps": "a Commons video or an Internet Archive film naming the dance in its title"
   },
   {
@@ -211,7 +212,7 @@
   },
   {
    "gap": "two or more connections",
-   "pages": 644,
+   "pages": 643,
    "what_helps": "sources that relate the dance to its relatives"
   }
  ]

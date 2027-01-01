@@ -1,6 +1,6 @@
 # Xaxado — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
@@ -312,6 +312,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: 1-2-3 e a terceira batida  a batida mais forte; 1-2-3; uma arrasta duas arrasta trs para; xaxado batido com p direito; xaxado batido com p esquerdo; trocando de ps; corta-jaca; meia-lua com a direita; miudinho; traz adiante
+Cues: 1-2-3; uma arrasta duas arrasta trs para; xaxado batido com p direito; xaxado batido com p esquerdo; trocando de ps; corta-jaca; meia-lua com a direita; miudinho; traz adiante; 1-2-3 e a terceira batida  a batida mais forte
 
 Sources (3): https://en.wikipedia.org/wiki/Xaxado; https://www.wikidata.org/wiki/Q3570841; https://pt.wikipedia.org/wiki/Xaxado

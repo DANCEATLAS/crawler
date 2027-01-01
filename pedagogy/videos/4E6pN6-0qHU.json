@@ -1,0 +1,129 @@
+{
+ "youtube_id": "4E6pN6-0qHU",
+ "slug": "ballet",
+ "dance": "Ballet",
+ "title": "Learn how to balance & ballet BLOOPERS | PT 2",
+ "channel": "Claudia Dean World",
+ "analysed_at": "2027-01-01T19:55:24Z",
+ "url": "https://www.youtube.com/watch?v=4E6pN6-0qHU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher gives detailed anatomical and postural corrections while the student demonstrates. She provides direct physical guidance and conceptual imagery.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "full_demo",
+    "note": "Student demonstrates balancing sequences before corrections."
+   },
+   {
+    "t": "0:39",
+    "segment": "breakdown",
+    "note": "Teacher breaks down and corrects port de bras and arabesque lines."
+   },
+   {
+    "t": "5:20",
+    "segment": "full_demo",
+    "note": "Student demonstrates the balancing exercises after corrections."
+   }
+  ],
+  "counting_scheme": "1-2",
+  "cues": [
+   "Pull the back",
+   "Long line",
+   "Press down evenly"
+  ],
+  "metaphors": [
+   "A big balloon here",
+   "Ballerina lift"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Left side sinking down",
+   "Back leg going out in arabesque",
+   "Uneven weight transfer on takeoff"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Arabesque",
+    "counts": "1-2",
+    "description": "Standing on one leg with the other extended behind in a long line."
+   },
+   {
+    "name": "Retiré",
+    "counts": "1-2",
+    "description": "Working leg is raised to the knee of the supporting leg."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstrations side by side with the teacher",
+    "Targeted corrections focusing on specific body parts"
+   ],
+   "what_hinders": [
+    "Fast transitions between multiple balance variations"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:45",
+    "text": "really feel like that you're reaching"
+   },
+   {
+    "t": "1:48",
+    "text": "imagine as well a big balloon here"
+   },
+   {
+    "t": "2:16",
+    "text": "the two elbows lifting up to the ceiling"
+   },
+   {
+    "t": "3:02",
+    "text": "sit back into the socket more"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 46,
+    "end_s": 58,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates reaching forward while student mirrors the upper body stretch.",
+    "viewpoint": "front view, unmirrored",
+    "cannot_infer": "exact muscle engagement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 137,
+    "end_s": 156,
+    "topic": "teaching",
+    "observation": "Teacher touches the student's arm and torso to guide alignment.",
+    "viewpoint": "front view, unmirrored",
+    "cannot_infer": "internal tension",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Before-and-after comparison format highlighting corrections on specific balancing exercises."
+ },
+ "attempts": 1
+}

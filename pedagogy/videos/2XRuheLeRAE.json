@@ -1,0 +1,130 @@
+{
+ "youtube_id": "2XRuheLeRAE",
+ "slug": "ballet",
+ "dance": "Ballet",
+ "title": "How to Temps Lié Ballet Basics | Ballet Tutorial for Beginners",
+ "channel": "Ballet For All",
+ "analysed_at": "2027-01-01T19:01:08Z",
+ "url": "https://www.youtube.com/watch?v=2XRuheLeRAE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains terminology clearly and demonstrates exercises step by step at varying speeds. She breaks down complex combinations into manageable parts while maintaining precise ballet vocabulary.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction to temps lie ballet basics"
+   },
+   {
+    "t": "0:06",
+    "segment": "context",
+    "note": "Explanation of the term temps lie"
+   },
+   {
+    "t": "0:17",
+    "segment": "full_demo",
+    "note": "Demonstration of temps lie par terre en dehors and en dedans"
+   },
+   {
+    "t": "0:39",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of the sequence"
+   },
+   {
+    "t": "2:30",
+    "segment": "full_demo",
+    "note": "Demonstration with arms"
+   },
+   {
+    "t": "4:13",
+    "segment": "recap",
+    "note": "Summary tips and reminder of key details"
+   }
+  ],
+  "counting_scheme": "1-and-2-and-3-and-4-and",
+  "cues": [
+   "transfer your body weight over two legs",
+   "keep the supporting leg really tall",
+   "hips are square and level"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "staying all the way back or going all the way forward",
+   "not keeping hips square and level"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "temps lie par terre",
+    "counts": "1-and-2-and",
+    "description": "Linked movement on the ground transferring weight between feet"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "breaking down the combination slowly after showing full speed",
+    "explicitly naming and explaining French terminology"
+   ],
+   "what_hinders": [
+    "moving quickly through complex arm coordination"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:07",
+    "text": "in ballet temps lie means linked tempo or linked time"
+   },
+   {
+    "t": "0:38",
+    "text": "I know that was really fast now I'm going to break it down"
+   },
+   {
+    "t": "4:13",
+    "text": "now you have to remember the tips"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 2,
+    "end_s": 5,
+    "topic": "movement",
+    "observation": "Instructor demonstrates full temps lie combination with arms on hips facing front",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution between shoes",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 43,
+    "end_s": 50,
+    "topic": "teaching",
+    "observation": "Instructor breaks down demi-plié and battement tendu from fifth position with hands on hips",
+    "viewpoint": "front",
+    "cannot_infer": "tension in ankle muscles",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Translating and defining the literal meaning of French ballet terms at the beginning of the tutorial."
+ },
+ "attempts": 1
+}

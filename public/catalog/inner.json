@@ -1,16 +1,16 @@
 {
  "contract": "da_inner_film_v0",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "what_this_is": "The dance as a figure does it, count by count, for a mentor to enter. Every line says who says it and how many witnesses agree. \"the_frames\" are drawn by rule from rows two readers wrote the same: a drawing of what the witnesses say, not a measurement. What is not known is listed under \"not_known_yet\" and must be answered as not known.",
  "file": "inner/{slug}.json",
  "counts": {
-  "dances_with_an_inner_film": 510,
-  "with_a_count": 508,
-  "with_a_count_two_teachers_hold": 167,
-  "with_steps_two_readers_wrote_the_same": 111,
-  "steps": 265,
+  "dances_with_an_inner_film": 511,
+  "with_a_count": 509,
+  "with_a_count_two_teachers_hold": 169,
+  "with_steps_two_readers_wrote_the_same": 113,
+  "steps": 270,
   "steps_whose_first_foot_two_readers_name_the_same": 110,
-  "steps_on_which_the_readers_name_different_feet": 18,
+  "steps_on_which_the_readers_name_different_feet": 20,
   "with_rows_count_by_count": 17,
   "rows": 60,
   "with_a_whole_pattern_drawn_as_frames": 1,
@@ -18,7 +18,11 @@
   "with_the_speed_of_the_music": 105,
   "with_a_speed_of_the_music_two_witnesses_hold": 14,
   "with_music_that_may_be_played_and_slowed": 8,
-  "with_a_count_tied_to_a_beat_of_the_music": 0
+  "with_a_count_set_on_the_bars_of_its_metre": 157,
+  "of_them_with_a_count_two_teachers_hold": 66,
+  "with_a_count_whose_metre_no_source_names": 211,
+  "with_a_count_that_does_not_sit_on_its_metre": 38,
+  "with_a_count_tied_to_a_beat_of_the_music": 2
  },
  "with_joints_measured_from_a_film": 0,
  "dances": {
@@ -272,7 +276,7 @@
    "patterns_a_body_cannot_do": 0,
    "speed_of_the_music": true,
    "tunes_written_as_notes": 0,
-   "not_known_yet": 6
+   "not_known_yet": 5
   },
   "bachatango": {
    "name": "Bachatango",
@@ -444,7 +448,7 @@
   },
   "belly-dance": {
    "name": "Belly dance",
-   "count_held_by_two_teachers": false,
+   "count_held_by_two_teachers": true,
    "steps": 0,
    "steps_with_the_first_foot": 0,
    "rows": 0,
@@ -452,7 +456,7 @@
    "patterns_a_body_cannot_do": 0,
    "speed_of_the_music": false,
    "tunes_written_as_notes": 0,
-   "not_known_yet": 8
+   "not_known_yet": 7
   },
   "bhangra": {
    "name": "Bhangra",
@@ -708,7 +712,7 @@
   },
   "breaking": {
    "name": "Breaking",
-   "count_held_by_two_teachers": false,
+   "count_held_by_two_teachers": true,
    "steps": 0,
    "steps_with_the_first_foot": 0,
    "rows": 0,
@@ -716,7 +720,7 @@
    "patterns_a_body_cannot_do": 0,
    "speed_of_the_music": false,
    "tunes_written_as_notes": 0,
-   "not_known_yet": 8
+   "not_known_yet": 7
   },
   "breaking-bboying": {
    "name": "Breaking (B-boying)",
@@ -1857,6 +1861,18 @@
    "speed_of_the_music": false,
    "tunes_written_as_notes": 0,
    "not_known_yet": 8
+  },
+  "frevo": {
+   "name": "Frevo",
+   "count_held_by_two_teachers": false,
+   "steps": 2,
+   "steps_with_the_first_foot": 0,
+   "rows": 0,
+   "whole_patterns_as_frames": 0,
+   "patterns_a_body_cannot_do": 0,
+   "speed_of_the_music": false,
+   "tunes_written_as_notes": 0,
+   "not_known_yet": 9
   },
   "funana": {
    "name": "Funaná",
@@ -3769,14 +3785,14 @@
   "musette": {
    "name": "Musette (bal-musette)",
    "count_held_by_two_teachers": false,
-   "steps": 0,
+   "steps": 3,
    "steps_with_the_first_foot": 0,
    "rows": 0,
    "whole_patterns_as_frames": 0,
    "patterns_a_body_cannot_do": 0,
    "speed_of_the_music": false,
    "tunes_written_as_notes": 0,
-   "not_known_yet": 8
+   "not_known_yet": 10
   },
   "ndombolo": {
    "name": "Ndombolo",
@@ -5768,7 +5784,7 @@
    "patterns_a_body_cannot_do": 0,
    "speed_of_the_music": true,
    "tunes_written_as_notes": 0,
-   "not_known_yet": 7
+   "not_known_yet": 6
   },
   "viennese-waltz-austria": {
    "name": "Viennese Waltz",

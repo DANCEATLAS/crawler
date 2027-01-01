@@ -1,6 +1,6 @@
 # Collegiate Shag — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); the costume & setting section
 
@@ -137,8 +137,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: kicking from knees or feet instead of hips
-NARRATION: Teachers of this dance warn against: the follow stepping into the leader on rotations
 NARRATION: Teachers of this dance warn against: excessive arm movement
+NARRATION: Teachers of this dance warn against: not staying grounded
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -206,8 +206,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: kicking from knees or feet instead of hips
-NARRATION: Teachers of this dance warn against: the follow stepping into the leader on rotations
 NARRATION: Teachers of this dance warn against: excessive arm movement
+NARRATION: Teachers of this dance warn against: not staying grounded
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -275,8 +275,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: kicking from knees or feet instead of hips
-NARRATION: Teachers of this dance warn against: the follow stepping into the leader on rotations
 NARRATION: Teachers of this dance warn against: excessive arm movement
+NARRATION: Teachers of this dance warn against: not staying grounded
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -323,7 +323,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 8 tutorial(s) of this dance studied · videos studied: 8
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: triple step kick; keep bouncing; kick from your hips; slow slow quick quick; single kick basic; double kick basic; slow-slow-quick-quick; step-hop; step-tap; step-stomp; scissors; oompa-loompas
-Common mistakes the studied teachers name: kicking from knees or feet instead of hips; the follow stepping into the leader on rotations; excessive arm movement; not staying grounded; not leaning into the kick; not putting weight on the standing leg
+Cues: step-hop; step-tap; step-stomp; scissors; oompa-loompas; triple step kick; keep bouncing; kick from your hips; crunch; down and to the side; arms open up; knees into the side
+Common mistakes the studied teachers name: kicking from knees or feet instead of hips; excessive arm movement; not staying grounded; not leaning into the kick; not putting weight on the standing leg; the follow stepping into the leader on rotations
 
 Sources (4): https://en.wikipedia.org/wiki/Collegiate_shag; https://www.wikidata.org/wiki/Q9302770; https://pt.wikipedia.org/wiki/Collegiate_shag; https://de.wikipedia.org/wiki/Shag_(Tanz)

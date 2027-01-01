@@ -1,0 +1,108 @@
+{
+ "slug": "tsifteteli",
+ "version": 4,
+ "fingerprint": "8f6c5b6cc5c9e740",
+ "asked_at": "2027-01-01T18:57:51Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tsifteteli",
+   "kind": "encyclopedia",
+   "chars": 1047
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Tsifteteli",
+   "kind": "encyclopedia",
+   "chars": 1184
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Tsifteteli",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.7592/EJHR.2023.11.1.725",
+   "kind": "study",
+   "chars": 1489,
+   "index": "doaj",
+   "title": "The tsifteteli of irony and the dance of the ignorant Lilipuans"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Tsifteteli is a rhythm and belly dance of Anatolia and the Balkans.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tsifteteli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name means 'double stringed' in Turkish, referring to violin playing styles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tsifteteli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance became popular in Greece following the 1923 population exchange.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tsifteteli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tsifteteli is an improvisational dance with no fixed steps.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tsifteteli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the 1960s, Felix Hoerburger observed a version of the dance performed by two men facing each other.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tsifteteli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by fluid hip movements.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tsifteteli",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Tsifteteli",
+   "quote": "Das türkische Wort çifte telli stammt von der musikalischen Begleitung durch eine zweisaitige türkische Langhalslaute vom Typ der saz, die in Albanien çiftelia heißt.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

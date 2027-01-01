@@ -1,6 +1,6 @@
 # French Cancan — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; teaching steps written out
 
@@ -324,7 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: en flex; lift the knee up a little bit; keep the kicks at which height you are comfortable with; add the jump or bounce
+Cues: lift the knee up a little bit; keep the kicks at which height you are comfortable with; add the jump or bounce; en flex
 Common mistakes the studied teachers name: straining or injuring hamstrings from high kicks; kicking walls or items in the room
 
 Sources (6): https://en.wikipedia.org/wiki/Can-can; https://www.wikidata.org/wiki/Q333009; https://fr.wikipedia.org/wiki/Cancan; https://es.wikipedia.org/wiki/Cancán; https://pt.wikipedia.org/wiki/Cancã; https://de.wikipedia.org/wiki/Cancan

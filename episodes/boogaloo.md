@@ -1,6 +1,6 @@
 # Boogaloo — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); two or more connections
 
@@ -139,9 +139,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: no flexionar las rodillas
-NARRATION: Teachers of this dance warn against: no calentar el cuello antes de empezar
+NARRATION: Teachers of this dance warn against: thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs
 NARRATION: Teachers of this dance warn against: doing boogaloo with straight legs resulting in a small movement range
+NARRATION: Teachers of this dance warn against: keeping the leg straight during the walkout
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -209,9 +209,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: no flexionar las rodillas
-NARRATION: Teachers of this dance warn against: no calentar el cuello antes de empezar
+NARRATION: Teachers of this dance warn against: thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs
 NARRATION: Teachers of this dance warn against: doing boogaloo with straight legs resulting in a small movement range
+NARRATION: Teachers of this dance warn against: keeping the leg straight during the walkout
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -278,9 +278,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: no flexionar las rodillas
-NARRATION: Teachers of this dance warn against: no calentar el cuello antes de empezar
+NARRATION: Teachers of this dance warn against: thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs
 NARRATION: Teachers of this dance warn against: doing boogaloo with straight legs resulting in a small movement range
+NARRATION: Teachers of this dance warn against: keeping the leg straight during the walkout
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -327,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full
-Cues: 1-2-3-4-5-6-7-8; cha-cha-cha; paso tap; flexiona mais o joelho; a perna est reta; cabea peito cintura e perna
-Common mistakes the studied teachers name: no flexionar las rodillas; no calentar el cuello antes de empezar; doing boogaloo with straight legs resulting in a small movement range; keeping the leg straight during the walkout; thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs
+Cues: cabea peito cintura e perna; flexiona mais o joelho; a perna est reta; 1-2-3-4-5-6-7-8; cha-cha-cha; paso tap
+Common mistakes the studied teachers name: thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs; doing boogaloo with straight legs resulting in a small movement range; keeping the leg straight during the walkout; no flexionar las rodillas; no calentar el cuello antes de empezar
 
 Sources (6): https://en.wikipedia.org/wiki/Boogaloo; https://www.wikidata.org/wiki/Q892958; https://es.wikipedia.org/wiki/Bugalú; https://fr.wikipedia.org/wiki/Boogaloo; https://de.wikipedia.org/wiki/Boogaloo_(Musikstil); https://it.wikipedia.org/wiki/Boogaloo_(genere_musicale)

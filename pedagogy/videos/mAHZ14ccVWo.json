@@ -133,7 +133,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-02T08:56:09Z",
+  "asked_at": "2027-01-01T19:17:44Z",
   "window": {
    "start_s": 1,
    "end_s": 481,
@@ -148,13 +148,13 @@
     "steps": [
      {
       "t": "0:21",
-      "name": "Cake Walk Kick",
+      "name": "Cake walk kicks",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step on left foot, kick right foot across to the left corner; step on right foot, kick left foot across to the right corner",
-      "body": "Hands on hips, facing away from the camera"
+      "feet": "Step on left, kick right across to left corner; step on right, kick left across to right corner",
+      "body": "Hands on hips, then jazz hands"
      }
     ],
-    "pattern": "Alternating side kicks on counts 1 to 8, repeated with hands on hips and then jazz hands.",
+    "pattern": "Two counts of 8 with hands on hips, then two counts of 8 with jazz hands, repeating the step alternately on each foot.",
     "cannot_tell": "",
     "model": "gemini-3.5-flash-lite"
    },
@@ -164,22 +164,22 @@
     "counting": "1-2-3-4-5-6-7-8",
     "steps": [
      {
-      "t": "0:22",
+      "t": "0:21",
       "name": "Step-kick",
       "counts": "1-2",
-      "feet": "Step on left, kick right across to left corner",
+      "feet": "Step on left foot, kick right foot across to the left corner",
       "body": "Hands on hips"
      },
      {
       "t": "0:28",
       "name": "Step-kick",
       "counts": "3-4",
-      "feet": "Step on right, kick left across to right corner",
+      "feet": "Step on right foot, kick left foot across to the right corner",
       "body": "Hands on hips"
      }
     ],
-    "pattern": "The step-kick pattern repeats for 16 counts with hands on hips, then repeats for 16 counts with jazz hands.",
-    "cannot_tell": "The speed of the music is not specified, and the teacher's feet are sometimes partially obscured by the mirror's frame.",
+    "pattern": "The step-kick pattern repeats alternating left and right, with two counts of eight performed with hands on hips, followed by two counts of eight with jazz hands.",
+    "cannot_tell": "The video is clear and the language is English.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

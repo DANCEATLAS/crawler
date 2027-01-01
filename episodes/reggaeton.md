@@ -1,6 +1,6 @@
 # Reggaeton — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Find the dembow pulse: a steady 4/4 kick with a syncopated 'boom-ch-boom-chik' snare.
 NARRATION: Adopt a low, grounded stance with knees slightly bent.
-NARRATION: Count it: 1-2-3-and-4-and-5-6-7-and-8.
+NARRATION: Count it: 1-2-3-4 / 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-and-4-and-5-6-7-and-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4 / 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Tresillo (3+3+2) snare over a steady kick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,17 +120,17 @@ NEEDS: tempo
 NARRATION: Step 1: Find the dembow pulse: a steady 4/4 kick with a syncopated 'boom-ch-boom-chik' snare.
 NARRATION: Step 2: Adopt a low, grounded stance with knees slightly bent.
 NARRATION: Footwork from the sources: Small, rhythmic steps or weight shifts that support hip movement; not footwork-intensive.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Isolate the hips for a rhythmic grinding or 'perreo' motion.
 NARRATION: Step 4: In partner work, the 'follower' leans forward with hands on knees.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-and-4-and-5-6-7-and-8.
+NARRATION: Count-in: 1-2-3-4 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-and-4-and-5-6-7-and-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4 / 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Tresillo (3+3+2) snare over a steady kick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -189,17 +189,17 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The 'leader' stays behind, matching the follower's hip rhythm.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Perreo: A grinding dance where the woman leans forward and the man dances closely behind her.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +218,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-and-4-and-5-6-7-and-8.
+NARRATION: Count-in: 1-2-3-4 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Close-contact partner dancing or informal solo dancing in crowded club settings.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-and-4-and-5-6-7-and-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4 / 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Tresillo (3+3+2) snare over a steady kick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,17 +259,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In partner work, the 'follower' leans forward with hands on knees.
 NARRATION: Step 2: The 'leader' stays behind, matching the follower's hip rhythm.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Perreo: A grinding dance where the woman leans forward and the man dances closely behind her.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,7 +288,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-and-4-and-5-6-7-and-8.
+NARRATION: Count-in: 1-2-3-4 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Close-contact partner dancing or informal solo dancing in crowded club settings.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -327,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 1-2-3-and-4-and-5-6-7-and-8
-Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → half → full
-Cues: go back and forward and circle; stay close to each other; hold the lady so she can know; saca la cadera; cruza el pie; sube la rodilla; got it; super easy; double double; let's do it again; uno y dos y; uno y dos y uno y dos y
+Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
+Counting: 1-2-3-4 / 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: saca la cadera; cruza el pie; sube la rodilla; go back and forward and circle; stay close to each other; hold the lady so she can know; got it; super easy; double double; let's do it again; uno y dos y; uno y dos y uno y dos y
 Common mistakes the studied teachers name: being right in front of each other making movement impossible; not staying close enough for body connection; moving only the shoulders instead of the torso and shoulders together
 
 Sources (6): https://en.wikipedia.org/wiki/Reggaeton; https://www.wikidata.org/wiki/Q202930; https://es.wikipedia.org/wiki/Reguetón; https://fr.wikipedia.org/wiki/Reggaeton; https://pt.wikipedia.org/wiki/Reggaeton; https://de.wikipedia.org/wiki/Reggaeton

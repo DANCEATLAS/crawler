@@ -1,0 +1,126 @@
+{
+ "slug": "new-flamenco",
+ "version": 4,
+ "fingerprint": "b52ec1a419272b44",
+ "asked_at": "2027-01-01T20:37:39Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/New_flamenco",
+   "kind": "encyclopedia",
+   "chars": 9846
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Nuevo_flamenco",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Nouveau_flamenco",
+   "kind": "encyclopedia",
+   "chars": 6368
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Novo_Flamenco",
+   "kind": "encyclopedia",
+   "chars": 3738
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "New flamenco is a musical genre that was born in Spain, starting in the 1980s.",
+   "stands_on": "https://en.wikipedia.org/wiki/New_flamenco",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Nuevo_flamenco",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El Nuevo Flamenco, Jóvenes Flamencos o Fusión Flamenca es un género musical que nació en España, a partir de los años 1980"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "José Antonio Pulpón was the decisive instigator of this fusion.",
+   "stands_on": "https://en.wikipedia.org/wiki/New_flamenco",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Nuevo_flamenco",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "José Antonio Pulpón fue un elemento decisivo en la creación de esta fusión."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Paco de Lucía introduced new instruments, such as the transverse flute and the Peruvian cajon.",
+   "stands_on": "https://en.wikipedia.org/wiki/New_flamenco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Since 2010, Flamenco has been an Intangible Cultural Heritage of Humanity.",
+   "stands_on": "https://en.wikipedia.org/wiki/New_flamenco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ottmar Liebert's 1990 album, Nouveau Flamenco, is considered the work that gave the modern style its name.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Novo_Flamenco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre blends traditional flamenco with various other styles including jazz, rumba, and electronic music.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Novo_Flamenco",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Nuevo_flamenco",
+   "quote": "Introdujo también nuevos instrumentos, como la flauta travesera o el cajón peruano.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Nuevo_flamenco",
+   "quote": "de la fusión entre el flamenco y otros géneros (principalmente jazz, blues, rock y rumba).",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

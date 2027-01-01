@@ -1,0 +1,130 @@
+{
+ "slug": "kontredans",
+ "version": 4,
+ "fingerprint": "b2ab15c553e762f0",
+ "asked_at": "2027-01-01T19:50:52Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kontradans",
+   "kind": "encyclopedia",
+   "chars": 2279
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kontradans",
+   "kind": "encyclopedia",
+   "chars": 2518
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kontradans is creolized dance music formed in the 18th century in Saint-Domingue.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kontradans",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kontradans",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Kontradans, o contradanza franco-haitiana, ​ es música de baile criollizada formada en el siglo XVIII en la colonia francesa de Saint-Domingue ( Haití )"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The contredanse began in English courts and was imported via France.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kontradans",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Drums, poetic song, and antiphonal form transformed the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kontradans",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Planters and enslaved people fled the Haitian Revolution to eastern Cuba.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kontradans",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kontradans",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Un amplio grupo de plantadores de Saint-Domingue, junto con sus esclavos que huyeron de la Revolución Haitiana, se re-asentaron en la antigua Providencia de Oriente, en el este de Cuba"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A five-note quintolet figure became a chief feature of the kontradans.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kontradans",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kontradans",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Una figura musical de cinco notas llamada quintolet ( cinquillo en Cuba y el resto del Caribe hispanohablante) se convirtió en un elemento principal de la kontradans"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers gracefully shift their weight between feet in a fluid movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kontradans",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kontradans",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "presumiblemente porque capturaba la esencia de la naturaleza ligera de la danza donde uno cambia con gracia su peso entre los pies en un movimiento muy fluido, animando la sección final de los kontradans haitianos."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 4,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Kontradans",
+   "quote": "La \"contredanse\", la danza campestre rebautizada en francés como se indica en un libro de danzas de 1710 llamado Recuil de Contredance,​ se originó en las cortes inglesas y fue importada a Haití a través de Francia ( Bretaña ) durante el do",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Kontradans",
+   "quote": "El uso de los tambores, las canciones poéticas, la forma antífona y las imitaciones de la danza de la élite colonial fueron los elementos que ya habían comenzado a transformar la contredanse.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

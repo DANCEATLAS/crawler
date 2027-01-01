@@ -1,0 +1,166 @@
+{
+ "youtube_id": "B6SujCYpXv0",
+ "slug": "reel-scotland",
+ "dance": "Reel",
+ "title": "Learn steps 4 and 5 of “Reel for Atsuko” devised by Branch member Esme Stewart especially for Atsuko",
+ "channel": "RSCDS Edinburgh",
+ "analysed_at": "2027-01-01T19:02:01Z",
+ "url": "https://www.youtube.com/watch?v=B6SujCYpXv0",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions, often repeating sequences to ensure the student understands the rhythm and movement. She uses a combination of verbal cues and physical demonstrations to guide the learner through the dance steps.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the step as a diamond."
+   },
+   {
+    "t": "0:03",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the assembly, change, change step, shoot, coupe, coupe, behind, through sequence."
+   },
+   {
+    "t": "1:04",
+    "segment": "music_practice",
+    "note": "The teacher practices the sequence with music."
+   },
+   {
+    "t": "1:39",
+    "segment": "context",
+    "note": "The teacher explains the diamond shape and the direction of movement."
+   },
+   {
+    "t": "4:32",
+    "segment": "breakdown",
+    "note": "The teacher introduces the slip step to the side and the pas de basque."
+   },
+   {
+    "t": "5:13",
+    "segment": "music_practice",
+    "note": "The teacher practices the slip step and pas de basque sequence with music."
+   }
+  ],
+  "counting_scheme": "assembly-change-change step-shoot-coupe-coupe-behind-through",
+  "cues": [
+   "assembly change change step shoot",
+   "coupe coupe behind through",
+   "slip slip pas de basque"
+  ],
+  "metaphors": [
+   "diamond shape",
+   "zigzag movement"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [
+   "The teacher notes that the last behind-through is not the fourth intermediate, but ready for the second."
+  ],
+  "safety": [
+   "The teacher advises to go round as close as possible with the supporting leg."
+  ],
+  "steps_taught": [
+   {
+    "name": "Diamond",
+    "counts": "",
+    "description": "A sequence of assembly, change, change step, shoot, coupe, coupe, behind, through."
+   },
+   {
+    "name": "Slip step",
+    "counts": "3",
+    "description": "A step to the side followed by a pas de basque."
+   },
+   {
+    "name": "Pas de basque",
+    "counts": "",
+    "description": "A step used in the sequence."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher breaks down the steps into smaller, manageable parts.",
+    "The teacher uses both verbal and physical demonstrations."
+   ],
+   "what_hinders": [
+    "The teacher's instructions can be a bit fast at times."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "And the step four is a diamond."
+   },
+   {
+    "t": "0:28",
+    "text": "So it's a zigzag movement at the moment."
+   },
+   {
+    "t": "1:39",
+    "text": "However, making a diamond."
+   },
+   {
+    "t": "3:25",
+    "text": "And try to imagine the diamond shape."
+   },
+   {
+    "t": "4:33",
+    "text": "And then the last step is a slip step to the side to your right."
+   },
+   {
+    "t": "5:52",
+    "text": "It's hard to do this slower."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the assembly, change, change step, shoot sequence.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 140,
+    "end_s": 150,
+    "topic": "teaching",
+    "observation": "The teacher explains the diamond shape and the direction of movement.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 432,
+    "end_s": 440,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the slip step to the side and the pas de basque.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a 'diamond' metaphor to explain the spatial pattern of the dance."
+ },
+ "attempts": 1
+}

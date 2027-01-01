@@ -2,7 +2,7 @@
  "slug": "uzundara",
  "name": "Uzundara",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:45Z",
  "researched_at": "2026-11-06T17:43:00Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -748,23 +748,23 @@
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror, back",
+   "views used by most teachers: front, back, mirror",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "1-2-3-4",
+   "bir-iki--drd",
+   "saa",
+   "sola",
+   "dayann",
    "sa sol sa",
    "dyidik",
    "frlanrq",
-   "stop",
-   "bir iki uc dord",
-   "eyni qaydada sa trf",
-   "liniz baxn",
    "dayanrq",
    "bir daha",
-   "bir-iki--drd",
-   "saa"
+   "eyni qaydada sa trf",
+   "liniz baxn"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -777,24 +777,19 @@
   ],
   "steps_as_taught": [
    {
+    "name": "Süzmələr (floating steps)",
+    "counts": "1-2-3-4",
+    "description": "Smooth lateral stepping movement with arms extended or moving circularly."
+   },
+   {
+    "name": "Sağa və sola fırlanma (turning right and left)",
+    "counts": "1-2-3-4",
+    "description": "Turning in place while raising arms and stepping."
+   },
+   {
     "name": "Uzundara basic step",
     "counts": "1-2-3-4",
     "description": "A sequence of side-to-side steps with arm movements."
-   },
-   {
-    "name": "Footwork sequence",
-    "counts": "1-2-3-4",
-    "description": "Stepping side to side and turning with lateral steps"
-   },
-   {
-    "name": "Arm movements",
-    "counts": "1-2-3-4",
-    "description": "Graceful circular arm positioning accompanying the feet"
-   },
-   {
-    "name": "Basic step",
-    "counts": "1-2-3-4",
-    "description": "Small lateral steps with circular arm movements."
    },
    {
     "name": "Foot exercise",
@@ -809,14 +804,19 @@
     "t": "1:17"
    },
    {
-    "name": "Süzmələr (floating steps)",
+    "name": "Basic step",
     "counts": "1-2-3-4",
-    "description": "Smooth lateral stepping movement with arms extended or moving circularly."
+    "description": "Small lateral steps with circular arm movements."
    },
    {
-    "name": "Sağa və sola fırlanma (turning right and left)",
+    "name": "Footwork sequence",
     "counts": "1-2-3-4",
-    "description": "Turning in place while raising arms and stepping."
+    "description": "Stepping side to side and turning with lateral steps"
+   },
+   {
+    "name": "Arm movements",
+    "counts": "1-2-3-4",
+    "description": "Graceful circular arm positioning accompanying the feet"
    }
   ]
  },
@@ -838,6 +838,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1f93b7d295f53e54b11a7a9a06973d3524dfb48427f556cfde3da85d72b7cfe4",
+ "input_fingerprint": "3881d67ce90a030ef4be1fe8b0144a24b1350287e0aacdd8f21bb82163c18ba5",
  "hero_checked": "pass"
 }

@@ -1,0 +1,114 @@
+{
+ "slug": "zwiefacher",
+ "version": 4,
+ "fingerprint": "4ffcdfe7e974c3c5",
+ "asked_at": "2027-01-01T18:58:22Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Zwiefacher",
+   "kind": "encyclopedia",
+   "chars": 3632
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Zwiefacher",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Zwiefacher",
+   "kind": "encyclopedia",
+   "chars": 5589
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Zwiefacher is a southern German folk dance with quick tempo and changing beat patterns.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zwiefacher",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first documented use of the word Zwiefach occurred in 1780.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zwiefacher",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Zwiefacher",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le premier usage documenté du mot Zwiefach date de 1780."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Researcher Felix Hoerburger catalogued 112 different Zwiefacher tunes with 474 different names.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zwiefacher",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The couple turns quickly in a closed hold alternating between waltz and Dreher steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zwiefacher",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lyrics were created as a mnemonic device to help learn Zwiefacher melodies.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zwiefacher",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1780 court records in Wolfersdorf, four young farmers were cited for dancing disrespectfully and intertwining legs.",
+   "stands_on": "https://de.wikipedia.org/wiki/Zwiefacher",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The air of Nagelschmied (1740) constitutes the first documentation of danced Zwiefache.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Zwiefacher",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 6,
+   "source": "https://de.wikipedia.org/wiki/Zwiefacher",
+   "quote": "steigende Taktanzahl: Naglschmied (der früheste Beleg für einen Zwiefachen mit Namen, bei dem die Tanzausführung klar ist)",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}

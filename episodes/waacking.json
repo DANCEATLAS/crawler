@@ -2,7 +2,7 @@
  "slug": "waacking",
  "name": "Waacking",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:45Z",
  "researched_at": "2026-11-07T16:11:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -321,9 +321,9 @@
      "duration_s": 60,
      "narration": [
       "Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression",
+      "Teachers of this dance warn against: going outwards instead of staying close to the ears",
       "Teachers of this dance warn against: moving the head while performing the overhead move",
-      "Teachers of this dance warn against: flexing the hands too much",
-      "Teachers of this dance warn against: back should not be bent like that but should be nice and straight"
+      "Teachers of this dance warn against: flexing the hands too much"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -469,9 +469,9 @@
      "duration_s": 60,
      "narration": [
       "Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression",
+      "Teachers of this dance warn against: going outwards instead of staying close to the ears",
       "Teachers of this dance warn against: moving the head while performing the overhead move",
-      "Teachers of this dance warn against: flexing the hands too much",
-      "Teachers of this dance warn against: back should not be bent like that but should be nice and straight"
+      "Teachers of this dance warn against: flexing the hands too much"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -614,9 +614,9 @@
      "duration_s": 60,
      "narration": [
       "Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression",
+      "Teachers of this dance warn against: going outwards instead of staying close to the ears",
       "Teachers of this dance warn against: moving the head while performing the overhead move",
-      "Teachers of this dance warn against: flexing the hands too much",
-      "Teachers of this dance warn against: back should not be bent like that but should be nice and straight"
+      "Teachers of this dance warn against: flexing the hands too much"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -805,23 +805,23 @@
   ],
   "cues": [
    "hit the back of your shoulder",
+   "roll your arm up",
+   "touch your hand to the shoulder",
+   "push it away",
+   "hold the position",
+   "hit the points",
+   "from the start",
    "hit the back of your shoulders",
    "keep your head still",
    "keep your elbows fixed",
    "keep your hands relaxed",
-   "roll it up",
-   "waack out",
-   "roll from your elbows",
-   "this video is mirrored for you to easily follow",
-   "pay attention in all the waacking drills",
-   "practice this a few times",
-   "down"
+   "this video is mirrored for you to easily follow"
   ],
   "common_mistakes": [
+   "going outwards instead of staying close to the ears",
    "moving the head while performing the overhead move",
    "flexing the hands too much",
-   "back should not be bent like that but should be nice and straight",
-   "going outwards instead of staying close to the ears"
+   "back should not be bent like that but should be nice and straight"
   ],
   "segment_order": [
    "intro",
@@ -835,24 +835,25 @@
   ],
   "steps_as_taught": [
    {
+    "name": "Single Arm Roll",
+    "counts": "1-2-3-4",
+    "description": "A rotational arm movement that involves rolling the arm up and hitting the back of the shoulder."
+   },
+   {
+    "name": "side step with arm hits",
+    "counts": "1&2&",
+    "description": "step side left and right with knees; arms strike outward on beats",
+    "t": "3:20"
+   },
+   {
+    "name": "Waacking pose and arm rolls",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
+   },
+   {
     "name": "Bolo / Overhead",
     "counts": "5-6-7-8",
     "description": "Rapid, rotational arm sweeps over the head, hitting the back of the shoulders."
-   },
-   {
-    "name": "single arm roll",
-    "counts": "1",
-    "description": "roll the arm up"
-   },
-   {
-    "name": "waack bolo",
-    "counts": "5-6-7-8",
-    "description": "one arm waacks out while the other does an overhead roll"
-   },
-   {
-    "name": "alternate arm rolls",
-    "counts": "1-2-3-4",
-    "description": "one arm rolls back while the other goes down"
    },
    {
     "name": "Jump and arm roll",
@@ -875,15 +876,14 @@
     "description": "Rapid rotational arm sweeps and overhead arm placements."
    },
    {
-    "name": "side step with arm hits",
-    "counts": "1&2&",
-    "description": "step side left and right with knees; arms strike outward on beats",
-    "t": "3:20"
+    "name": "single arm roll",
+    "counts": "1",
+    "description": "roll the arm up"
    },
    {
-    "name": "Waacking pose and arm rolls",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
+    "name": "waack bolo",
+    "counts": "5-6-7-8",
+    "description": "one arm waacks out while the other does an overhead roll"
    }
   ]
  },
@@ -902,6 +902,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "49283fee9cee50c6b4f0885231f46f571cfb9d1004f2306c4fa9788bfdf194d2",
+ "input_fingerprint": "ef52cbe631bbbd963f2578e2550b74505086e9426a3f45c14d48ca72d101ee26",
  "hero_checked": "pass"
 }

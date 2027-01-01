@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
-  "one_witness": 13,
-  "missing": 15
+  "one_witness": 14,
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -84,25 +84,37 @@
    "state": "one witness",
    "value": [
     {
+     "step": "Cow Tail (Fan)",
+     "counts": "1-2-3",
+     "teacher": "Secrets of Solo",
+     "lesson": "-WaqcwsLhoY"
+    },
+    {
+     "step": "Happy Feet",
+     "counts": "1 and",
+     "teacher": "Secrets of Solo",
+     "lesson": "007zckR5mxo"
+    },
+    {
+     "step": "Rond Turn",
+     "counts": "1-2-3-4",
+     "teacher": "Secrets of Solo",
+     "lesson": "0AeCQy4M2l8"
+    },
+    {
+     "step": "Squat Charleston",
+     "counts": "1-8",
+     "teacher": "Secrets of Solo",
+     "lesson": "EBd5cb4Cqfc"
+    },
+    {
+     "step": "charleston step",
+     "counts": "2-ba-ki-ti-ki-ka",
+     "teacher": "Secrets of Solo",
+     "lesson": "H2N24yPRLCs"
+    },
+    {
      "step": "Basic Charleston step",
-     "counts": "5-6-7-8",
-     "teacher": "Secrets of Solo",
-     "lesson": "Q26yEnuqAj4"
-    },
-    {
-     "step": "Charleston Kicks",
-     "counts": "5-6-7-8",
-     "teacher": "Secrets of Solo",
-     "lesson": "Q26yEnuqAj4"
-    },
-    {
-     "step": "Kick Step",
-     "counts": "5-6-7-8",
-     "teacher": "Secrets of Solo",
-     "lesson": "Q26yEnuqAj4"
-    },
-    {
-     "step": "Charleston with Twist",
      "counts": "5-6-7-8",
      "teacher": "Secrets of Solo",
      "lesson": "Q26yEnuqAj4"
@@ -202,6 +214,18 @@
    "state": "one witness",
    "value": [
     {
+     "call": "changing the weight",
+     "teachers": 1
+    },
+    {
+     "call": "explore that step",
+     "teachers": 1
+    },
+    {
+     "call": "improvise",
+     "teachers": 1
+    },
+    {
      "call": "Keep the bounce",
      "teachers": 1
     },
@@ -210,7 +234,23 @@
      "teachers": 1
     },
     {
-     "call": "Shake your shoes",
+     "call": "kick step",
+     "teachers": 1
+    },
+    {
+     "call": "open up",
+     "teachers": 1
+    },
+    {
+     "call": "Open up default",
+     "teachers": 1
+    },
+    {
+     "call": "Reach for me",
+     "teachers": 1
+    },
+    {
+     "call": "Run, run, rond",
      "teachers": 1
     }
    ],
@@ -222,7 +262,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "placement of your knee around your body instead of right behind your other knee",
+     "teacher": "Secrets of Solo"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -240,5 +289,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2027-01-01"
 }

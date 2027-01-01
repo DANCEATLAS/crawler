@@ -1,6 +1,6 @@
 # Hopak — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; posture, arms and hands
 
@@ -132,9 +132,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles
 NARRATION: Teachers of this dance warn against: dancing with curved back
 NARRATION: Teachers of this dance warn against: looking down at feet
+NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -200,9 +200,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles
 NARRATION: Teachers of this dance warn against: dancing with curved back
 NARRATION: Teachers of this dance warn against: looking down at feet
+NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -267,9 +267,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles
 NARRATION: Teachers of this dance warn against: dancing with curved back
 NARRATION: Teachers of this dance warn against: looking down at feet
+NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -316,7 +316,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 10
-Cues: cross our right foot over; bring up our left knee; cross our left foot over; bring up our right knee; toe and rotate heel; step together; kick to the side; move your left foot; squat like you normally would; always straight back; always look in front of you
-Common mistakes the studied teachers name: the teacher warns against training on hard surfaces to prevent broken ankles; dancing with curved back; looking down at feet; blocking space between knees and stomach with hands
+Cues: always straight back; always look in front of you; cross our right foot over; bring up our left knee; cross our left foot over; bring up our right knee; toe and rotate heel; step together; kick to the side; move your left foot; squat like you normally would
+Common mistakes the studied teachers name: dancing with curved back; looking down at feet; blocking space between knees and stomach with hands; the teacher warns against training on hard surfaces to prevent broken ankles
 
 Sources (2): https://en.wikipedia.org/wiki/Hopak; https://archive.org/details/voropaj

@@ -178,5 +178,74 @@
   ],
   "distinctive_method": "The teacher emphasizes a 'vacuum' hand grip technique, treating the palm as a suction cup for increased floor stability."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2027-01-01T20:16:17Z",
+  "window": {
+   "start_s": 8,
+   "end_s": 488,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:13",
+      "name": "Basic Airbaby position",
+      "counts": "",
+      "feet": "Right knee tucked onto right elbow, right foot lifted, left leg extended back on toes",
+      "body": "Hands on the floor, upper body leaning forward over the arms"
+     },
+     {
+      "t": "2:33",
+      "name": "Scorpion Leg Variation",
+      "counts": "",
+      "feet": "Back leg raised high in a scorpion/figure-four shape",
+      "body": "Body weight supported on hands and head/elbow, maintaining the airbaby balance"
+     }
+    ],
+    "pattern": "Hold the airbaby freeze position and practice transitions with variations.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:13",
+      "name": "Airbaby position",
+      "counts": "",
+      "feet": "Right knee bent and placed on the right elbow, left leg extended straight back",
+      "body": "Hands on the floor, weight supported on the right elbow and both hands"
+     },
+     {
+      "t": "2:23",
+      "name": "Scorpion variation",
+      "counts": "",
+      "feet": "Right knee bent on the right elbow, left leg lifted and bent behind the body",
+      "body": "Head on the floor for balance, hands on the floor"
+     },
+     {
+      "t": "3:22",
+      "name": "Scorpion variation with leg extension",
+      "counts": "",
+      "feet": "Right knee bent on the right elbow, left leg extended straight out to the side",
+      "body": "Head on the floor for balance, hands on the floor"
+     }
+    ],
+    "pattern": "The steps are variations of the Airbaby pose, starting from a basic position and adding leg movements.",
+    "cannot_tell": "The speed of the movement and the exact rhythm are not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

@@ -2,7 +2,7 @@
  "slug": "gumboot",
  "name": "Gumboot",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-13T01:52:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -280,7 +280,7 @@
       "Footwork from the sources: Stomping, heel strikes, and weight shifts executing precise syncopated patterns in rubber boots."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -422,7 +422,7 @@
       "Step 2: Slap the outer right boot calf with the open palm of the right hand."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -567,7 +567,7 @@
       "Step 2: Execute a synchronized double stomp (right-left) to establish a baseline meter."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -763,27 +763,41 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back",
-   "tempo progression: slow → full"
+   "tempo progression: slow → full",
+   "repetitions per step: about 2"
   ],
   "cues": [
+   "ha-ho-ha",
+   "d-d-d",
    "hosaka",
    "double double",
-   "and out and out and in and in"
+   "and out and out and in and in",
+   "right clap clap left",
+   "double",
+   "one two three",
+   "back front front front"
   ],
   "common_mistakes": [],
   "segment_order": [
+   "full_demo",
    "intro",
    "warmup",
    "breakdown",
+   "follow_along",
    "slow_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Gumboot basic step",
+    "counts": "rhythmic",
+    "description": "A sequence of rhythmic slaps against the calf, thigh, and boot soles paired with heavy heel stamps."
+   },
    {
     "name": "Step 1",
     "counts": "5-6-7-8",
@@ -808,6 +822,26 @@
     "name": "Step 5",
     "counts": "5-6-7-8",
     "description": "Alternating side boot slaps in squat position."
+   },
+   {
+    "name": "First step",
+    "counts": "5-6-7-8",
+    "description": "Right stamp, double clap, left stamp, alternating clap and stamp."
+   },
+   {
+    "name": "Second step",
+    "counts": "5-6-7-8",
+    "description": "Same sequence starting on the left foot."
+   },
+   {
+    "name": "Third step",
+    "counts": "5-6-7-8",
+    "description": "Double start on the right followed by the same sequence."
+   },
+   {
+    "name": "Fourth step",
+    "counts": "5-6-7-8",
+    "description": "First step variation finishing differently with right-left-right stepping."
    }
   ]
  },
@@ -828,6 +862,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2e638870df2c70197dc35327b5c2f98b3d83a4a5cdab25856ae5b0117c4b679c",
+ "input_fingerprint": "3f45a0c25253876f81b883053dd1a28e8093aacc0c113e0def62d2fb32433e59",
  "hero_checked": null
 }

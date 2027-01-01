@@ -1,6 +1,6 @@
 # Bachata (dance) — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step left foot to the left side (count 1)
 NARRATION: Step right foot next to left foot (count 2)
-NARRATION: Count it: 5-6-7-8 / 1-2-3-tap.
+NARRATION: Count it: 1-2-3-mark-5-6-7-mark.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-tap. The meter is 4/4.
+NARRATION: Count: 1-2-3-mark-5-6-7-mark. The meter is 4/4.
 NARRATION: Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,14 +123,14 @@ NARRATION: Footwork from the sources: Side-to-side chassé steps or compact box 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
+COUNTS: 1-2-3-mark-5-6-7-mark · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot to the left side (count 3)
 NARRATION: Step 4: Tap right toe next to left foot with a hip check (count 4)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
+COUNTS: 1-2-3-mark-5-6-7-mark · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-tap.
+NARRATION: Count-in: 1-2-3-mark-5-6-7-mark.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-tap. The meter is 4/4.
+NARRATION: Count: 1-2-3-mark-5-6-7-mark. The meter is 4/4.
 NARRATION: Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 2: Step left foot next to right foot (count 6)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
+COUNTS: 1-2-3-mark-5-6-7-mark · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right foot to the right side (count 7)
@@ -202,7 +202,7 @@ NARRATION: Box Step (Paso de Caja): Authentic Dominican basic step moving side, 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
+COUNTS: 1-2-3-mark-5-6-7-mark · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -221,7 +221,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-tap.
+NARRATION: Count-in: 1-2-3-mark-5-6-7-mark.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner couple dance; stays within a small spatial footprint, moving in tight circles, lateral side-to-side lines, or compact box shapes on the social floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -251,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-tap. The meter is 4/4.
+NARRATION: Count: 1-2-3-mark-5-6-7-mark. The meter is 4/4.
 NARRATION: Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,14 +264,14 @@ NARRATION: Step 2: Tap left toe next to right foot with a hip check (count 8)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
+COUNTS: 1-2-3-mark-5-6-7-mark · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Body Wave: A fluid upper-torso oscillation moving through chest and hips, popular in Bachata Sensual.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
+COUNTS: 1-2-3-mark-5-6-7-mark · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,7 +290,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-tap.
+NARRATION: Count-in: 1-2-3-mark-5-6-7-mark.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner couple dance; stays within a small spatial footprint, moving in tight circles, lateral side-to-side lines, or compact box shapes on the social floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 5-6-7-8 / 1-2-3-tap
+Counting: 1-2-3-mark-5-6-7-mark
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: 1 2 3 tap; 5 6 7 tap; figure 8 for the hips; marcar; izquierda derecha izquierda y marca; derecha izquierda derecha y marca; el peso al suelo; abre cierra abre tap; ancho de tus hombros; lado a lado siempre
+Cues: marcar; izquierda derecha izquierda y marca; derecha izquierda derecha y marca; el peso al suelo; abre cierra abre tap; ancho de tus hombros; lado a lado siempre; 1 2 3 tap; 5 6 7 tap; figure 8 for the hips
 Common mistakes the studied teachers name: having weight up instead of on the floor which restricts hip movement; levantar demasiado las piernas en el tap; mover el torso en vez de solo la cadera
 
 Sources (5): https://en.wikipedia.org/wiki/Bachata_(dance); https://www.wikidata.org/wiki/Q12414569; https://es.wikipedia.org/wiki/Bachata_(baile); https://fr.wikipedia.org/wiki/Bachata_(danse); https://de.wikipedia.org/wiki/Bachata

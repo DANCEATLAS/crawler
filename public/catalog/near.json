@@ -10822,15 +10822,15 @@
      ]
     },
     {
-     "slug": "the-chicken",
-     "name": "The Chicken",
+     "slug": "breaking",
+     "name": "Breaking",
      "score": 2.39,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
       "same meter",
-      "shared instruments: drum, electric guitar",
+      "shared instruments: brass section, drum",
       "both danced alone"
      ]
     }
@@ -11081,8 +11081,8 @@
      ]
     },
     {
-     "slug": "varsovienne",
-     "name": "Varsovienne",
+     "slug": "musette",
+     "name": "Musette (bal-musette)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -11092,10 +11092,10 @@
      ]
     },
     {
-     "slug": "musette",
-     "name": "Musette (bal-musette)",
+     "slug": "varsovienne",
+     "name": "Varsovienne",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -12450,24 +12450,24 @@
     {
      "slug": "kuchipudi-india",
      "name": "Kuchipudi",
-     "score": 6.0,
+     "score": 5.71,
      "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same country",
-      "shared instruments: cymbal, flute, mridangam, tambura"
+      "shared instruments: flute, mridangam, tambura, veena"
      ]
     },
     {
      "slug": "kuchipudi",
      "name": "Kuchipudi",
-     "score": 5.5,
+     "score": 5.21,
      "ready": false,
      "why": [
       "siblings: they grew from one root",
       "same country",
       "same family of dances",
-      "shared instruments: cymbal, flute, mridangam, tambura"
+      "shared instruments: flute, mridangam, tambura, veena"
      ]
     },
     {
@@ -12540,10 +12540,16 @@
      "state": "active_ready"
     },
     {
-     "name": "Sadir",
-     "relation": "parent",
-     "slug": null,
-     "state": null
+     "name": "Mohiniyattam",
+     "relation": "sibling",
+     "slug": "mohiniyattam",
+     "state": "story_ready_teaching_withheld"
+    },
+    {
+     "name": "Kathak",
+     "relation": "variant",
+     "slug": "kathak",
+     "state": "teaching_withheld"
     }
    ]
   },
@@ -16707,19 +16713,6 @@
      ]
     },
     {
-     "slug": "breaking",
-     "name": "Breaking",
-     "score": 2.43,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: bass guitar, turntable",
-      "both danced alone"
-     ]
-    },
-    {
      "slug": "batusi",
      "name": "Batusi",
      "score": 2.43,
@@ -16743,6 +16736,18 @@
       "same meter",
       "shared instruments: bass guitar, drum",
       "both danced alone"
+     ]
+    },
+    {
+     "slug": "moshing",
+     "name": "moshing",
+     "score": 2.13,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bass guitar, drum"
      ]
     }
    ],
@@ -16841,19 +16846,6 @@
      ]
     },
     {
-     "slug": "breaking",
-     "name": "Breaking",
-     "score": 2.43,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: bass guitar, turntable",
-      "both danced alone"
-     ]
-    },
-    {
      "slug": "batusi",
      "name": "Batusi",
      "score": 2.43,
@@ -16878,6 +16870,18 @@
       "shared instruments: bass guitar, drum",
       "both danced alone"
      ]
+    },
+    {
+     "slug": "moshing",
+     "name": "moshing",
+     "score": 2.4,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bass guitar, drum, synthesizer"
+     ]
     }
    ],
    "named": [
@@ -16897,9 +16901,9 @@
   },
   "breaking": {
    "entry": {
-    "score": 72,
+    "score": 60,
     "because": [
-     "its profile says of its difficulty: intermediate",
+     "its profile says of its difficulty: advanced",
      "no partner is needed",
      "a lesson was found",
      "three lessons or more were found",
@@ -16910,28 +16914,29 @@
    },
    "near": [
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
-     "score": 5.5,
+     "slug": "locking",
+     "name": "Locking",
+     "score": 5.6,
      "ready": false,
      "why": [
-      "Breaking grew out of it",
-      "one is a variant of the other",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "history-of-hip-hop-dance",
-     "name": "History of hip-hop dance",
-     "score": 5.4,
-     "ready": false,
-     "why": [
-      "Breaking grew out of it",
+      "siblings: they grew from one root",
       "same country",
       "same family of dances",
       "same meter",
-      "shared instruments: bass guitar, drum machine, turntable"
+      "shared instruments: brass section, drum, electric bas",
+      "both danced alone"
+     ]
+    },
+    {
+     "slug": "uprock",
+     "name": "Uprock",
+     "score": 4.8,
+     "ready": false,
+     "why": [
+      "one influenced the other",
+      "same country",
+      "same family of dances",
+      "both danced alone"
      ]
     },
     {
@@ -16947,15 +16952,37 @@
      ]
     },
     {
+     "slug": "history-of-hip-hop-dance",
+     "name": "History of hip-hop dance",
+     "score": 4.8,
+     "ready": false,
+     "why": [
+      "Breaking grew out of it",
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "hip-hop-dance",
      "name": "Hip-Hop Dance",
-     "score": 4.75,
+     "score": 4.5,
      "ready": true,
      "why": [
       "it grew out of Breaking",
       "same country",
-      "same family of dances",
-      "shared instruments: turntable"
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
+     "score": 4.5,
+     "ready": false,
+     "why": [
+      "one is a variant of the other",
+      "same country",
+      "same family of dances"
      ]
     },
     {
@@ -16979,43 +17006,25 @@
       "same family of dances",
       "both danced alone"
      ]
-    },
-    {
-     "slug": "flexing",
-     "name": "Flexing",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
-      "same country",
-      "same family of dances",
-      "both danced alone"
-     ]
-    },
-    {
-     "slug": "vogueing",
-     "name": "Vogueing",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on Breaking's page",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
     }
    ],
    "named": [
     {
-     "name": "Hip-hop",
-     "relation": "parent",
-     "slug": "hip-hop",
+     "name": "Uprock",
+     "relation": "influence",
+     "slug": "uprock",
      "state": "building"
     },
     {
      "name": "Popping",
      "relation": "sibling",
      "slug": "popping",
+     "state": "building"
+    },
+    {
+     "name": "Locking",
+     "relation": "sibling",
+     "slug": "locking",
      "state": "building"
     }
    ]
@@ -18086,8 +18095,8 @@
      ]
     },
     {
-     "slug": "samba-de-roda-brazil",
-     "name": "Samba de Roda",
+     "slug": "frevo",
+     "name": "Frevo",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -18096,10 +18105,10 @@
      ]
     },
     {
-     "slug": "frevo",
-     "name": "Frevo",
+     "slug": "samba-de-roda-brazil",
+     "name": "Samba de Roda",
      "score": 1.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances"
@@ -21450,7 +21459,7 @@
      "slug": "frevo",
      "name": "Frevo",
      "score": 4.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "it grew out of Capoeira",
       "same country"
@@ -21650,8 +21659,8 @@
      ]
     },
     {
-     "slug": "samba-de-roda-brazil",
-     "name": "Samba de Roda",
+     "slug": "frevo",
+     "name": "Frevo",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -21661,10 +21670,10 @@
      ]
     },
     {
-     "slug": "frevo",
-     "name": "Frevo",
+     "slug": "samba-de-roda-brazil",
+     "name": "Samba de Roda",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -23798,6 +23807,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -23813,17 +23833,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -24696,6 +24705,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -24720,17 +24740,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -25492,10 +25501,12 @@
   },
   "cheraw": {
    "entry": {
-    "score": 15,
+    "score": 40,
     "because": [
      "its profile says of its difficulty: advanced",
-     "a lesson was found"
+     "a lesson was found",
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -27203,6 +27214,16 @@
      ]
     },
     {
+     "slug": "frevo",
+     "name": "Frevo",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "samba-de-roda-brazil",
      "name": "Samba de Roda",
      "score": 1.5,
@@ -27217,16 +27238,6 @@
      "name": "Xaxado",
      "score": 1.5,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "frevo",
-     "name": "Frevo",
-     "score": 1.5,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances"
@@ -27312,6 +27323,16 @@
      ]
     },
     {
+     "slug": "frevo",
+     "name": "Frevo",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "samba-de-roda-brazil",
      "name": "Samba de Roda",
      "score": 1.5,
@@ -27326,16 +27347,6 @@
      "name": "Xaxado",
      "score": 1.5,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "frevo",
-     "name": "Frevo",
-     "score": 1.5,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances"
@@ -30796,6 +30807,18 @@
      ]
     },
     {
+     "slug": "hungarian-dance",
+     "name": "Hungarian dance",
+     "score": 4.8,
+     "ready": false,
+     "why": [
+      "Csardas grew out of it",
+      "same country",
+      "same family of dances",
+      "both danced in a pair"
+     ]
+    },
+    {
      "slug": "ugros",
      "name": "Ugros",
      "score": 4.5,
@@ -30815,18 +30838,6 @@
       "siblings: they grew from one root",
       "same country",
       "same family of dances"
-     ]
-    },
-    {
-     "slug": "hungarian-dance",
-     "name": "Hungarian dance",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
-      "same country",
-      "same family of dances",
-      "both danced in a pair"
      ]
     },
     {
@@ -32136,8 +32147,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -32182,10 +32193,12 @@
   },
   "dance-in-thailand": {
    "entry": {
-    "score": 42,
+    "score": 62,
     "because": [
      "its profile says of its difficulty: intermediate",
      "a lesson was found",
+     "three lessons or more were found",
+     "a lesson is made for beginners",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -33603,6 +33616,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -33627,17 +33651,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -33953,6 +33966,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -33977,17 +34001,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -34195,6 +34208,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -34219,17 +34243,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -34598,6 +34611,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -34622,17 +34646,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -35314,8 +35327,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -41712,12 +41725,14 @@
   },
   "frevo": {
    "entry": {
-    "score": 35,
+    "score": 60,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
      "a lesson was found",
-     "three lessons or more were found"
+     "three lessons or more were found",
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -41900,8 +41915,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -41911,8 +41926,8 @@
      ]
     },
     {
-     "slug": "oyilattam",
-     "name": "Oyilattam",
+     "slug": "matki-dance",
+     "name": "Matki Dance",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -42462,6 +42477,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -42486,17 +42512,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -43896,8 +43911,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -43907,8 +43922,8 @@
      ]
     },
     {
-     "slug": "oyilattam",
-     "name": "Oyilattam",
+     "slug": "matki-dance",
+     "name": "Matki Dance",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -45402,7 +45417,7 @@
      "name": "Kebagh",
      "relation": "sibling",
      "slug": "kebagh-dance",
-     "state": "teaching_withheld"
+     "state": "story_ready_teaching_withheld"
     },
     {
      "name": "Melinting",
@@ -46053,6 +46068,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -46077,17 +46103,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -47155,6 +47170,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -47170,17 +47196,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -48808,6 +48823,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -48832,17 +48858,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -50896,13 +50911,12 @@
     {
      "slug": "breaking",
      "name": "Breaking",
-     "score": 4.75,
+     "score": 4.5,
      "ready": false,
      "why": [
       "Hip-Hop Dance grew out of it",
       "same country",
-      "same family of dances",
-      "shared instruments: turntable"
+      "same family of dances"
      ]
     },
     {
@@ -51004,10 +51018,9 @@
     {
      "slug": "breaking",
      "name": "Breaking",
-     "score": 5.5,
+     "score": 4.5,
      "ready": false,
      "why": [
-      "it grew out of Hip Hop Dance",
       "one is a variant of the other",
       "same country",
       "same family of dances"
@@ -51375,14 +51388,13 @@
     {
      "slug": "breaking",
      "name": "Breaking",
-     "score": 5.4,
+     "score": 4.8,
      "ready": false,
      "why": [
       "it grew out of History of hip-hop dance",
       "same country",
       "same family of dances",
-      "same meter",
-      "shared instruments: bass guitar, drum machine, turntable"
+      "same meter"
      ]
     },
     {
@@ -51690,6 +51702,19 @@
      ]
     },
     {
+     "slug": "breaking",
+     "name": "Breaking",
+     "score": 2.39,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: brass section, drum",
+      "both danced alone"
+     ]
+    },
+    {
      "slug": "the-chicken",
      "name": "The Chicken",
      "score": 2.39,
@@ -51700,18 +51725,6 @@
       "same meter",
       "shared instruments: drum, electric guitar",
       "both danced alone"
-     ]
-    },
-    {
-     "slug": "twist-dance",
-     "name": "Twist (dance)",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: bass guitar, drum, electric guitar"
      ]
     }
    ],
@@ -54277,9 +54290,9 @@
   },
   "hungarian-dance": {
    "entry": {
-    "score": 30,
+    "score": 42,
     "because": [
-     "its profile says of its difficulty: advanced",
+     "its profile says of its difficulty: intermediate",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -54287,43 +54300,32 @@
    },
    "near": [
     {
-     "slug": "schuhplattler",
-     "name": "Schuhplattler",
-     "score": 3.8,
-     "ready": true,
-     "why": [
-      "one is a variant of the other",
-      "same family of dances",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "csardas",
      "name": "Csardas",
-     "score": 3.8,
+     "score": 4.8,
      "ready": false,
      "why": [
-      "listed as related on Hungarian dance's page",
+      "it grew out of Hungarian dance",
       "same country",
       "same family of dances",
       "both danced in a pair"
      ]
     },
     {
-     "slug": "ugros",
-     "name": "Ugros",
-     "score": 3.8,
+     "slug": "verbunk",
+     "name": "Verbunk",
+     "score": 4.8,
      "ready": false,
      "why": [
-      "listed as related on Hungarian dance's page",
+      "it grew out of Hungarian dance",
       "same country",
       "same family of dances",
       "same meter"
      ]
     },
     {
-     "slug": "verbunk",
-     "name": "Verbunk",
+     "slug": "ugros",
+     "name": "Ugros",
      "score": 3.8,
      "ready": false,
      "why": [
@@ -54379,20 +54381,44 @@
       "same meter",
       "both danced in a pair"
      ]
+    },
+    {
+     "slug": "bailarico",
+     "name": "Bailarico",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
     {
-     "name": "Schuhplattler",
-     "relation": "variant",
-     "slug": "schuhplattler",
-     "state": "active_ready"
+     "name": "Csárdás",
+     "relation": "child",
+     "slug": "csardas",
+     "state": "building"
     },
     {
-     "name": "Balkan chain dances",
-     "relation": "influence",
-     "slug": null,
-     "state": null
+     "name": "Verbunk",
+     "relation": "child",
+     "slug": "verbunk",
+     "state": "building"
+    },
+    {
+     "name": "Legényes",
+     "relation": "variant",
+     "slug": "legenyes",
+     "state": "not_published"
+    },
+    {
+     "name": "Karikázó",
+     "relation": "variant",
+     "slug": "karikz",
+     "state": "not_published"
     }
    ]
   },
@@ -57590,7 +57616,7 @@
      "slug": "musette",
      "name": "Musette (bal-musette)",
      "score": 5.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "Java grew out of it",
@@ -57684,7 +57710,7 @@
      "name": "Valse-musette",
      "relation": "variant",
      "slug": "musette",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Mazurka",
@@ -58382,6 +58408,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -58397,17 +58434,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -58701,6 +58727,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -58716,17 +58753,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -61276,6 +61302,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -61300,17 +61337,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -61674,8 +61700,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -61771,8 +61797,8 @@
      ]
     },
     {
-     "slug": "lezim",
-     "name": "Lezim",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -61781,8 +61807,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "lezim",
+     "name": "Lezim",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -61908,6 +61934,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -61932,17 +61969,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -62602,6 +62628,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -62626,17 +62663,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -63065,8 +63091,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -63204,8 +63230,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -66067,7 +66093,7 @@
      "slug": "cheraw",
      "name": "Cheraw (Bamboo dance)",
      "score": 4.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "named together for their region",
       "same country"
@@ -66079,7 +66105,7 @@
      "name": "Cheraw",
      "relation": "shares_region",
      "slug": "cheraw",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -66138,6 +66164,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -66169,17 +66206,6 @@
       "same family of dances",
       "same meter",
       "shared instruments: clapping"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
      ]
     }
    ],
@@ -66780,7 +66806,7 @@
      "name": "Pahatha Rata Natum",
      "relation": "same_region",
      "slug": "dance-in-sri-lanka",
-     "state": "teaching_withheld"
+     "state": "story_ready_teaching_withheld"
     }
    ]
   },
@@ -66849,6 +66875,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -66864,17 +66901,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -66985,8 +67011,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -68276,8 +68302,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -72048,6 +72074,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -72083,17 +72120,6 @@
     {
      "slug": "bihu-dance",
      "name": "Bihu",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "chari-dance",
-     "name": "Chari Dance",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -74406,6 +74432,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -74430,17 +74467,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -74942,6 +74968,20 @@
      ]
     },
     {
+     "slug": "breaking",
+     "name": "Breaking",
+     "score": 5.6,
+     "ready": false,
+     "why": [
+      "siblings: they grew from one root",
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: brass section, drum, electric bas",
+      "both danced alone"
+     ]
+    },
+    {
      "slug": "breaking-bboying",
      "name": "Breaking (B-boying)",
      "score": 5.1,
@@ -74998,18 +75038,6 @@
       "same country",
       "same family of dances",
       "same meter",
-      "both danced alone"
-     ]
-    },
-    {
-     "slug": "jerkin",
-     "name": "Jerkin'",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on Locking's page",
-      "same country",
-      "same family of dances",
       "both danced alone"
      ]
     }
@@ -75704,7 +75732,7 @@
      "slug": "frevo",
      "name": "Frevo",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -76239,7 +76267,7 @@
      "slug": "frevo",
      "name": "Frevo",
      "score": 4.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "they share music",
       "same country"
@@ -76297,7 +76325,7 @@
      "name": "Frevo",
      "relation": "shares_music",
      "slug": "frevo",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Bate-pau",
@@ -76340,7 +76368,7 @@
      "slug": "frevo",
      "name": "Frevo",
      "score": 4.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "one influenced the other",
       "same country"
@@ -76358,7 +76386,7 @@
      "name": "Frevo",
      "relation": "influence",
      "slug": "frevo",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -76390,7 +76418,7 @@
      "slug": "frevo",
      "name": "Frevo",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Maculelê's page",
       "same country"
@@ -78796,7 +78824,7 @@
      "slug": "frevo",
      "name": "Frevo",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on its page",
       "same country"
@@ -78826,7 +78854,7 @@
      "name": "Poorakkali",
      "relation": "parent",
      "slug": "poorakkali",
-     "state": "teaching_withheld"
+     "state": "story_ready_teaching_withheld"
     },
     {
      "name": "Kalaripayattu",
@@ -79008,6 +79036,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -79023,17 +79062,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -83079,20 +83107,21 @@
      ]
     },
     {
+     "slug": "breaking",
+     "name": "Breaking",
+     "score": 1.55,
+     "ready": false,
+     "why": [
+      "same country",
+      "shared instruments: drum, percussion",
+      "both danced alone"
+     ]
+    },
+    {
      "slug": "tap-dance-usa",
      "name": "Tap dance",
      "score": 1.5,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "contact-improvisation",
-     "name": "Contact Improvisation",
-     "score": 1.5,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances"
@@ -85824,11 +85853,12 @@
   },
   "musette": {
    "entry": {
-    "score": 42,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
      "a lesson was found",
-     "its steps are on record with counts"
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -86182,6 +86212,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -86197,17 +86238,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -86716,8 +86746,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -86871,6 +86901,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -86895,17 +86936,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -90368,6 +90398,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -90381,17 +90422,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -90598,6 +90628,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -90622,17 +90663,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -94297,6 +94327,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -94321,17 +94362,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -95583,6 +95613,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -95598,17 +95639,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -95913,6 +95943,17 @@
      ]
     },
     {
+     "slug": "frevo",
+     "name": "Frevo",
+     "score": 3.8,
+     "ready": true,
+     "why": [
+      "one influenced the other",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "gato-artform",
      "name": "Gato (artform)",
      "score": 3.8,
@@ -95930,17 +95971,6 @@
      "ready": true,
      "why": [
       "siblings: they grew from one root",
-      "same family of dances",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "biguine-martinique",
-     "name": "Biguine (Martinique)",
-     "score": 3.8,
-     "ready": true,
-     "why": [
-      "one influenced the other",
       "same family of dances",
       "both danced in a pair"
      ]
@@ -98801,8 +98831,8 @@
      ]
     },
     {
-     "slug": "oyilattam",
-     "name": "Oyilattam",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -98812,10 +98842,10 @@
      ]
     },
     {
-     "slug": "bhangra",
-     "name": "Bhangra",
+     "slug": "oyilattam",
+     "name": "Oyilattam",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -102519,8 +102549,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -102530,8 +102560,8 @@
      ]
     },
     {
-     "slug": "oyilattam",
-     "name": "Oyilattam",
+     "slug": "matki-dance",
+     "name": "Matki Dance",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -103804,7 +103834,7 @@
      "slug": "frevo",
      "name": "Frevo",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -106125,17 +106155,6 @@
      ]
     },
     {
-     "slug": "hungarian-dance",
-     "name": "Hungarian dance",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same family of dances",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "zwiefacher",
      "name": "Zwiefacher",
      "score": 3.8,
@@ -106191,6 +106210,16 @@
     {
      "slug": "verbunk",
      "name": "Verbunk",
+     "score": 3.5,
+     "ready": false,
+     "why": [
+      "one influenced the other",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "verbunkos",
+     "name": "Verbunkos",
      "score": 3.5,
      "ready": false,
      "why": [
@@ -111885,6 +111914,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -111900,17 +111940,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -114263,8 +114292,8 @@
      ]
     },
     {
-     "slug": "samba-de-roda-brazil",
-     "name": "Samba de Roda",
+     "slug": "frevo",
+     "name": "Frevo",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -114273,10 +114302,10 @@
      ]
     },
     {
-     "slug": "frevo",
-     "name": "Frevo",
+     "slug": "samba-de-roda-brazil",
+     "name": "Samba de Roda",
      "score": 1.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances"
@@ -118740,15 +118769,16 @@
      ]
     },
     {
-     "slug": "breakaway",
-     "name": "Breakaway",
-     "score": 2.23,
+     "slug": "breaking",
+     "name": "Breaking",
+     "score": 2.35,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
       "same meter",
-      "shared instruments: drum, saxophone, trumpet"
+      "shared instruments: drum, electric bas",
+      "both danced alone"
      ]
     }
    ],
@@ -119634,8 +119664,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -119939,6 +119969,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -119963,17 +120004,6 @@
     {
      "slug": "bhangra",
      "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bihu-dance",
-     "name": "Bihu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -120018,6 +120048,16 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 3.5,
+     "ready": true,
+     "why": [
+      "named together for their region",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "carinosa",
      "name": "Cariñosa",
      "score": 3.5,
@@ -120025,16 +120065,6 @@
      "why": [
       "listed as related on Tinikling's page",
       "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "cheraw",
-     "name": "Cheraw (Bamboo dance)",
-     "score": 3.5,
-     "ready": false,
-     "why": [
-      "named together for their region",
       "same family of dances"
      ]
     },
@@ -120095,7 +120125,7 @@
      "name": "Cheraw",
      "relation": "shares_region",
      "slug": "cheraw",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Magunatip",
@@ -120142,7 +120172,7 @@
      "slug": "cheraw",
      "name": "Cheraw (Bamboo dance)",
      "score": 4.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "siblings: they grew from one root",
@@ -120210,7 +120240,7 @@
      "name": "Cheraw",
      "relation": "sibling",
      "slug": "cheraw",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Magunatip",
@@ -120648,6 +120678,17 @@
      ]
     },
     {
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.8,
@@ -120663,17 +120704,6 @@
      "name": "Oyilattam",
      "score": 1.8,
      "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "bhangra",
-     "name": "Bhangra",
-     "score": 1.8,
-     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -125840,6 +125870,18 @@
      ]
     },
     {
+     "slug": "breaking",
+     "name": "Breaking",
+     "score": 4.8,
+     "ready": false,
+     "why": [
+      "one influenced the other",
+      "same country",
+      "same family of dances",
+      "both danced alone"
+     ]
+    },
+    {
      "slug": "breaking-bboying",
      "name": "Breaking (B-boying)",
      "score": 4.8,
@@ -125878,18 +125920,6 @@
     {
      "slug": "dougie",
      "name": "Dougie",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on Uprock's page",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "house-dance",
-     "name": "House Dance",
      "score": 3.8,
      "ready": false,
      "why": [
@@ -126452,7 +126482,7 @@
      "slug": "musette",
      "name": "Musette (bal-musette)",
      "score": 1.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -126718,8 +126748,8 @@
      ]
     },
     {
-     "slug": "lezim",
-     "name": "Lezim",
+     "slug": "cheraw",
+     "name": "Cheraw (Bamboo dance)",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -126728,8 +126758,8 @@
      ]
     },
     {
-     "slug": "matki-dance",
-     "name": "Matki Dance",
+     "slug": "lezim",
+     "name": "Lezim",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -127077,6 +127107,18 @@
    "entry": null,
    "near": [
     {
+     "slug": "hungarian-dance",
+     "name": "Hungarian dance",
+     "score": 4.8,
+     "ready": false,
+     "why": [
+      "Verbunk grew out of it",
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "csardas",
      "name": "Csardas",
      "score": 4.5,
@@ -127085,18 +127127,6 @@
       "siblings: they grew from one root",
       "same country",
       "same family of dances"
-     ]
-    },
-    {
-     "slug": "hungarian-dance",
-     "name": "Hungarian dance",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
-      "same country",
-      "same family of dances",
-      "same meter"
      ]
     },
     {
@@ -130880,8 +130910,8 @@
      ]
     },
     {
-     "slug": "samba-de-roda-brazil",
-     "name": "Samba de Roda",
+     "slug": "frevo",
+     "name": "Frevo",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -130890,10 +130920,10 @@
      ]
     },
     {
-     "slug": "frevo",
-     "name": "Frevo",
+     "slug": "samba-de-roda-brazil",
+     "name": "Samba de Roda",
      "score": 1.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances"
@@ -134663,6 +134693,11 @@
     "named_by": 3
    },
    {
+    "slug": "karikz",
+    "name": "Karikázó",
+    "named_by": 3
+   },
+   {
     "slug": "arcan",
     "name": "Arcan",
     "named_by": 2
@@ -134688,13 +134723,13 @@
     "named_by": 2
    },
    {
-    "slug": "karikz",
-    "name": "Karikázó",
+    "slug": "latin-dance",
+    "name": "Latin dance",
     "named_by": 2
    },
    {
-    "slug": "latin-dance",
-    "name": "Latin dance",
+    "slug": "legenyes",
+    "name": "Legenyes",
     "named_by": 2
    },
    {
@@ -134820,11 +134855,6 @@
    {
     "slug": "kuku",
     "name": "Kuku",
-    "named_by": 1
-   },
-   {
-    "slug": "legenyes",
-    "name": "Legenyes",
     "named_by": 1
    },
    {
@@ -135931,7 +135961,7 @@
     },
     {
      "slug": "eisa-dance",
-     "state": "teaching_withheld"
+     "state": "story_ready_teaching_withheld"
     },
     {
      "slug": "eisa-okinawa",
@@ -137082,5 +137112,5 @@
    ]
   ]
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

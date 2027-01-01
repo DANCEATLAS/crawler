@@ -1,6 +1,6 @@
 # Sardana — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Join hands in a circle, alternating men and women
 NARRATION: Curts: Point-step-step-cross to the right with arms down
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: al davant, al costat, cap enrere, creuar.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8.
+NARRATION: Count: al davant, al costat, cap enrere, creuar. The meter is 6/8.
 NARRATION: Rhythm pattern: Dactyl rhythm (long-short-short) in the llargs section.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Meticulously counted sideways movements. C
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: al davant, al costat, cap enrere, creuar · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Curts: Point-step-step-cross to the left with arms down
 NARRATION: Step 4: Llargs: Raise arms to shoulder height
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: al davant, al costat, cap enrere, creuar · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +148,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: al davant, al costat, cap enrere, creuar.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8.
+NARRATION: Count: al davant, al costat, cap enrere, creuar. The meter is 6/8.
 NARRATION: Rhythm pattern: Dactyl rhythm (long-short-short) in the llargs section.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +191,7 @@ NARRATION: Step 2: Cop final: A unified final beat with arms thrown forward
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: al davant, al costat, cap enrere, creuar · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Curts: Short steps performed with arms down in a two-measure pattern.
@@ -199,7 +199,7 @@ NARRATION: Llargs: Long steps performed with arms raised in a four-measure patte
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: al davant, al costat, cap enrere, creuar · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +218,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: al davant, al costat, cap enrere, creuar.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Closed circle (rotllana). Circles may split if they become too large.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -248,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8.
+NARRATION: Count: al davant, al costat, cap enrere, creuar. The meter is 6/8.
 NARRATION: Rhythm pattern: Dactyl rhythm (long-short-short) in the llargs section.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,14 +261,14 @@ NARRATION: Step 2: Cop final: A unified final beat with arms thrown forward
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: al davant, al costat, cap enrere, creuar · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cop final: A sudden, unified movement of the arms forward to mark the final note.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: al davant, al costat, cap enrere, creuar · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,7 +287,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: al davant, al costat, cap enrere, creuar.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Closed circle (rotllana). Circles may split if they become too large.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -327,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3
+Counting: al davant, al costat, cap enrere, creuar
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
 Cues: endavant costat endarrere creuem; es comena sempre per l'esquerra; al davant al costat cap enrere creuar
 Common mistakes the studied teachers name: fer el pas amb les cames massa obertes; fer el pas amb les cames massa separades; fer el pas amb les cames massa juntes

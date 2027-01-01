@@ -1,6 +1,6 @@
 # Muneira — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the costume & setting section
 
@@ -76,7 +76,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Paseo: walk rhythmically in circular or parallel formation matching the 6/8 pulse during copla phrases
 NARRATION: Punto: execute stationary rhythmic footwork with steps and taps facing your partner or line
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: the dancers move in sync with the music, but no verbal count.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8.
+NARRATION: Count: the dancers move in sync with the music, but no verbal count. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,14 +117,14 @@ NARRATION: Footwork from the sources: Rhythmic alternation between traveling wal
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the dancers move in sync with the music, but no verbal count · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike
 NARRATION: Step 4: Vuelta: rotate smoothly through turning figures to signal phrase transitions between coplas
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the dancers move in sync with the music, but no verbal count · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,7 +140,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: the dancers move in sync with the music, but no verbal count.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -168,7 +168,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8.
+NARRATION: Count: the dancers move in sync with the music, but no verbal count. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -182,7 +182,7 @@ NARRATION: Step 2: Punto: execute stationary rhythmic footwork with steps and ta
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the dancers move in sync with the music, but no verbal count · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike
@@ -192,7 +192,7 @@ NARRATION: Paseos: Traveling walking steps that advance or rotate the communal c
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the dancers move in sync with the music, but no verbal count · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,7 +208,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: the dancers move in sync with the music, but no verbal count.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle or sets of parallel threes in open fiesta grounds, stage platforms, or social halls
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -236,7 +236,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8.
+NARRATION: Count: the dancers move in sync with the music, but no verbal count. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -250,7 +250,7 @@ NARRATION: Step 2: Vuelta: rotate smoothly through turning figures to signal phr
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the dancers move in sync with the music, but no verbal count · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Saltos: Vertical jumps timed precisely to coincide with drum accents from the tamboril or bombo
@@ -258,7 +258,7 @@ NARRATION: Vueltas: Rotational turning movements executed during structural shif
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the dancers move in sync with the music, but no verbal count · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -274,7 +274,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: the dancers move in sync with the music, but no verbal count.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle or sets of parallel threes in open fiesta grounds, stage platforms, or social halls
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -314,7 +314,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3
+Counting: the dancers move in sync with the music, but no verbal count
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Cues: piso adelante; piso atrs; 1-2-3; abro pecho
 

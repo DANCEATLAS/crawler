@@ -1,6 +1,6 @@
 # Welsh stepdance (Clocsio) — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands
 
@@ -311,7 +311,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: heelan to; scissors; backstep; pitter patter; loud; tap; mlain; nl; 1-2-3 hop; 1234; toe  heels  toes  heels
+Cues: heelan to; scissors; backstep; pitter patter; loud; tap; mlain; nl; 1234; toe  heels  toes  heels; 1-2-3 hop
 Common mistakes the studied teachers name: kicking legs out too far in front instead of keeping legs under the shoulders
 
 Sources (2): https://en.wikipedia.org/wiki/Welsh_stepdance; https://www.wikidata.org/wiki/Q111181153

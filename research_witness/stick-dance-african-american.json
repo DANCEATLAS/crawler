@@ -1,0 +1,138 @@
+{
+ "slug": "stick-dance-african-american",
+ "version": 4,
+ "fingerprint": "e5639b317cda853c",
+ "asked_at": "2027-01-01T20:37:59Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Stick_dance_(African-American)",
+   "kind": "encyclopedia",
+   "chars": 1577
+  },
+  {
+   "url": "http://www.scielo.oces.mctes.pt/scielo.php?script=sci_arttext&pid=S0873-65612007000200003",
+   "kind": "study",
+   "chars": 1608,
+   "index": "doaj",
+   "title": "The Pauliteiros de Miranda: from local symbol to intangible cultural heritage? Os Pauliteiros de Miranda: de símbolo local a património cultural imaterial?"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ979032",
+   "kind": "study",
+   "chars": 686,
+   "index": "eric",
+   "title": "The Philippine \"Hip Hop Stick Dance\""
+  },
+  {
+   "url": "https://doi.org/10.25299/sportarea.2021.vol6(3).6403",
+   "kind": "study",
+   "chars": 1851,
+   "index": "doaj",
+   "title": "Shorinji kempo basic technique training method based on local wisdom for beginners kenshi"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED173043",
+   "kind": "study",
+   "chars": 1219,
+   "index": "eric",
+   "title": "Koyukon Athabaskan Dance Songs."
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ747299",
+   "kind": "study",
+   "chars": 772,
+   "index": "eric",
+   "title": "Diwali: The Festival of Lights"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The stick dance was used to practice military drills among slaves.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stick_dance_(African-American)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involved competitive fighters surrounded by a clapping crowd.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stick_dance_(African-American)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "An 18th-century painting provides the earliest visual evidence of the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stick_dance_(African-American)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was performed in South Carolina between Columbia and Orangeburg.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stick_dance_(African-American)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In minstrel shows, the dance featured a transformation from an old man to an acrobat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stick_dance_(African-American)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The stick dance is classified as a type of weapon dance.",
+   "stands_on": "https://www.wikidata.org/wiki/Q7616234",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is rooted in the slavery era of the United States.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stick_dance_(African-American)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://eric.ed.gov/?id=EJ747299",
+   "quote": "Further preparations included learning a north Indian stick dance called a \"Raj,\"",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 5,
+   "source": "https://eric.ed.gov/?id=ED173043",
+   "quote": "the stick dance songs, sung only during the proper time at the Feast for the Dead.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 3
+ }
+}

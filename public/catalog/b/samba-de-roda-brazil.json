@@ -200,7 +200,7 @@
    {
     "slug": "frevo",
     "name": "Frevo",
-    "ready": false,
+    "ready": true,
     "why": [
      "same country",
      "same family of dances",
@@ -244,7 +244,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -254,47 +254,63 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "long, flowing skirts",
+     "second": "long, colorful, full skirts"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "form the perimeter",
+     "second": "move into a circle"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "miudinho: small, rapid steps with feet close to the floor",
+     "second": "miudinho: A step characterized by keeping feet close to the ground"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -318,11 +334,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Pandeiro, Atabaque, Viola machete, Prato-e-faca, Agogô, Berimbau",
+     "second": "percussion, stringed instruments"
+    }
    },
    "songs": {
     "grade": "one",
@@ -342,14 +362,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 2,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 8,
+   "read": 3,
+   "not_compared": 0,
    "one": 5
   }
  },
  "more": "d/samba-de-roda-brazil.json",
- "updated": "2026-12-28"
+ "updated": "2027-01-01"
 }

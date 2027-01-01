@@ -1,6 +1,6 @@
 # Butoh — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; the music & instruments section; teaching steps written out
 
@@ -292,7 +292,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: shisei; ayumi; sokuashi; sumi-tori; tomari; very very slow movement; shift it over to your whole body; let gravity do a lot of the work; become that water; what does it feel like; neutral face; gradual face
+Cues: become that water; what does it feel like; shisei; ayumi; sokuashi; sumi-tori; tomari; neutral face; gradual face; silent scream; hand face; subtle movement
 Common mistakes the studied teachers name: 背中にクボミができ (creating a hollow in the back); 膝がマッスクナな状態では滑れない (knees straight cannot slide)
 
 Sources (6): https://en.wikipedia.org/wiki/Butoh; https://www.wikidata.org/wiki/Q1018001; https://es.wikipedia.org/wiki/Butō; https://fr.wikipedia.org/wiki/Butō; https://pt.wikipedia.org/wiki/Butoh; https://de.wikipedia.org/wiki/Butoh

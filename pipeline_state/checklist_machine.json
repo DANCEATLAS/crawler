@@ -725,6 +725,29 @@
     "confirmed": "gemini-3-flash-preview"
    },
    "added": "2026-12-30"
+  },
+  {
+   "id": "R6.m1",
+   "parent": "R6",
+   "text": "A standard definition of what constitutes a 'stay' versus a single session.",
+   "why": "Without a consistent definition, the system cannot objectively count who remains versus who leaves.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "T21.m1",
+   "parent": "T21",
+   "text": "The mentor ensures the learner feels comfortable and avoids self-consciousness by managing the visibility of their own reflection.",
+   "why": "named by the red team: A learner alone with glasses will close the app forever if forced to look at their uncoordinated reflection too early.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2027-01-01",
+   "from": "R59"
   }
  ],
  "ties": [
@@ -1364,6 +1387,45 @@
     "confirmed": "gemini-3-flash-preview"
    },
    "added": "2026-12-30"
+  },
+  {
+   "between": [
+    "R6",
+    "D9"
+   ],
+   "kind": "needs",
+   "why": "R6 requires a way to recognize a returning person to count them, constrained by the no-sign-in rule of D9.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "between": [
+    "R16",
+    "R15"
+   ],
+   "kind": "needs",
+   "why": "The moment a person stands up directly precedes this line and determines their exact physical and emotional state.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "between": [
+    "R16",
+    "R17"
+   ],
+   "kind": "needs",
+   "why": "The calming of the nervous system and feeling of harmony described there are the direct result of letting go here.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2027-01-01"
   }
  ],
  "questions": [
@@ -2581,6 +2643,60 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-31"
+  },
+  {
+   "line": "R6",
+   "asks": "How does the system differentiate between a user who stayed for a long session and a user who returned multiple times?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "line": "R6",
+   "asks": "What specific threshold of time or interaction defines a 'stay' that qualifies as a success?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "line": "R16",
+   "asks": "What precise tone of voice or gesture from BDF causes a beginner to laugh instead of freeze?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "line": "R16",
+   "asks": "How does BDF distinguish between a tense first step and a truly relaxed letting go?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "line": "R17",
+   "asks": "How does the system verify that the nervous system has actually come to rest rather than simply stopping movement?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "line": "R17",
+   "asks": "Which physiological indicators distinguish ordinary physical fatigue from true restorative calm after a dance?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2027-01-01"
   }
  ],
  "refused": [
@@ -3833,6 +3949,86 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-31"
+  },
+  {
+   "line": "R6",
+   "what": "A mechanism to track unique user sessions without requiring sign-ins.",
+   "said": "It is a technical solution for tracking.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "on": "2027-01-01"
+  },
+  {
+   "line": "A8",
+   "what": "How do we confirm a dance step from text alone without any video witness?",
+   "said": "This is a task/methodology question, not an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2027-01-01"
+  },
+  {
+   "line": "A8",
+   "what": "What rule decides whether a broken line in an old manual is read correctly?",
+   "said": "This asks how to carry out a task (reading/parsing), not what must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2027-01-01"
+  },
+  {
+   "line": "R16",
+   "what": "A physical posture reset that removes the stiffness of sitting before the first step begins.",
+   "said": "This is a task or design advice, not a required element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2027-01-01"
+  },
+  {
+   "line": "R16",
+   "what": "An immediate vocal or visual cue that triggers genuine laughter right as the person stands.",
+   "said": "This is a task or design advice, not a required element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2027-01-01"
+  },
+  {
+   "line": "N15",
+   "what": "Automated weekly reports are compiled and distributed via SMTP email or posted to a pinned GitHub issue.",
+   "said": "already on the list as N15. The proposal describes a specific implementation task, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2027-01-01"
+  },
+  {
+   "line": "D5",
+   "what": "The frontend interface is hosted on Lovable and automatically reads published catalogue files directly from raw GitHub.",
+   "said": "already on the list as D5. This is a technical implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2027-01-01"
+  },
+  {
+   "line": "A16",
+   "what": "The library content machine runs autonomously through scheduled daily GitHub Actions workflows without human intervention.",
+   "said": "already on the list as A16. This describes a specific technical task/process rather than a required element of the library.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2027-01-01"
   }
  ],
  "nights": [
@@ -6367,6 +6563,121 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2027-01-01",
+   "visited": [
+    {
+     "line": "R6",
+     "how": "gone over",
+     "needed": [
+      "Definition of a successful stay duration",
+      "Method to uniquely identify recurring learners",
+      "Data structure for recording session start and end times",
+      "Privacy-compliant storage of learner retention metrics",
+      "Capability to query daily user retention rates",
+      "Reliable system clock for timestamping user activity"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "A8",
+     "how": "gone over",
+     "needed": [
+      "Clear rules for reading old dance manuals without video witnesses",
+      "A reliable parser for broken text across line breaks",
+      "Method to verify movement timing from text descriptions",
+      "Agreement on how a text description becomes a taught step",
+      "Criteria for deciding when a written source is complete enough",
+      "Verification that text instructions match the music's count"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "R16",
+     "how": "gone over",
+     "needed": [
+      "A simple movement anyone can do immediately upon standing",
+      "A playful prompt that brings a sudden laugh without judgement",
+      "Immediate confirmation when the first weight shift succeeds",
+      "A gentle release of tension as the person lets go",
+      "A second small step that follows naturally from the first",
+      "The transition state where all stiffness and hesitation vanish"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 6
+    },
+    {
+     "line": "R17",
+     "how": "gone over",
+     "needed": [
+      "Evidence that physiological markers show calm and nervous system rest",
+      "Clear distinction between therapeutic medical claims and dancing effects",
+      "Methods to measure an individual's subjective feeling of harmony",
+      "Consistent physiological response across diverse users after movement",
+      "Verification that relaxation does not conflict with continued engagement",
+      "Benchmarks for what constitutes physical and mental restoration"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 2
+    }
+   ],
+   "documents": [
+    {
+     "document": "AI_BRIEF.md",
+     "part": 1,
+     "of": 2,
+     "how": "read",
+     "depends_on": [
+      "Google Gemini's free tier powers the writing engine exclusively",
+      "Active Profile readiness across thousands of dance profiles",
+      "Automated weekly progress reports sent via email or GitHub issues",
+      "Modular architecture separating GitHub storage from the Lovable frontend",
+      "Integration of pedagogical research and movement science into teaching",
+      "Strict preservation of free and prepaid caps with zero paid subscriptions",
+      "Autonomous daily pipeline runs handling discovery, research, QC, and building"
+     ],
+     "returned": 4,
+     "offered": 3
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R58",
+     "how": "known"
+    },
+    {
+     "candidate": "R59",
+     "how": "new"
+    }
+   ],
+   "proposed": 18,
+   "confirmed": 11,
+   "refused": 8,
+   "control_failed": 0,
+   "new_lines": 2,
+   "models": [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -6452,7 +6763,11 @@
   "T2.3": "2026-12-31",
   "T2.2": "2026-12-31",
   "R5": "2026-12-31",
-  "K1": "2026-12-31"
+  "K1": "2026-12-31",
+  "R6": "2027-01-01",
+  "A8": "2027-01-01",
+  "R16": "2027-01-01",
+  "R17": "2027-01-01"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -6558,6 +6873,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-31",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "AI_BRIEF.md": {
+   "mark": "70ae902424ee",
+   "parts_read": 1,
+   "of": 2,
+   "on": "2027-01-01",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -6848,23 +7170,37 @@
    "on": "2026-12-31",
    "why": "The existing line covers reading the person's state, which includes physical signs of distress like panic.",
    "as": "E5"
+  },
+  "R58": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2027-01-01",
+   "why": "T8 covers the mentor's ability to provide feedback and corrections in a way that keeps the learner engaged.",
+   "as": "T8"
+  },
+  "R59": {
+   "verdict": "new",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2027-01-01",
+   "why": "",
+   "as": "T21.m1"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 341,
-   "refused": 113,
-   "confirmed": 224,
+   "proposed": 354,
+   "refused": 120,
+   "confirmed": 230,
    "thrown_out_by_a_session": 14,
-   "checked": 13,
+   "checked": 18,
    "failed_the_control": 1
   },
   "gemini-3.1-flash-lite": {
-   "checked": 334,
+   "checked": 347,
    "failed_the_control": 2,
-   "proposed": 52,
-   "refused": 12,
-   "confirmed": 18
+   "proposed": 57,
+   "refused": 13,
+   "confirmed": 22
   },
   "gemini-3.6-flash": {
    "checked": 7

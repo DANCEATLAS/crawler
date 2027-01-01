@@ -1,6 +1,6 @@
 # Pasillo — episode pack
 
-*Status: draft · built 2026-12-31 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out
 
@@ -310,7 +310,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: pasitos pequeos; pasos ligeros; adelante y atrs; de lado a lado; pie derecho adelante; punta; pie derecho atrs; 1 2 3
+Cues: pie derecho adelante; punta; pie derecho atrs; pasitos pequeos; pasos ligeros; adelante y atrs; de lado a lado; 1 2 3
 Common mistakes the studied teachers name: no sentar todo el pie
 
 Sources (7): https://en.wikipedia.org/wiki/Pasillo; https://www.wikidata.org/wiki/Q7142141; https://es.wikipedia.org/wiki/Pasillo_(música); https://fr.wikipedia.org/wiki/Pasillo; https://it.wikipedia.org/wiki/Pasillo; https://ich.unesco.org/en/RL/01702; https://archive.org/details/elbailedecabezas00brio

@@ -1,0 +1,131 @@
+{
+ "slug": "uruguayan-tango",
+ "version": 4,
+ "fingerprint": "060d678284e2747a",
+ "asked_at": "2027-01-01T18:58:05Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Uruguayan_tango",
+   "kind": "encyclopedia",
+   "chars": 2183
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Tango_uruguayo",
+   "kind": "encyclopedia",
+   "chars": 2271
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Uruguayan tango originated in the poor neighborhoods of Montevideo around 1880.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uruguayan_tango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tango_uruguayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El tango uruguayo es un ritmo que tiene sus raíces en los barrios pobres de Montevideo alrededor de 1880."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jorge Luis Borges noted that tango has Afro-Montevidean origins.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uruguayan_tango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tango_uruguayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Como decía Borges: \"...el tango es afro montevideano, el tango tiene en su raíz rizos negros...\"."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tango was described as the child of the Montevidean milonga and grandson of the habanera born in the San Felipe Academy.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uruguayan_tango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tango_uruguayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Citó a Rossi, que sostenía que \"...el tango, que los argentinos llaman tango argentino, es hijo de la milonga montevideana y nieto de la habanera . Nació en la Academia de San Felipe (Montevideo), un galpón montevideano utilizado para bailes públicos, entre gánsteres y negros; luego emigró a los bajos fondos de Buenos "
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "La Cumparsita was written by Gerardo Matos Rodríguez in Montevideo in 1919.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uruguayan_tango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tango_uruguayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Una de las canciones de tango más famosas y conocidas es La Cumparsita,​​ escrita por Gerardo Matos Rodríguez en Montevideo en 1919."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "An annual week-long festival honoring La Cumparsita has taken place in Montevideo since 2007.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uruguayan_tango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tango_uruguayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Desde 2007 se celebra en Montevideo un festival anual de una semana de duración para conmemorar el aniversario de La Cumparsita."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Tango Museum of Montevideo is located in Palacio Salvo where La Cumparsita was first played.",
+   "stands_on": "https://en.wikipedia.org/wiki/Uruguayan_tango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tango_uruguayo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En el lugar donde se interpretó por primera vez La Cumparsita, en el Palacio Salvo, se encuentra actualmente el Museo del Tango de Montevideo."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 6,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

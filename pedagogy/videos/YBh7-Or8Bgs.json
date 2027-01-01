@@ -1,0 +1,168 @@
+{
+ "youtube_id": "YBh7-Or8Bgs",
+ "slug": "pas-de-deux",
+ "dance": "pas de deux",
+ "title": "A look inside Pas De Deux class. It's not easy! =)",
+ "channel": "Robbie Downey",
+ "analysed_at": "2027-01-01T19:00:35Z",
+ "url": "https://www.youtube.com/watch?v=YBh7-Or8Bgs",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor guides students through partner ballet lifts and turns, demonstrating portions of the movement and providing physical corrections. They emphasize technique and hand placements during partnering exercises.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates partnering and lifts with a student"
+   },
+   {
+    "t": "0:51",
+    "segment": "breakdown",
+    "note": "Couples practice lifts across the room"
+   },
+   {
+    "t": "1:22",
+    "segment": "music_practice",
+    "note": "Students practice the partnering sequence to piano music"
+   },
+   {
+    "t": "1:59",
+    "segment": "breakdown",
+    "note": "Teacher corrects hand positioning and balance in turns"
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "so you want to push"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "leg goes behind when it's not supposed to"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "partner turn and lift",
+    "counts": "5-6-7-8",
+    "description": "Balancing and lifting partner into extensions"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Demonstrations with partners clarify partnering mechanics."
+   ],
+   "what_hinders": [
+    "Multiple couples practicing simultaneously makes individual viewing difficult."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:09",
+    "text": "All right, guys, do it slower."
+   },
+   {
+    "t": "2:04",
+    "text": "So, boys, you feel—feel a little pressure down."
+   },
+   {
+    "t": "2:32",
+    "text": "Because your leg goes behind, and it's not supposed to."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 9,
+    "topic": "teaching",
+    "observation": "Teacher stands next to a ballerina and demonstrates hand placement while she holds an arabesque position",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Integrating detailed corrections on hand pressure and connection between partners during turns."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2027-01-01T19:18:54Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:00",
+      "name": "pirouette",
+      "counts": "",
+      "feet": "the dancer starts in fourth position, pushes off the back foot, and rotates on the front foot in relevé",
+      "body": "the partner supports the dancer's waist and helps with the turn"
+     },
+     {
+      "t": "0:54",
+      "name": "grand jeté",
+      "counts": "",
+      "feet": "the dancer performs a jump, extending both legs in the air",
+      "body": "the partner supports the dancer's waist during the jump"
+     },
+     {
+      "t": "1:22",
+      "name": "pirouette",
+      "counts": "",
+      "feet": "the dancer performs a series of turns in relevé",
+      "body": "the partner holds the dancer's waist and guides the turns"
+     },
+     {
+      "t": "2:00",
+      "name": "pirouette",
+      "counts": "",
+      "feet": "the dancer performs a turn in relevé",
+      "body": "the partner holds the dancer's hand and guides the turn"
+     }
+    ],
+    "pattern": "The teacher demonstrates specific ballet steps, focusing on the partner's role in supporting the dancer.",
+    "cannot_tell": "The video does not include any counts or specific rhythm names.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

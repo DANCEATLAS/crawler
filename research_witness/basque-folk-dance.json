@@ -1,0 +1,106 @@
+{
+ "slug": "basque-folk-dance",
+ "version": 4,
+ "fingerprint": "e39233dff7d975f7",
+ "asked_at": "2027-01-01T22:02:35Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Basque_dance",
+   "kind": "encyclopedia",
+   "chars": 4965
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Danzas_vascas",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_basque",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Danza_basca",
+   "kind": "encyclopedia",
+   "chars": 2979
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "There are approximately 400 distinct Basque folk dances, each with its own story and significance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Basque_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The nine dances that make up the cycle have remained unchanged since at least the 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Basque_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The instrument at the sound of which it is remembered to have always been danced is the txistu, composing the set a txistulari and atabalero.",
+   "stands_on": "https://es.wikipedia.org/wiki/Danzas_vascas",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "You can tell a good dancer by how high they jump, their double clicks, how high they kick, and their gracefulness.",
+   "stands_on": "https://en.wikipedia.org/wiki/Basque_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Some, the more ancient ritual dances, are performed only for particular events or circumstances and initially were performed by male dancers only.",
+   "stands_on": "https://en.wikipedia.org/wiki/Basque_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ezpatadantza ('sword dance') comes from the Durango area and is danced for authorities and in the feast of Corpus Christi.",
+   "stands_on": "https://en.wikipedia.org/wiki/Basque_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 5,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Danse_basque",
+   "quote": "L'instrument au son duquel elle a toujours été exécutée est le txistu, accompagné d'une percussion.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,6 +1,6 @@
 # Strathspey — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -141,8 +141,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Rushing the tempo; ignoring the dotted snap articulation; collapsing posture.
-NARRATION: Teachers of this dance warn against: doing the hop too early before the end of the step
 NARRATION: Teachers of this dance warn against: arm drooping while moving to the side
+NARRATION: Teachers of this dance warn against: doing the hop too early before the end of the step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -209,8 +209,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Rushing the tempo; ignoring the dotted snap articulation; collapsing posture.
-NARRATION: Teachers of this dance warn against: doing the hop too early before the end of the step
 NARRATION: Teachers of this dance warn against: arm drooping while moving to the side
+NARRATION: Teachers of this dance warn against: doing the hop too early before the end of the step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -278,8 +278,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Rushing the tempo; ignoring the dotted snap articulation; collapsing posture.
-NARRATION: Teachers of this dance warn against: doing the hop too early before the end of the step
 NARRATION: Teachers of this dance warn against: arm drooping while moving to the side
+NARRATION: Teachers of this dance warn against: doing the hop too early before the end of the step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,7 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, overhead, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: step close step hop; set to your partner; turn your partner; step close step through; side behind side in front; keep the foot turned out; keep the arm stretched; right hands across; left hands across; advance and retire; spring; side behind toe out
-Common mistakes the studied teachers name: doing the hop too early before the end of the step; arm drooping while moving to the side
+Cues: step close step hop; set to your partner; turn your partner; side behind side in front; keep the foot turned out; keep the arm stretched; step close step through; set to this corner; set to the second corner; dance and turn; right hands across; left hands across
+Common mistakes the studied teachers name: arm drooping while moving to the side; doing the hop too early before the end of the step
 
 Sources (7): https://en.wikipedia.org/wiki/Strathspey_(dance); https://www.wikidata.org/wiki/Q355247; https://fr.wikipedia.org/wiki/Strathspey_(danse); https://de.wikipedia.org/wiki/Strathspey; https://archive.org/details/strathspeyreelsw00camp; https://archive.org/details/collectionofstra00gown; https://archive.org/details/campbellstenthbo00camp

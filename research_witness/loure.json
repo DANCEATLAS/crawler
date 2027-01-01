@@ -1,0 +1,120 @@
+{
+ "slug": "loure",
+ "version": 4,
+ "fingerprint": "6547b69d25425be5",
+ "asked_at": "2027-01-01T18:59:41Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Loure",
+   "kind": "encyclopedia",
+   "chars": 1100
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Loure",
+   "kind": "encyclopedia",
+   "chars": 2367
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Loure_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1259
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Loure",
+   "kind": "encyclopedia",
+   "chars": 5807
+  },
+  {
+   "url": "https://hal.science/hal-02156147v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Chansons et musiques traditionnelles des îles anglo-normandes / Traditional music and songs of the Channel Islands"
+  },
+  {
+   "url": "https://hal.science/hal-05648932v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Une musique « bin t’cheu nous » : ce que les sources écrites et orales disent d’un répertoire traditionnel normand"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The loure is a French Baroque dance, probably originating in Normandy and named after the sound of the instrument of the same name.",
+   "stands_on": "https://en.wikipedia.org/wiki/Loure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Johann Gottfried Walther described the loure as slow and ceremonious, noting the importance of the dotted rhythm on the first note of each half-measure.",
+   "stands_on": "https://en.wikipedia.org/wiki/Loure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The loure was documented by Raoul-Auger Feuillet in 1704.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Loure_(danse)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Loure",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Raoul-Auger Feuillet beschrieb sie 1704 in seinem Recueil d'entrées de ballet de Mr Pécour."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The loure is characterized by a slow tempo and a strong accent on the first beat.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Loure_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The loure was a theatrical dance for virtuosos rather than a social dance.",
+   "stands_on": "https://de.wikipedia.org/wiki/Loure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The loure's character is described as noble, majestic, and dignified.",
+   "stands_on": "https://de.wikipedia.org/wiki/Loure",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 2,
+  "eric": 0
+ }
+}

@@ -1,6 +1,6 @@
 # Pointe technique — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Relevé: smooth articulation of the foot rolling from flat or demi-pointe onto full pointe
 NARRATION: Échappé: sliding the feet from a closed position to an open position en pointe
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, 4/4, or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Extending the foot so the instep is fully 
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Piqué: stepping directly onto a straight leg on full pointe
 NARRATION: Step 4: Sauté en pointe: springing into the air from plié and landing directly on the tips of the shoes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,14 +141,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sickling (inward collapsing of the ankle), knuckling under the toes, unaligned hip placement, or dancing on unossified young feet.
+NARRATION: Teachers of this dance warn against: jumping onto pointe instead of sliding up
+NARRATION: Teachers of this dance warn against: heels hitting the floor too hard
 NARRATION: Teachers of this dance warn against: wrapping ribbons too many times
-NARRATION: Teachers of this dance warn against: using too much padding
-NARRATION: Teachers of this dance warn against: rolling on the arches
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, 4/4, or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 2: Retiré en pointe: drawing one foot up to the knee of the sup
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Relevé en pointe: Rolling up smoothly through the foot to balance on the shoe platform.
@@ -200,7 +200,7 @@ NARRATION: Piqué sur la pointe: Stepping out directly onto a fully extended ver
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -212,14 +212,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sickling (inward collapsing of the ankle), knuckling under the toes, unaligned hip placement, or dancing on unossified young feet.
+NARRATION: Teachers of this dance warn against: jumping onto pointe instead of sliding up
+NARRATION: Teachers of this dance warn against: heels hitting the floor too hard
 NARRATION: Teachers of this dance warn against: wrapping ribbons too many times
-NARRATION: Teachers of this dance warn against: using too much padding
-NARRATION: Teachers of this dance warn against: rolling on the arches
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stage-wide spatial movement, linear corps de ballet patterns, circular turn paths, and stationary center balances.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, 4/4, or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,14 +263,14 @@ NARRATION: Step 2: Retiré en pointe: drawing one foot up to the knee of the sup
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sauté en pointe: Springing off the floor and landing directly en pointe.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -282,14 +282,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sickling (inward collapsing of the ankle), knuckling under the toes, unaligned hip placement, or dancing on unossified young feet.
+NARRATION: Teachers of this dance warn against: jumping onto pointe instead of sliding up
+NARRATION: Teachers of this dance warn against: heels hitting the floor too hard
 NARRATION: Teachers of this dance warn against: wrapping ribbons too many times
-NARRATION: Teachers of this dance warn against: using too much padding
-NARRATION: Teachers of this dance warn against: rolling on the arches
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stage-wide spatial movement, linear corps de ballet patterns, circular turn paths, and stationary center balances.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: push over the shoe; feel the arch; heels together; keep the arch; roll through the feet; use your feet; roll it up; roll it down; slide up; resist and squeeze; don't squash the grape
-Common mistakes the studied teachers name: wrapping ribbons too many times; using too much padding; rolling on the arches; not working hard enough if the exercise feels too easy; jumping onto pointe instead of sliding up; heels hitting the floor too hard
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: slide up; resist and squeeze; don't squash the grape; push over the shoe; feel the arch; heels together; keep the arch; roll through the feet; use your feet; roll it up; roll it down
+Common mistakes the studied teachers name: jumping onto pointe instead of sliding up; heels hitting the floor too hard; wrapping ribbons too many times; using too much padding; rolling on the arches; not working hard enough if the exercise feels too easy
 
 Sources (6): https://en.wikipedia.org/wiki/Pointe_technique; https://www.wikidata.org/wiki/Q2302727; https://es.wikipedia.org/wiki/Técnica_de_puntas; https://fr.wikipedia.org/wiki/Pointes; https://de.wikipedia.org/wiki/Spitzentanz; https://it.wikipedia.org/wiki/En_pointe

@@ -1,6 +1,6 @@
 # Stiletto dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Weight distribution adjustment for high heels
 NARRATION: Jazz-based dynamic footwork
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Strong backbeat with electronic or synthesized percussion typical of pop and hip-hop..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,17 +119,17 @@ NEEDS: tempo
 NARRATION: Step 1: Weight distribution adjustment for high heels
 NARRATION: Step 2: Jazz-based dynamic footwork
 NARRATION: Footwork from the sources: Dynamic steps based on jazz and ballroom; requires constant awareness of the heel's placement.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Torso isolations (hip-hop and belly dance style)
 NARRATION: Step 4: Fluid arm extensions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,11 +141,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid locking knees; avoid placing full weight on the heel during rapid lateral movements to prevent ankle injury.
+NARRATION: Teachers of this dance warn against: stopping instead of making continuous movements
+NARRATION: Teachers of this dance warn against: moving arms without muscle engagement or feeling like a noodle
+NARRATION: Teachers of this dance warn against: replacing arms too much during turns
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -175,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Strong backbeat with electronic or synthesized percussion typical of pop and hip-hop..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -185,10 +188,10 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Floor work transitions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Torso Isolation: Independent movement of the chest or hips while the rest of the body remains still.
@@ -196,7 +199,7 @@ NARRATION: Floor work: Athletic movements performed on the ground, transitioning
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,11 +211,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid locking knees; avoid placing full weight on the heel during rapid lateral movements to prevent ankle injury.
+NARRATION: Teachers of this dance warn against: stopping instead of making continuous movements
+NARRATION: Teachers of this dance warn against: moving arms without muscle engagement or feeling like a noodle
+NARRATION: Teachers of this dance warn against: replacing arms too much during turns
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes both vertical space and floor levels.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -241,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Strong backbeat with electronic or synthesized percussion typical of pop and hip-hop..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -252,10 +258,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Fluid arm extensions
 NARRATION: Step 2: Floor work transitions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Torso Isolation: Independent movement of the chest or hips while the rest of the body remains still.
@@ -263,7 +269,7 @@ NARRATION: Floor work: Athletic movements performed on the ground, transitioning
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -275,11 +281,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid locking knees; avoid placing full weight on the heel during rapid lateral movements to prevent ankle injury.
+NARRATION: Teachers of this dance warn against: stopping instead of making continuous movements
+NARRATION: Teachers of this dance warn against: moving arms without muscle engagement or feeling like a noodle
+NARRATION: Teachers of this dance warn against: replacing arms too much during turns
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes both vertical space and floor levels.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -316,9 +325,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: shoulders back; hips back; core lifted up; switch hips; ankles together; double out; sway it hip up; work the chest and back; step and flick; drive with it get low
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 5
+Cues: keep it soft and free; move from the hips; relax your neck; shoulders back; hips back; core lifted up; switch hips; ankles together; double out; sway it hip up; work the chest and back; step and flick
+Common mistakes the studied teachers name: stopping instead of making continuous movements; moving arms without muscle engagement or feeling like a noodle; replacing arms too much during turns
 
 Sources (2): https://en.wikipedia.org/wiki/Stiletto_dance; https://www.wikidata.org/wiki/Q25042625

@@ -2,7 +2,7 @@
  "slug": "rhumba",
  "name": "Rhumba",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:45Z",
  "researched_at": "2026-11-09T21:15:41Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -316,8 +316,8 @@
      "narration": [
       "Avoid rise and fall movements; maintain compact steps; no jumps or acrobatics",
       "Teachers of this dance warn against: moving the upper body while dancing",
-      "Teachers of this dance warn against: the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi",
-      "Teachers of this dance warn against: taking the arm too far behind yourself"
+      "Teachers of this dance warn against: taking the arm too far behind yourself",
+      "Teachers of this dance warn against: over-leading the underarm turn"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -458,8 +458,8 @@
      "narration": [
       "Avoid rise and fall movements; maintain compact steps; no jumps or acrobatics",
       "Teachers of this dance warn against: moving the upper body while dancing",
-      "Teachers of this dance warn against: the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi",
-      "Teachers of this dance warn against: taking the arm too far behind yourself"
+      "Teachers of this dance warn against: taking the arm too far behind yourself",
+      "Teachers of this dance warn against: over-leading the underarm turn"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -601,8 +601,8 @@
      "narration": [
       "Avoid rise and fall movements; maintain compact steps; no jumps or acrobatics",
       "Teachers of this dance warn against: moving the upper body while dancing",
-      "Teachers of this dance warn against: the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi",
-      "Teachers of this dance warn against: taking the arm too far behind yourself"
+      "Teachers of this dance warn against: taking the arm too far behind yourself",
+      "Teachers of this dance warn against: over-leading the underarm turn"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -792,6 +792,9 @@
   ],
   "cues": [
    "side bring it in switch switch",
+   "rock replace side",
+   "side replace close",
+   "side close side",
    "quick-quick-slow",
    "slide bottom hand off",
    "outside partner rock",
@@ -799,17 +802,14 @@
    "connect to the hand",
    "a step to side on 4-1",
    "cross over with your left foot 90 degrees to your right",
-   "transfer your weight fully over this leg and it happens on 2",
-   "rock replace side",
-   "side replace close",
-   "side close side"
+   "transfer your weight fully over this leg and it happens on 2"
   ],
   "common_mistakes": [
    "moving the upper body while dancing",
-   "the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi",
    "taking the arm too far behind yourself",
    "over-leading the underarm turn",
-   "being too late with the underarm turn"
+   "being too late with the underarm turn",
+   "the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi"
   ],
   "segment_order": [
    "full_demo",
@@ -823,6 +823,31 @@
     "name": "side basic step",
     "counts": "slow-quick-quick",
     "description": "a side step followed by bringing the other foot in and switching weight"
+   },
+   {
+    "name": "Basic",
+    "counts": "2-3-4-1",
+    "description": "A foundational step involving a rock, replace, and side movement."
+   },
+   {
+    "name": "Cucaracha",
+    "counts": "2-3-4-1",
+    "description": "A side-to-side movement with a rock and replace."
+   },
+   {
+    "name": "Side Step",
+    "counts": "2-3-4-1",
+    "description": "A simple side-to-side step."
+   },
+   {
+    "name": "Under Arm Turn",
+    "counts": "2-3-4-1",
+    "description": "A turn for the follower under the leader's arm."
+   },
+   {
+    "name": "New Yorker",
+    "counts": "2-3-4-1",
+    "description": "A step where partners rock forward and back while connected."
    },
    {
     "name": "Cradle Circle",
@@ -843,31 +868,6 @@
     "name": "New York",
     "counts": "4-1, 2, 3, 4-1, 2, 3",
     "description": "Consists of a side step and a forward break connected by a 90-degree change of direction."
-   },
-   {
-    "name": "Spot Turn",
-    "counts": "4-1, 2, 3, 4-1, 2, 3",
-    "description": "Turn danced solo or for underarm turns using side and cross-over steps with weight transfers."
-   },
-   {
-    "name": "Hand to Hand",
-    "counts": "4-1, 2, 3, 4-1, 2, 3",
-    "description": "The opposite of a New York, crossing over into a back break on two."
-   },
-   {
-    "name": "Basic in Place",
-    "counts": "4-1, 2, 3, 4-1, 2, 3",
-    "description": "Stepping together to the rumba rhythm without traveling."
-   },
-   {
-    "name": "Open Basic",
-    "counts": "4-1, 2-3, 4-1, 2-3",
-    "description": "Contains a forward step and back step connected by breaks."
-   },
-   {
-    "name": "Alternative Basic",
-    "counts": "4-1, 2, 3, 4-1, 2, 3",
-    "description": "Similar to the basic step but stepping together on two and three instead of breaks."
    }
   ]
  },
@@ -888,6 +888,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4456c74248bc5e095f33da511494c3319fc72e218b958df1d9df7f233e53f44f",
+ "input_fingerprint": "ce1844c133d1ed4b5ccb730b90cd20bdada96c62e6c90d8d60acfbacde36d6ca",
  "hero_checked": "pass"
 }

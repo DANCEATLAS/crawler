@@ -1,8 +1,8 @@
 # Nayadikali — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Hunter's Blessing
 NARRATION: This is Nayadikali. Ancient to present day.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (vFjYlg90Rrk)
 ON SCREEN: Title card: Nayadikali · India · Ancient to present day
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed in a circular formation around a wooden statue
 NARRATION: Performers move 'to and fro' while beating bamboo sticks together.
 NARRATION: The group size is small, ranging from one to five people.
 NARRATION: Watch for Ittingalikutty Dance, Bamboo Tapping.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (vFjYlg90Rrk)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Small groups (1-5 people) moving in house courtyards or temple grounds
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'vFjYlg90Rrk', 'checked_by_vision_model': True, 'title': 'Nayadikkali'}
 Images: 1 licensed — Manojk / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Painted skin against white mundus, The weathered wooden Ittingalikutty statue, Bamboo sticks striking in the sunlight of a courtyard, The vibrant atmosphere of the Devi temple festival

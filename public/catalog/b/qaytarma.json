@@ -236,7 +236,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -258,11 +258,15 @@
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "male and female partners",
+     "second": "individual pairings"
+    }
    },
    "posture": {
     "grade": "one",
@@ -271,19 +275,27 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "fists",
+     "second": "loose fists"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "leg extensions",
+     "second": "springy leg extensions"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -330,14 +342,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 4,
+   "read": 1,
+   "not_compared": 0,
    "one": 8
   }
  },
  "more": "d/qaytarma.json",
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

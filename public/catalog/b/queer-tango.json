@@ -168,7 +168,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -184,18 +184,26 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Couple dance",
+     "second": "A couple dancing together"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Role exchange (leader/follower)",
+     "second": "alternating who leads and follows"
+    }
    },
    "posture": {
     "grade": "one",
@@ -210,11 +218,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "crossing their free leg over",
+     "second": "crosses"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -255,14 +267,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 2,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 4,
+   "read": 1,
+   "not_compared": 0,
    "one": 8
   }
  },
  "more": "d/queer-tango.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

@@ -1,6 +1,6 @@
 # Bharatanatyam — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -11,79 +11,78 @@
 ## Episode 1 · Meet Bharatanatyam · 8 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Fire in the Temple
-NARRATION: This is Bharatanatyam. Ancient roots; renamed 1932.
+NARRATION: From Temple Sanctuaries to the Concert Stage
+NARRATION: This is Bharatanatyam. Ancient roots; formalized c. 1800; renamed 1932.
 ON SCREEN: Hero video, first 10 seconds (JWhA3ldZcyY)
-ON SCREEN: Title card: Bharatanatyam · India · Ancient roots; renamed 1932
+ON SCREEN: Title card: Bharatanatyam · India · Ancient roots; formalized c. 1800; renamed 1932
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The foundations of Bharatanatyam are traced to the Natya Shastra (c. 500 BCE – 500 CE) and the Tamil epic Silappatikaram (c. 2nd century CE).
-NARRATION: Originally called Sadiraattam, it was the exclusive domain of temple dancers (Devadasis) and was patronized by kingdoms like the Thanjavur Marathas.
-NARRATION: The Thanjavur Quartet in the 19th century formalized the modern repertoire.
+NARRATION: Bharatanatyam traces its theoretical lineage to the ancient Sanskrit dramatic treatise Natya Shastra, compiled between 500 BCE and 500 CE, and regional Tamil treatises like the Kootha nool from the Tholkappiyam.
+NARRATION: Early literary records appear in the ancient Tamil epic Silappatikaram (c. 2nd century CE), which details the dancer Madhavi's training regimen.
 ON SCREEN: Map: India · South Asia
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Historically a sacred ritual (Sodasa Upacharam) in Hindu temples, it is now performed in theaters and festivals.
-NARRATION: It is considered a 'fire dance'—a mystic manifestation of the fire element in the human body.
-NARRATION: The movements often symbolize spiritual ideas, such as the 'Ananda Tandavam' (dance of bliss) of Shiva, representing the five actions of creation, maintenance, destruction, concealment, and grace.
+NARRATION: Originally enacted as an act of ritual bhakti (devotion) and visual embodiment of sacred music in Hindu temples, Bharatanatyam honors the cosmic dancer Nataraja, whose dance represents the five divine cosmic actions (pancha-kriya): creation, maintenance, destruction, concealment, and grace.
+NARRATION: A student's formal transition into full artistry is marked by the arangetram, an intensive solo debut recital performed after ten to twelve years of apprenticeship when the guru deems the student ready.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage: Bharatanatyam DVD Bharata.Natyam.Bharatnatyam.Bharathanatyam (https://archive.org/details/Bharatanatyam.Bharata.Natyam.Bharatnatyam.Bharathanatyam)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dancer maintains a straight upper torso while performing in the aramandi (semi-seated) or muzhumandi (fully seated) positions.
-NARRATION: Footwork involves rhythmic striking of the floor (tattadavu) and sliding (skhalita).
-NARRATION: Hand gestures, or mudras, function as a sign language to tell stories.
-NARRATION: Watch for Aramandi, Muzhumandi.
+NARRATION: The technique is founded on three primary body postures (sthana or sthanaka): the upright stance with feet together (samam or samapadam), the iconic semi-seated diamond stance with knees flexed outward and feet splayed (aramandi or ardhamandala), and the fully seated deep squat (muzhumandi).
+NARRATION: Foot strikes include flat-foot stomping (kuttanam), heel taps (udghattita), ball-of-foot strikes (kutta), and toe-flat drops (tadita).
+NARRATION: Watch for Aramandi, Tattadavu, Nattadavu.
 ON SCREEN: Hero video full screen, 30–45 s (JWhA3ldZcyY)
 ON SCREEN: Captions name each signature move as it appears
-ON SCREEN: Formation: Solo dancer occupies the center; musicians are seated at the back or side.
+ON SCREEN: Formation: Solo dancer commanding the central stage area in front of the musicians, moving along geometric lines.
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Bharatanatyam is accompanied by Carnatic music.
-NARRATION: The ensemble typically includes a vocalist, a mridangam (double-headed drum), a flute or violin, and a veena.
-NARRATION: Listen for the Mridangam, Cymbals (Citalam), Flute, Violin.
-NARRATION: The pulse is Varies by tala (e.g., Adi Tala 8 beats, Rupaka Tala 3 beats).
-NARRATION: A lead vocalist sings melodic ragas while a nattuvanar recites rhythmic syllables (sollukattu) punctuated by sharp cymbal strikes. The mridangam provides a deep, resonant percussive base that mirrors the dancer's ankle bells.
+NARRATION: Bharatanatyam is danced exclusively to Carnatic classical music.
+NARRATION: The musical architecture matches bodily movement to melodic modes (ragas) and structured rhythmic meters (talas).
+NARRATION: Listen for the Mridangam, Nattuvangam (cymbals), Tambura, Flute.
+NARRATION: The pulse is Carnatic tala rhythmic structures.
+NARRATION: A resonant double-headed mridangam drives rapid, multi-layered rhythmic meters underneath a persistent tambura drone. Above the percussion, a Carnatic classical vocalist chants melismatic melodic lines or syncopated rhythmic syllables alongside flute, violin, or veena, punctuated by the metallic clink of the nattuvanar's cymbals and the chiming bells of the dancer's feet.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
-ON SCREEN: Waveform or rhythm-pattern graphic: Complex syncopated patterns called Jatis
+ON SCREEN: Waveform or rhythm-pattern graphic: Rhythmic syllables (sollukattu) vocalized by the nattuvanar matching complex foot strikes (jatis)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
 NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Dancers wear a colorful silk sari tailored with a pleated cloth in the front that opens like a fan during the aramandi posture.
-NARRATION: They are adorned with temple jewelry, including headpieces (talaisaman), necklaces, and belts.
-NARRATION: A distinctive feature is the use of red dye (alta) on the fingertips and soles of the feet to highlight gestures, and heavy copper bells (ghungru) tied around the ankles.
+NARRATION: Historically performed inside Hindu temple sanctums and royal courts, contemporary Bharatanatyam is presented primarily on concert proscenium stages and festival platforms.
+NARRATION: A solo dancer (ekaharya) performs an uninterrupted program lasting approximately two hours without leaving the stage or altering costumes.
+NARRATION: The performer wears a specially tailored pleated silk sari that fans out accordion-style when dropping into aramandi, accentuating the geometric diamond line between the knees.
 ON SCREEN: Image gallery: 8 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Key figures include the Thanjavur Quartet (Chinnayya, Ponniah, Sivanandam, and Vadivelu) who structured the repertoire; E. Krishna Iyer and Rukmini Devi Arundale who led the 20th-century revival; and legendary dancers like Balasaraswati, Yamini Krishnamurti, and Padma Subrahmanyam.
-NARRATION: The dance is organized into 'banis' or traditions named after gurus or villages.
-NARRATION: Bharatanatyam is considered the 'mother' of many Indian classical styles.
+NARRATION: Key historic figures include the Thanjavur Quartet (Chinnayya, Ponniah, Sivanandam, Vadivelu), who established the classical concert format.
+NARRATION: In the 20th-century revival era, lawyer E. Krishna Iyer defended traditional artists and campaigned against colonial criminalization.
+NARRATION: Bharatanatyam is structured into distinct banis (stylistic traditions named after lineages or ancestral villages).
+NARRATION: Derived from ancient temple traditions known as Sadir, Sadiraattam, Dasi Attam, and Cathir, the dance claims conceptual roots in Bharata Muni's Natya Shastra and the Thanjavur court traditions formalized under Maharaja Serfoji II.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Bharatanatyam is sibling of Kuchipudi: Shares similar roots in the Natya Shastra but features more rounded movements and specific plate-dancing traditions.
-NARRATION: Bharatanatyam is parent of Sadir: The historical temple dance form from which Bharatanatyam was reconstructed.
+NARRATION: Bharatanatyam is sibling of Kuchipudi: Shares classical foundations in the Natya Shastra, South Indian aesthetic roots, and similar expressive mime vocabularies.
+NARRATION: Bharatanatyam is sibling of Mohiniyattam: South Indian classical sister dance also emphasizing feminine lasya and Carnatic music traditions.
+NARRATION: Bharatanatyam is variant of Kathak: Major classical Indian counterpart developed in northern India, also affected by the colonial anti-dance campaigns.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. A respectful note (30 s) · `first_step`
-NARRATION: Originally a temple ritual; many performances still begin with Pushpanjali (flower offering) to Nataraja or Ganesha.
+NARRATION: Bharatanatyam is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
 ON SCREEN: Calm wide shot, no demonstration
 MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: From banned temple ritual to global stage, discover the geometric precision and spiritual intensity of India's oldest classical dance.
+NARRATION: How an ancient southern Indian temple art survived colonial suppression and was remade as an emblem of classical Indian heritage.
 NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -92,7 +91,7 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Bharatanatyam (India). Meter Varies by tala (e.g., Adi Tala 8 beats, Rupaka Tala 3 beats). Rhythm pattern: Complex syncopated patterns called Jatis. Instruments: Mridangam, Cymbals (Citalam), Flute, Violin, Veena, Tambura. Vocal style: Carnatic classical vocalization. Form: Margam (Alarippu, Jathiswaram, Shabdam, Varnam, Padam, Thillana). Mood: devotional, rhythmic, intense, graceful. It should sound like this: A lead vocalist sings melodic ragas while a nattuvanar recites rhythmic syllables (sollukattu) punctuated by sharp cymbal strikes. The mridangam provides a deep, resonant percussive base that mirrors the dancer's ankle bells. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Bharatanatyam (India). Meter Carnatic tala rhythmic structures. Rhythm pattern: Rhythmic syllables (sollukattu) vocalized by the nattuvanar matching complex foot strikes (jatis). Instruments: Mridangam, Nattuvangam (cymbals), Tambura, Flute, Violin, Veena. Vocal style: Carnatic classical singing expressing devotional and mythological verses. Form: Alarippu-Tillana suite composed of nritta, nritya, and natya sections. Mood: devotional, rhythmic, sculptural, dynamic, austere. It should sound like this: A resonant double-headed mridangam drives rapid, multi-layered rhythmic meters underneath a persistent tambura drone. Above the percussion, a Carnatic classical vocalist chants melismatic melodic lines or syncopated rhythmic syllables alongside flute, violin, or veena, punctuated by the metallic clink of the nattuvanar's cymbals and the chiming bells of the dancer's feet. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -106,8 +105,8 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 Hero video: {'youtube_id': 'JWhA3ldZcyY', 'checked_by_vision_model': False, 'title': 'Shiva Shambho: Most Watched Bharatanatyam Dance | Best of Indian Classical Dance'}
 Images: 8 licensed — https://www.flickr.com/photos/dalbera/ / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Aruna at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: Bharatanatyam DVD Bharata.Natyam.Bharatnatyam.Bharathanatyam — https://archive.org/details/Bharatanatyam.Bharata.Natyam.Bharatnatyam.Bharathanatyam; www.JayQ.org - Classical_Indian_Dance_DVD_trailers_Bharatanatyam_Bharatnatyam_Bharathanatyam_Bharata_natyam_video — https://archive.org/details/2_Classical_Indian_Dance_DVD_trailers_Bharatanatyam_Bharatnatyam_Bharathanatyam_Bharata_natyam_video; Bharatanatyam, Vol. 1 — https://archive.org/details/dli.pb.bhartnatyam.1; Indian classical dance — https://archive.org/details/Httpwww.bhakti-devi.comvideos.html; Bharatanjali: A Guided Understanding of Bharatanatyam — https://archive.org/details/dli.pb.bharatanjali; THE JOURNEY FROM SADIR TO BHARATANATYAM-20150101 — https://archive.org/details/THEJOURNEYFROMSADIRTOBHARATANATYAM-20150101mkv
-Motifs: The pleated sari fan opening and closing, Red-dyed fingertips (alta) tracing patterns in the air, Stone carvings of karanas in the Chidambaram temple, The rhythmic dust rising from the stage during footwork
-Costume notes: Dancers wear a colorful silk sari tailored with a pleated cloth in the front that opens like a fan during the aramandi posture. They are adorned with temple jewelry, including headpieces (talaisaman), necklaces, and belts. A distinctive feature is the use of red dye (alta) on the fingertips and soles of the feet to highlight gestures, and heavy copper bells (ghungru) tied around the ankles.
+Motifs: The diamond silhouette of the dancer's aramandi posture against stage lighting, Close-ups of painted hands articulating mudras, Bronze sculptures of Shiva Nataraja performing the cosmic dance, Ankle bells (ghungroo) vibrating against polished wooden floorboards
+Costume notes: Historically performed inside Hindu temple sanctums and royal courts, contemporary Bharatanatyam is presented primarily on concert proscenium stages and festival platforms. A solo dancer (ekaharya) performs an uninterrupted program lasting approximately two hours without leaving the stage or altering costumes. The performer wears a specially tailored pleated silk sari that fans out accordion-style when dropping into aramandi, accentuating the geometric diamond line between the knees. The dancer is adorned with traditional jewelry, temple ornaments on the head and hair, and wears ankle bells (ghungroo) that chime with every percussive strike against the floor.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 

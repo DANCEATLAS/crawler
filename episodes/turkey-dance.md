@@ -1,6 +1,6 @@
 # Turkey Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sentinels of the Sunset
 NARRATION: This is Turkey Dance. Ancient to present.
-ON SCREEN: Hero video, first 10 seconds (9sGAX41Pl9M)
+ON SCREEN: Hero video, first 10 seconds (BXxL1RaLGF0)
 ON SCREEN: Title card: Turkey Dance · United States · Ancient to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance progresses through several phases.
 NARRATION: Women move in a circular formation, which in the past centered on a pole.
 NARRATION: In the third phase, dancers cluster around the male drummers in the center.
 NARRATION: Watch for Turkey Mimicry.
-ON SCREEN: Hero video full screen, 30–45 s (9sGAX41Pl9M)
+ON SCREEN: Hero video full screen, 30–45 s (BXxL1RaLGF0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Starts as a circle (formerly around a pole), moves to a central cluster around drummers
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '9sGAX41Pl9M', 'checked_by_vision_model': False, 'title': 'Cellicion Zuni Dancers - Turkey Dance'}
+Hero video: {'youtube_id': 'BXxL1RaLGF0', 'checked_by_vision_model': False, 'title': 'The Turkey Dance! | THANKSGIVING SONG for Kids! | Brain Break | Dance Along'}
 Images: 1 licensed — Uyvsdi / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: The dush-toh headpiece with flowing ribbons, The setting sun, Wild turkeys in a forest, The ceremonial Spanish cane

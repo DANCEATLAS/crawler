@@ -2,7 +2,7 @@
  "slug": "cha-cha-cha-dance",
  "name": "Cha-cha-cha (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-11-29T18:33:02Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -318,9 +318,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.",
-      "Teachers of this dance warn against: premature ejac-a-footation",
-      "Teachers of this dance warn against: lazy ass",
-      "Teachers of this dance warn against: rocking on 1 in cha cha"
+      "Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body",
+      "Teachers of this dance warn against: rocking on 1 in cha cha",
+      "Teachers of this dance warn against: premature ejac-a-footation"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -463,9 +463,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.",
-      "Teachers of this dance warn against: premature ejac-a-footation",
-      "Teachers of this dance warn against: lazy ass",
-      "Teachers of this dance warn against: rocking on 1 in cha cha"
+      "Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body",
+      "Teachers of this dance warn against: rocking on 1 in cha cha",
+      "Teachers of this dance warn against: premature ejac-a-footation"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -605,9 +605,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.",
-      "Teachers of this dance warn against: premature ejac-a-footation",
-      "Teachers of this dance warn against: lazy ass",
-      "Teachers of this dance warn against: rocking on 1 in cha cha"
+      "Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body",
+      "Teachers of this dance warn against: rocking on 1 in cha cha",
+      "Teachers of this dance warn against: premature ejac-a-footation"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -818,24 +818,24 @@
   "counting": "2-3-4-and-1",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
+   "views used by most teachers: front, side, back",
    "tempo progression: slow → full"
   ],
   "cues": [
-   "hold the one",
-   "move your ass",
-   "stroke the floor",
-   "rock replace side together side",
-   "weight on the left foot",
    "side together side",
    "back replace forward",
-   "forward forward forward"
+   "forward forward forward",
+   "rock replace side together side",
+   "weight on the left foot",
+   "hold the one",
+   "move your ass",
+   "stroke the floor"
   ],
   "common_mistakes": [
-   "premature ejac-a-footation",
-   "lazy ass",
+   "stepping too far back and forward instead of keeping the movement small and underneath the body",
    "rocking on 1 in cha cha",
-   "stepping too far back and forward instead of keeping the movement small and underneath the body"
+   "premature ejac-a-footation",
+   "lazy ass"
   ],
   "segment_order": [
    "context",
@@ -847,9 +847,19 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Cha cha basic footwork",
-    "counts": "2-3-4&1",
-    "description": "Basic cha-cha footwork pattern with weight transfers"
+    "name": "walking steps",
+    "counts": "1-2-3",
+    "description": "Simple forward and backward steps."
+   },
+   {
+    "name": "side step",
+    "counts": "1-2-3",
+    "description": "Lateral movement starting with the left foot."
+   },
+   {
+    "name": "rock step",
+    "counts": "1-2-3",
+    "description": "A step back with the left foot followed by a weight transfer to the right foot."
    },
    {
     "name": "Basic",
@@ -877,19 +887,9 @@
     "description": "Turning on the spot with cross-foot steps."
    },
    {
-    "name": "walking steps",
-    "counts": "1-2-3",
-    "description": "Simple forward and backward steps."
-   },
-   {
-    "name": "side step",
-    "counts": "1-2-3",
-    "description": "Lateral movement starting with the left foot."
-   },
-   {
-    "name": "rock step",
-    "counts": "1-2-3",
-    "description": "A step back with the left foot followed by a weight transfer to the right foot."
+    "name": "Cha cha basic footwork",
+    "counts": "2-3-4&1",
+    "description": "Basic cha-cha footwork pattern with weight transfers"
    }
   ]
  },
@@ -908,6 +908,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "082e54e547d0651c5cf0f97c74754db93348fa7dfeacf743c6e65d07cb779a1c",
+ "input_fingerprint": "2db922ef705639c95939309234c2d22e3487cdc28299975b308860c5ef673fff",
  "hero_checked": "pass"
 }

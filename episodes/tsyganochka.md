@@ -1,6 +1,6 @@
 # Tsyganochka — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.45 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.45 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out
 
@@ -126,7 +126,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: complicated figures during slow introduction
 NARRATION: Teachers of this dance warn against: losing balance
 NARRATION: Teachers of this dance warn against: not keeping the skirt taut during movements
-NARRATION: Teachers of this dance warn against: incorrect arm placement relative to the kicking leg
+NARRATION: Teachers of this dance warn against: rushing the first step before the music actually starts
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -192,7 +192,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: complicated figures during slow introduction
 NARRATION: Teachers of this dance warn against: losing balance
 NARRATION: Teachers of this dance warn against: not keeping the skirt taut during movements
-NARRATION: Teachers of this dance warn against: incorrect arm placement relative to the kicking leg
+NARRATION: Teachers of this dance warn against: rushing the first step before the music actually starts
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -259,7 +259,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: complicated figures during slow introduction
 NARRATION: Teachers of this dance warn against: losing balance
 NARRATION: Teachers of this dance warn against: not keeping the skirt taut during movements
-NARRATION: Teachers of this dance warn against: incorrect arm placement relative to the kicking leg
+NARRATION: Teachers of this dance warn against: rushing the first step before the music actually starts
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -305,6 +305,6 @@ Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 4
 Cues: 1-2-3
-Common mistakes the studied teachers name: losing balance; not keeping the skirt taut during movements; incorrect arm placement relative to the kicking leg; rushing the first step before the music actually starts
+Common mistakes the studied teachers name: losing balance; not keeping the skirt taut during movements; rushing the first step before the music actually starts; incorrect arm placement relative to the kicking leg
 
 Sources (4): https://en.wikipedia.org/wiki/Tsyganochka; https://www.wikidata.org/wiki/Q52555151; https://es.wikipedia.org/wiki/Tsyganochka; https://it.wikipedia.org/wiki/Cyganočka

@@ -1,6 +1,6 @@
 # Bulgarian Folk Dance — episode pack
 
-*Status: draft · built 2026-12-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Paydushko step-hop: perform a series of four hop-steps moving to the right
 NARRATION: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).
+NARRATION: Count: 1-2-3. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).
 NARRATION: Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,13 +122,13 @@ NARRATION: Footwork from the sources: Intricate footwork including hop-steps, cr
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Paydushko line retreat: move backward using four hop-steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,7 +145,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -175,7 +175,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).
+NARRATION: Count: 1-2-3. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).
 NARRATION: Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -189,7 +189,7 @@ NARRATION: Step 2: Paydushko cross-step: step right foot across in front of left
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Paydushko line retreat: move backward using four hop-steps
@@ -198,7 +198,7 @@ NARRATION: Paydushko cross step: Right foot crosses in front of the left on a qu
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,7 +215,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Straight or curved lines and broken circles moving counterclockwise or laterally under the guidance of a leader.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -245,7 +245,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).
+NARRATION: Count: 1-2-3. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).
 NARRATION: Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,7 +259,7 @@ NARRATION: Step 2: Paydushko line retreat: move backward using four hop-steps
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Na lesa belt hold: Each dancer holds the front of the belt of adjacent dancers, left arm crossed over right.
@@ -267,7 +267,7 @@ NARRATION: Paydushko cross step: Right foot crosses in front of the left on a qu
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,7 +284,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Straight or curved lines and broken circles moving counterclockwise or laterally under the guidance of a leader.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -322,8 +322,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
+Counting: 1-2-3
+Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 4
 Cues: one two three four; and one two three four
 Common mistakes the studied teachers name: the teacher emphasizes not touching the ground with the foot during the 'spusak' (descent) movement
 

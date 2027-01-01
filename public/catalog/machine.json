@@ -1,32 +1,28 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-31T18:31:03Z",
+ "generated_at": "2027-01-01T18:48:35Z",
  "last_night": {
-  "date": "2026-12-31",
-  "started": "2026-12-31T17:19:07Z",
-  "finished": "2026-12-31T18:31:00Z",
-  "minutes": 72,
-  "questions": 101,
+  "date": "2027-01-01",
+  "started": "2027-01-01T17:34:21Z",
+  "finished": "2027-01-01T18:48:34Z",
+  "minutes": 74,
+  "questions": 192,
   "unanswered": 15,
   "stages": 23,
   "errors": [],
   "trouble": [
+   "crawl: hero stop: its share of the day's searches is used (20 of 80); the rest wait for tomorrow",
    "crawl: tut stop: the day's searches of the video service are used; the rest wait for tomorrow",
-   "pairs: model trouble: waited_seconds 135, overloaded 3, model_gone 1",
-   "qc: model trouble: waited_seconds 45, overloaded 1, model_gone 1",
-   "teaching: model trouble: waited_seconds 68",
-   "for_whom: model trouble: waited_seconds 131, overloaded 4, model_gone 1",
-   "pedagogy: model trouble: waited_seconds 30, no_model_available 14, key_refused 7, model_gone 2, overloaded 1"
+   "pairs: model trouble: waited_seconds 44, overloaded 1, model_gone 1",
+   "research: model trouble: overloaded 3",
+   "hero_qc: model trouble: overloaded 1",
+   "teaching: model trouble: waited_seconds 75, overloaded 3, model_gone 1",
+   "for_whom: model trouble: waited_seconds 80, overloaded 1, model_gone 1",
+   "pedagogy: model trouble: no_model_available 14, key_refused 7, model_gone 2",
+   "translate: model trouble: overloaded 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-12-25",
-   "minutes": 111,
-   "questions": 305,
-   "unanswered": 13,
-   "errors": 0
-  },
   {
    "date": "2026-12-26",
    "minutes": 132,
@@ -64,8 +60,15 @@
   },
   {
    "date": "2026-12-31",
-   "minutes": 72,
-   "questions": 101,
+   "minutes": 254,
+   "questions": 255,
+   "unanswered": 15,
+   "errors": 0
+  },
+  {
+   "date": "2027-01-01",
+   "minutes": 74,
+   "questions": 192,
    "unanswered": 15,
    "errors": 0
   }
@@ -74,12 +77,12 @@
   "listed": 1888,
   "researched": 1815,
   "published": 1606,
-  "active_ready": 287,
-  "one_short": 191,
-  "two_short": 173,
-  "three_to_five_short": 376,
-  "story_ready_teaching_withheld": 258,
-  "lessons_studied": 1409,
+  "active_ready": 290,
+  "one_short": 188,
+  "two_short": 174,
+  "three_to_five_short": 375,
+  "story_ready_teaching_withheld": 266,
+  "lessons_studied": 1464,
   "performances_observed": 1146
  },
  "line": [
@@ -469,13 +472,22 @@
    "active_ready": 287,
    "lessons_studied": 1409,
    "performances_observed": 1146
+  },
+  {
+   "date": "2027-01-01",
+   "listed": 1888,
+   "researched": 1815,
+   "published": 1606,
+   "active_ready": 290,
+   "lessons_studied": 1464,
+   "performances_observed": 1146
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 11.4,
-   "published": 21.6,
+   "listed": 8.3,
+   "published": 18.2,
    "active_ready": 5.9
   }
  },
@@ -483,7 +495,7 @@
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 666
+   "profiles": 663
   },
   {
    "key": "study_video",
@@ -498,7 +510,7 @@
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 314
+   "profiles": 313
   },
   {
    "key": "picture",
@@ -513,12 +525,12 @@
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 152
+   "profiles": 151
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 113
+   "profiles": 114
   },
   {
    "key": "story",
@@ -853,16 +865,6 @@
    ]
   },
   {
-   "slug": "cheraw",
-   "name": "Cheraw (Bamboo dance)",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
    "slug": "cinta-sayang",
    "name": "Cinta Sayang",
    "needs": [
@@ -951,6 +953,16 @@
    "need_keys": [
     "picture"
    ]
+  },
+  {
+   "slug": "coupe-decale",
+   "name": "Coupe-Decale",
+   "needs": [
+    "a licensed picture or licensed footage"
+   ],
+   "need_keys": [
+    "picture"
+   ]
   }
  ],
  "owner": {
@@ -965,38 +977,45 @@
    "topics": 78,
    "read": 75
   },
-  "papers_read": 98,
-  "lessons_studied": 527,
-  "teachers_studied": 466,
-  "findings_checked": 679,
+  "papers_read": 99,
+  "lessons_studied": 537,
+  "teachers_studied": 473,
+  "findings_checked": 682,
   "practices": 43,
   "practices_in_dna": 39
  },
  "last_crawl": {
-  "at": "2026-12-31T16:22:08Z",
+  "at": "2027-01-01T16:39:18Z",
   "hero": {
-   "to_try": 0,
-   "tried": 0,
-   "found": 0,
-   "once_more_under_the_new_search": 0,
-   "still_waiting_for_it": 0,
-   "looked_for_with_a_name_in_its_own_language": 0,
-   "found_as_a_small_film": 0,
-   "videos_left_out_by_reason": {}
+   "to_try": 40,
+   "tried": 16,
+   "found": 12,
+   "once_more_under_the_new_search": 40,
+   "still_waiting_for_it": 194,
+   "looked_for_with_a_name_in_its_own_language": 2,
+   "searches_it_asked": 20,
+   "searches_it_may_ask": 20,
+   "videos_left_out_by_reason": {
+    "its title and description do not name the dance": 189,
+    "a music video, a song or a film": 4,
+    "its description names the dance and its title does not": 5,
+    "too short or too long": 2
+   }
   },
   "lessons": {
-   "due": 688,
-   "looked_at": 12,
-   "found": 7,
-   "second_looks": 5,
-   "one_more_lesson": 11,
+   "due": 675,
+   "looked_at": 11,
+   "found": 2,
+   "second_looks": 7,
+   "one_more_lesson": 10,
    "without_a_wider_articles_names": 0,
-   "asked_in_their_own_language_only": 0
+   "asked_in_their_own_language_only": 1
   },
   "viral": {
    "found": 0
   },
   "stops": [
+   "hero stop: its share of the day's searches is used (20 of 80); the rest wait for tomorrow",
    "tut stop: the day's searches of the video service are used; the rest wait for tomorrow"
   ]
  }

@@ -1,28 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 20,
+ "nights": 21,
  "tonight": {
   "sat": true,
-  "chair": "learning_scientist",
-  "who": "a scientist of how skills of the body are learned, kept and lost",
-  "part": "music",
+  "chair": "game_designer",
+  "who": "a designer of games that people return to without being trapped",
+  "part": "worlds",
   "models": [
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 4,
-  "new": 3,
-  "named_again": 1,
+  "named": 5,
+  "new": 5,
+  "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "game_designer",
-  "part": "worlds"
+  "chair": "bride_in_six_weeks",
+  "part": "person"
  },
  "candidates": {
-  "named_so_far": 106,
-  "waiting_for_a_judgement": 73,
+  "named_so_far": 111,
+  "waiting_for_a_judgement": 78,
   "confirmed": 13,
   "already_known": 17,
   "dismissed": 3,
@@ -734,39 +734,36 @@
     "waiting": 6,
     "sat": 1,
     "to_replace": false
+   },
+   "game_designer": {
+    "named": 5,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 5,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 41,
+    "named": 43,
     "confirmed": 4,
     "already_known": 6,
     "dismissed": 2,
-    "waiting": 29
+    "waiting": 31
    },
    "gemini-3.1-flash-lite": {
-    "named": 66,
+    "named": 69,
     "confirmed": 9,
     "already_known": 11,
     "dismissed": 1,
-    "waiting": 45
+    "waiting": 48
    }
   },
   "chairs_to_replace": []
  },
  "chairs_named_as_missing": [
-  {
-   "by": "teacher_of_thirty_years",
-   "model": "gemini-3.5-flash-lite",
-   "on": "2026-12-23",
-   "who": "A veteran studio receptionist who knows why people never came back for week two."
-  },
-  {
-   "by": "teacher_of_thirty_years",
-   "model": "gemini-3.1-flash-lite",
-   "on": "2026-12-23",
-   "who": "A sports medicine physiotherapist specializing in dance biomechanics."
-  },
   {
    "by": "glasses_engineer",
    "model": "gemini-3.5-flash-lite",
@@ -826,6 +823,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-31",
    "who": "A motor learning psychologist specializing in sensorimotor synchronization and cognitive load in physical skill acquisition."
+  },
+  {
+   "by": "game_designer",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2027-01-01",
+   "who": "A player retention analyst who studies why people abandon interactive simulations."
+  },
+  {
+   "by": "game_designer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2027-01-01",
+   "who": "A systems architect for persistent virtual worlds and user engagement loops."
   }
  ],
  "said_to_be_wrong": [
@@ -860,5 +869,5 @@
    "says": "G1 (The data is already neutral) is mistaken; data representing human movement and cultural expression is inherently biased by its collection source and framing."
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

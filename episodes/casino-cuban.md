@@ -1,6 +1,6 @@
 # Casino — episode pack
 
-*Status: draft · built 2026-12-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures; teaching steps written out
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Guapea (leader drags left foot backward)
 NARRATION: Pausa (a tap or pause on the 4th and 8th beats)
-NARRATION: Count it: 5-6-7-8.
+NARRATION: Count it: 1-2-3-4-5-6-7-8 / quick-quick-slow.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8 / quick-quick-slow. The meter is 4/4.
 NARRATION: Rhythm pattern: Clave-based polyrhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,12 +124,12 @@ NARRATION: Footwork from the sources: Guapea (dragging left foot backward), step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -149,7 +149,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 / quick-quick-slow.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8 / quick-quick-slow. The meter is 4/4.
 NARRATION: Rhythm pattern: Clave-based polyrhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,7 +193,7 @@ NARRATION: Step 2: Pausa (a tap or pause on the 4th and 8th beats)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Guapea: Leader drags left foot backward from an advanced position.
@@ -201,7 +201,7 @@ NARRATION: Despelote: Advanced styling where partners dance close without touchi
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,7 +220,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 / quick-quick-slow.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular; partners move around each other.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8 / quick-quick-slow. The meter is 4/4.
 NARRATION: Rhythm pattern: Clave-based polyrhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,7 +263,7 @@ NARRATION: Step 2: Pausa (a tap or pause on the 4th and 8th beats)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Guapea: Leader drags left foot backward from an advanced position.
@@ -271,7 +271,7 @@ NARRATION: Despelote: Advanced styling where partners dance close without touchi
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,7 +290,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 / quick-quick-slow.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular; partners move around each other.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 5-6-7-8
+Counting: 1-2-3-4-5-6-7-8 / quick-quick-slow
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: 1-2-3; 5-6-7; 5-6-7-8; quick quick slow; tap step; back and cross
+Cues: 1-2-3; 5-6-7; quick quick slow; tap step; back and cross; 5-6-7-8
 Common mistakes the studied teachers name: taking hold the pause too literally and stopping the whole movement; letting the whole body go back uncontrollably on back rocks; leaning too far forward during the guapea; going too far in front of the partner, which can lead to collisions
 
 Sources (8): https://en.wikipedia.org/wiki/Cuban_salsa; https://www.wikidata.org/wiki/Q1744659; https://es.wikipedia.org/wiki/Salsa_(estilo_cubano); https://fr.wikipedia.org/wiki/Salsa_(style_cubain); https://de.wikipedia.org/wiki/Klassisch-kubanischer_Stil; https://it.wikipedia.org/wiki/Salsa_cubana; https://archive.org/details/beautejada00valv; https://archive.org/details/alittlegarrison01bilsgoog

@@ -2,7 +2,7 @@
  "slug": "hasapiko",
  "name": "Hasapiko",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-26T16:27:02Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -323,8 +323,8 @@
      "duration_s": 60,
      "narration": [
       "Breaking synchronization with the musical phrase or the rest of the line",
-      "Teachers of this dance warn against: doing the steps too large at speed",
-      "Teachers of this dance warn against: don't grab them here, grab them closer to their neck"
+      "Teachers of this dance warn against: don't grab them here, grab them closer to their neck",
+      "Teachers of this dance warn against: doing the steps too large at speed"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -466,8 +466,8 @@
      "duration_s": 60,
      "narration": [
       "Breaking synchronization with the musical phrase or the rest of the line",
-      "Teachers of this dance warn against: doing the steps too large at speed",
-      "Teachers of this dance warn against: don't grab them here, grab them closer to their neck"
+      "Teachers of this dance warn against: don't grab them here, grab them closer to their neck",
+      "Teachers of this dance warn against: doing the steps too large at speed"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -609,8 +609,8 @@
      "duration_s": 60,
      "narration": [
       "Breaking synchronization with the musical phrase or the rest of the line",
-      "Teachers of this dance warn against: doing the steps too large at speed",
-      "Teachers of this dance warn against: don't grab them here, grab them closer to their neck"
+      "Teachers of this dance warn against: don't grab them here, grab them closer to their neck",
+      "Teachers of this dance warn against: doing the steps too large at speed"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -757,22 +757,22 @@
    "repetitions per step: about 3"
   ],
   "cues": [
-   "step tap kick kick back kick back together",
-   "step together step together step together",
+   "step",
+   "extend",
+   "sweep",
+   "kick",
+   "rock",
+   "up",
+   "down",
    "turn on our heels",
    "both feet open both feet closed",
    "step across with the right foot",
    "stamp the left foot one two kick",
-   "and one two three four",
-   "start from the top",
-   "let's wrap it up",
-   "step",
-   "extend",
-   "sweep"
+   "and one two three four"
   ],
   "common_mistakes": [
-   "doing the steps too large at speed",
-   "don't grab them here, grab them closer to their neck"
+   "don't grab them here, grab them closer to their neck",
+   "doing the steps too large at speed"
   ],
   "segment_order": [
    "intro",
@@ -784,14 +784,9 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Hasapiko step",
-    "counts": "1-2-3",
-    "description": "A triangular step pattern on the floor."
-   },
-   {
-    "name": "Double kick",
-    "counts": "1-2",
-    "description": "A forward step followed by a tap and two kicks."
+    "name": "Basic Hasapiko steps",
+    "counts": "1 to 9",
+    "description": "Progressive line dance steps starting with left foot forward, extending, sweeping, and rocking."
    },
    {
     "name": "Heel and Toe Turn",
@@ -833,9 +828,14 @@
     "t": "2:43"
    },
    {
-    "name": "Basic Hasapiko steps",
-    "counts": "1 to 9",
-    "description": "Progressive line dance steps starting with left foot forward, extending, sweeping, and rocking."
+    "name": "Hasapiko step",
+    "counts": "1-2-3",
+    "description": "A triangular step pattern on the floor."
+   },
+   {
+    "name": "Double kick",
+    "counts": "1-2",
+    "description": "A forward step followed by a tap and two kicks."
    }
   ]
  },
@@ -855,6 +855,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d227b3d90c15043738f2d3c45dbb970edfd548bc02a7de989a9e7a5002203480",
+ "input_fingerprint": "976c91bbd9e19073155e0626fbe997fb24a615a169f5dde4daf36a97d784a529",
  "hero_checked": "pass"
 }

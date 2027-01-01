@@ -1,6 +1,6 @@
 # Country Swing — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; notable figures
 
@@ -68,7 +68,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Quick step
 NARRATION: Quick step
-NARRATION: Count it: 1-2-3 / quick-quick-slow / rock-step.
+NARRATION: Count it: slow-quick-quick-slow-quick-quick.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -94,7 +94,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / quick-quick-slow / rock-step.
+NARRATION: Count: slow-quick-quick-slow-quick-quick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -107,13 +107,13 @@ NARRATION: Step 2: Quick step
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / quick-quick-slow / rock-step · repetitions: 3
+COUNTS: slow-quick-quick-slow-quick-quick · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slow step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / quick-quick-slow / rock-step · repetitions: 3
+COUNTS: slow-quick-quick-slow-quick-quick · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -124,14 +124,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: leaving the hand up too long causing unwanted extra turns
-NARRATION: Teachers of this dance warn against: letting the follower's head and foot lean over too far during the drop
-NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping it connected
+NARRATION: Teachers of this dance warn against: not being able to stay on the left foot while turning
+NARRATION: Teachers of this dance warn against: teaching country swing without counting or rhythm
+NARRATION: Teachers of this dance warn against: teaching arm movements and turns without footwork
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / quick-quick-slow / rock-step.
+NARRATION: Count-in: slow-quick-quick-slow-quick-quick.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -159,7 +159,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / quick-quick-slow / rock-step.
+NARRATION: Count: slow-quick-quick-slow-quick-quick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -172,7 +172,7 @@ NARRATION: Step 2: Quick step
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / quick-quick-slow / rock-step · repetitions: 3
+COUNTS: slow-quick-quick-slow-quick-quick · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slow step
@@ -180,7 +180,7 @@ NARRATION: Lifts: Movements where the partner is lifted into the air
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / quick-quick-slow / rock-step · repetitions: 3
+COUNTS: slow-quick-quick-slow-quick-quick · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -191,14 +191,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: leaving the hand up too long causing unwanted extra turns
-NARRATION: Teachers of this dance warn against: letting the follower's head and foot lean over too far during the drop
-NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping it connected
+NARRATION: Teachers of this dance warn against: not being able to stay on the left foot while turning
+NARRATION: Teachers of this dance warn against: teaching country swing without counting or rhythm
+NARRATION: Teachers of this dance warn against: teaching arm movements and turns without footwork
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / quick-quick-slow / rock-step.
+NARRATION: Count-in: slow-quick-quick-slow-quick-quick.
 NARRATION: Full tempo, the whole sequence, twice. Formation: stationary, rotational partner dance in a small space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -225,7 +225,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / quick-quick-slow / rock-step.
+NARRATION: Count: slow-quick-quick-slow-quick-quick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -238,14 +238,14 @@ NARRATION: Step 2: Slow step
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / quick-quick-slow / rock-step · repetitions: 3
+COUNTS: slow-quick-quick-slow-quick-quick · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lifts: Movements where the partner is lifted into the air
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / quick-quick-slow / rock-step · repetitions: 3
+COUNTS: slow-quick-quick-slow-quick-quick · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -256,14 +256,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: leaving the hand up too long causing unwanted extra turns
-NARRATION: Teachers of this dance warn against: letting the follower's head and foot lean over too far during the drop
-NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping it connected
+NARRATION: Teachers of this dance warn against: not being able to stay on the left foot while turning
+NARRATION: Teachers of this dance warn against: teaching country swing without counting or rhythm
+NARRATION: Teachers of this dance warn against: teaching arm movements and turns without footwork
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / quick-quick-slow / rock-step.
+NARRATION: Count-in: slow-quick-quick-slow-quick-quick.
 NARRATION: Full tempo, the whole sequence, twice. Formation: stationary, rotational partner dance in a small space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -301,9 +301,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 7 tutorial(s) of this dance studied · videos studied: 7
-Counting: 1-2-3 / quick-quick-slow / rock-step
+Counting: slow-quick-quick-slow-quick-quick
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: rock step; step in place; cuddle position; keep this hand connected; bring this hand across your face; pull her straight forward; catch her hips; embrace the weirdness; step and rock; slow quick quick slow quick quick; rock go triple step rock step; tuck your elbows into your sides
-Common mistakes the studied teachers name: leaving the hand up too long causing unwanted extra turns; letting the follower's head and foot lean over too far during the drop; dropping the hand instead of keeping it connected; teaching country swing without counting or rhythm; teaching arm movements and turns without footwork; confusing country swing with push-pull swing or single-time east coast swing; not being able to stay on the left foot while turning; being too rigid or super floppy in connection; throwing partner out instead of keeping them close; straightening the bottom leg during the dip
+Cues: rock step; slow quick quick slow quick quick; rock go triple step rock step; embrace the weirdness; step and rock; step in place; cuddle position; slow quick quick; tuck your elbows into your sides; keep your partner close to you; step to the left; keep this hand connected
+Common mistakes the studied teachers name: not being able to stay on the left foot while turning; teaching country swing without counting or rhythm; teaching arm movements and turns without footwork; confusing country swing with push-pull swing or single-time east coast swing; leaving the hand up too long causing unwanted extra turns; letting the follower's head and foot lean over too far during the drop; being too rigid or super floppy in connection; throwing partner out instead of keeping them close; straightening the bottom leg during the dip; dropping the hand instead of keeping it connected
 
 Sources (3): https://en.wikipedia.org/wiki/Country_Swing_(dance); https://www.wikidata.org/wiki/Q139913079; https://de.wikipedia.org/wiki/Country_Swing

@@ -1,6 +1,6 @@
 # Mek Mulung — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 and 1 through 8.
+NARRATION: Count: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Percussive and syllabic with simultaneous instrumental play (bertabuh).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -116,13 +116,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1 through 8 · repetitions: 3
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1 through 8 · repetitions: 3
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -139,7 +139,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 and 1 through 8.
+NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -167,7 +167,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 and 1 through 8.
+NARRATION: Count: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Percussive and syllabic with simultaneous instrumental play (bertabuh).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -179,7 +179,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1 through 8 · repetitions: 3
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -188,7 +188,7 @@ NARRATION: Tarian Puteri Mabuk: The 'Drunken Princess' dance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1 through 8 · repetitions: 3
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -204,7 +204,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 and 1 through 8.
+NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in an open barn with spectators surrounding the performers
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -232,7 +232,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 and 1 through 8.
+NARRATION: Count: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Percussive and syllabic with simultaneous instrumental play (bertabuh).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -244,7 +244,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1 through 8 · repetitions: 3
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -253,7 +253,7 @@ NARRATION: Tarian Puteri Mabuk: The 'Drunken Princess' dance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1 through 8 · repetitions: 3
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -269,7 +269,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 and 1 through 8.
+NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in an open barn with spectators surrounding the performers
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -307,8 +307,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 5-6-7-8 and 1 through 8
+Counting: 5-6-7-8 and 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: 5 6 7 8; terakhir; duduk timpuh; angkat sembah; sembah kanan dan kiri; sisir; anak rambut; ekor pipit; penyudah; puteri mabuk kanan dan pusing; puteri mabuk kiri dan pusing; lenggang si puteri
+Cues: duduk timpuh; angkat sembah; sembah kanan dan kiri; sisir; anak rambut; ekor pipit; penyudah; 5 6 7 8; terakhir; puteri mabuk kanan dan pusing; puteri mabuk kiri dan pusing; lenggang si puteri
 
 Sources (3): https://en.wikipedia.org/wiki/Mek_Mulung; https://www.wikidata.org/wiki/Q6810513; https://ich.unesco.org/en/USL/01610

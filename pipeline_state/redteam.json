@@ -1601,9 +1601,84 @@
      "on": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "R107",
+   "what": "The rate at which players drop out when the virtual environment's historical detail disrupts the learning flow.",
+   "why": "A designer knows that historical weight kills engagement if it stops the game. Learners will abandon the mentor if authenticity slows down play.",
+   "fill": "An abandonment metric tracked across session completions in test groups.",
+   "count": "Dropouts per fifty instructional minutes.",
+   "named_by": [
+    {
+     "chair": "game_designer",
+     "part": "worlds",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "R108",
+   "what": "The loop closure threshold where a player feels mastery rather than correction.",
+   "why": "If the mentor constantly corrects micro-movements without granting a sense of flow or win states, the player leaves exhausted.",
+   "fill": "A playtest satisfaction index measuring perceived agency versus instruction density.",
+   "count": "Ratio of praise to correction per session.",
+   "named_by": [
+    {
+     "chair": "game_designer",
+     "part": "worlds",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "R109",
+   "what": "The 'flow state' calibration curve for rhythmic feedback intensity",
+   "why": "If feedback is too frequent, it breaks the learner's immersion; too rare, they feel abandoned. Without a calibrated curve, the mentor loses the user's engagement.",
+   "fill": "An adaptive feedback algorithm measuring user heart rate and movement variance against the dance's specific rhythmic complexity.",
+   "count": "1 curve per dance",
+   "named_by": [
+    {
+     "chair": "game_designer",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "R110",
+   "what": "The 'spatial orientation' anchor point for non-mirror, mirrored, and world-locked avatars",
+   "why": "Without a consistent spatial reference, the user becomes disoriented when the mentor changes perspective, leading to physical collisions or frustration.",
+   "fill": "A standard coordinate system defining the mentor's position relative to the user's physical room center.",
+   "count": "3 orientation modes",
+   "named_by": [
+    {
+     "chair": "game_designer",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "R111",
+   "what": "The 'frustration-persistence' threshold for instructional pacing",
+   "why": "Users quit when movement sequences are static; they need a dynamic difficulty adjustment that detects when to repeat, simplify, or skip a step.",
+   "fill": "A performance-based difficulty heuristic that tracks success rate per step sequence.",
+   "count": "1 threshold per dance",
+   "named_by": [
+    {
+     "chair": "game_designer",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
- "last_id": 106,
+ "last_id": 111,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -1784,6 +1859,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-31",
    "who": "A motor learning psychologist specializing in sensorimotor synchronization and cognitive load in physical skill acquisition."
+  },
+  {
+   "by": "game_designer",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2027-01-01",
+   "who": "A player retention analyst who studies why people abandon interactive simulations."
+  },
+  {
+   "by": "game_designer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2027-01-01",
+   "who": "A systems architect for persistent virtual worlds and user engagement loops."
   }
  ],
  "said_to_be_wrong": [
@@ -1818,7 +1905,7 @@
    "says": "G1 (The data is already neutral) is mistaken; data representing human movement and cultural expression is inherently biased by its collection source and framing."
   }
  ],
- "turn": 20,
+ "turn": 21,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -1839,6 +1926,7 @@
   "rights_lawyer": 1,
   "privacy_officer": 1,
   "grant_officer": 1,
-  "learning_scientist": 1
+  "learning_scientist": 1,
+  "game_designer": 1
  }
 }

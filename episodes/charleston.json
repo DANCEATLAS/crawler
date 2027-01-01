@@ -2,7 +2,7 @@
  "slug": "charleston",
  "name": "Charleston",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-11-30T23:35:47Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,7 +320,9 @@
      "duration_s": 60,
      "narration": [
       "Stiff torso, locked knees, rigid non-swinging arms.",
-      "Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front"
+      "Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front",
+      "Teachers of this dance warn against: attempting to lift the shoulder instead of rolling it and extending the rib cage",
+      "Teachers of this dance warn against: placement of your knee around your body instead of right behind your other knee"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -466,7 +468,9 @@
      "duration_s": 60,
      "narration": [
       "Stiff torso, locked knees, rigid non-swinging arms.",
-      "Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front"
+      "Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front",
+      "Teachers of this dance warn against: attempting to lift the shoulder instead of rolling it and extending the rib cage",
+      "Teachers of this dance warn against: placement of your knee around your body instead of right behind your other knee"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -610,7 +614,9 @@
      "duration_s": 60,
      "narration": [
       "Stiff torso, locked knees, rigid non-swinging arms.",
-      "Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front"
+      "Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front",
+      "Teachers of this dance warn against: attempting to lift the shoulder instead of rolling it and extending the rib cage",
+      "Teachers of this dance warn against: placement of your knee around your body instead of right behind your other knee"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -810,12 +816,12 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "7 tutorial(s) of this dance studied",
+  "videos_studied": 7,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror, back",
+   "views used by most teachers: front, back, mirror",
    "tempo progression: slow → full",
    "repetitions per step: about 8"
   ],
@@ -824,33 +830,34 @@
    "kick and step",
    "focus on your opposition",
    "shake your shoes",
-   "twist the heels inside"
+   "twist the heels inside",
+   "open up default",
+   "heels outside toes touching",
+   "twist inside and twist outside",
+   "weight 300 on your left leg",
+   "swing your hips to the back",
+   "explore that step",
+   "improvise"
   ],
   "common_mistakes": [
-   "leaning upper body backward instead of keeping continuous body position to the front"
+   "leaning upper body backward instead of keeping continuous body position to the front",
+   "attempting to lift the shoulder instead of rolling it and extending the rib cage",
+   "placement of your knee around your body instead of right behind your other knee",
+   "all possible variations of half circle (cheating)",
+   "not over crossing feet when creating a hold position",
+   "bouncing off the sides instead of standing on one spot",
+   "losing connection with the floor",
+   "not shifting weight properly before the leg movement"
   ],
   "segment_order": [
    "intro",
-   "follow_along",
+   "full_demo",
    "breakdown",
-   "full_demo"
+   "layering",
+   "mistakes",
+   "music_practice"
   ],
   "steps_as_taught": [
-   {
-    "name": "Double Tap",
-    "counts": "",
-    "description": "Double tap footwork sequence with arms"
-   },
-   {
-    "name": "Bounce & Twists",
-    "counts": "",
-    "description": "Lower body bouncing and twisting movement"
-   },
-   {
-    "name": "Basic, Arms & More",
-    "counts": "",
-    "description": "Basic Charleston steps combined with arm styling"
-   },
    {
     "name": "Basic Charleston step",
     "counts": "5-6-7-8",
@@ -870,6 +877,36 @@
     "name": "Charleston with Twist",
     "counts": "5-6-7-8",
     "description": "Twisting on heels with the weight on balls of feet."
+   },
+   {
+    "name": "Happy Feet",
+    "counts": "1 and",
+    "description": "Alternating opening and closing toes and heels with bent knees."
+   },
+   {
+    "name": "Double Tap",
+    "counts": "",
+    "description": "Double tap footwork sequence with arms"
+   },
+   {
+    "name": "Bounce & Twists",
+    "counts": "",
+    "description": "Lower body bouncing and twisting movement"
+   },
+   {
+    "name": "Basic, Arms & More",
+    "counts": "",
+    "description": "Basic Charleston steps combined with arm styling"
+   },
+   {
+    "name": "Cow Tail (Fan)",
+    "counts": "1-2-3",
+    "description": "Swinging the leg in a circular trajectory behind the standing leg with twists and hip action."
+   },
+   {
+    "name": "charleston step",
+    "counts": "2-ba-ki-ti-ki-ka",
+    "description": "Basic solo jazz / Charleston step explored with variations"
    }
   ]
  },
@@ -890,6 +927,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b2dfecaf1132d34baad711d7137b1f82d73396b89626314e73ba147e8a7a885a",
+ "input_fingerprint": "31a52a34ccb868b43d824e794786402a8739a293c477eedacd786a781e12939c",
  "hero_checked": null
 }

@@ -195,7 +195,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -205,14 +205,18 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "colorful circular skirts and tops",
+     "second": "colorful, long, flowing skirts and matching crop tops"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -226,26 +230,34 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright but relaxed, with knees slightly bent",
+     "second": "upright torso, knees slightly bent"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Shift weight from side to side",
+     "second": "side-to-side weight shifts"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -269,7 +281,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -283,7 +295,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -295,14 +307,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 5,
+   "not_compared": 2,
    "one": 3
   }
  },
  "more": "d/sega.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

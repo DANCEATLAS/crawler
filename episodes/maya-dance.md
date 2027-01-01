@@ -1,8 +1,8 @@
 # Maya dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dancing Across the Abyss: The Sacred Steps of the Ancient Maya
 NARRATION: This is Maya dance. Pre-Columbian to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (FkO71VtqWzU)
 ON SCREEN: Title card: Maya dance · Guatemala, Mexico, Belize, Honduras · Pre-Columbian to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Ancient Maya dance techniques emphasized specific physical postures a
 NARRATION: Iconography defines the foundational posture as a stepping pose in which the performer stands with one foot planted flat while the opposite leg is bent with the heel raised off the ground.
 NARRATION: The arms execute dynamic gestures; holding a serpent across the body indicated a state of calm concentration, while raised arm variations signaled movement.
 NARRATION: Watch for Stepping Pose (ak'ot), Serpent Hold.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (FkO71VtqWzU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Single file processions, paired lines, or large stadium courtyard formations.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'FkO71VtqWzU', 'checked_by_vision_model': False, 'title': 'MAYA - FULL DANCE PERFORMANCE | BB7 | BIGG BOSS TAMIL SEASON 7 | MAYA SUNDARAKRISHNAN'}
 Images: 3 licensed — Manuel Parada López de Corselas User:Manuel de Corselas ARS SUMMUM, Centro para el Estudio y Difusión Libres de la Historia del Arte / Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); Lacambalam / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Bonampak mural frescoes showing plume-adorned dancers, Intricate animal soul companion masks (wayob), Rain sticks cascading in slow motion

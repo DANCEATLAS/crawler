@@ -1,0 +1,80 @@
+{
+ "slug": "mtiuluri",
+ "version": 4,
+ "fingerprint": "c7aeabcf4fc51f37",
+ "asked_at": "2027-01-01T18:55:13Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "kind": "encyclopedia",
+   "chars": 10229
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "no sentence that stands was offered for any statement"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Mtiuluri is a mountain dance from the Mtiuleti region based on competition between two groups of young men.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features a segment for women followed by a solo male performance of acrobatic tricks.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance concludes with a finale that resembles a mountain festival.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance names are often derived from the regions where they originated.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Georgian dances have an ancient history with roots in pre-Christian rituals.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional Georgian dance is accompanied by instruments like the doli.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

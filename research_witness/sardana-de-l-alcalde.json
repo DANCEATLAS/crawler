@@ -1,0 +1,131 @@
+{
+ "slug": "sardana-de-l-alcalde",
+ "version": 4,
+ "fingerprint": "ce1df63a2ae81b29",
+ "asked_at": "2027-01-01T20:37:47Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/La_Sardana_de_l%27alcalde",
+   "kind": "encyclopedia",
+   "chars": 3683
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/La_Sardana_del_Alcalde",
+   "kind": "encyclopedia",
+   "chars": 3756
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Sardana de l'Alcalde is a traditional dance from the town of Amer, Girona.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Sardana_de_l'alcalde",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/La_Sardana_del_Alcalde",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La Sardana del Alcalde es un baile tradicional del pueblo de Amer, en el norte de la comarca de La Selva (Gerona, Cataluña, España)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by an open circle that never closes.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Sardana_de_l'alcalde",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/La_Sardana_del_Alcalde",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Es un baile muy parecido a cualquier sardana, pero tiene una característica fundamental que le hace peculiar: se baila siempre de forma abierta, sin cerrar el círculo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition was interrupted around 1910 due to political conflict.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Sardana_de_l'alcalde",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/La_Sardana_del_Alcalde",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Se dejó de bailar probablemente hacia 1910, debido a motivos políticos antifascistas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was revived in 1949 during the Millennium celebrations.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Sardana_de_l'alcalde",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The mayor is responsible for choosing the music for the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Sardana_de_l'alcalde",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/La_Sardana_del_Alcalde",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La tradición era que el alcalde debía escoger la pieza que se bailaría."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The open-circle format of the Amer sardana is unique in Catalonia.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Sardana_de_l'alcalde",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/La_Sardana_del_Alcalde",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La tradición de la sardana abierta de Amer es única en toda Cataluña."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 5,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/La_Sardana_del_Alcalde",
+   "quote": "No se recuperó hasta 1949, en pleno franquismo.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

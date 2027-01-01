@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "frevo",
  "name": "Frevo",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
-  "one_witness": 9,
-  "missing": 19
+  "one_witness": 11,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -52,7 +52,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Diario de Pernambuco TV, in a filmed lesson"
+   ],
+   "count": 2,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -65,7 +71,24 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Ferrolho",
+     "counts": "1-2",
+     "teacher": "Diario de Pernambuco TV",
+     "lesson": "yUzxN5yR8MI"
+    },
+    {
+     "step": "Pernada",
+     "counts": "1-2",
+     "teacher": "Diario de Pernambuco TV",
+     "lesson": "yUzxN5yR8MI"
+    }
+   ],
+   "witnesses": [
+    "the teacher Diario de Pernambuco TV, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -140,12 +163,24 @@
    "state": "held",
    "value": [
     {
+     "call": "calcanhar",
+     "teachers": 4
+    },
+    {
      "call": "Ponta de pé",
+     "teachers": 4
+    },
+    {
+     "call": "ponta",
      "teachers": 3
     },
     {
-     "call": "calcanhar",
+     "call": "Chute pra frente",
      "teachers": 2
+    },
+    {
+     "call": "abriu",
+     "teachers": 1
     },
     {
      "call": "Calcanhar e ponta",
@@ -164,19 +199,7 @@
      "teachers": 1
     },
     {
-     "call": "Chute pra frente",
-     "teachers": 1
-    },
-    {
-     "call": "Direita",
-     "teachers": 1
-    },
-    {
-     "call": "Esquerda",
-     "teachers": 1
-    },
-    {
-     "call": "Ferrolho",
+     "call": "cruzo",
      "teachers": 1
     }
    ],
@@ -206,5 +229,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

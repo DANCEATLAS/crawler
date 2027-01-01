@@ -1,0 +1,136 @@
+{
+ "slug": "kpanlogo",
+ "version": 4,
+ "fingerprint": "8027dc0c736a1668",
+ "asked_at": "2027-01-01T18:59:32Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "kind": "encyclopedia",
+   "chars": 2161
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+   "kind": "encyclopedia",
+   "chars": 3155
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kpanlogo originated in the 1960s among urban youth in Accra, Ghana.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "C.K. Ladzekpo describes the dance as a symbol of youth commitment in post-colonial Africa.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le maître percussionniste ghanéen CK Ladzekpo définit le kpanlogo comme «une danse-percussion urbaine portée par la jeunesse, symbole de l’engagement d’une génération issue de quartiers en pleine expansion, désireuse de faire entendre sa voix dans la construction de la vision politique de l’Afrique postcoloniale»."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed low to the ground with bent knees and back, and includes suggestive motions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danse kpanlogo se pratique souvent au ras du sol, genoux et dos fléchis, et comporte fréquemment des mouvements suggestifs."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Early performers faced police intervention and instrument seizure.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Des cas de saisie d'instruments de musique et d'arrestations de danseurs par la police à ses débuts ont été rapportés."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music uses three types of instruments: nono, fao, and kpanlogo drums.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Kpanlogo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Kpanlogo music uses three types of instruments: nono (metal bell), fao (gourd rattle), and kpanlogo drums."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The bell pattern is identical to the Cuban son clave.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was formerly called Gbadjo, meaning narrative.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 4,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "quote": "The bell pattern used in kpanlogo is the same as the son clave pattern heard in Cuban music and.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "quote": "It developed from traditional music styles like Oge and Gome from the coastal Ga people.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}

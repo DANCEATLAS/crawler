@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kebagh-dance",
  "name": "Kebagh dance",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -35,6 +35,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kebagh_dance",
   "wikidata_qid": "Q65212092",
   "unesco": false,
+  "hero_video_youtube_id": "M3t_5J8kJvw",
+  "video_stack": [
+   {
+    "youtube_id": "M3t_5J8kJvw",
+    "role": "hero",
+    "title": "KEBAGH DANCE Voice over  IN ENGLISH version #TARIKEBAGH  #pagaralam #besemah",
+    "channel": "BEBEM KERINJING",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -120,6 +130,12 @@
   "tradition_status": "living",
   "teaching_held": {
    "why": "own"
+  },
+  "hero_source": "crawler:named_in_its_title",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2027-01-01T18:06:39Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "gending-sriwijaya",
@@ -321,25 +337,19 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Kebagh dance in ancient times was categorized as a sacred dance and is traditionally believed by some Besemah people to have originated from an angel who became Puyang Serunting Sakti's wife. It is performed in modern times for welcoming honored guests.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/kebagh-dance.json"
  },
- "fingerprint": "291ce1ea8109a48a",
- "updated": "2026-12-22"
+ "fingerprint": "1e6794ad56d19a65",
+ "updated": "2027-01-01"
 }

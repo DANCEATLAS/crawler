@@ -1,48 +1,86 @@
 {
   "candidate_material": {
     "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
+      "feedback_rules": [
+        {
+          "description": "Ensure distinct execution of all 6 foot contacts during the six-step sequence rather than cutting corners.",
+          "source": "https://fr.wikipedia.org/wiki/Breakdance"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Six-step downrock footwork loop executed in a floor circle supported on hands.",
+          "source": "https://fr.wikipedia.org/wiki/Breakdance"
+        },
+        {
+          "description": "Toprock two-step establishing rhythm and body posture before dropping to the floor.",
+          "source": "https://en.wikipedia.org/wiki/Breakdancing"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Upper body strength and wrist stability for floor-supported downrock and freezes.",
+          "source": "https://pt.wikipedia.org/wiki/Breakdance"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Solo performance inside a cipher (circular circle of surrounding spectators and dancers).",
+          "source": "https://es.wikipedia.org/wiki/Breakdance"
+        },
+        {
+          "description": "Head-to-head battle between two individuals or crews taking alternating turns.",
+          "source": "https://en.wikipedia.org/wiki/Breakdancing"
+        }
+      ]
     },
     "movement_profile": {
-      "arms_and_hands": "Used for weight-bearing, balance, and expressive gestures.",
-      "difficulty": "intermediate",
-      "footwork": "Circular patterns on the floor using hands and feet for support.",
-      "formation_and_space": "The cipher (circle) is the primary spatial path.",
-      "hips_and_torso": "Flexible and strong, used to initiate rotations and maintain balance.",
-      "levels_and_jumps": "Transitions between standing (toprock) and floor (downrock) levels.",
-      "partnering": "Primarily solo, though battles involve interaction between dancers.",
-      "posture": "Athletic and grounded, with a low center of gravity.",
+      "arms_and_hands": "Used for rhythmic expression during toprock; essential for weight bearing, pushing, and balancing during downrock, power moves, and freezes.",
+      "difficulty": "advanced",
+      "footwork": "Toprock two-steps standing; downrock six-step, three-step, and loop patterns executed on hands and ball of feet.",
+      "formation_and_space": "Circular cypher or rectangular battle area; dancer navigates radial floor paths.",
+      "hips_and_torso": "Dynamic torso rotation generating momentum for power moves; core engagement for static freeze postures.",
+      "levels_and_jumps": "Constant transitions between standing (toprock), mid-level drops, floor level (downrock), and inverted aerial power moves/freezes.",
+      "partnering": "Solo sets inside cyphers or structured crew routines with synchronized or pass-off battle entries.",
+      "posture": "Low-center of gravity, agile, relaxed torso in toprock transitioning to weight-bearing hands and upper body on the floor.",
       "signature_moves": [
         {
-          "description": "A foundational floorwork sequence of six steps.",
+          "description": "Foundational circular footwork routine executed on hands and feet in six distinct steps.",
           "name": "Six-step"
         },
         {
-          "description": "A power move where the dancer rotates on their upper back.",
+          "description": "Continuous rotation rolling across shoulders and upper back with open V-legs.",
           "name": "Windmill"
+        },
+        {
+          "description": "Continuous high-speed vertical spin balance on a single hand.",
+          "name": "1990"
+        },
+        {
+          "description": "Classic ground freeze balancing hip and knees on bent elbows.",
+          "name": "Baby freeze"
         }
       ],
-      "tempo_feel": "Fast and responsive to the rhythmic breaks in the music.",
-      "what_to_avoid": "Improper technique during power moves can lead to wrist, shoulder, and neck injuries."
+      "tempo_feel": "Driving, highly rhythmic, sharp accentuation on percussive hits.",
+      "what_to_avoid": "Failing to stay on beat with the drum break; sloppy footwork execution; lack of original attitude in battles."
     },
     "music_profile": {
       "instruments": [
-        "Turntables",
-        "Drum machines",
-        "Bass guitar",
+        "Drums",
+        "Electric bass",
+        "Vinyl turntables",
+        "Brass section",
         "Percussion"
       ],
       "meter": "4/4",
       "mood_keywords": [
-        "Energetic",
-        "Rhythmic",
-        "Aggressive",
-        "Funky"
+        "energetic",
+        "percussive",
+        "raw",
+        "competitive",
+        "funky"
       ],
-      "musical_form": "Loop-based, focusing on extended drum breaks.",
+      "musical_form": "Extended looped drum breaks and breakbeats seamlessly spliced by a DJ using twin turntables.",
       "reference_recordings": [
         {
           "artist": "Incredible Bongo Band",
@@ -51,37 +89,40 @@
         {
           "artist": "Babe Ruth",
           "title": "The Mexican"
+        },
+        {
+          "artist": "The Jimmy Castor Bunch",
+          "title": "It's Just Begun"
         }
       ],
-      "rhythm_pattern": "Syncopated, heavy emphasis on the 'break' or drum fill.",
-      "sound_description": "A driving, percussive sound dominated by looped drum breaks, heavy basslines, and funk-inspired instrumentation designed to keep dancers moving.",
+      "rhythm_pattern": "Syncopated drum breaks featuring heavy snare snaps, kick drum hits, and extended percussion solos.",
+      "sound_description": "A high-octane blend of driving funk drum breaks, looping basslines, brass stabs, and vinyl DJ scratching.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Often instrumental, or featuring rhythmic rap vocals."
+      "vocal_style": "Minimal to none during breaks, or MC hyping over instrumental percussive passages."
     },
     "teaching": {
       "basic_steps": [
-        "Toprock: Rhythmic standing footwork to establish the beat.",
-        "Six-step: A fundamental floorwork pattern involving six distinct steps around the body.",
-        "Baby Freeze: A basic static pose with the body supported by hands and knees.",
-        "Windmill: A power move involving continuous rotation on the upper back."
+        "Toprock two-step: Standing rhythmic step crossing feet back and forth while maintaining upper body attitude.",
+        "Drop / Pin drop: Transition move dropping from standing toprock down to the floor.",
+        "Six-step (Downrock): Foundational footwork loop moving feet around the body in six distinct counts while supported on hands.",
+        "Three-step (Downrock): Faster three-count directional footwork rotation on hands and feet.",
+        "Windmill (Power move): Continuous rotational power move rolling across the upper back and shoulders with legs spread wide in a V-shape.",
+        "Baby freeze: Grounded freeze balancing the body on both elbows with hands planted on the floor."
       ],
-      "formation": "The cipher (a circle of dancers and observers).",
-      "level_notes": "Beginners should focus on toprock and basic footwork transitions before attempting power moves.",
-      "rhythm": "4/4 time, typically syncopated with a focus on the drum break."
+      "formation": "Cypher (circular ring of spectators/dancers) or head-to-head stage battle layout.",
+      "level_notes": "Beginners start with standing toprock and foundational six-step downrock footwork before attempting body weight transitions and balance freezes.",
+      "rhythm": "Danced to syncopated percussive drum breaks in 4/4 meter, hitting on-beat snaps and off-beat accents."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "957471709614f2bb122d61753a717351bc520ac5963d71fe2d8a4e1e75bb435a",
+  "fingerprint": "3070de7dc06479cb64f6e56970e32d2aef02ae594ae351322dd5b2ab3429b563",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
-    "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the specific biomechanical risks associated with common power moves for non-professional dancers? Evidence needed: Sports medicine literature on breakdancing injuries."
-    ],
+    "research": [],
     "review": [
       "practitioner: current human review with evidence and scope",
       "teaching: current human review with evidence and scope",
@@ -94,7 +135,9 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": []
+    "video": [
+      "Investigate: What reference video keyframes demonstrate clean execution of the six-step footwork across all six counts? Evidence needed: Instructional breakdown video showing foot placement angles during downrock."
+    ]
   },
   "id": "atlas:breaking",
   "kind": "atlas",
@@ -106,13 +149,13 @@
   "name": "Breaking",
   "open_questions": [
     {
-      "domain": "research",
-      "id": "6aadaa132cfc1ebf",
-      "next_evidence": "Sports medicine literature on breakdancing injuries.",
-      "question": "What are the specific biomechanical risks associated with common power moves for non-professional dancers?",
+      "domain": "video",
+      "id": "43782be643e47a91",
+      "next_evidence": "Instructional breakdown video showing foot placement angles during downrock.",
+      "question": "What reference video keyframes demonstrate clean execution of the six-step footwork across all six counts?",
       "source": "https://en.wikipedia.org/wiki/Breakdancing",
       "status": "candidate_unreviewed",
-      "why_needed": "To ensure safe teaching practices for seniors and children."
+      "why_needed": "Required to calibrate motion tracking and digital assessment tools for beginner instruction."
     }
   ],
   "research_file": "research_results/breaking.json",
@@ -139,9 +182,19 @@
   "state": "researching",
   "video_evidence": [
     {
+      "file": "pedagogy/videos/-A37JJwc_Ts.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=-A37JJwc_Ts"
+    },
+    {
       "file": "pedagogy/videos/0dB7JjpBMtI.json",
       "status": "candidate_unreviewed",
       "url": "https://www.youtube.com/watch?v=0dB7JjpBMtI"
+    },
+    {
+      "file": "pedagogy/videos/2SKqY_OmsJM.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=2SKqY_OmsJM"
     },
     {
       "file": "pedagogy/videos/3y8Hh4NdtpM.json",
@@ -152,6 +205,11 @@
       "file": "pedagogy/videos/5uyuzyoVdcc.json",
       "status": "candidate_unreviewed",
       "url": "https://www.youtube.com/watch?v=5uyuzyoVdcc"
+    },
+    {
+      "file": "pedagogy/videos/GzNa8KTHWJk.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=GzNa8KTHWJk"
     },
     {
       "file": "pedagogy/videos/i8jkbQ1Leuc.json",

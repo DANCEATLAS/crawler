@@ -214,11 +214,15 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "ballroom",
+     "second": "ballroom setting"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
@@ -230,18 +234,22 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Closed position",
+     "second": "closed ballroom hold"
+    }
    },
    "posture": {
     "grade": "one",
@@ -250,14 +258,18 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Closed waltz position",
+     "second": "closed ballroom hold"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson",
@@ -287,7 +299,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -311,14 +323,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 2,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 3,
+   "not_compared": 1,
    "one": 6
   }
  },
  "more": "d/redowa.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

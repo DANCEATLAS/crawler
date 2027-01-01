@@ -1,6 +1,6 @@
 # Foxtrot — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
@@ -332,8 +332,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: slow-slow-quick-quick
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: slow slow quick quick; heel heel ball ball flat; side together; slow; quick quick; walk forward; apply pressure; forward forward side close; back back side close
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
+Cues: slow slow quick quick; forward forward side close; back back side close; heel heel ball ball flat; side together; slow; quick quick; walk forward; apply pressure
 Common mistakes the studied teachers name: followers leaning on the leader; turning our shoulders instead of using hand pressure; stepping and stopping instead of maintaining continuous motion
 
 Sources (7): https://en.wikipedia.org/wiki/Foxtrot; https://www.wikidata.org/wiki/Q245418; https://es.wikipedia.org/wiki/Foxtrot_(baile); https://fr.wikipedia.org/wiki/Slow_fox; https://pt.wikipedia.org/wiki/Foxtrote; https://de.wikipedia.org/wiki/Foxtrott; https://archive.org/details/ERIC_ED146720

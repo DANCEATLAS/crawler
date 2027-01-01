@@ -1,0 +1,117 @@
+{
+ "slug": "paoa",
+ "version": 4,
+ "fingerprint": "df87f7ab6f4e0b5a",
+ "asked_at": "2027-01-01T19:47:06Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/P%C4%81%CA%BB%C5%8D%CA%BB%C4%81",
+   "kind": "encyclopedia",
+   "chars": 678
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pao'a",
+   "kind": "encyclopedia",
+   "chars": 899
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Paoa is a modern dance from Tahiti.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pāʻōʻā",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Pao'a",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le pāʻōʻā est l'une des danses traditionnelles de Tahiti en Polynésie française, liée au tamure."
+    }
+   ]
+  },
+  {
+   "text": "The dance is linked to the historical practice of making tapa cloth.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pao'a",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The chorus sits in a circle and taps their thighs to the rhythm.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pao'a",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/P%C4%81%CA%BB%C5%8D%CA%BB%C4%81",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "the dancers sit on their knees in a circle on the ground, sing and tap with their hands on their thighs on the rhythm of the music, which is a quite repetitive scanning refrain."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Soloists or pairs dance the tamure inside the circle.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pao'a",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Being selected to dance in the center is an honor that signifies teacher recognition.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pāʻōʻā",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Themes of the dance include daily activities like hunting and fishing.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pao'a",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/P%C4%81%CA%BB%C5%8D%CA%BB%C4%81",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Coincidentally the theme of the dance is usually from the hunt or from fishing."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/P%C4%81%CA%BB%C5%8D%CA%BB%C4%81",
+   "quote": "Selected members, one boy and one girl, dance inside the circle.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

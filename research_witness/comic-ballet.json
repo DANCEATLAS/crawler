@@ -1,0 +1,105 @@
+{
+ "slug": "comic-ballet",
+ "version": 4,
+ "fingerprint": "0caeae05c8b02b96",
+ "asked_at": "2027-01-01T22:01:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comic_ballet",
+   "kind": "encyclopedia",
+   "chars": 856
+  },
+  {
+   "url": "https://doi.org/10.4000/mimesis.247",
+   "kind": "study",
+   "chars": 1169,
+   "index": "doaj",
+   "title": "Desecrations and new figurations in early 18th century ballet pantomimes"
+  },
+  {
+   "url": "https://doi.org/10.36744/pt.1757",
+   "kind": "study",
+   "chars": 1458,
+   "index": "doaj",
+   "title": "«Córka źle strzeżona» – baletowe wcielenie sentymentalizmu"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Comic ballet is a subcategory of narrative ballet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Comic_ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Catherine de' Medici introduced to France the Italian custom of retelling classical or allegorical legends through music and dancing.",
+   "stands_on": "https://en.wikipedia.org/wiki/Comic_ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Baltazarini da Belgiojoso staged and choreographed the Ballet Comique de la Reine.",
+   "stands_on": "https://en.wikipedia.org/wiki/Comic_ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Ballet Comique de la Reine was presented at the Petit Bourbon on 15 October 1581 and told the story of Circe.",
+   "stands_on": "https://en.wikipedia.org/wiki/Comic_ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Notable comic ballets include Coppélia, Don Quixote, and La Fille Mal Gardée.",
+   "stands_on": "https://en.wikipedia.org/wiki/Comic_ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Comic ballet is catalogued as a type of dance and subclass of ballet.",
+   "stands_on": "https://www.wikidata.org/wiki/Q5151780",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://doi.org/10.36744/pt.1757",
+   "quote": "His student, Dauberval, using the rules developed by his Noverre, created the comic ballet and broke the monopoly of tragic ballets in vogue at the time.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,6 +1,6 @@
 # Sokkie — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
@@ -138,9 +138,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
-NARRATION: Teachers of this dance warn against: indicating too late to the follower about grabbing the hand
-NARRATION: Teachers of this dance warn against: yanking partner around and dislocating shoulders
-NARRATION: Teachers of this dance warn against: doing the move too fast too soon
+NARRATION: Teachers of this dance warn against: follower is too floppy and has to catch up with her arm
+NARRATION: Teachers of this dance warn against: partner is too stiff with a stiff arm
+NARRATION: Teachers of this dance warn against: partner feels like yanking each other
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -209,9 +209,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
-NARRATION: Teachers of this dance warn against: indicating too late to the follower about grabbing the hand
-NARRATION: Teachers of this dance warn against: yanking partner around and dislocating shoulders
-NARRATION: Teachers of this dance warn against: doing the move too fast too soon
+NARRATION: Teachers of this dance warn against: follower is too floppy and has to catch up with her arm
+NARRATION: Teachers of this dance warn against: partner is too stiff with a stiff arm
+NARRATION: Teachers of this dance warn against: partner feels like yanking each other
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -279,9 +279,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
-NARRATION: Teachers of this dance warn against: indicating too late to the follower about grabbing the hand
-NARRATION: Teachers of this dance warn against: yanking partner around and dislocating shoulders
-NARRATION: Teachers of this dance warn against: doing the move too fast too soon
+NARRATION: Teachers of this dance warn against: follower is too floppy and has to catch up with her arm
+NARRATION: Teachers of this dance warn against: partner is too stiff with a stiff arm
+NARRATION: Teachers of this dance warn against: partner feels like yanking each other
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -327,8 +327,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: send her out; hand behind my back; step across; lift left arm; keep shuffling; push your partner out; send your partner out; keep maintaining that same rhythm; step across the front; lift my arm over; slide around my back; keep connection
-Common mistakes the studied teachers name: indicating too late to the follower about grabbing the hand; yanking partner around and dislocating shoulders; doing the move too fast too soon; finishing with an uncontrolled dip; follower is too floppy and has to catch up with her arm; partner is too stiff with a stiff arm; partner feels like yanking each other; changing hands abruptly without a transition move, which looks 'silly'; walking instead of shuffling; shifting shoulders back and forth or up and down; using your left arm to do the leading work; extending too much and losing grip
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 2
+Cues: keep shuffling; push your partner out; send your partner out; keep maintaining that same rhythm; push with the palm; use your right arm; slightly activate the arm; weight on my toes; keep your feet on the ground; natural sway; step across the front; lift my arm over
+Common mistakes the studied teachers name: follower is too floppy and has to catch up with her arm; partner is too stiff with a stiff arm; partner feels like yanking each other; using your left arm to do the leading work; extending too much and losing grip; walking instead of shuffling; shifting shoulders back and forth or up and down; changing hands abruptly without a transition move, which looks 'silly'; indicating too late to the follower about grabbing the hand; yanking partner around and dislocating shoulders; doing the move too fast too soon; finishing with an uncontrolled dip
 
 Sources (2): https://en.wikipedia.org/wiki/Sokkie; https://www.wikidata.org/wiki/Q7555120

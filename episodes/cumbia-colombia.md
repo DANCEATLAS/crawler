@@ -1,6 +1,6 @@
 # Cumbia (Colombia) — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -137,9 +137,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid direct physical contact, abrupt upper body jerks, or loss of circular spatial path.
+NARRATION: Teachers of this dance warn against: para que no parezca bachata, rota también tu cuerpo a la diagonal
 NARRATION: Teachers of this dance warn against: confusing cumbia with salsa because steps are similar
 NARRATION: Teachers of this dance warn against: not using knees when moving the waist
-NARRATION: Teachers of this dance warn against: shifting entire body instead of just passing the weight during weight transfer
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -208,9 +208,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid direct physical contact, abrupt upper body jerks, or loss of circular spatial path.
+NARRATION: Teachers of this dance warn against: para que no parezca bachata, rota también tu cuerpo a la diagonal
 NARRATION: Teachers of this dance warn against: confusing cumbia with salsa because steps are similar
 NARRATION: Teachers of this dance warn against: not using knees when moving the waist
-NARRATION: Teachers of this dance warn against: shifting entire body instead of just passing the weight during weight transfer
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -278,9 +278,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid direct physical contact, abrupt upper body jerks, or loss of circular spatial path.
+NARRATION: Teachers of this dance warn against: para que no parezca bachata, rota también tu cuerpo a la diagonal
 NARRATION: Teachers of this dance warn against: confusing cumbia with salsa because steps are similar
 NARRATION: Teachers of this dance warn against: not using knees when moving the waist
-NARRATION: Teachers of this dance warn against: shifting entire body instead of just passing the weight during weight transfer
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -327,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-5-6-7
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 4
-Cues: pie izquierdo atrs; cruza derecho por adelante; abre pie izquierdo; romper la bien duro; uno y dos y; pasar el peso; cruzas atrs y regresas al lugar; dos pasos a la izquierda; planta punta planta punta; pisar atrs cruza junta
-Common mistakes the studied teachers name: confusing cumbia with salsa because steps are similar; not using knees when moving the waist; shifting entire body instead of just passing the weight during weight transfer; para que no parezca bachata, rota también tu cuerpo a la diagonal
+Cues: pie izquierdo atrs; cruza derecho por adelante; abre pie izquierdo; cruzas atrs y regresas al lugar; dos pasos a la izquierda; planta punta planta punta; pisar atrs cruza junta; romper la bien duro; uno y dos y; pasar el peso
+Common mistakes the studied teachers name: para que no parezca bachata, rota también tu cuerpo a la diagonal; confusing cumbia with salsa because steps are similar; not using knees when moving the waist; shifting entire body instead of just passing the weight during weight transfer
 
 Sources (6): https://en.wikipedia.org/wiki/Cumbia_(Colombia); https://www.wikidata.org/wiki/Q723418; https://es.wikipedia.org/wiki/Cumbia_(Colombia); https://fr.wikipedia.org/wiki/Cumbia; https://pt.wikipedia.org/wiki/Cúmbia; https://de.wikipedia.org/wiki/Cumbia

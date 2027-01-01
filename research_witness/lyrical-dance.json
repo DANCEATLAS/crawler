@@ -1,0 +1,110 @@
+{
+ "slug": "lyrical-dance",
+ "version": 4,
+ "fingerprint": "f8be51cb100441a8",
+ "asked_at": "2027-01-01T18:54:43Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lyrical_dance",
+   "kind": "encyclopedia",
+   "chars": 2493
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Danza_lirica",
+   "kind": "encyclopedia",
+   "chars": 965
+  },
+  {
+   "url": "https://doi.org/10.22378/kio.2023.2.169-180",
+   "kind": "study",
+   "chars": 1311,
+   "index": "doaj",
+   "title": "Song folklore of the Crimean Tatars: the aspect of identification (part 1)"
+  },
+  {
+   "url": "https://hal.science/hal-03872723v1",
+   "kind": "study",
+   "chars": 1871,
+   "index": "hal",
+   "title": "Contemporary dance practice improves motor function and body representation in Huntington’s disease: a pilot study"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Lyrical dance is a dance style that embodies various aspects of ballet, jazz, acrobatics, and modern dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lyrical_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "According to Jennifer Fisher, lyrical dance is strongly associated with clearly displayed emotional moods, fast-moving choreographic strategies, emphasis on virtuosic display, illustration of song lyrics, and, in group form, exact unison.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lyrical_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lyrical has been described as a 'pseudostyle' or a 'pseudogenre' because it utilizes steps from other, more established styles of dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lyrical_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The roots of lyrical dance date back to the early 20th century in Russia.",
+   "stands_on": "https://it.wikipedia.org/wiki/Danza_lirica",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The style began to establish itself in the 1970s and gained popularity in the 1990s.",
+   "stands_on": "https://it.wikipedia.org/wiki/Danza_lirica",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lyrical dance is often performed to music with lyrics that inspire the dancers' emotional expression.",
+   "stands_on": "https://it.wikipedia.org/wiki/Danza_lirica",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 5,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Danza_lirica",
+   "quote": "La danza lirica è uno stile di danza nata dalla fusione del balletto con il jazz.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 1,
+  "eric": 0
+ }
+}

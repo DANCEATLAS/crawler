@@ -1,6 +1,6 @@
 # Charleston Stroll — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -327,8 +327,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: back, side, front; tempo progression: slow → full
-Cues: touch; step; kick; kick-step; bounce; shake your shoe; opposition; forward and back; put your weight onto that left foot; tap tap; turn; forwards center back center
+Demonstration: views used by most teachers: back, front, side; tempo progression: slow → full
+Cues: forwards center back center; tap tap 1 2 3; right left right left; touch; step; kick; kick-step; bounce; shake your shoe; opposition; forward and back; put your weight onto that left foot
 Common mistakes the studied teachers name: not maintaining a continuous forward body position; jumping instead of bouncing
 
 Sources (6): https://en.wikipedia.org/wiki/Charleston_(dance); https://www.wikidata.org/wiki/Q1066703; https://es.wikipedia.org/wiki/Charlestón; https://fr.wikipedia.org/wiki/Charleston_(danse); https://pt.wikipedia.org/wiki/Charleston_(dança); https://de.wikipedia.org/wiki/Charleston_(Tanz)

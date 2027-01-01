@@ -1,6 +1,6 @@
 # Irish dance — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Five-position foot placement with turnout
 NARRATION: Soft shoe light reel travelling steps
-NARRATION: Count it: 5-6-7-8.
+NARRATION: Count it: 1-2-3-and.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4, 9/8, 6/8, 2/4.
+NARRATION: Count: 1-2-3-and. The meter is 4/4, 9/8, 6/8, 2/4.
 NARRATION: Rhythm pattern: reels, slip jigs, single jigs, hornpipes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,14 +121,14 @@ NARRATION: Footwork from the sources: intricate and fast footwork performed high
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hard shoe treble jig basic stamp and hop
 NARRATION: Step 4: Ceili figure progression in square formation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,14 +140,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: arms moving away from the sides during strict competition routines
+NARRATION: Teachers of this dance warn against: tripping yourself over when bringing the leg down
 NARRATION: Teachers of this dance warn against: knees being pliéed
 NARRATION: Teachers of this dance warn against: knees going in opposite directions
-NARRATION: Teachers of this dance warn against: sitting
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-and.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4, 9/8, 6/8, 2/4.
+NARRATION: Count: 1-2-3-and. The meter is 4/4, 9/8, 6/8, 2/4.
 NARRATION: Rhythm pattern: reels, slip jigs, single jigs, hornpipes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +191,7 @@ NARRATION: Step 2: Soft shoe light reel travelling steps
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hard shoe treble jig basic stamp and hop
@@ -201,7 +201,7 @@ NARRATION: reels and jigs footwork: rapid crossing and tapping steps executed on
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,14 +213,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: arms moving away from the sides during strict competition routines
+NARRATION: Teachers of this dance warn against: tripping yourself over when bringing the leg down
 NARRATION: Teachers of this dance warn against: knees being pliéed
 NARRATION: Teachers of this dance warn against: knees going in opposite directions
-NARRATION: Teachers of this dance warn against: sitting
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: solo on stage or arranged in squares of four couples for sets and lines for ceili
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -250,7 +250,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4, 9/8, 6/8, 2/4.
+NARRATION: Count: 1-2-3-and. The meter is 4/4, 9/8, 6/8, 2/4.
 NARRATION: Rhythm pattern: reels, slip jigs, single jigs, hornpipes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,7 +264,7 @@ NARRATION: Step 2: Ceili figure progression in square formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: hard shoe clicks: audible heel and toe clicks using fiberglass-tipped shoes
@@ -272,7 +272,7 @@ NARRATION: reels and jigs footwork: rapid crossing and tapping steps executed on
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,14 +284,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: arms moving away from the sides during strict competition routines
+NARRATION: Teachers of this dance warn against: tripping yourself over when bringing the leg down
 NARRATION: Teachers of this dance warn against: knees being pliéed
 NARRATION: Teachers of this dance warn against: knees going in opposite directions
-NARRATION: Teachers of this dance warn against: sitting
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: solo on stage or arranged in squares of four couples for sets and lines for ceili
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -329,9 +329,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 5-6-7-8
+Counting: 1-2-3-and
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: knees locked; heels together; toes out; arms back; turnout engaged; inside ankles forward; right foot point; switch point; touch the floor with our big toe; push off your back foot
-Common mistakes the studied teachers name: knees being pliéed; knees going in opposite directions; sitting; tripping yourself over when bringing the leg down
+Cues: right foot point; switch point; touch the floor with our big toe; push off your back foot; knees locked; heels together; toes out; arms back; turnout engaged; inside ankles forward
+Common mistakes the studied teachers name: tripping yourself over when bringing the leg down; knees being pliéed; knees going in opposite directions; sitting
 
 Sources (7): https://en.wikipedia.org/wiki/Irish_dance; https://www.wikidata.org/wiki/Q1146185; https://es.wikipedia.org/wiki/Danza_irlandesa; https://fr.wikipedia.org/wiki/Danse_irlandaise; https://de.wikipedia.org/wiki/Irish_Dance; https://it.wikipedia.org/wiki/Danza_irlandese; https://archive.org/details/aschersirishdancefolio

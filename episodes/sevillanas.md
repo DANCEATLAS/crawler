@@ -1,6 +1,6 @@
 # Sevillanas — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -314,6 +314,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2-3-4-5-6
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 5
-Cues: pie izquierdo; punta; detrs; abro; vuelta; sale junto separo punta detrs; pie derecho; un dos tres cuatro cinco seis; cruce izquierdo derecho arriba; ol; right left tap; step come around
+Cues: pie izquierdo; un dos tres cuatro cinco seis; cruce izquierdo derecho arriba; ol; sale junto separo punta detrs; pie derecho; right left tap; step come around; arriba puntita abajo; golpe; cambio; punta
 
 Sources (6): https://en.wikipedia.org/wiki/Sevillanas; https://www.wikidata.org/wiki/Q976634; https://es.wikipedia.org/wiki/Sevillanas; https://fr.wikipedia.org/wiki/Sevillana; https://pt.wikipedia.org/wiki/Sevilhanas; https://de.wikipedia.org/wiki/Sevillana

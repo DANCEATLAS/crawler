@@ -1,6 +1,6 @@
 # Improv Tribal Style Belly Dance — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -312,7 +312,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: the teacher uses descriptive cues like 'right', 'front', 'le
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: slide to the right; lift to the front; slide to the left; back to neutral; slide the ribcage forward; lift it up; engage all the core muscles; pelvis goes back to neutral; wrists are on the outside wall; bring them to the inside wall; feet are going to be flat; keep your knees soft
-Common mistakes the studied teachers name: arching the back when lifting the chest; collapsing the chest when dropping to neutral; having the elbow pointing down and having sloppy arms; having the arm too low down; body wave stops and stalls out; locking out the knees which throws off posture; dreaded chicken wing in the arm position
+Cues: slide to the right; lift to the front; slide to the left; back to neutral; slide the ribcage forward; lift it up; engage all the core muscles; pelvis goes back to neutral; wrists are on the outside wall; bring them to the inside wall; slide your hips out to 10 o'clock; round your hips all the way around to 9 o'clock
+Common mistakes the studied teachers name: arching the back when lifting the chest; collapsing the chest when dropping to neutral; having the elbow pointing down and having sloppy arms; having the arm too low down; body wave stops and stalls out; dreaded chicken wing in the arm position; locking out the knees which throws off posture
 
 Sources (2): https://en.wikipedia.org/wiki/Improvisational_Team_Synchronization; https://www.wikidata.org/wiki/Q6007801

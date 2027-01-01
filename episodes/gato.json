@@ -2,7 +2,7 @@
  "slug": "gato",
  "name": "Gato",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-24T18:08:47Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -752,23 +752,23 @@
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, mirror",
+   "views used by most teachers: front, mirror, back",
    "tempo progression: slow → full",
    "repetitions per step: about 8"
   ],
   "cues": [
-   "adentro",
    "zapateo",
    "zarandeo",
-   "preparados va",
-   "uno dos tres cuatro",
+   "adentro",
+   "giro",
+   "golpe de planta",
+   "contragiro",
+   "voy y regreso",
+   "a bailar",
    "aura",
    "1-2-3",
    "1-2-3-4-5-6-7-8",
-   "voy y regreso",
-   "a bailar",
-   "golpe de planta",
-   "contragiro"
+   "preparados va"
   ],
   "common_mistakes": [
    "incorrect footwork during the zapateo sequence"
@@ -782,54 +782,54 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Vuelta Entera",
-    "counts": "8 counts",
-    "description": "Full turn exchanging places with partner and returning"
+    "name": "Vuelta entera",
+    "counts": "1 to 8",
+    "description": "Full turn around the partner"
    },
    {
     "name": "Giro",
-    "counts": "4 counts",
-    "description": "Circular turn moving toward left shoulder"
+    "counts": "1 to 4",
+    "description": "Turning movement"
    },
    {
-    "name": "Zapateo y Zarandeo",
-    "counts": "8 counts",
-    "description": "Male footwork combined with female skirt swaying"
+    "name": "Zapateo",
+    "counts": "1 to 8",
+    "description": "Male footwork stamping section"
    },
    {
-    "name": "Media Vuelta",
-    "counts": "4 counts",
-    "description": "Half turn moving to partner's base"
+    "name": "Zarandeo",
+    "counts": "1 to 8",
+    "description": "Female swaying movement with skirt"
+   },
+   {
+    "name": "Zapateo",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Male footwork involving a strike with the sole of the foot."
    },
    {
     "name": "Zarandeo",
     "counts": "1-2-3-4-5-6-7-8",
-    "description": "A swaying movement performed in a rhombus shape."
+    "description": "Female swaying movement involving the skirt."
    },
    {
-    "name": "Zapateo",
-    "counts": "1-2-3-4-5",
-    "description": "A basic footwork pattern involving rhythmic stomping."
+    "name": "Contragiro",
+    "counts": "1-2-3-4",
+    "description": "A turn performed on the dancer's own base, moving to the left."
    },
    {
-    "name": "Vuelta entera",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "A full turn performed by the dancers."
+    "name": "Vuelta Entera",
+    "counts": "8 counts",
+    "description": "Traveling to the partner's base and returning using basic dance steps."
    },
    {
     "name": "Giro",
-    "counts": "1-2-3-4",
-    "description": "A turn performed in place."
+    "counts": "4 counts",
+    "description": "A small circular path around the dancer's base."
    },
    {
-    "name": "Media vuelta",
-    "counts": "1-2-3-4",
-    "description": "A half turn performed by the dancers."
-   },
-   {
-    "name": "Paso de polca",
-    "counts": "1-2-3",
-    "description": "A three-step movement with two foot taps."
+    "name": "Zapateo y Zarandeo",
+    "counts": "8 counts",
+    "description": "Male footwork combined with a simplified female swaying movement."
    }
   ]
  },
@@ -852,6 +852,6 @@
  "claims_verified": 8,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "f42d3949a323b7cfc3fa1bbb8311c84ee2ac4b9683680c20a0dabd38f646c5de",
+ "input_fingerprint": "997b14f0c478366d469aa7ccce1b601084d077cd3768b75cffaa308f859e930a",
  "hero_checked": "pass"
 }

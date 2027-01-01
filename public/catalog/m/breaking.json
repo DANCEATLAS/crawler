@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 2,
   "one_witness": 10,
-  "missing": 18
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -31,7 +31,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "A driving, percussive sound dominated by looped drum breaks, heavy basslines, and funk-inspired instrumentation designed to keep dancers moving.",
+   "value": "A high-octane blend of driving funk drum breaks, looping basslines, brass stabs, and vinyl DJ scratching.",
    "witnesses": [
     "the dance's research"
    ]
@@ -49,18 +49,19 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
     "the teacher Break It Down, in a filmed lesson",
-    "the teacher OneHowto, in a filmed lesson"
+    "the teacher OneHowto, in a filmed lesson",
+    "the teacher unComo, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 2
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Syncopated, heavy emphasis on the 'break' or drum fill.",
+   "value": "Syncopated drum breaks featuring heavy snare snaps, kick drum hits, and extended percussion solos.",
    "witnesses": [
     "the dance's research"
    ]
@@ -72,40 +73,40 @@
    "state": "held",
    "value": [
     {
+     "step": "Basic CCs",
+     "counts": "1-10",
+     "teacher": "VincaniTV",
+     "lesson": "-A37JJwc_Ts"
+    },
+    {
+     "step": "The Worm",
+     "counts": "rock-push",
+     "teacher": "VincaniTV",
+     "lesson": "2SKqY_OmsJM"
+    },
+    {
      "step": "corkscrew",
      "counts": "1-2-3-4",
      "teacher": "Break It Down",
      "lesson": "3y8Hh4NdtpM"
     },
     {
-     "step": "3-step",
-     "counts": "1-2-3",
-     "teacher": "LearnToDance",
-     "lesson": "i8jkbQ1Leuc"
+     "step": "Basic",
+     "counts": "1-2-3-4",
+     "teacher": "unComo",
+     "lesson": "GzNa8KTHWJk"
     },
     {
-     "step": "Rocking",
-     "counts": "1-8",
-     "teacher": "OneHowto",
-     "lesson": "ivUvtWTK4m8"
+     "step": "Salsa Rock",
+     "counts": "1-2-3-4",
+     "teacher": "unComo",
+     "lesson": "GzNa8KTHWJk"
     },
     {
-     "step": "Windmill Beginner Entry",
-     "counts": "1-5",
-     "teacher": "VincaniTV",
-     "lesson": "swId_MFHywI"
-    },
-    {
-     "step": "Rocking",
-     "counts": "1-8",
-     "teacher": "OneHowto",
-     "lesson": "xjCZRdObfjU"
-    },
-    {
-     "step": "Step 1",
-     "counts": "1",
-     "teacher": "VincaniTV",
-     "lesson": "zPdQ1gN7Ngo"
+     "step": "Indian Step",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "unComo",
+     "lesson": "GzNa8KTHWJk"
     }
    ],
    "witnesses": [
@@ -123,9 +124,10 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Turntables",
-    "Drum machines",
-    "Bass guitar",
+    "Drums",
+    "Electric bass",
+    "Vinyl turntables",
+    "Brass section",
     "Percussion"
    ],
    "witnesses": [
@@ -135,7 +137,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Often instrumental, or featuring rhythmic rap vocals.",
+   "value": "Minimal to none during breaks, or MC hyping over instrumental percussive passages.",
    "witnesses": [
     "the dance's research"
    ]
@@ -153,7 +155,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Loop-based, focusing on extended drum breaks.",
+   "value": "Extended looped drum breaks and breakbeats seamlessly spliced by a DJ using twin turntables.",
    "witnesses": [
     "the dance's research"
    ]
@@ -185,6 +187,10 @@
    "state": "one witness",
    "value": [
     {
+     "call": "arch your back",
+     "teachers": 1
+    },
+    {
      "call": "bend your knees",
      "teachers": 1
     },
@@ -197,7 +203,19 @@
      "teachers": 1
     },
     {
+     "call": "looking straight forward",
+     "teachers": 1
+    },
+    {
      "call": "no chicken neck",
+     "teachers": 1
+    },
+    {
+     "call": "patada",
+     "teachers": 1
+    },
+    {
+     "call": "piso y abro",
      "teachers": 1
     },
     {
@@ -206,22 +224,6 @@
     },
     {
      "call": "Push the hips",
-     "teachers": 1
-    },
-    {
-     "call": "pushing the hips",
-     "teachers": 1
-    },
-    {
-     "call": "screw it out",
-     "teachers": 1
-    },
-    {
-     "call": "Step back",
-     "teachers": 1
-    },
-    {
-     "call": "Step behind",
      "teachers": 1
     }
    ],
@@ -238,7 +240,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -251,5 +259,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

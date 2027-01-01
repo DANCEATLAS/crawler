@@ -1,6 +1,6 @@
 # Bambuco — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -321,7 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 2
-Cues: 1-2-3; 1 2 3 posicion cero; derecho izquierdo; paso uno; derecha al lado; izquierda atrs; marco nuevamente; arrastrar la tierra; comenzamos con el pie izquierdo; haciendo un pequeo crculo; pie derecho adelante; pie izquierdo en el puesto
+Cues: 1-2-3; comenzamos con el pie izquierdo; haciendo un pequeo crculo; pie derecho adelante; pie izquierdo en el puesto; hacerlo en casa; parar el video; derecha al lado; izquierda atrs; marco nuevamente; arrastrar la tierra; 1 2 3 posicion cero
 Common mistakes the studied teachers name: none mentioned
 
 Sources (7): https://en.wikipedia.org/wiki/Bambuco; https://www.wikidata.org/wiki/Q527675; https://es.wikipedia.org/wiki/Bambuco; https://fr.wikipedia.org/wiki/Bambuco; https://pt.wikipedia.org/wiki/Bambuco; https://de.wikipedia.org/wiki/Bambuco; https://archive.org/details/honoringafrocol1226beta

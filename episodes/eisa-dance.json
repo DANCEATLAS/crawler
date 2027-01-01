@@ -2,7 +2,7 @@
  "slug": "eisa-dance",
  "name": "Eisa (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-02T03:07:27Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -61,7 +61,7 @@
      "This is Eisa (dance). 17th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (KigP1z8m11k)",
      "Title card: Eisa (dance) · Japan · 17th century to present"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
      "Watch for Ōdaiko strike, Paarankuu flick."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (KigP1z8m11k)",
      "Captions name each signature move as it appears",
      "Formation: Doubled lines proceeding in parade formation or large circular rings surrounding a central musician scaffold"
     ],
@@ -264,7 +264,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "KigP1z8m11k",
+   "checked_by_vision_model": true,
+   "title": "Eisa (Dance), Okinawa, Japan"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -352,8 +356,7 @@
  "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
-  "a verified recording to listen to",
-  "a hero video"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Eisa_(dance)",
@@ -363,6 +366,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "b2978a6b4f26cdf7f3baba6efab2f40b348d0994467a7d36c550f5dcdd7e6c00",
- "hero_checked": null
+ "input_fingerprint": "c4dfbb3f4aa1c063f3a40fb6755e1f2afed2e00a447047162552a075f28a68f7",
+ "hero_checked": "pass"
 }

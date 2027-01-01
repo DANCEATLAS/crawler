@@ -1,0 +1,134 @@
+{
+ "slug": "bump",
+ "version": 4,
+ "fingerprint": "66519e52c4c1146a",
+ "asked_at": "2027-01-01T22:01:21Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bump_(dance)",
+   "kind": "encyclopedia",
+   "chars": 802
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Bump",
+   "kind": "encyclopedia",
+   "chars": 812
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bump",
+   "kind": "encyclopedia",
+   "chars": 1345
+  },
+  {
+   "url": "https://doi.org/10.1177/2325967121S00140",
+   "kind": "study",
+   "chars": 2512,
+   "index": "doaj",
+   "title": "SURGICAL OUTCOMES OF ACCESSORY NAVICULAR IN ADOLESCENT ATHLETES"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Bump is a form of popular dance introduced in the 1970s in the United States.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bump_(dance)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Bump",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O Bump é uma forma de dança criada na década de 1970 nos Estados Unidos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Two partners, generally one male and one female, bump their hips against each other to the beat of the song.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bump_(dance)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Bump",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dois parceiros, geralmente um homem e uma mulher, batem os quadris um contra o outro ao ritmo da música."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Bump is often believed to be the precursor to the erotic and controversial dance grinding.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bump_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Der Bump ist ein Musikstil und Modetanz aus den 1970er Jahren, bei dem sich die Tanzpartner im Rhythmus mit dem Gesäß, bzw. der Hüfte anstoßen, sich aber sonst nicht berühren.",
+   "stands_on": "https://de.wikipedia.org/wiki/Bump",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Die Funk-Band The Commodores veröffentlichte bereits 1974 einen Song mit dem Titel The Bump auf ihrem Debütalbum Machine Gun.",
+   "stands_on": "https://de.wikipedia.org/wiki/Bump",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "1977 hatte der Soulsänger Joe Tex einen großen Erfolg mit einem Song, der auf den Bump abzielte: Ain't Gonna Bump No More",
+   "stands_on": "https://de.wikipedia.org/wiki/Bump",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Bump",
+   "quote": "Der Bump ist ein Musikstil und Modetanz aus den 1970er Jahren",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Bump",
+   "quote": "bei dem sich die Tanzpartner im Rhythmus mit dem Gesäß, bzw. der Hüfte anstoßen, sich aber sonst nicht berühren.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Bump",
+   "quote": "Por esta razão, acredita-se que este seja o precursor da dança erótica.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

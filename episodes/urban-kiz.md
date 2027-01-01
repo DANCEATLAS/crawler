@@ -1,6 +1,6 @@
 # Urban Kiz — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -322,7 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: poum-pa-la-poum
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: straight up; go in; keep your partner; you opening your partner; you block your partner; search the contact; push for doing the pivot; touch for me; turn her; close your food; change your weight; shift to the right
-Common mistakes the studied teachers name: stuck arm when stepping out for a salida; stepping under shoulders instead of under hips; lifting partner's leg instead of foot connection and straight up; not finishing salida and keeping partner on the side; putting weight too early on the touch step; moving during the dead time close; hanging around the neck like a koala bear; pushing too much and losing balance; making the slide too big
+Cues: straight up; go in; keep your partner; keep the connection with the foot; transfer the weight; lead with upper body; 1-2-3-4-5-6-7-8; 1-and-cha-cha-4-5-6-7-8; touch for me; turn her; close your food; change your weight
+Common mistakes the studied teachers name: stuck arm when stepping out for a salida; stepping under shoulders instead of under hips; lifting partner's leg instead of foot connection and straight up; not finishing salida and keeping partner on the side; hanging around the neck like a koala bear; pushing too much and losing balance; making the slide too big; putting weight too early on the touch step; moving during the dead time close
 
 Sources (2): https://en.wikipedia.org/wiki/Urban_Kiz; https://www.wikidata.org/wiki/Q30674423

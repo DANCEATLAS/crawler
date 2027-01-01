@@ -231,7 +231,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -241,18 +241,26 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hairband",
+     "second": "hairband"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Solo dancer",
+     "second": "solo stationary dancer"
+    }
    },
    "partnering": {
     "grade": "not_compared",
@@ -262,26 +270,34 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "soft knees",
+     "second": "soft knees"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "side to side",
+     "second": "weight shifts"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -305,11 +321,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Tabla (Darbuka)",
+     "second": "percussion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -318,11 +338,15 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "stiff knees",
+     "second": "Hurt knees"
+    },
     "grades": [
      "core.avoid",
      "teach.what_goes_wrong"
@@ -331,13 +355,13 @@
   },
   "counts": {
    "held": 0,
-   "general": 0,
+   "general": 6,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 2,
+   "not_compared": 1,
    "one": 4
   }
  },
  "more": "d/raqs-baladi-egypt.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

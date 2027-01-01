@@ -1,0 +1,98 @@
+{
+ "slug": "ch-unchu",
+ "version": 4,
+ "fingerprint": "0eaf2b10514440eb",
+ "asked_at": "2027-01-01T22:01:30Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ch%27unchu_(dance)",
+   "kind": "encyclopedia",
+   "chars": 406
+  },
+  {
+   "url": "http://revistas.pucp.edu.pe/index.php/anthropologica/article/view/1316",
+   "kind": "study",
+   "chars": 1514,
+   "index": "doaj",
+   "title": "Acerca de la antigua importancia de las comparsas de wayri chu’nchu y su contemporánea marginalidad en la peregrinación de Quyllurit’i"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Ch'unchu is a folk dance in Peru.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ch'unchu_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is performed on festivals of the Cusco Region like Mamacha Carmen in Paucartambo and Quyllur Rit'i.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ch'unchu_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Varieties include q'ara ch'unchu, qhapaq ch'unchu and wayri ch'unchu.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ch'unchu_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Its name comes from a derogatory Quechua word (also used in Aymara) for native inhabitants of the Amazon rainforest.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ch'unchu_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ch'unchu is classified as an indigenous American dance.",
+   "stands_on": "https://www.wikidata.org/wiki/Q16986692",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "http://revistas.pucp.edu.pe/index.php/anthropologica/article/view/1316",
+   "quote": "Este artículo propone algunas ideas respecto a la historia de la peregrinación de Quyllurit’i a través del análisis de las particularidades de la danza wayri ch’unchu.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "http://revistas.pucp.edu.pe/index.php/anthropologica/article/view/1316",
+   "quote": "El artículo explica por qué la danza wayri ch’unchu —en la cual las poblaciones serranas representan a indígenas amazónicos— era en el pasado la de más importancia y mayoritaria presencia en la peregrinación.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

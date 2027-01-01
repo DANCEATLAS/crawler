@@ -1,6 +1,6 @@
 # Zouk — episode pack
 
-*Status: complete · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)

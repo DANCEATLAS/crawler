@@ -2,7 +2,7 @@
  "slug": "marfa",
  "name": "Marfa",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-11-25T19:59:24Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -752,12 +752,12 @@
    "repetitions per step: about 8"
   ],
   "cues": [
+   "1 2 3 4",
+   "ready start",
    "5-6-7-go",
    "1-2-3-4",
    "right leg",
-   "left leg",
-   "1 2 3 4",
-   "ready start"
+   "left leg"
   ],
   "common_mistakes": [
    "ఎక్కువ ఎగరొద్దండి (do not jump too much)"
@@ -768,6 +768,21 @@
    "breakdown"
   ],
   "steps_as_taught": [
+   {
+    "name": "Step 1",
+    "counts": "1-8",
+    "description": "Single leg step with hand movements"
+   },
+   {
+    "name": "Step 2",
+    "counts": "1-8",
+    "description": "Half sitting step with shaking hands"
+   },
+   {
+    "name": "Step 3",
+    "counts": "1-8",
+    "description": "Side jumping step with hand gestures"
+   },
    {
     "name": "Step 1",
     "counts": "1-8",
@@ -787,21 +802,6 @@
     "name": "Step 4",
     "counts": "1-8",
     "description": "High-energy Marfa entry step with strong posture and foot taps."
-   },
-   {
-    "name": "Step 1",
-    "counts": "1-8",
-    "description": "Single leg step with hand movements"
-   },
-   {
-    "name": "Step 2",
-    "counts": "1-8",
-    "description": "Half sitting step with shaking hands"
-   },
-   {
-    "name": "Step 3",
-    "counts": "1-8",
-    "description": "Side jumping step with hand gestures"
    }
   ]
  },
@@ -819,6 +819,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "7cd0b360a74a2f3401d57bcad220f9850736f65b8f2d27882253bee1b1e4b6c6",
+ "input_fingerprint": "df93a5f02e95098986616a502f0c5860e9defec22f12a2cfc83800080ab2e0f4",
  "hero_checked": "pass"
 }

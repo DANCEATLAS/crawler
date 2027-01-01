@@ -1,6 +1,6 @@
 # Kullawada — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.5 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.5 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Processional walking step in time with the brass band
 NARRATION: Rhythmic shoulder shimmy (moving shoulders forward and back)
-NARRATION: Count it: 1-2-3 / derecho-izquierdo.
+NARRATION: Count it: 1-2 / 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / derecho-izquierdo. The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2 / 1-2-3. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,14 +124,14 @@ NARRATION: Footwork from the sources: Rhythmic marching steps, often with a slig
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Spinning motion with the kapu (distaff) held in the hands
 NARRATION: Step 4: Side-to-side swaying while maintaining the block formation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / derecho-izquierdo.
+NARRATION: Count-in: 1-2 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / derecho-izquierdo. The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2 / 1-2-3. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,7 +193,7 @@ NARRATION: Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Spinning motion with the kapu (distaff) held in the hands
@@ -203,7 +203,7 @@ NARRATION: Hombreo: The rapid, rhythmic forward-and-back movement of the shoulde
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -221,7 +221,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / derecho-izquierdo.
+NARRATION: Count-in: 1-2 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear blocks or columns that move through city streets; dancers maintain tight spacing.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / derecho-izquierdo. The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2 / 1-2-3. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,7 +265,7 @@ NARRATION: Step 2: Side-to-side swaying while maintaining the block formation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: El Hilado: The circular motion of the hands mimicking the twisting of wool onto a spindle.
@@ -273,7 +273,7 @@ NARRATION: Hombreo: The rapid, rhythmic forward-and-back movement of the shoulde
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -291,7 +291,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / derecho-izquierdo.
+NARRATION: Count-in: 1-2 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear blocks or columns that move through city streets; dancers maintain tight spacing.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3 / derecho-izquierdo
+Counting: 1-2 / 1-2-3
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: derecha izquierda; adelante y atrs; derecha; izquierda; suavecito; rebota; como si estuviera pisando algodn; plantas plantas plantas; un dos tres cuatro cinco seis siete ocho
+Cues: suavecito; rebota; como si estuviera pisando algodn; plantas plantas plantas; un dos tres cuatro cinco seis siete ocho; derecha izquierda; adelante y atrs; derecha; izquierda
 Common mistakes the studied teachers name: not keeping the heels slightly lifted; not maintaining the bouncy quality of the steps
 
 Sources (4): https://en.wikipedia.org/wiki/Kullawada; https://www.wikidata.org/wiki/Q3200329; https://es.wikipedia.org/wiki/Kullawada; https://fr.wikipedia.org/wiki/Kullawa

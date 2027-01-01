@@ -223,7 +223,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -233,7 +233,7 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -264,11 +264,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "minimal displacement or dragging",
+     "second": "small gliding steps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -292,11 +296,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Guitar",
+     "second": "guitar"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -317,14 +325,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 5,
+   "read": 2,
+   "not_compared": 1,
    "one": 8
   }
  },
  "more": "d/peruvian-waltz.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

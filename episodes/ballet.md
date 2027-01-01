@@ -1,6 +1,6 @@
 # Ballet — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check
 
@@ -139,9 +139,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'rolling' the arches of the feet or forcing turnout from the knees rather than the hips.
-NARRATION: Teachers of this dance warn against: elbows drooping
-NARRATION: Teachers of this dance warn against: shoulders stressed
-NARRATION: Teachers of this dance warn against: hula dancing with hips
+NARRATION: Teachers of this dance warn against: tilting forward during pliés
+NARRATION: Teachers of this dance warn against: dropping heels too quickly
+NARRATION: Teachers of this dance warn against: hitting the leg of the bar
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -211,9 +211,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'rolling' the arches of the feet or forcing turnout from the knees rather than the hips.
-NARRATION: Teachers of this dance warn against: elbows drooping
-NARRATION: Teachers of this dance warn against: shoulders stressed
-NARRATION: Teachers of this dance warn against: hula dancing with hips
+NARRATION: Teachers of this dance warn against: tilting forward during pliés
+NARRATION: Teachers of this dance warn against: dropping heels too quickly
+NARRATION: Teachers of this dance warn against: hitting the leg of the bar
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -281,9 +281,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'rolling' the arches of the feet or forcing turnout from the knees rather than the hips.
-NARRATION: Teachers of this dance warn against: elbows drooping
-NARRATION: Teachers of this dance warn against: shoulders stressed
-NARRATION: Teachers of this dance warn against: hula dancing with hips
+NARRATION: Teachers of this dance warn against: tilting forward during pliés
+NARRATION: Teachers of this dance warn against: dropping heels too quickly
+NARRATION: Teachers of this dance warn against: hitting the leg of the bar
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -327,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 7 tutorial(s) of this dance studied · videos studied: 7
+Basis: this dance. 9 tutorial(s) of this dance studied · videos studied: 9
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: shoulders down; keep your chin lifted; squeeze your butts and guts; keep your eye line forward; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in; push the floor away; ribs in; long in your waist; active legs; find your balance
-Common mistakes the studied teachers name: elbows drooping; shoulders stressed; hula dancing with hips; rolling in (weight shifting forward); passive legs; losing balance; tilting forward during pliés; dropping heels too quickly; hitting the leg of the bar; stopping the demi-pliés; pulling retire to the back of the knee instead of underneath; weight not centered during plié
+Cues: push the floor away; shoulders down; shoulders are relaxed; fingertips right in front of my belly button; keep those shoulders relaxed; demi and straight; two demis one grand; equal weight between both feet; lengthen your waist; roll up to demi point; press through the arch; stretch those arches
+Common mistakes the studied teachers name: tilting forward during pliés; dropping heels too quickly; hitting the leg of the bar; not crossing enough in fifth position; pulling retire to the back of the knee instead of underneath; weight not centered during plié; stopping the demi-pliés; rolling in (weight shifting forward); passive legs; losing balance; elbows drooping; shoulders stressed
 
 Sources (10): https://en.wikipedia.org/wiki/Ballet; https://www.wikidata.org/wiki/Q41425; https://fr.wikipedia.org/wiki/Ballet; https://es.wikipedia.org/wiki/Ballet; https://pt.wikipedia.org/wiki/Balé; https://de.wikipedia.org/wiki/Ballett; https://ich.unesco.org/en/RL/00060; https://archive.org/details/gramaticadelale00bourgoog

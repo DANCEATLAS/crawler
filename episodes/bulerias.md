@@ -1,6 +1,6 @@
 # Bulerias — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); posture, arms and hands
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Marking count 12 with an accented downbeat or foot strike to begin the compas cycle
 NARRATION: Stepping or shifting weight through counts 1 and 2
-NARRATION: Count it: 1-2-3-4-5-6-7-8-9-10.
+NARRATION: Count it: 1-2-3-4-5-6.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9-10. The meter is 12/8 or alternating 6/8 and 3/4 hemiola.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 12/8 or alternating 6/8 and 3/4 hemiola.
 NARRATION: Rhythm pattern: Accented cycle starting on 12: [12] 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Intricate tapping with the toe, heel, and 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stamping or accenting count 3
 NARRATION: Step 4: Holding or stepping through counts 4 and 5
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,7 +145,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 210 bpm
@@ -173,7 +173,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9-10. The meter is 12/8 or alternating 6/8 and 3/4 hemiola.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 12/8 or alternating 6/8 and 3/4 hemiola.
 NARRATION: Rhythm pattern: Accented cycle starting on 12: [12] 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -186,7 +186,7 @@ NARRATION: Step 2: Striking on count 8
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Executing a closing remate or decisive foot strike resolving on count 10
@@ -195,7 +195,7 @@ NARRATION: Medio-compas footwork: Subdividing foot patterns into a six-beat cycl
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,7 +211,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performers form a semicircle; individual dancers take turns stepping into the center to dance a segment.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 210 bpm
@@ -239,7 +239,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9-10. The meter is 12/8 or alternating 6/8 and 3/4 hemiola.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 12/8 or alternating 6/8 and 3/4 hemiola.
 NARRATION: Rhythm pattern: Accented cycle starting on 12: [12] 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -252,7 +252,7 @@ NARRATION: Step 2: Executing a closing remate or decisive foot strike resolving 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Remate on beat 10: Rhythmic closure terminating footwork phrases decisively on the tenth count of the 12-beat cycle.
@@ -260,7 +260,7 @@ NARRATION: Medio-compas footwork: Subdividing foot patterns into a six-beat cycl
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -276,7 +276,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performers form a semicircle; individual dancers take turns stepping into the center to dance a segment.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 210 bpm
@@ -316,8 +316,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7-8-9-10
-Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full
-Cues: 1-2-3-4-5-6-7-8-9-10; lo echo todo; entrada; remate; marcaje; llamada; salida
+Counting: 1-2-3-4-5-6
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Cues: entrada; remate; marcaje; llamada; salida; 1-2-3-4-5-6-7-8-9-10; lo echo todo
 
 Sources (6): https://en.wikipedia.org/wiki/Buler%C3%ADas; https://www.wikidata.org/wiki/Q1003594; https://es.wikipedia.org/wiki/Bulería; https://fr.wikipedia.org/wiki/Bulería; https://pt.wikipedia.org/wiki/Bulería; https://de.wikipedia.org/wiki/Bulería

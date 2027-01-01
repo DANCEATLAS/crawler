@@ -137,7 +137,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-02T09:00:44Z",
+  "asked_at": "2027-01-01T19:17:49Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -146,44 +146,58 @@
   "human_verified": false,
   "readings": [
    {
-    "teaches_steps": false,
-    "counts_aloud": false,
-    "counting": "",
-    "steps": [],
-    "pattern": "",
-    "cannot_tell": "feet out of frame, language not followed, no step-by-step breakdown taught.",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
     "teaches_steps": true,
     "counts_aloud": true,
     "counting": "1-2-3 / 1-2-3-4",
     "steps": [
      {
       "t": "0:24",
-      "name": "Basic step",
+      "name": "basic step",
       "counts": "1-2-3",
       "feet": "step in place, alternating feet",
-      "body": "holding a stick in each hand, striking them together in a rhythm"
+      "body": "holding a stick in each hand, striking them together in a rhythmic pattern"
      },
      {
       "t": "2:18",
-      "name": "Basic step",
-      "counts": "1-2-3",
-      "feet": "step in place, alternating feet",
-      "body": "holding a stick in each hand, striking them together in a rhythm"
+      "name": "step 2",
+      "counts": "1-2",
+      "feet": "step in place",
+      "body": "striking sticks together in a specific sequence"
      },
      {
-      "t": "3:32",
-      "name": "Basic step",
-      "counts": "1-2",
-      "feet": "step in place, alternating feet",
-      "body": "holding a stick in each hand, striking them together in a rhythm"
+      "t": "2:34",
+      "name": "step 3",
+      "counts": "1-2-3",
+      "feet": "step in place",
+      "body": "striking sticks together in a specific sequence"
+     },
+     {
+      "t": "2:48",
+      "name": "step 4",
+      "counts": "1-2-3-4",
+      "feet": "step in place",
+      "body": "striking sticks together in a specific sequence"
+     },
+     {
+      "t": "3:33",
+      "name": "step 5",
+      "counts": "1-2-3-4",
+      "feet": "step in place",
+      "body": "striking sticks together in a specific sequence"
      }
     ],
-    "pattern": "The steps are performed in a circle, with the dancers striking their sticks together in a rhythmic pattern.",
-    "cannot_tell": "The language spoken is Malayalam, which I cannot understand. The feet are sometimes out of frame.",
+    "pattern": "The steps are performed in a circle, with participants striking sticks in a rhythmic, repetitive pattern.",
+    "cannot_tell": "The language spoken is Malayalam, which I cannot understand. The exact footwork is sometimes obscured by the participants' clothing and the camera angle.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3-4",
+    "steps": [],
+    "pattern": "Repeating rhythmic stick striking sequences in 3-count and 4-count patterns.",
+    "cannot_tell": "Feet and lower body movements are not visible throughout the video.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
   "status": "differ",

@@ -1,0 +1,130 @@
+{
+ "slug": "nguni-stick-fighting",
+ "version": 4,
+ "fingerprint": "be96d1a92056b266",
+ "asked_at": "2027-01-01T20:40:32Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Nguni_stick-fighting",
+   "kind": "encyclopedia",
+   "chars": 2431
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Lutte_Nguni",
+   "kind": "encyclopedia",
+   "chars": 2581
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Nguni stick-fighting (also known as donga, or dlala 'nduku, which literally translates as 'playing sticks') is a martial art traditionally practiced by teenage Nguni herdboys in South Africa.",
+   "stands_on": "https://en.wikipedia.org/wiki/Nguni_stick-fighting",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Each combatant is armed with two long sticks, one of which is used for defense and the other for offense.",
+   "stands_on": "https://en.wikipedia.org/wiki/Nguni_stick-fighting",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Lutte_Nguni",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Chaque combattant est armé de deux longs bâtons, dont l'un est utilisé pour la défense et l'autre pour l'attaque."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "For up to five hours, players alternate between offense and defense to score points based on which body part is struck.",
+   "stands_on": "https://en.wikipedia.org/wiki/Nguni_stick-fighting",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The object is for two opposing warriors to fight each other to establish which of them is the strongest or the 'Bull' (Inkunzi).",
+   "stands_on": "https://en.wikipedia.org/wiki/Nguni_stick-fighting",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Lutte_Nguni",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'objectif est que deux guerriers s'affrontent pour déterminer lequel d'entre eux est le plus fort ou le \"Bull\" (Inkunzi)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In modern times this usually occurs as part of the wedding ceremony where warriors from the bridegroom's household and area welcome warriors from the bride's household and area to meet to 'get to know each other'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Nguni_stick-fighting",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Lutte_Nguni",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "À l'époque moderne, ce combat se déroule généralement dans le cadre de la cérémonie de mariage, au cours de laquelle les guerriers de la famille et de la région de l'époux accueillent les guerriers de la famille et de la région de l'épouse afin qu'ils se rencontrent pour \"faire connaissance\""
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "An 'induna' or War Captain / Referee from each group of warriors keeps his crew in check and keeps order between fighters.",
+   "stands_on": "https://en.wikipedia.org/wiki/Nguni_stick-fighting",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Lutte_Nguni",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Un \"induna\" ou capitaine de guerre / arbitre de chaque groupe de guerriers surveille son équipe et maintient l'ordre entre les combattants."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Nelson Mandela practiced Nguni stick-fighting as a child, and it was featured on the Discovery and BBC reality TV show Last Man Standing.",
+   "stands_on": "https://en.wikipedia.org/wiki/Nguni_stick-fighting",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 4,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 6,
+   "source": "https://fr.wikipedia.org/wiki/Lutte_Nguni",
+   "quote": "Nelson Mandela a pratiqué cet art martial dans son enfance.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

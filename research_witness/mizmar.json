@@ -1,0 +1,122 @@
+{
+ "slug": "mizmar",
+ "version": 4,
+ "fingerprint": "eb6778faf02dc213",
+ "asked_at": "2027-01-01T18:55:06Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mezmar",
+   "kind": "encyclopedia",
+   "chars": 1292
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Mezmar",
+   "kind": "encyclopedia",
+   "chars": 2432
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Mizmar is a traditional group performance and stick song-dance performed in the Hejaz region of Saudi Arabia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mezmar",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves 15 to 100 practitioners who twirl long bamboo canes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mezmar",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Mezmar",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Almezmar, ou Almizmar, est une danse pratiquée par un nombre d'hommes allant de quinze à cent, à l'occasion de mariage ou de fêtes nationales. Les participants font tournoyer des cannes en bambou"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed to the sound of drums and clapping, with no wind instruments despite the name.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mezmar",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2016, the Mizmar was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mezmar",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Mezmar",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En 2016, à la suite d'une décision de l'UNESCO, « l'Almezmar, danse du bâton au son des tambours » est inscrit sur la liste représentative du patrimoine culturel immatériel de l'humanité."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The participants are arranged in two facing rows.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Mezmar",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is passed down through observation and practice.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Mezmar",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Mezmar",
+   "quote": "Dans la communauté hedjazie, Almezmar, ou Almizmar, est une danse pratiquée par un nombre d'hommes allant de quinze à cent, à l'occasion de mariage ou de fêtes nationales.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Mezmar",
+   "quote": "En dépit du nom mizmar, qui désigne une flute, l'accompagnement musical ne comporte pas d'instrument à vent, mais du tambour et du chant.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Mezmar",
+   "quote": "In the past, the ritual was associated with battle or competition.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

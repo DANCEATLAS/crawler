@@ -1,6 +1,6 @@
 # Alegrías — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -26,7 +26,7 @@ MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Traditionally a festive dance, it is now performed in professional settings and at the annual National Competition of Alegrías in Cádiz.
-NARRATION: Today it remains a living tradition.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage: File:La Argentinita - Alegrias (ca. 1935).webm (https://upload.wikimedia.org/wikipedia/commons/8/8b/La_Argentinita_-_Alegrias_%28ca._1935%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 MUSIC: underscore
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: The dance follows a 12-beat cycle with emphasis on beats 3, 6, 8, 10, and 12.
 NARRATION: It requires a sequence of specific sections: salida, paseo, silencio, castellana, zapateado, and bulerías.
 NARRATION: Technique involves fluid arm movements, soft footwork, and precise zapateado.
-NARRATION: Watch for the zapateado and silencio.
+NARRATION: Watch for Zapateado, Silencio.
 ON SCREEN: Hero video full screen, 30–45 s (gvnf-Kor754)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo performance space
@@ -42,17 +42,17 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Alegrías belongs to the cantiñas group, characterized by a festive, major-key melody.
-NARRATION: It is played at 120 to 170 bpm.
-NARRATION: Listen for the flamenco guitar and voice.
-NARRATION: The pulse is a 12-beat cycle at about 145 beats a minute.
-NARRATION: It is a lively, major-key flamenco form characterized by rapid rhythmic cycles and expressive, elaborate vocal lines.
+NARRATION: It is played at 120-170 bpm.
+NARRATION: Listen for the Flamenco guitar, Voice.
+NARRATION: The pulse is 12-beat cycle at about 145 beats a minute.
+NARRATION: A lively, major-key flamenco form characterized by rapid rhythmic cycles and expressive, elaborate vocal lines.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Coquinas — Estrella Morente; Mar Amargo — Camarón; Mi cante y un poema — Estrella Morente (2001)
 ON SCREEN: Waveform or rhythm-pattern graphic: 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11 [12]
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Dancers wear ankle-length dresses with ruffles, often featuring a bata de cola.
+NARRATION: Dancers wear ankle-length dresses with ruffles, often with a bata de cola.
 NARRATION: Accessories include mantillas, flowers, combs, and coral earrings.
 NARRATION: High-heeled shoes are essential for the zapateado.
 ON SCREEN: Image gallery: 1 licensed images with attribution
@@ -61,23 +61,23 @@ MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Key figures include Enrique el Mellizo, La Perla de Cádiz, Chano Lobato, Aurelio Sellés, and Enrique Butrón.
-NARRATION: The form includes Alegrías de Córdoba, which features shifts between major and minor keys.
-NARRATION: It is part of the cantiñas family of flamenco, sharing rhythmic roots with the soleá.
+NARRATION: Enrique el Mellizo, La Perla de Cádiz, Chano Lobato, Aurelio Sellés, and Enrique Butrón.
+NARRATION: Alegrías de Córdoba, which features shifts between major and minor keys.
+NARRATION: Part of the cantiñas family of flamenco, sharing rhythmic roots with the soleá.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Alegrías shares music with soleares, utilizing the same 12-beat rhythmic cycle but at a much slower tempo.
-NARRATION: Alegrías is the parent of cantiñas, serving as a primary form within the cantiñas family.
+NARRATION: Alegrías is shares music of Soleares: Shares the 12-beat rhythmic cycle but at a much slower tempo.
+NARRATION: Alegrías is parent of Cantiñas: Alegrías is a primary form within the cantiñas family.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, try one step: salida for the entrance.
-NARRATION: Next is the paseo for the walkaround.
-NARRATION: Count it: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12.
+NARRATION: Before we go, try one step: the salida, or entrance.
+NARRATION: Next is the paseo, or walkaround.
+NARRATION: Count it: 1-2-3-4-5-6-7-8-9-10-11-12.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -92,8 +92,8 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Alegrías · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Alegrías.
-NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 covers the first steps of Alegrías.
+NARRATION: The level is beginner, while the overall dance difficulty is advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,17 +112,17 @@ ON SCREEN: Metronome at 101 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Salida, the entrance.
-NARRATION: Step 2: Paseo, the walkaround.
-NARRATION: Footwork from the sources includes soft footwork and intricate zapateado tapping.
+NARRATION: Step 1 is the salida, or entrance.
+NARRATION: Step 2 is the paseo, or walkaround.
+NARRATION: Footwork from the sources: Soft footwork and intricate zapateado (tap).
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Silencio, the adagio section.
-NARRATION: Step 4: Castellana, the upbeat section.
+NARRATION: Step 3 is the silencio, an adagio section.
+NARRATION: Step 4 is the castellana, an upbeat section.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
@@ -136,8 +136,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: incorrect posture or body alignment during the steps
 NARRATION: Teachers of this dance warn against: el codo hacia dentro que no se nos quede aquí atrás
+NARRATION: Teachers of this dance warn against: incorrect posture or body alignment during the steps
 NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -160,14 +160,14 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Alegrías · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Alegrías.
-NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 focuses on building the dance of Alegrías.
+NARRATION: The level is intermediate, with an overall dance difficulty of advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Maintain an upright posture with a graceful carriage.
-NARRATION: Use harmonious and fluid arm movements.
+NARRATION: Upright with graceful carriage
+NARRATION: Harmonious and fluid arm movements
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -180,8 +180,8 @@ ON SCREEN: Metronome at 101 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Zapateado, the footwork.
-NARRATION: Step 2: Bulerías, the concluding section.
+NARRATION: Step 1 is the zapateado, or footwork.
+NARRATION: Step 2 is the bulerías, the concluding section.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,8 +204,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: incorrect posture or body alignment during the steps
 NARRATION: Teachers of this dance warn against: el codo hacia dentro que no se nos quede aquí atrás
+NARRATION: Teachers of this dance warn against: incorrect posture or body alignment during the steps
 NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -228,14 +228,14 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Alegrías · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Alegrías.
-NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 is about dancing the Alegrías fully.
+NARRATION: The level is advanced, matching the advanced difficulty of the dance overall.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Keep the posture upright with a graceful carriage.
-NARRATION: Maintain harmonious and fluid arm movements.
+NARRATION: Maintain an upright posture with graceful carriage.
+NARRATION: Keep your arm movements harmonious and fluid.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -248,8 +248,8 @@ ON SCREEN: Metronome at 101 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Zapateado, the footwork.
-NARRATION: Step 2: Bulerías, the concluding section.
+NARRATION: Step 1 is zapateado, or footwork.
+NARRATION: Step 2 is bulerías, the concluding section.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,16 +264,16 @@ MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Transition from Step A to Step B without stopping, starting slowly.
+NARRATION: Advance to half tempo, then full tempo.
+NARRATION: Mirror the instructor facing you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: incorrect posture or body alignment during the steps
 NARRATION: Teachers of this dance warn against: el codo hacia dentro que no se nos quede aquí atrás
+NARRATION: Teachers of this dance warn against: incorrect posture or body alignment during the steps
 NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -321,7 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 1-2-3-4-5-6-7-8-9-10-11-12
 Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full
-Cues: 1-2-3-4-5-6-7-8-9-10-11-12; start from 12; lift your body up; not like this; y un dos; tres cuatro cinco seis; golpe tacn planta; accent it goes; keep the skirts here; change direction; 1-2-3-4-5-6-7-8-9-10-1-2; y 1-2-3-4-5-6-7-8-9-10-11-12
-Common mistakes the studied teachers name: incorrect posture or body alignment during the steps; el codo hacia dentro que no se nos quede aquí atrás; letting the skirt drop or holding it incorrectly; confusing the 11-12 count with 1-2
+Cues: 1-2-3-4-5-6-7-8-9-10-11-12; y un dos; tres cuatro cinco seis; golpe tacn planta; start from 12; lift your body up; not like this; accent it goes; keep the skirts here; change direction; paso delante; paso detrs
+Common mistakes the studied teachers name: el codo hacia dentro que no se nos quede aquí atrás; incorrect posture or body alignment during the steps; letting the skirt drop or holding it incorrectly; confusing the 11-12 count with 1-2
 
 Sources (5): https://en.wikipedia.org/wiki/Alegr%C3%ADas; https://www.wikidata.org/wiki/Q2164055; https://es.wikipedia.org/wiki/Alegría_(flamenco); https://de.wikipedia.org/wiki/Alegría_(Flamenco); https://it.wikipedia.org/wiki/Alegrías

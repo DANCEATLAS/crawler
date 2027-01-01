@@ -1,6 +1,6 @@
 # Capoeira — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -143,8 +143,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid turning your back to your partner or losing eye contact during the game.
-NARRATION: Teachers of this dance warn against: crossing your legs
 NARRATION: Teachers of this dance warn against: crossing legs behind while doing ginga
+NARRATION: Teachers of this dance warn against: crossing your legs
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -212,8 +212,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid turning your back to your partner or losing eye contact during the game.
-NARRATION: Teachers of this dance warn against: crossing your legs
 NARRATION: Teachers of this dance warn against: crossing legs behind while doing ginga
+NARRATION: Teachers of this dance warn against: crossing your legs
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -282,8 +282,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid turning your back to your partner or losing eye contact during the game.
-NARRATION: Teachers of this dance warn against: crossing your legs
 NARRATION: Teachers of this dance warn against: crossing legs behind while doing ginga
+NARRATION: Teachers of this dance warn against: crossing your legs
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -330,7 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 10
-Cues: protect your face; step back with your right foot; cover your face with your right arm; step parallel; keep your knees bent; elbow under the chin; check your position; shake it out; stand with your feet slightly wider; keep your back straight; stay relax and lose; arm up to protect
-Common mistakes the studied teachers name: crossing your legs; crossing legs behind while doing ginga
+Cues: protect your face; stand with your feet slightly wider; keep your back straight; stay relax and lose; arm up to protect; do not cross your legs behind; stand on the ball of the foot; full hand on the ground; work both sides; toes pointing up; push from the hips; don't rush
+Common mistakes the studied teachers name: crossing legs behind while doing ginga; crossing your legs
 
 Sources (8): https://en.wikipedia.org/wiki/Capoeira; https://www.wikidata.org/wiki/Q159452; https://pt.wikipedia.org/wiki/Capoeira; https://es.wikipedia.org/wiki/Capoeira; https://fr.wikipedia.org/wiki/Capoeira; https://de.wikipedia.org/wiki/Capoeira; https://ich.unesco.org/en/RL/00892; https://archive.org/details/ERIC_ED459116

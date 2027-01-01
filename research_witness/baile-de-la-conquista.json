@@ -1,0 +1,122 @@
+{
+ "slug": "baile-de-la-conquista",
+ "version": 4,
+ "fingerprint": "5f35fb6938f125cc",
+ "asked_at": "2027-01-01T22:02:12Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Baile_de_la_Conquista",
+   "kind": "encyclopedia",
+   "chars": 4530
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Baile_de_la_Conquista",
+   "kind": "encyclopedia",
+   "chars": 5665
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Baile_de_la_Conquista",
+   "kind": "encyclopedia",
+   "chars": 4055
+  },
+  {
+   "url": "https://doi.org/10.3989/revindias.1995.i203.1124",
+   "kind": "study",
+   "chars": 421,
+   "index": "doaj",
+   "title": "Supervivencias actuales del Baile de la Conquista en Guatemala"
+  },
+  {
+   "url": "https://doi.org/10.3989/aeamer.2023.1.11",
+   "kind": "study",
+   "chars": 641,
+   "index": "doaj",
+   "title": "El Baile de la Conquista de Quetzaltenango, un drama del regionalismo histórico guatemalteco del siglo XIX"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance is based upon the Spanish Baile de los Moros.",
+   "stands_on": "https://en.wikipedia.org/wiki/Baile_de_la_Conquista",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was introduced by Dominican friars in the 16th century for catechesis.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_de_la_Conquista",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Nineteen characters participate in the dance, divided into three groups.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_de_la_Conquista",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music is played on the chirimía and the drum.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_de_la_Conquista",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Baile_de_la_Conquista",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Als Musikinstrumente kommen Trommeln und Blechblasinstrumente (Trompeten, Flöten) zum Tragen – in Guatemala oft auch die Marimba, die ursprünglich gar nicht zur einheimischen Tradition gehört, sondern von schwarzafrikanischen Sklaven nach Mittelamerika gebracht wurde."
+    }
+   ]
+  },
+  {
+   "text": "The dance is performed exclusively by men in Guatemala.",
+   "stands_on": "https://de.wikipedia.org/wiki/Baile_de_la_Conquista",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance lasts four hours.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_de_la_Conquista",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://doi.org/10.3989/aeamer.2023.1.11",
+   "quote": "Entre los académicos ha existido un debate sobre el origen del guatemalteco el Baile de la Conquista, con posturas que fechan la composición del drama ya sea para siglo XVI como parte del teatro evangelizador, o bien como ejemplar del roman",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

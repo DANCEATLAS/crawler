@@ -1,6 +1,6 @@
 # Tamzara — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; teaching steps written out
 
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 9/8.
+NARRATION: Count: the teacher uses rhythmic clapping to mark the beats. The meter is 9/8.
 NARRATION: Rhythm pattern: 9/8 meter with two accented beats at the end of each measure.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -114,13 +114,13 @@ NEEDS: tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher uses rhythmic clapping to mark the beats · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher uses rhythmic clapping to mark the beats · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -137,7 +137,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: the teacher uses rhythmic clapping to mark the beats.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -165,7 +165,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 9/8.
+NARRATION: Count: the teacher uses rhythmic clapping to mark the beats. The meter is 9/8.
 NARRATION: Rhythm pattern: 9/8 meter with two accented beats at the end of each measure.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -177,7 +177,7 @@ NEEDS: tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher uses rhythmic clapping to mark the beats · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -186,7 +186,7 @@ NARRATION: Waist Wrap Trio Formation: One man and one or two women stand shoulde
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher uses rhythmic clapping to mark the beats · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -202,7 +202,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: the teacher uses rhythmic clapping to mark the beats.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line dance or circle dance; shoulder-to-shoulder trio/duo formation facing forward
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -230,7 +230,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 9/8.
+NARRATION: Count: the teacher uses rhythmic clapping to mark the beats. The meter is 9/8.
 NARRATION: Rhythm pattern: 9/8 meter with two accented beats at the end of each measure.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -242,7 +242,7 @@ NEEDS: tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher uses rhythmic clapping to mark the beats · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -251,7 +251,7 @@ NARRATION: Waist Wrap Trio Formation: One man and one or two women stand shoulde
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher uses rhythmic clapping to mark the beats · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -267,7 +267,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: the teacher uses rhythmic clapping to mark the beats.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line dance or circle dance; shoulder-to-shoulder trio/duo formation facing forward
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -307,8 +307,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4
+Counting: the teacher uses rhythmic clapping to mark the beats
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: 1-2-3-4; clapping to the rhythm; step forward with a right foot; stamp two times; step behind with your left foot
+Cues: clapping to the rhythm; step forward with a right foot; stamp two times; step behind with your left foot; 1-2-3-4
 
 Sources (4): https://en.wikipedia.org/wiki/Tamzara; https://www.wikidata.org/wiki/Q106729545; https://fr.wikipedia.org/wiki/Tamzara; https://pt.wikipedia.org/wiki/Tamzara

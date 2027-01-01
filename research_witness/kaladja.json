@@ -1,0 +1,133 @@
+{
+ "slug": "kaladja",
+ "version": 4,
+ "fingerprint": "820757ed1bfa4c0c",
+ "asked_at": "2027-01-01T19:50:39Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "kind": "encyclopedia",
+   "chars": 7084
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gwoka",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gwoka",
+   "kind": "encyclopedia",
+   "chars": 798
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Gwo Ka musical practice emerged in the seventeenth century during the transatlantic slave trade.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kaladja is a slow rhythm in two beats.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gwoka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kaladja symbolizes the struggle in love.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gwoka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Kaladja: simboliza las dificultades del amor."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional gwo ka is played with at least two hand drums: one boula and one makè.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The public forms a circle known as the lawonn, leaving the center clear for dancers.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gwoka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The makè drummer responds to the singer and follows the steps of the dancer entering the circle with standard phrases.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gwoka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "On November 26, 2014, gwoka was inscribed on the UNESCO Intangible Cultural Heritage of Humanity list.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gwoka",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gwoka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El gwoka guadalupeño fue designado como Patrimonio Cultural Inmaterial de la Humanidad por la Unesco el 26 de noviembre de 2014."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1988, lawyer and nationalist activist Félix Cotellon created the Festival de Gwoka Sentann in Sainte-Anne.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 0,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Gwoka",
+   "quote": "Los siete ritmos que componen la música gwoka:",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "quote": "Today, rural Guadeloupans still gather for léwôz experiences, but a modernized and popularized form of gwo ka exists independently, known as gwo ka moderne.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

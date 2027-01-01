@@ -275,28 +275,40 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "performed socially",
+     "second": "Indoor stage or dance battle venue"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Costuming is flexible",
+     "second": "Casual modern streetwear"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Performed solo",
+     "second": "Soloist in the center"
+    }
    },
    "partnering": {
     "grade": "not_compared",
@@ -313,18 +325,26 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Segmented, isolated arm movements with abrupt stops",
+     "second": "angular, rigid, segmented paths with sudden stops"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Foot Pivot",
+     "second": "pivoting on the beat"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -348,11 +368,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "synthesizer, drum machine",
+     "second": "electronic synthesizer, drum machine"
+    }
    },
    "songs": {
     "grade": "one",
@@ -361,7 +385,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -373,14 +397,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 4,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 1,
+   "not_compared": 2,
    "one": 3
   }
  },
  "more": "d/robot.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

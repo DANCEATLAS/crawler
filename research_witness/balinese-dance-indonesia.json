@@ -1,0 +1,164 @@
+{
+ "slug": "balinese-dance-indonesia",
+ "version": 4,
+ "fingerprint": "2f746f673f0e6e94",
+ "asked_at": "2027-01-01T22:02:20Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Balinese_dance",
+   "kind": "encyclopedia",
+   "chars": 6346
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Danza_balinesa",
+   "kind": "encyclopedia",
+   "chars": 3918
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Dança_balinesa",
+   "kind": "encyclopedia",
+   "chars": 6590
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Balinesischer_Tanz",
+   "kind": "encyclopedia",
+   "chars": 3026
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Balinese dance is part of the religious and artistic expression among the Balinese people of Bali island, Indonesia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Balinese_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_balinesa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Las danzas balinesas son una serie de danzas tradicionales muy antiguas, que son parte de la expresión religiosa y artística entre los balineses de la isla de Bali, Indonesia."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Dança_balinesa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A dança balinesa (em indonésio: tari Bali; em balinês: igelan Bali) é uma antiga tradição de dança que faz parte da expressão artística e religiosa do povo da ilha de Bali da Indonésia."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "During the UNESCO convention in 2015 in Windhoek, Namibia, three genres of traditional dance in Bali were recognized as Intangible Cultural Heritage.",
+   "stands_on": "https://en.wikipedia.org/wiki/Balinese_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The three genres are Wali sacred dances, Bebali semi-sacred dances, and Balih-balihan entertainment dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Balinese_dance",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Balinesischer_Tanz",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Indonesien schlug 2011 drei Genres des balinesischen Tanzes für das immaterielle Kulturerbe der Menschheit vor, und zwar Wali (heilige Tänze), Bebali (semi-heilige Tänze) und Balih-balihan (Tänze zur Unterhaltung)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Official training as a Balinese dancer starts as young as seven years old.",
+   "stands_on": "https://en.wikipedia.org/wiki/Balinese_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_balinesa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El entrenamiento oficial como bailarina de Bali se inicia con tan solo siete años."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic body posture agem involves an asymmetry produced by tilting the vertical body axis.",
+   "stands_on": "https://es.wikipedia.org/wiki/Danza_balinesa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In agem kanan, weight rests on the right leg while the left leg is angled at 45 degrees.",
+   "stands_on": "https://es.wikipedia.org/wiki/Danza_balinesa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In sacred dances, holding the dulang pedestal below shoulder level represents an ordinary or everyday state.",
+   "stands_on": "https://en.wikipedia.org/wiki/Balinese_dance",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Dança_balinesa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Um exemplo disso na Tari Sekar Jagat haver um momento em que os dançarinos seguram o dulang abaixo dos ombros. O dulang é uma espécie de pedestal cerimonial, que pode ser de madeira ou cerâmica; normalmente é mantido alto devido à sua sacralidade e segurá-lo abaixo do nível dos ombros representa um estado comum ou quot"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 13,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 12,
+  "same": 5,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Dança_balinesa",
+   "quote": "Três géneros de dança tradicional de Bali foram reconhecidos pelo Comité Intergovernamental para a Preservação do Património Cultural Imaterial da Humanidade na sua 10.ª sessão, realizada em 2015 em Vinduque, a capital da Namíbia.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Balinesischer_Tanz",
+   "quote": "Während der Tagung in Windhoek, Namibia, im Jahr 2015, nahm das zuständige internationale UNESCO-Komitee diesen Vorschlag an und integrierte balinesischen Tanz in die Repräsentative Liste des immateriellen Kulturerbes der Menschheit.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Dança_balinesa",
+   "quote": "Os três géneros classificados são representados por nove danças:\n\nWali (danças sagradas)\nRejang — dança cerimonial sagrada da região de Klungkung realizada por jovens mulheres com vestes cerimoniais.\nSanghyang — dança de transe  da região d",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Dança_balinesa",
+   "quote": "A formação oficial como dançarino começa aos 7 anos.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

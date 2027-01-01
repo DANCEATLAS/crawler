@@ -1,0 +1,96 @@
+{
+ "slug": "ballet-feerie",
+ "version": 4,
+ "fingerprint": "feaa4622e31e057f",
+ "asked_at": "2027-01-01T21:30:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/F%C3%A9erie",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ballet-féerie",
+   "kind": "encyclopedia",
+   "chars": 1749
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The ballet-féerie genre originated in Russia by merging French fairy-tale plots with the Italian ballo grande style.",
+   "stands_on": "https://en.wikipedia.org/wiki/Féerie",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Critics in the late 19th century often attacked the ballet-féerie as a commercialized foreign threat to traditional Russian ballet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Féerie",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tchaikovsky's major ballets, including The Sleeping Beauty and The Nutcracker, are classified as ballet-féeries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Féerie",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre emphasized ensemble performance and shifting stage pictures over individual solo virtuosity.",
+   "stands_on": "https://en.wikipedia.org/wiki/Féerie",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ballet-féerie is considered a historical genre that fell into disuse by the end of the 19th century.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ballet-féerie",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/F%C3%A9erie",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Though seen as somewhat old-fashioned during the 1860s, the genre saw a second surge in popularity from 1871 through the 1890s, in which ever more lavish versions of the genre's classics were mounted."
+    }
+   ]
+  },
+  {
+   "text": "The genre relied on mechanical stage effects to represent magic and metamorphosis.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ballet-féerie",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

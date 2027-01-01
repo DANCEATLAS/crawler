@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "musette",
  "name": "Musette (bal-musette)",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
@@ -74,10 +74,22 @@
    "state": "one witness",
    "value": [
     {
-     "step": "valse musette",
+     "step": "Basic step for the man",
      "counts": "1-2-3",
      "teacher": "Philippe Marie Line Danse",
      "lesson": "k4QNgjzmDTc"
+    },
+    {
+     "step": "Basic step in hold",
+     "counts": "1-2-3",
+     "teacher": "Philippe Marie Line Danse",
+     "lesson": "k4QNgjzmDTc"
+    },
+    {
+     "step": "cavalier recule",
+     "counts": "1-2-3",
+     "teacher": "Philippe Marie Line Danse",
+     "lesson": "wDSnODR8WVg"
     },
     {
      "step": "Valse musette à l'envers",
@@ -203,5 +215,5 @@
   "the_tradition_is_named": "France, Paris",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

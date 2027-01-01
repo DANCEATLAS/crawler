@@ -1,0 +1,141 @@
+{
+ "slug": "samba-funk",
+ "version": 4,
+ "fingerprint": "3b0fdad6006451d7",
+ "asked_at": "2027-01-01T18:56:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Samba_funk",
+   "kind": "encyclopedia",
+   "chars": 4049
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Samba-funk",
+   "kind": "encyclopedia",
+   "chars": 3030
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Samba_funk",
+   "kind": "encyclopedia",
+   "chars": 2845
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Samba funk was created in the late 1960s by pianist Dom Salvador and Grupo Abolição.",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba_funk",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Samba-funk",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O samba-funk (também conhecido como samba soul) é um subgênero musical resultante da fusão do samba brasileiro ao funk estadunidense, criado no final da década de 1960 pelo pianista Dom Salvador e o seu Grupo Abolição"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Samba_funk",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La samba funk est un sous-genre musical issu de la fusion de la samba brésilienne et du funk américain, créé à la fin des années 1960 par le pianiste Dom Salvador et son Grupo Abolição"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre is a fusion of binary samba measures and quaternary funk measures.",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba_funk",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Samba_funk",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il se base sur le mélange les mesures binaires de la samba et les mesures quaternaires du funk, récemment arrivé sur le marché musical brésilien."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance style samba-funkeado was developed by Jimmy de Oliveira.",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba_funk",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Samba-funk",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Baseado nesse gênero, o professor de dança Jimmy de Oliveira desenvolveu um ritmo de dança de salão chamado samba funkeado"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Samba_funk",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sur la base de ce genre, un rythme de danse de salon a émergé grâce au professeur de danse Jimmy de Oliveira appelé samba-funkeado"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by 'broken' movements and pauses resembling photographs.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Samba-funk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music utilizes specific 1970s instruments like the Rhodes piano and Moog synthesizers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba_funk",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The style is a mix of samba de gafieira and charme (hip-hop) influences.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Samba_funk",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Samba-funk",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "um estilo que mistura samba de gafieira com charme (que tem origem no hip-hop)"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 6,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://pt.wikipedia.org/wiki/Samba-funk",
+   "quote": "O samba funk utiliza instrumentação, timbres e efeitos comuns em bandas de funk norte-americano dos anos 1970, como o piano elétrico Rhodes, o clavinet e os sintetizadores analógicos Moog e Oberheim.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,7 +2,7 @@
  "slug": "breaking-bboying",
  "name": "Breaking (B-boying)",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-04T19:02:43Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -275,7 +275,7 @@
       "Footwork from the sources: Toprock involves two-step patterns; Downrock (footwork) uses hands as pivots while legs move in circular patterns (e.g., 6-step)"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 5",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -319,8 +319,8 @@
      "narration": [
       "Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)",
       "Teachers of this dance warn against: pushing with the right hand instead of bringing shoulders to the left",
-      "Teachers of this dance warn against: letting the left leg touch the floor instead of keeping it in the air",
-      "Teachers of this dance warn against: dropping to the side of the foot"
+      "Teachers of this dance warn against: leaning back instead of staying in a squat with no hands",
+      "Teachers of this dance warn against: not keeping chest close towards knees"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -420,7 +420,7 @@
       "Step 2: Drop (transition to the floor)"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 5",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -467,8 +467,8 @@
      "narration": [
       "Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)",
       "Teachers of this dance warn against: pushing with the right hand instead of bringing shoulders to the left",
-      "Teachers of this dance warn against: letting the left leg touch the floor instead of keeping it in the air",
-      "Teachers of this dance warn against: dropping to the side of the foot"
+      "Teachers of this dance warn against: leaning back instead of staying in a squat with no hands",
+      "Teachers of this dance warn against: not keeping chest close towards knees"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -568,7 +568,7 @@
       "Step 2: Freeze (ending pose)"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 5",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -613,8 +613,8 @@
      "narration": [
       "Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)",
       "Teachers of this dance warn against: pushing with the right hand instead of bringing shoulders to the left",
-      "Teachers of this dance warn against: letting the left leg touch the floor instead of keeping it in the air",
-      "Teachers of this dance warn against: dropping to the side of the foot"
+      "Teachers of this dance warn against: leaning back instead of staying in a squat with no hands",
+      "Teachers of this dance warn against: not keeping chest close towards knees"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -840,45 +840,59 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "9 tutorial(s) of this dance studied",
-  "videos_studied": 9,
+  "source": "16 tutorial(s) of this dance studied",
+  "videos_studied": 16,
   "counting": "the teacher does not use a formal counting scheme, instead u",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, side, mirror",
-   "tempo progression: slow → full",
-   "repetitions per step: about 5"
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 3"
   ],
   "cues": [
    "step",
    "let your boogie lose",
+   "slide on your feet",
+   "grab something",
+   "kick up with the right leg",
+   "bring your shoulders to the left",
    "kick",
    "cross",
    "change",
    "open",
-   "5-6-7-8",
-   "hold your horses",
-   "slide on your feet",
-   "grab something",
-   "kick up with the right leg",
-   "bring your shoulders to the left"
+   "always stay on your toes",
+   "always land on the leg you cc'd with"
   ],
   "common_mistakes": [
    "pushing with the right hand instead of bringing shoulders to the left",
-   "letting the left leg touch the floor instead of keeping it in the air",
+   "leaning back instead of staying in a squat with no hands",
+   "not keeping chest close towards knees",
+   "going too sloppy when drilling",
+   "not landing on heels when out and toes when in",
    "dropping to the side of the foot",
    "dropping the heel",
    "dragging the feet",
+   "letting the left leg touch the floor instead of keeping it in the air",
    "thinking small spaces are a detriment to practice",
+   "making freezes predictable by sticking only to standard handstand or baby freeze positions",
    "keeping the knee loose instead of fully tensioned"
   ],
   "segment_order": [
    "intro",
+   "full_demo",
+   "context",
    "slow_practice",
    "breakdown",
-   "music_practice"
+   "layering",
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "low windmill",
+    "counts": "",
+    "description": "A foundational breaking move involving a sliding motion and rotation on the floor."
+   },
    {
     "name": "Footwork Variation 1",
     "counts": "",
@@ -895,39 +909,34 @@
     "description": "A method to transition from standing to floorwork."
    },
    {
-    "name": "Toprock",
+    "name": "CC",
     "counts": "",
-    "description": "Includes 2-step front, 2-step back, side step, and crossover step."
+    "description": "Rotate onto your toe, kick leg straight and hop bottom leg in"
    },
    {
-    "name": "Go Downs",
+    "name": "Zulu Spin",
     "counts": "",
-    "description": "Includes knee drop, corkscrew, pole one sweep, back slide, and back 2-step."
+    "description": "Keep one leg straight, rotate through a high knee position and switch"
    },
    {
-    "name": "Footwork",
+    "name": "Hindu Pushup Flow",
     "counts": "",
-    "description": "Includes 1-6 step, CCs, kickouts, zulu spins, monkey sweeps, 8-step, shuffles, and russians."
+    "description": "Flowing pushup movement starting from a pike position"
    },
    {
-    "name": "Floorwork",
+    "name": "L Sit Hold",
     "counts": "",
-    "description": "Includes bum spins, bum slides, mountain slides, stomach coffee grinders, and back rocks."
+    "description": "Holding body weight up with legs extended straight forward"
    },
    {
-    "name": "Threading",
+    "name": "Handstand Press",
     "counts": "",
-    "description": "Includes infinity thread, J.B. thread, barrel roll thread, 2-step thread, figure 4 thread, knee thread, and 6-step thread."
+    "description": "Pressing up into a handstand position"
    },
    {
-    "name": "Freezes",
+    "name": "One Arm Stabbed Push Ups",
     "counts": "",
-    "description": "Includes shoulder freeze, table top/turtle freeze, baby freeze, chairs, headstand, and elbow freeze."
-   },
-   {
-    "name": "low windmill",
-    "counts": "",
-    "description": "A foundational breaking move involving a sliding motion and rotation on the floor."
+    "description": "Pushups performed using a single arm stab position"
    }
   ]
  },
@@ -946,6 +955,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ac215e66b471a5d32366e8f0cc8c8aa3d8c515ee42ac63c9f2be7c24ec095f72",
+ "input_fingerprint": "52cd2604eeed71a16c58624d6b5fa3bdeddc401adfdd0d7db322001364306e11",
  "hero_checked": "pass"
 }

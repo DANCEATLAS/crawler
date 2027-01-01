@@ -1,0 +1,155 @@
+{
+ "slug": "asma-kasma",
+ "version": 4,
+ "fingerprint": "0cfb8e552564f84d",
+ "asked_at": "2027-01-01T21:29:50Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+   "kind": "encyclopedia",
+   "chars": 11994
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Bailes_nacionales_de_Azerbaiyán",
+   "kind": "encyclopedia",
+   "chars": 5720
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danses_azerbaïdjanaises",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Aserbaidschanische_Volkstänze",
+   "kind": "encyclopedia",
+   "chars": 4853
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Balli_tipici_dell'Azerbaigian",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Asma Kasma is identified as one of the oldest Azerbaijani wedding dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Bailes_nacionales_de_Azerbaiyán",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Asma Kasma (Azerí: Asma Kəsmə - Colgar y Cortar) es uno de los bailes más antiguos de Azerbaiyán."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Balli_tipici_dell'Azerbaigian",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Asma Kasma (in azero: Asma Kəsmə) è una delle più antiche danze azere che è attuata nel matrimonio."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The song Asma-Kasma accompanies the bridal procession while women dance alongside.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by a slow, slightly exaggerated speed with several jumps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danses_azerbaïdjanaises",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sa vitesse est lente et un peu exagérée et pleine de sauts."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Balli_tipici_dell'Azerbaigian",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La sua velocità è lenta ed un po' esagerata. Inoltre è piena di salti."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Asma Kasma is recognized in Spanish sources as an ancient Azerbaijani dance.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bailes_nacionales_de_Azerbaiyán",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "French sources note women dancing opposite the bride during the procession.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danses_azerbaïdjanaises",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Italian sources describe the speed as slow and exaggerated with jumps.",
+   "stands_on": "https://it.wikipedia.org/wiki/Balli_tipici_dell'Azerbaigian",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 4,
+  "otherwise": 0,
+  "part": 2,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Danses_azerbaïdjanaises",
+   "quote": "Son nom vient de la musique nommée « Asma-Kasma » et ils utilisent cette musique lorsqu'ils escortent la mariée jusqu'à la maison des époux et que les femmes dansent à l'opposé de la mariée.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Balli_tipici_dell'Azerbaigian",
+   "quote": "Il suo nome deriva dalla musica con il nome di \"Asma-Kasma\" che viene usata quando si accompagna la sposa nella casa del futuro sposo dove le donne iniziano a ballare per celebrare la sposa.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+   "quote": "This slow, slightly exaggerated dance features several jumps.",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Danses_azerbaïdjanaises",
+   "quote": "Sa vitesse est lente et un peu exagérée et pleine de sauts.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

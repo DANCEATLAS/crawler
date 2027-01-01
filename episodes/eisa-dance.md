@@ -1,8 +1,8 @@
 # Eisa (dance) — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Drums for the Ancestors: Okinawa's Eisa Spirit
 NARRATION: This is Eisa (dance). 17th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (KigP1z8m11k)
 ON SCREEN: Title card: Eisa (dance) · Japan · 17th century to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: Danced by groups of 20 to 30 performers in doubled lines or circles.
 NARRATION: Regional styles determine the specific formation: Taiko Eisa uses mid-tempo doubled lines led by male drummers; Paarankuu Eisa moves at an unhurried tempo with hand drums; Drumless Eisa forms circles around a sanshin scaffold at a fast tempo; and Female Eisa relies on women dancing across variable tempos.
 NARRATION: Watch for Ōdaiko strike, Paarankuu flick.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (KigP1z8m11k)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Doubled lines proceeding in parade formation or large circular rings surrounding a central musician scaffold
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -102,7 +102,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'KigP1z8m11k', 'checked_by_vision_model': True, 'title': 'Eisa (Dance), Okinawa, Japan'}
 Images: 3 licensed — HaeB / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); HaeB / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); xiquinhosilva / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: File:Mother’s Day Eisa Dance 2025 (963551).webm — https://upload.wikimedia.org/wikipedia/commons/6/6e/Mother%E2%80%99s_Day_Eisa_Dance_2025_%28963551%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; EISA Dance at JICA Okinawa on 24th October,2019 — https://archive.org/details/2021-12-17_JICAChannel02_EISA_Dance_at_JICA_Okinawa_on_24th_October_2019; JICA OIC ICT (C) program participants performed EISA dance — https://archive.org/details/2021-12-17_JICAChannel02_JICA_OIC_ICT_C_program_participants_performed_EISA_danc
 Motifs: Vividly tied colorful turbans reflecting in evening lantern light, Synchronized drumsticks raised overhead in parallel lines, Vibrant sweeping movement of ōdaiko barrel drums during dynamic turns

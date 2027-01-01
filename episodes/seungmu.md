@@ -1,6 +1,6 @@
 # Seungmu — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.5 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.5 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out
 
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g.
+NARRATION: Count: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Rhythm pattern: Eight cycles including yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -114,13 +114,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g · repetitions: 3
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g · repetitions: 3
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -138,7 +138,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g.
+NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -167,7 +167,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g.
+NARRATION: Count: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Rhythm pattern: Eight cycles including yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -179,7 +179,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g · repetitions: 3
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -187,7 +187,7 @@ NARRATION: Sleeve expansion: Using long white sleeves to trace shapes like the g
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g · repetitions: 3
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -204,7 +204,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g.
+NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes space to represent the four azimuths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -233,7 +233,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g.
+NARRATION: Count: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Rhythm pattern: Eight cycles including yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -245,7 +245,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g · repetitions: 3
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -253,7 +253,7 @@ NARRATION: Sleeve expansion: Using long white sleeves to trace shapes like the g
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g · repetitions: 3
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -270,7 +270,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g.
+NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes space to represent the four azimuths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -308,9 +308,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: the teacher uses a rhythmic chant: "ddong-ttak-go-mit-ttak-g
-Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full
-Cues: ddong-ttak-go-mit-ttak-go; ddong-ttak-go-an-jyeo-ra; dong-gi-dong; dong-dong-dong; dong-ta-dong
+Counting: the teacher uses rhythmic vocalizations like 'dong-gi-dong' 
+Demonstration: views used by most teachers: side, front, mirror; tempo progression: slow → full
+Cues: dong-gi-dong; dong-dong-dong; dong-ta-dong; ddong-ttak-go-mit-ttak-go; ddong-ttak-go-an-jyeo-ra
 Common mistakes the studied teachers name: rolling the eyes instead of looking in the direction of the sleeve movement; moving the eyes too much instead of keeping a steady gaze
 
 Sources (3): https://en.wikipedia.org/wiki/Seungmu; https://www.wikidata.org/wiki/Q625558; https://es.wikipedia.org/wiki/Seungmu

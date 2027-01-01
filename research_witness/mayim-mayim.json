@@ -1,0 +1,164 @@
+{
+ "slug": "mayim-mayim",
+ "version": 4,
+ "fingerprint": "44a77fafca6b4548",
+ "asked_at": "2027-01-01T20:37:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mayim_Mayim",
+   "kind": "encyclopedia",
+   "chars": 2058
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Mayim_Mayim",
+   "kind": "encyclopedia",
+   "chars": 2763
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mayim_Mayim",
+   "kind": "encyclopedia",
+   "chars": 3733
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance was created in 1937 for a festival to celebrate the discovery of water in Kibbutz Naan after a seven-year search.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mayim_Mayim",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Else I. Dublon was the choreographer of Mayim Mayim.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mayim_Mayim",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music was composed by Emanuel Pugashov Amiran with lyrics from Isaiah 12:3.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mayim_Mayim",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in a circle facing center while holding hands except when clapping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mayim_Mayim",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Mayim_Mayim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Mayim Mayim se danse en cercle, face au centre pendant la majeure partie de la danse, et se tenant la main sauf pendant les applaudissements."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ricky Holden learned the song in Israel in 1957 and popularized it in Taiwan and Japan.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mayim_Mayim",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Following post-war capitulation, US command used Mayim Mayim in Japanese nursery gym classes and labor meetings to rebuild community.",
+   "stands_on": "https://de.wikipedia.org/wiki/Mayim_Mayim",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Mayim_Mayim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Ainsi, après la capitulation japonaise, le haut commandement américain inclut Mayim Mayim dans les cours de gymnastique de maternelles et dans les réunions de recrutement de main-d'œuvre afin de reconstruire la communauté japonaise."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Else Dublon stated her original choreography contained no jumps and was performed in concentric circles.",
+   "stands_on": "https://de.wikipedia.org/wiki/Mayim_Mayim",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mayim Mayim is performed today at international folk dance events worldwide.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mayim_Mayim",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Mayim_Mayim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Er wird weltweit gerne aufgeführt"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 9,
+  "same": 3,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Mayim_Mayim",
+   "quote": "Emanuel Pugashov Amiran komponierte dazu ein Volkslied; dessen Text lautet in Umschrift wie folgt: [...] Ushavtem mayim b'sason mimainei hayeshua [...] (Jes. 12,3 )",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Mayim_Mayim",
+   "quote": "Cette danse est créée en 1937 à l'occasion d'un festival célébrant la découverte de l'eau dans le désert après sept ans de recherche.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Mayim_Mayim",
+   "quote": "Else I. Dublin est la chorégraphe.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Mayim_Mayim",
+   "quote": "Die Choreographin des Tanzes war Else Jeanette Dublon.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Mayim_Mayim",
+   "quote": "L'éducateur américain Rick Holden popularise cette danse au Japon",
+   "why": "part"
+  },
+  {
+   "statement": 7,
+   "source": "https://fr.wikipedia.org/wiki/Mayim_Mayim",
+   "quote": "Hors d'Israël, elle est aussi dansée.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

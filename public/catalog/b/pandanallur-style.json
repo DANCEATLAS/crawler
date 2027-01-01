@@ -190,11 +190,15 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "modern proscenium stages",
+     "second": "indoor stage"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
@@ -206,11 +210,15 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Solo classical performance layout",
+     "second": "soloist moving across the center stage area"
+    }
    },
    "partnering": {
     "grade": "one",
@@ -219,26 +227,38 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "bodily alignment",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hands for abhinaya",
+     "second": "hands forming specific mudras"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Basic stamping adavu",
+     "second": "rhythmic stamping of feet"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -262,7 +282,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -280,14 +300,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 6,
+   "read": 1,
+   "not_compared": 0,
    "one": 6
   }
  },
  "more": "d/pandanallur-style.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

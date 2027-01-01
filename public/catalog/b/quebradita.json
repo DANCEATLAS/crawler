@@ -206,11 +206,15 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "parties",
+     "second": "Indoor dance hall or club"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
@@ -222,21 +226,29 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "around the dance floor",
+     "second": "Couples occupy the center of the floor"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Close contact",
+     "second": "Close contact"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -250,12 +262,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "alternating jumps",
+     "second": "starting with jumps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -280,11 +296,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Brass instruments",
+     "second": "brass"
+    }
    },
    "songs": {
     "grade": "one",
@@ -293,7 +313,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -305,14 +325,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 2,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 2,
+   "not_compared": 2,
    "one": 4
   }
  },
  "more": "d/quebradita.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

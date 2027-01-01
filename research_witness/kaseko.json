@@ -1,0 +1,162 @@
+{
+ "slug": "kaseko",
+ "version": 4,
+ "fingerprint": "de5a8cbb99efdada",
+ "asked_at": "2027-01-01T19:50:45Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kaseko",
+   "kind": "encyclopedia",
+   "chars": 1353
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kaseko",
+   "kind": "encyclopedia",
+   "chars": 1019
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kaseko",
+   "kind": "encyclopedia",
+   "chars": 1099
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kaseko",
+   "kind": "encyclopedia",
+   "chars": 941
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kaseko",
+   "kind": "encyclopedia",
+   "chars": 2066
+  },
+  {
+   "url": "https://hal.science/hal-04704785v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "INTRODUCTION AUX MUSIQUES POPULAIRES GUYANAISES"
+  },
+  {
+   "url": "https://univ-antilles.hal.science/hal-01969584v1",
+   "kind": "study",
+   "chars": 1676,
+   "index": "hal",
+   "title": "INTRODUCTION TO THE GUIANESE POPULAR MUSICS"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kaseko is a musical genre originating in Suriname.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kaseko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Percussion instruments in kaseko include the skratji, a very large bass drum.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kaseko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Kaseko may derive from the French phrase meaning break the body.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kaseko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kaseko evolved out of Bigi Poku, a 1930s brass band style played at festivals.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kaseko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lieve Hugo was a famous kaseko singer who achieved great success in the 1970s.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kaseko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Expatriates living in the Netherlands popularized kaseko in the 1970s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kaseko",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kaseko",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Se hizo popular a mediados de la década de los 70 cuando fue llevado a Países Bajos por los surinameses expatriados."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kaseko",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Na década de 1970, os expatriados surinameses que vivem nos Países Baixos, popularizaram o Kaseko."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 2,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Kaseko",
+   "quote": "La palabra «kaseko» al parecer se deriva de la expresión «casser le corps», romperse el cuerpo, como referencia a las enérgicas danzas populares durante la esclavitud.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Kaseko",
+   "quote": "O termo Kaseko deriva de casser le corps (quebrar o corpo) que se referia a uma dança rápida da Guiana Francesa durante o período em que a escravidão era legal na região.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Kaseko",
+   "quote": "Este género evolucionó del Bigi Poku, que se ejecutaba ya en 1930 en festivales muy influenciados por el jazz, la samba, el calipso y el rock and roll.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Kaseko",
+   "quote": "Le kaseko évolue d'abord évolué à partir du bigi-poku, qui est un style des années 1930 exécuté en les festivals, fortement influencé par le dixieland.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Kaseko",
+   "quote": "Dans les années 1970, les expatriés surinamiens vivant aux Pays-Bas, tels que Lieve Hugo et Ewald Krolis, popularisent le kaseko.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 2,
+  "eric": 0
+ }
+}

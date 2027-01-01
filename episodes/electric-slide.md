@@ -1,6 +1,6 @@
 # Electric Slide — episode pack
 
-*Status: draft · built 2026-12-31 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; posture, arms and hands; the occasions & meaning section; signature moves; the costume & setting section; lineage; two or more connections; teaching steps written out
 
@@ -120,8 +120,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: struggling with the turn when facing a different wall
 NARRATION: Teachers of this dance warn against: landing with a flat foot instead of a tap when touching
+NARRATION: Teachers of this dance warn against: struggling with the turn when facing a different wall
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -182,8 +182,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: struggling with the turn when facing a different wall
 NARRATION: Teachers of this dance warn against: landing with a flat foot instead of a tap when touching
+NARRATION: Teachers of this dance warn against: struggling with the turn when facing a different wall
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -245,8 +245,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: struggling with the turn when facing a different wall
 NARRATION: Teachers of this dance warn against: landing with a flat foot instead of a tap when touching
+NARRATION: Teachers of this dance warn against: struggling with the turn when facing a different wall
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -292,7 +292,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: four steps to the right; take four steps back; step touch; step and kick; right behind right touch; left behind left touch; back together back touch; step and turn; right left right tap; left right left tap; walk back two three tap; forward tap back tap
-Common mistakes the studied teachers name: struggling with the turn when facing a different wall; landing with a flat foot instead of a tap when touching
+Cues: four steps to the right; take four steps back; step touch; step and kick; right left right tap; left right left tap; walk back two three tap; forward tap back tap; right left right scuff; right behind right touch; left behind left touch; back together back touch
+Common mistakes the studied teachers name: landing with a flat foot instead of a tap when touching; struggling with the turn when facing a different wall
 
 Sources (2): https://en.wikipedia.org/wiki/Electric_Slide; https://www.wikidata.org/wiki/Q5357499

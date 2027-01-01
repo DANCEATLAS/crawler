@@ -1,0 +1,102 @@
+{
+ "slug": "venezuelan-waltz",
+ "version": 4,
+ "fingerprint": "05b9b59ed0006ad7",
+ "asked_at": "2027-01-01T20:38:07Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Venezuelan_waltz",
+   "kind": "encyclopedia",
+   "chars": 1889
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Vals_venezolano",
+   "kind": "encyclopedia",
+   "chars": 7454
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Federico Villena is recognized as a key developer who altered the European waltz by introducing African and local rhythms.",
+   "stands_on": "https://en.wikipedia.org/wiki/Venezuelan_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Venezuelan waltz developed into two primary streams: hall/salon waltz and popular waltz.",
+   "stands_on": "https://en.wikipedia.org/wiki/Venezuelan_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The salon waltz was predominantly performed on piano.",
+   "stands_on": "https://en.wikipedia.org/wiki/Venezuelan_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Popular waltzes relied on regional instruments including violin, bandola, guitar, tiple, and cuatro.",
+   "stands_on": "https://en.wikipedia.org/wiki/Venezuelan_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Venezuelan waltz derives from the Austrian ländler.",
+   "stands_on": "https://es.wikipedia.org/wiki/Vals_venezolano",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1976, choreographer Vicente Nebrada created the ballet 'Nuestros valses' inspired by Venezuelan waltz music.",
+   "stands_on": "https://es.wikipedia.org/wiki/Vals_venezolano",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Venezuelan waltz is a living music and dance tradition practiced today.",
+   "stands_on": "https://es.wikipedia.org/wiki/Vals_venezolano",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Venezuelan_waltz",
+   "quote": "The Venezuelan waltz is a hall dance and accompanying musical genre that was popularized in 19th-century Venezuela.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

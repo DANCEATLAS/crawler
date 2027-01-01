@@ -1,0 +1,101 @@
+{
+ "slug": "woule",
+ "version": 4,
+ "fingerprint": "583ff6548dbcee1f",
+ "asked_at": "2027-01-01T18:58:12Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "kind": "encyclopedia",
+   "chars": 7084
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gwoka",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gwoka",
+   "kind": "encyclopedia",
+   "chars": 798
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Gwoka emerged in Guadeloupe during the 17th century slave trade.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The woule rhythm is described as the Creole waltz used to charm and mimic whites.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Woule is a gwoka rhythm in 3/4 time.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gwoka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional gwoka ensembles use boula and makè drums.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The makè drum improvises in direct interaction with dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gwoka was inscribed on the UNESCO Intangible Cultural Heritage list on November 26, 2014.",
+   "stands_on": "https://es.wikipedia.org/wiki/Gwoka",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Gwoka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le 26 novembre 2014 le gwoka est inscrit au patrimoine culturel immatériel de l'humanité."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}

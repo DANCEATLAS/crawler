@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cheraw",
  "name": "Cheraw (Bamboo dance)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -360,15 +360,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
   }
@@ -500,6 +495,225 @@
      "observation": "Dancers stepping between moving bamboo poles in traditional attire",
      "viewpoint": "front, unknown",
      "cannot_infer": "exact foot placement and weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "SEUGmAUqjLQ",
+   "url": "https://www.youtube.com/watch?v=SEUGmAUqjLQ",
+   "title": "LVṬ - Zodin Cheraw (Tutorial Video)",
+   "channel": "Lalhnam Vohbik Ṭhalai",
+   "analysed_on": "2026-12-31",
+   "level": "intermediate",
+   "language": "Mizo",
+   "counting_scheme": "rhythmic bamboo strikes",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title card and group intro"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "context",
+     "note": "Leader speaks to the camera introducing the Zodin Cheraw tutorial"
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "other",
+     "note": "Traditional gunshot and singing"
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "full_demo",
+     "note": "Full group demonstration of Cheraw dance with bamboo beaters and musicians"
+    },
+    {
+     "t": "5:56",
+     "seconds": 356,
+     "segment": "breakdown",
+     "note": "Step No. 1 Mipa Kal Kual demonstration"
+    },
+    {
+     "t": "6:08",
+     "seconds": 368,
+     "segment": "breakdown",
+     "note": "Step No. 2 Hmeichhe Hruai Kual demonstration"
+    },
+    {
+     "t": "6:18",
+     "seconds": 378,
+     "segment": "breakdown",
+     "note": "Step No. 3 Hmeichhe in her hnua mipa leh hmeichhia kal kual demonstration"
+    },
+    {
+     "t": "6:51",
+     "seconds": 411,
+     "segment": "breakdown",
+     "note": "Step No. 4 Mipa Sirchhun, Hmeichhe Kawng Dawm demonstration"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Mipa Kal Kual",
+     "counts": "rhythmic",
+     "description": "Men's circling step through bamboo poles"
+    },
+    {
+     "name": "Hmeichhe Hruai Kual",
+     "counts": "rhythmic",
+     "description": "Women's leading circle step"
+    },
+    {
+     "name": "Hmeichhe in her hnua mipa leh hmeichhia kal kual",
+     "counts": "rhythmic",
+     "description": "Turning step for women followed by men and women circling"
+    },
+    {
+     "name": "Mipa Sirchhun, Hmeichhe Kawng Dawm",
+     "counts": "rhythmic",
+     "description": "Men thrusting bamboo/pole step with women holding waists"
+    }
+   ],
+   "teacher_style": "The instructor introduces the tutorial outdoors with participants in traditional dress and then provides step-by-step demonstrations with title cards. The video combines full group demonstrations with close-up breakdown angles of the footwork between the bamboo poles.",
+   "distinctive_method": "Structuring the tutorial with a full performance first, followed by numbered title cards and close-up demonstration clips of each distinct traditional step without verbal voiceover explanation.",
+   "what_works": [
+    "Clear title cards for each step name",
+    "Close-up camera angles focused on footwork between bamboo staves"
+   ],
+   "what_hinders": [
+    "No verbal breakdown or slow counts provided",
+    "No step-by-step instruction spoken by teacher"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Title sequence and montage of traditional group dancers in nature.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "instructional quality",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 10,
+     "end_s": 26,
+     "topic": "teaching",
+     "observation": "Leader standing in front of dancers and bamboo staves speaking to the camera.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "translation of speech",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 90,
+     "topic": "movement",
+     "observation": "Full dance performance with seated men striking bamboo poles and dancers hopping in and out.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "footwork detail due to distance and speed",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "crl3rSshFOQ",
+   "url": "https://www.youtube.com/watch?v=crl3rSshFOQ",
+   "title": "LVṬ - Lalhnam Par Cheraw (Tutorial Video)",
+   "channel": "Lalhnam Vohbik Ṭhalai",
+   "analysed_on": "2026-12-31",
+   "level": "intermediate",
+   "language": "Mizo",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen and introduction of the tutorial video."
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "breakdown",
+     "note": "Step 1: A pawn kal kual introduced and demonstrated."
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "breakdown",
+     "note": "Step 2: Mahni bu thlenga a chhungha mi te hruai."
+    },
+    {
+     "t": "2:29",
+     "seconds": 149,
+     "segment": "breakdown",
+     "note": "Step 3: A pawn in her hnua kal kual."
+    },
+    {
+     "t": "3:25",
+     "seconds": 205,
+     "segment": "breakdown",
+     "note": "Step 4: Kawng dawm."
+    },
+    {
+     "t": "5:31",
+     "seconds": 331,
+     "segment": "breakdown",
+     "note": "Step 5: Ban vai leh ṭhimkual lak."
+    }
+   ],
+   "steps": [
+    {
+     "name": "A pawn kal kual",
+     "description": "First step of Cheraw dance demonstrated between bamboo poles."
+    },
+    {
+     "name": "Mahni bu thlenga a chhungha mi te hruai",
+     "description": "Second step demonstrated with dancers moving across bamboo staves."
+    },
+    {
+     "name": "A pawn in her hnua kal kual",
+     "description": "Third step demonstrated with synchronized footwork."
+    },
+    {
+     "name": "Kawng dawm",
+     "description": "Fourth step demonstrated with hand on waist or structured posture."
+    },
+    {
+     "name": "Ban vai leh ṭhimkual lak",
+     "description": "Fifth step involving arm movements and circular patterns."
+    }
+   ],
+   "teacher_style": "The instructor demonstrates steps clearly in outdoor settings using a structured step-by-step approach. Text overlays introduce each section while dancers perform choreography in time with rhythm instruments.",
+   "distinctive_method": "Structuring the lesson entirely through text titles paired with full-speed group demonstrations rather than verbal instruction.",
+   "what_works": [
+    "Clear visual step titles and angle of demonstration"
+   ],
+   "what_hinders": [
+    "Lack of verbal counting or slow-motion breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 41,
+     "end_s": 53,
+     "topic": "teaching",
+     "observation": "Text overlay introduces Step 1 followed by dancers performing on bamboo staves to drumbeat.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement details due to distance",
      "verification": "model_candidate"
     }
    ],
@@ -712,6 +926,6 @@
   "polished": false,
   "file": "episodes/cheraw.json"
  },
- "fingerprint": "572be623dde73628",
- "updated": "2026-12-31"
+ "fingerprint": "7fce4d5f8064a2e7",
+ "updated": "2027-01-01"
 }

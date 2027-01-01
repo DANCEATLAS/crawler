@@ -28,11 +28,69 @@
     "invented"
    ],
    "on": "2026-12-31"
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch shows the teacher breaking down dance steps with verbal explanations and counts in a studio mirror setting.",
+   "made_for": "beginners",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said to anyone",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2027-01-01"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "0:26",
+   "who": "",
+   "kind": "what_they_come_for",
+   "says": "The teacher promises to go slow, use repetition, and break down the moves so that anyone can learn them.",
+   "cue": "",
+   "case": "These learners want to learn the steps to Thriller.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:32",
+   "who": "",
+   "kind": "to_begin",
+   "says": "The teacher lets learners know this video is for tutorial only, and provides a link to see it with music.",
+   "cue": "",
+   "case": "These learners are watching a dance tutorial.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "6:24",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher warns learners to be careful and warm up their neck if it gets sore from the head movements.",
+   "cue": "Be careful, warm that neck up",
+   "case": "These learners might have sore necks from throwing their heads around.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
  "tries": {
   "0": 1
  },
- "made_for": "beginners"
+ "made_for": "beginners",
+ "read_to": 600,
+ "speakers": [],
+ "people_of_the_craft": []
 }

@@ -227,6 +227,18 @@
    "do_not_fit": 40,
    "the_owner_said": 209,
    "day": "2026-12-31"
+  },
+  {
+   "lines": 1425,
+   "by_hand": 644,
+   "by_the_machine": 28,
+   "questions": 954,
+   "questions_by_the_machine": 141,
+   "ties": 1264,
+   "hold": 12,
+   "do_not_fit": 40,
+   "the_owner_said": 212,
+   "day": "2027-01-01"
   }
  ],
  "states": {
@@ -722,7 +734,7 @@
   "V.drill.in_the_universal_map": "nothing",
   "B.drill.motion_a_figure_can_dance": "nothing",
   "E.drill.what_to_look_for_in_the_learner": "nothing",
-  "T.drill.what_teachers_say": "nightly",
+  "T.drill.what_teachers_say": "partial",
   "T.drill.what_goes_wrong": "partial",
   "T.drill.what_learners_say": "partial",
   "T.drill.words_on_the_count": "nothing",
@@ -784,7 +796,7 @@
   "P.need.young_children": "nothing",
   "P.need.older_people": "nothing",
   "P.need.seated": "nothing",
-  "P.need.alone": "nothing",
+  "P.need.alone": "partial",
   "P.need.with_a_partner": "partial",
   "P.need.in_a_group": "partial",
   "P.need.on_the_spot": "nothing",
@@ -1292,7 +1304,7 @@
   "X.chair.privacy_officer": "partial",
   "X.chair.grant_officer": "partial",
   "X.chair.learning_scientist": "partial",
-  "X.chair.game_designer": "nothing",
+  "X.chair.game_designer": "partial",
   "X.chair.bride_in_six_weeks": "nothing",
   "X.chair.grandchild_of_emigrants": "nothing",
   "X.chair.sceptical_journalist": "nothing",
@@ -1374,6 +1386,7 @@
   "X.hole.J24": "gap",
   "N.rule.18": "unknown",
   "N.rule.19": "unknown",
+  "N.rule.20": "unknown",
   "N.open.41": "gap",
   "T3.4": "nothing",
   "T3.5": "partial",
@@ -1513,7 +1526,9 @@
   "O5.3": "partial",
   "O5.4": "partial",
   "O5.5": "paper",
+  "O5.6": "paper",
   "X15.23": "paper",
+  "X15.24": "paper",
   "N.hole.J38": "gap",
   "X1.5.1": "nothing",
   "X1.6.1": "nothing",
@@ -1599,6 +1614,7 @@
   "A11.27.11": "partial",
   "A11.27.12": "partial",
   "A11.27.13": "partial",
+  "A11.27.14": "nothing",
   "O14.26": "nightly",
   "N.hole.J61": "gap",
   "N.hole.J62": "gap",
@@ -1648,72 +1664,11 @@
   "P11.m1": "unknown",
   "B1.m1": "unknown",
   "R12.m1": "unknown",
-  "A11.16.m1": "unknown"
+  "A11.16.m1": "unknown",
+  "R6.m1": "unknown",
+  "T21.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.tempo",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.episodes",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.moves",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.crossref",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.stage.returns",
-   "how": "new",
-   "to": "nightly",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.hole.J14",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.hole.J15",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.hole.J16",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.hole.J17",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
   {
    "day": "2026-12-14",
    "id": "N.hole.J18",
@@ -5841,6 +5796,69 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2027-01-01",
+   "id": "T.drill.what_teachers_say",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2027-01-01",
+   "id": "P.need.alone",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2027-01-01",
+   "id": "X.chair.game_designer",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2027-01-01",
+   "id": "N.rule.20",
+   "how": "new",
+   "to": "unknown",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2027-01-01",
+   "id": "O5.6",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2027-01-01",
+   "id": "X15.24",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2027-01-01",
+   "id": "A11.27.14",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2027-01-01",
+   "id": "R6.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2027-01-01",
+   "id": "T21.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

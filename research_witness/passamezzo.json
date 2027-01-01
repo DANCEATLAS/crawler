@@ -1,0 +1,143 @@
+{
+ "slug": "passamezzo",
+ "version": 4,
+ "fingerprint": "21cc436364debe07",
+ "asked_at": "2027-01-01T19:47:10Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Passamezzo",
+   "kind": "encyclopedia",
+   "chars": 1437
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Passamezzo",
+   "kind": "encyclopedia",
+   "chars": 3388
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Passamezzo",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Passamezzo",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Passamezzo",
+   "kind": "encyclopedia",
+   "chars": 2426
+  },
+  {
+   "url": "https://hal.science/hal-04029148v1",
+   "kind": "study",
+   "chars": 773,
+   "index": "hal",
+   "title": "Basses danses et passamezzi : quelques techniques de variation et d’improvisation dans les répertoires instrumentaux dansés à la Renaissance, et leur influence sur les évolutions du langage musical"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The passamezzo is an Italian folk dance of the 16th and early 17th centuries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Passamezzo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "French printed collections of passamezzo antico settings emerged in the 1550s, edited by Claude Gervaise",
+   "stands_on": "https://en.wikipedia.org/wiki/Passamezzo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features a binary rhythm related to the pavane but faster.",
+   "stands_on": "https://it.wikipedia.org/wiki/Passamezzo",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Passamezzo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Es de ritmo binario, relacionado con la pavana (pero más rápida)"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "El passamezzo posee características tanto musicales como propias de la danza.",
+   "stands_on": "https://es.wikipedia.org/wiki/Passamezzo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le passamezzo antico est caractérisé par sa progression harmonique spécifique.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Passamezzo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Der Passamezzo Moderno entspricht dem englischen Quadro oder Quadran Pavan.",
+   "stands_on": "https://de.wikipedia.org/wiki/Passamezzo",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Passamezzo",
+   "quote": "era una danza del rinascimento italiano (periodo 1550-1650), conosciuta in tutta Europa.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Passamezzo",
+   "quote": "fue una danza del Renacimiento Italiano (periodo 1550-1650), conocida en toda Europa.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://it.wikipedia.org/wiki/Passamezzo",
+   "quote": "Il passamezzo moderno è una variante in tonalità maggiore, appare per esempio nella Quadran Pavan inglese.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Passamezzo",
+   "quote": "El passamezzo moderno es una variante en tonalidad mayor, aparece por ejemplo en la Quadran Pavan inglesa.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 2,
+  "eric": 0
+ }
+}

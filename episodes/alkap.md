@@ -1,6 +1,6 @@
 # Alkap — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.15 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.15 · 9/9 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -11,15 +11,15 @@
 ## Episode 1 · Meet Alkap · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Satire and Song in the Bengal Dust
+NARRATION: Satire and song rise from the Bengal dust.
 NARRATION: This is Alkap.
 ON SCREEN: Hero video, first 10 seconds (mP3mXs15AOM)
 ON SCREEN: Title card: Alkap · India and Bangladesh · not described in sources
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Alkap developed as a Bengali folk performance combining verse, theatre, and movement.
-NARRATION: The etymology stems from 'aal' (meaning part of the verse, or sharp) and 'kaap' (meaning verse, or an exaggerated comic gesture).
+NARRATION: Alkap develops as a Bengali folk performance combining verse, theatre, and movement.
+NARRATION: The etymology stems from 'aal', meaning part of the verse, or sharp, and 'kaap', meaning verse, or an exaggerated comic gesture.
 NARRATION: Its historical development is anchored in rural Bengal, extending outward into adjacent areas of eastern India.
 ON SCREEN: Map: India and Bangladesh · South Asia
 ON SCREEN: Image 1 with attribution
@@ -41,7 +41,8 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Vocal delivery alternates between solo lead singing by gayens, communal choral response by dohar, and metered verse recitation. The music moves between reflective seated songs and lively dramatic sections supporting comic stage dialogue.
+NARRATION: Vocal delivery alternates between solo lead singing by gayens, communal choral response by dohar, and metered verse recitation.
+NARRATION: The music moves between reflective seated songs and lively dramatic sections supporting comic stage dialogue.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -83,7 +84,7 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Alkap · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Alkap.
+NARRATION: Chapter 1 covers the first steps of Alkap.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,9 +114,9 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Step A leads into Step B without stopping, starting slow.
+NARRATION: Move to half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -133,7 +134,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Alkap.
+NARRATION: You now know the first steps of Alkap.
 NARRATION: Alkap stages reflect the prevailing socio-economic conditions of rural masses.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -143,7 +144,7 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Alkap · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Alkap.
+NARRATION: Chapter 2 builds the dance of Alkap.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -174,9 +175,9 @@ ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Step A leads into Step B without stopping, starting slow.
+NARRATION: Move to half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -194,7 +195,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Alkap.
+NARRATION: You now have built the dance of Alkap.
 NARRATION: Syed Mustafa Siraj depicted an Alkap troupe in his novel Mayamrdanga, and Narayan Gangopadhyay featured the tradition in his novel Baitalik.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -204,7 +205,7 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Alkap · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Alkap.
+NARRATION: Chapter 3 dances Alkap fully.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -235,9 +236,9 @@ ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Step A leads into Step B without stopping, starting slow.
+NARRATION: Move to half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -255,7 +256,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Alkap.
+NARRATION: You now dance Alkap fully.
 NARRATION: Alkap belongs to the rural folk theatrical and dance lineages of Bengal, sharing thematic focus and structural roles with folk verse recitations and travelling narrative ensembles of eastern South Asia.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

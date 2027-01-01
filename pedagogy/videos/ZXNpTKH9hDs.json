@@ -177,7 +177,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-02T08:56:50Z",
+  "asked_at": "2027-01-01T19:18:45Z",
   "window": {
    "start_s": 80,
    "end_s": 560,
@@ -186,20 +186,12 @@
   "human_verified": false,
   "readings": [
    {
-    "teaches_steps": true,
+    "teaches_steps": false,
     "counts_aloud": true,
-    "counting": "1-2-3",
-    "steps": [
-     {
-      "t": "1:49",
-      "name": "Circle and circle around bride",
-      "counts": "1-2-3",
-      "feet": "Dancers step in a circle around the seated bride, moving with small steps",
-      "body": "Hands clapping to the rhythm while moving in a circle"
-     }
-    ],
-    "pattern": "Dancers clap and step in a circle around the seated bride in counterclockwise motion.",
-    "cannot_tell": "Names of specific footwork positions, language spoken",
+    "counting": "1-2-3-4",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "Language of instruction could not be followed.",
     "model": "gemini-3.5-flash-lite"
    },
    {
@@ -211,19 +203,26 @@
       "t": "1:49",
       "name": "Basic step",
       "counts": "1-2-3",
-      "feet": "Step with one foot, then the other, then a small hop or shift of weight",
-      "body": "Clapping hands while moving in a circle"
+      "feet": "Step on the right foot, then the left, then the right, with a slight bounce",
+      "body": "Hands are held up and clapped together in rhythm"
+     },
+     {
+      "t": "2:33",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step on the right foot, then the left, then the right, with a slight bounce",
+      "body": "Hands are held up and clapped together in rhythm"
      },
      {
       "t": "3:25",
       "name": "Basic step",
       "counts": "1-2-3-4",
-      "feet": "Step with one foot, then the other, then a small hop or shift of weight",
-      "body": "Clapping hands while moving in a circle"
+      "feet": "Step on the right foot, then the left, then the right, then the left, with a slight bounce",
+      "body": "Hands are held up and clapped together in rhythm"
      }
     ],
-    "pattern": "The dancers move in a circle around a seated person, clapping and stepping to the rhythm.",
-    "cannot_tell": "The specific footwork is partially obscured by the dancers' clothing and the camera angle.",
+    "pattern": "The dancers move in a circle around a seated person, clapping and stepping in rhythm, repeating the basic step.",
+    "cannot_tell": "The exact footwork is sometimes obscured by the dancers' clothing and the camera angle.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

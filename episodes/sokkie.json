@@ -2,7 +2,7 @@
  "slug": "sokkie",
  "name": "Sokkie",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:45Z",
  "researched_at": "2026-11-27T19:48:34Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -318,9 +318,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
-      "Teachers of this dance warn against: indicating too late to the follower about grabbing the hand",
-      "Teachers of this dance warn against: yanking partner around and dislocating shoulders",
-      "Teachers of this dance warn against: doing the move too fast too soon"
+      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm",
+      "Teachers of this dance warn against: partner is too stiff with a stiff arm",
+      "Teachers of this dance warn against: partner feels like yanking each other"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -464,9 +464,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
-      "Teachers of this dance warn against: indicating too late to the follower about grabbing the hand",
-      "Teachers of this dance warn against: yanking partner around and dislocating shoulders",
-      "Teachers of this dance warn against: doing the move too fast too soon"
+      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm",
+      "Teachers of this dance warn against: partner is too stiff with a stiff arm",
+      "Teachers of this dance warn against: partner feels like yanking each other"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -609,9 +609,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
-      "Teachers of this dance warn against: indicating too late to the follower about grabbing the hand",
-      "Teachers of this dance warn against: yanking partner around and dislocating shoulders",
-      "Teachers of this dance warn against: doing the move too fast too soon"
+      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm",
+      "Teachers of this dance warn against: partner is too stiff with a stiff arm",
+      "Teachers of this dance warn against: partner feels like yanking each other"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -755,37 +755,37 @@
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, side, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full",
    "repetitions per step: about 2"
   ],
   "cues": [
-   "send her out",
-   "hand behind my back",
-   "step across",
-   "lift left arm",
    "keep shuffling",
    "push your partner out",
    "send your partner out",
    "keep maintaining that same rhythm",
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
+   "weight on my toes",
+   "keep your feet on the ground",
+   "natural sway",
    "step across the front",
-   "lift my arm over",
-   "slide around my back",
-   "keep connection"
+   "lift my arm over"
   ],
   "common_mistakes": [
-   "indicating too late to the follower about grabbing the hand",
-   "yanking partner around and dislocating shoulders",
-   "doing the move too fast too soon",
-   "finishing with an uncontrolled dip",
    "follower is too floppy and has to catch up with her arm",
    "partner is too stiff with a stiff arm",
    "partner feels like yanking each other",
-   "changing hands abruptly without a transition move, which looks 'silly'",
+   "using your left arm to do the leading work",
+   "extending too much and losing grip",
    "walking instead of shuffling",
    "shifting shoulders back and forth or up and down",
-   "using your left arm to do the leading work",
-   "extending too much and losing grip"
+   "changing hands abruptly without a transition move, which looks 'silly'",
+   "indicating too late to the follower about grabbing the hand",
+   "yanking partner around and dislocating shoulders",
+   "doing the move too fast too soon",
+   "finishing with an uncontrolled dip"
   ],
   "segment_order": [
    "intro",
@@ -800,11 +800,6 @@
   ],
   "steps_as_taught": [
    {
-    "name": "The Spaghetti",
-    "counts": "",
-    "description": "A partner move starting from basic where the leader puts their arm behind their back and ducks under arms in a series of passes."
-   },
-   {
     "name": "Inside Turn",
     "counts": "",
     "description": "Leader lets go with right hand, lifts left hand, and guides partner across on an inside turn"
@@ -813,16 +808,6 @@
     "name": "Outside Turn",
     "counts": "",
     "description": "Leader pushes partner out and guides her under the arm on an outside turn"
-   },
-   {
-    "name": "Hand Change",
-    "counts": "",
-    "description": "The leader steps across the follower, lifting their arm over the follower's head while the follower slides around the leader's back to switch hands."
-   },
-   {
-    "name": "Basic Shuffle",
-    "counts": "",
-    "description": "Shuffling forward and backward with weight mostly on the toes."
    },
    {
     "name": "Forward Travel",
@@ -848,6 +833,21 @@
     "name": "Tilt / Sway at the Corner",
     "counts": "",
     "description": "Tilting frame to indicate turning direction at corners"
+   },
+   {
+    "name": "Basic Shuffle",
+    "counts": "",
+    "description": "Shuffling forward and backward with weight mostly on the toes."
+   },
+   {
+    "name": "Hand Change",
+    "counts": "",
+    "description": "The leader steps across the follower, lifting their arm over the follower's head while the follower slides around the leader's back to switch hands."
+   },
+   {
+    "name": "The Spaghetti",
+    "counts": "",
+    "description": "A partner move starting from basic where the leader puts their arm behind their back and ducks under arms in a series of passes."
    }
   ]
  },
@@ -863,6 +863,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "40558fb215a3605428ab542dceafbf03aeb317df5604ba13d1cb51760aa2d671",
+ "input_fingerprint": "10f6143baf615ad063eb3d35c71ffa804f8b77343b37e0912b40bfa0939a8859",
  "hero_checked": "pass"
 }

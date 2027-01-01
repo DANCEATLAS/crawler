@@ -1,6 +1,6 @@
 # Schottische — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Side-close-side-hop to the left (leader)
 NARRATION: Side-close-side-hop to the right (leader)
-NARRATION: Count it: 1-2-3-brush.
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-brush. The meter is 2/4 or 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,13 +125,13 @@ NARRATION: Footwork from the sources: Side-close-side step followed by a hop; fo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-brush · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Four hopping pivot steps turning clockwise as a couple
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-brush · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-brush.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-brush. The meter is 2/4 or 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,7 +193,7 @@ NARRATION: Step 2: Side-close-side-hop to the right (leader)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-brush · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Four hopping pivot steps turning clockwise as a couple
@@ -201,7 +201,7 @@ NARRATION: Chotis Madrileño pivot: Leader turns on his axis on a single tile wh
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-brush · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,7 +219,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-brush.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving counterclockwise around a room or rotating on a spot
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-brush. The meter is 2/4 or 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,14 +263,14 @@ NARRATION: Step 2: Four hopping pivot steps turning clockwise as a couple
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-brush · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chotis Madrileño pivot: Leader turns on his axis on a single tile while the follower circles him.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-brush · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,7 +288,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-brush.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving counterclockwise around a room or rotating on a spot
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-brush
+Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: step brush; step cross; brush; left behind left touch; right left right touch; walk two three scuff; step scuff step scuff; back two three scuff; rock touch
+Cues: left behind left touch; right left right touch; walk two three scuff; step scuff step scuff; back two three scuff; rock touch; step brush; step cross; brush
 Common mistakes the studied teachers name: pulling back too hard on the lady's arm; crowding the dance floor
 
 Sources (8): https://en.wikipedia.org/wiki/Schottische; https://www.wikidata.org/wiki/Q329385; https://es.wikipedia.org/wiki/Chotis; https://fr.wikipedia.org/wiki/Scottish; https://pt.wikipedia.org/wiki/Chotiça; https://de.wikipedia.org/wiki/Schottisch_(Tanz); https://archive.org/details/concertinahowtop00devi; https://archive.org/details/winnerstunesofwo00winn

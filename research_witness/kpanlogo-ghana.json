@@ -1,0 +1,122 @@
+{
+ "slug": "kpanlogo-ghana",
+ "version": 4,
+ "fingerprint": "f5c293ffbbe7d3f0",
+ "asked_at": "2027-01-01T19:50:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "kind": "encyclopedia",
+   "chars": 2161
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+   "kind": "encyclopedia",
+   "chars": 3155
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "C. K. Ladzekpo defines Kpanlogo as a symbol of urban youth commitment in post-colonial Africa.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kpanlogo is a recreational dance and music form that emerged in the 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed low to the ground with bent knees and back.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kpanlogo is a recreational dance and musical style from Ghana.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Kpanlogo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Kpanlogo is a recreational dance and music form originating from the 1960s among urban youth in Accra, Ghana."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The bell pattern is one of the oldest in sub-Saharan Africa and matches the Cuban son clave.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The main bell part in Kpanlogo is a common and old pattern in sub-Saharan Africa.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le motif de cloche du kpanlogo constitue l’un des rythmes les plus anciens et les plus répandus d’Afrique subsaharienne."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+   "quote": "Créée au début des années 1960, le Kpanlogo est une danse issue de l’ethnie Ga, originaire de la région du Grand Accra, où la majorité de ses membres vivent dans la capitale et ses environs.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)",
+   "quote": "La danse kpanlogo se pratique souvent au ras du sol, genoux et dos fléchis, et comporte fréquemment des mouvements suggestifs.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Kpanlogo",
+   "quote": "The bell pattern used in kpanlogo is the same as the son clave pattern heard in Cuban music and.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,8 +1,8 @@
 # Angama — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When Spirits Speak: The Masked Ancestors of Yaeyama
 NARRATION: This is Angama. Edo period (1657) to present.
-ON SCREEN: Hero video, first 10 seconds (4u4vzvaQ36c)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Angama · Japan · Edo period (1657) to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: In rural communities and remote islands, Angama is performed outdoors
 NARRATION: Male and female dancers circle around the central group, moving to the rhythmic pulse of drums, gongs, flutes, and sanshin while clapping along with the beat.
 NARRATION: In the samurai communities of Ishigaki Island, the performance takes place indoors.
 NARRATION: Watch for Nenbutsu Hand Clap, Ushumai and Nmi Dialogue.
-ON SCREEN: Hero video full screen, 30–45 s (4u4vzvaQ36c)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular formation surrounding musicians in open gardens (rural style) or indoor home arrangement facing spectators (samurai style)
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -104,7 +104,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '4u4vzvaQ36c', 'checked_by_vision_model': False, 'title': 'Angamaly DiST College Dance 2k18 | South Indian Style | Kerala'}
+Hero video: MISSING
 Images: 0 licensed
 Footage: MISSING
 Motifs: Expressive wooden masks of Ushumai (old man) and Nmi (old woman), Traditional home altars illuminated during the Sōrin festival, Concentric circular movement of dancers in moonlit village gardens, Sanshin player leading a parading procession through village paths

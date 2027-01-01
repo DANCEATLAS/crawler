@@ -222,7 +222,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -238,25 +238,33 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Circle",
+     "second": "semi-circle formation"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
     "grade": "one",
@@ -265,12 +273,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Vuelta",
+     "second": "Vuelta"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -294,11 +306,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Gaita gallega",
+     "second": "gaita (bagpipe)"
+    }
    },
    "songs": {
     "grade": "one",
@@ -318,14 +334,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 6,
+   "read": 2,
+   "not_compared": 0,
    "one": 7
   }
  },
  "more": "d/muneira.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

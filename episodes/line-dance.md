@@ -1,6 +1,6 @@
 # Line dance — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; posture, arms and hands; teaching steps written out
 
@@ -76,7 +76,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward
 NARRATION: Step side
-NARRATION: Count it: 1-2-3-4 / 5-6-7-8 / and.
+NARRATION: Count it: 1-2-3-4 / 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -102,7 +102,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 5-6-7-8 / and.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8.
 NARRATION: Rhythm pattern: Repeating sequences, often 32, 48, or 64 counts..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,12 +117,12 @@ NARRATION: Footwork from the sources: Repeating sequences of steps, shuffles, an
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 5-6-7-8 / and · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 5-6-7-8 / and · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -140,7 +140,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 5-6-7-8 / and.
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -168,7 +168,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 5-6-7-8 / and.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8.
 NARRATION: Rhythm pattern: Repeating sequences, often 32, 48, or 64 counts..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -182,7 +182,7 @@ NARRATION: Step 2: Step side
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 5-6-7-8 / and · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shuffle: A syncopated step sequence.
@@ -190,7 +190,7 @@ NARRATION: Turn: Rotation to face a new wall.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 5-6-7-8 / and · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -207,7 +207,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 5-6-7-8 / and.
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Parallel rows or lines; dancers face one or more 'walls'.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -235,7 +235,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 5-6-7-8 / and.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8.
 NARRATION: Rhythm pattern: Repeating sequences, often 32, 48, or 64 counts..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -249,7 +249,7 @@ NARRATION: Step 2: Step side
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 5-6-7-8 / and · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shuffle: A syncopated step sequence.
@@ -257,7 +257,7 @@ NARRATION: Turn: Rotation to face a new wall.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 5-6-7-8 / and · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -274,7 +274,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 5-6-7-8 / and.
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Parallel rows or lines; dancers face one or more 'walls'.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4 / 5-6-7-8 / and
+Counting: 1-2-3-4 / 5-6-7-8
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full
-Cues: step by step; right left right; one more time slow; out in out in; heel heel toe toe; step kick step and touch; right behind right touch
+Cues: out in out in; heel heel toe toe; step kick step and touch; right behind right touch; step by step; right left right; one more time slow
 Common mistakes the studied teachers name: people get messed up on section 2 footwork; people get confused on the turn in section 4
 
 Sources (5): https://en.wikipedia.org/wiki/Line_dance; https://www.wikidata.org/wiki/Q912389; https://es.wikipedia.org/wiki/Line_dance; https://fr.wikipedia.org/wiki/Danse_en_ligne; https://de.wikipedia.org/wiki/Line_Dance

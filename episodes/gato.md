@@ -1,6 +1,6 @@
 # Gato — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.1 · 8/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.1 · 8/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
@@ -304,8 +304,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 8
-Cues: adentro; zapateo; zarandeo; preparados va; uno dos tres cuatro; aura; 1-2-3; 1-2-3-4-5-6-7-8; voy y regreso; a bailar; golpe de planta; contragiro
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
+Cues: zapateo; zarandeo; adentro; giro; golpe de planta; contragiro; voy y regreso; a bailar; aura; 1-2-3; 1-2-3-4-5-6-7-8; preparados va
 Common mistakes the studied teachers name: incorrect footwork during the zapateo sequence
 
 Sources (6): https://en.wikipedia.org/wiki/Gato_(artform); https://www.wikidata.org/wiki/Q2494949; https://es.wikipedia.org/wiki/Gato_(danza); https://fr.wikipedia.org/wiki/Gato_(danse); https://pt.wikipedia.org/wiki/Gato_(dança); https://archive.org/details/musiciansintrans00karu

@@ -1,6 +1,6 @@
 # Talchum — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Sangjwachum (Ritual purification dance)
 NARRATION: Hansam-nori (Flicking long sleeve extensions)
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: deong-ttakki-deongtta-eolssu.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: deong-ttakki-deongtta-eolssu.
 NARRATION: Rhythm pattern: Traditional drum-led folk rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Rhythmic stepping coordinated with drum be
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: deong-ttakki-deongtta-eolssu · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Mime-based character walks
 NARRATION: Step 4: Sajachum (Coordinated lion movement)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: deong-ttakki-deongtta-eolssu · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,7 +145,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: deong-ttakki-deongtta-eolssu.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: deong-ttakki-deongtta-eolssu.
 NARRATION: Rhythm pattern: Traditional drum-led folk rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,7 +188,7 @@ NARRATION: Step 2: Hansam-nori (Flicking long sleeve extensions)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: deong-ttakki-deongtta-eolssu · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Mime-based character walks
@@ -198,7 +198,7 @@ NARRATION: Sajachum: A two-person lion dance mimicking the movements of a beast.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: deong-ttakki-deongtta-eolssu · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,7 +214,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: deong-ttakki-deongtta-eolssu.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Flat floor or open field; audience surrounds the performers in a circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -243,7 +243,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: deong-ttakki-deongtta-eolssu.
 NARRATION: Rhythm pattern: Traditional drum-led folk rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -257,7 +257,7 @@ NARRATION: Step 2: Sajachum (Coordinated lion movement)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: deong-ttakki-deongtta-eolssu · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hansam-nori: Rhythmic flicking and tossing of long sleeve extensions to emphasize gestures.
@@ -265,7 +265,7 @@ NARRATION: Sajachum: A two-person lion dance mimicking the movements of a beast.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: deong-ttakki-deongtta-eolssu · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,7 +281,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: deong-ttakki-deongtta-eolssu.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Flat floor or open field; audience surrounds the performers in a circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -319,8 +319,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4
+Counting: deong-ttakki-deongtta-eolssu
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: deong-ttakki-deongtta-eolssu; nakyang-dongcheon-ihwajeong; eolssu; deong
+Cues: deong-ttakki-deongtta-eolssu; eolssu; deong; nakyang-dongcheon-ihwajeong
 
 Sources (5): https://en.wikipedia.org/wiki/Talchum; https://www.wikidata.org/wiki/Q905351; https://de.wikipedia.org/wiki/Talchum; https://it.wikipedia.org/wiki/Talchum; https://ich.unesco.org/en/RL/01742

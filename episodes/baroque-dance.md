@@ -1,6 +1,6 @@
 # Baroque dance — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); two or more connections
 
@@ -75,7 +75,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Upright posture maintenance
 NARRATION: Footwork based on the five positions
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: 1-2-3-4 / contretemps / temps de courante.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -103,7 +103,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is Varies by dance type (e.g., minuet, bourrée)..
+NARRATION: Count: 1-2-3-4 / contretemps / temps de courante. The meter is Varies by dance type (e.g., minuet, bourrée)..
 NARRATION: Rhythm pattern: Coded by dance type and musical bar structure..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,14 +118,14 @@ NARRATION: Footwork from the sources: Complex steps based on five positions, rec
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Fluid arm movements
 NARRATION: Step 4: Step-sequences corresponding to musical bars
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,7 +141,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / contretemps / temps de courante.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -171,7 +171,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is Varies by dance type (e.g., minuet, bourrée)..
+NARRATION: Count: 1-2-3-4 / contretemps / temps de courante. The meter is Varies by dance type (e.g., minuet, bourrée)..
 NARRATION: Rhythm pattern: Coded by dance type and musical bar structure..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -185,7 +185,7 @@ NARRATION: Step 2: Footwork based on the five positions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Fluid arm movements
@@ -194,7 +194,7 @@ NARRATION: Five positions: The foundational foot positions codified in the 17th 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,7 +210,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / contretemps / temps de courante.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Social ballroom patterns or theatrical stage paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -240,7 +240,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is Varies by dance type (e.g., minuet, bourrée)..
+NARRATION: Count: 1-2-3-4 / contretemps / temps de courante. The meter is Varies by dance type (e.g., minuet, bourrée)..
 NARRATION: Rhythm pattern: Coded by dance type and musical bar structure..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -254,14 +254,14 @@ NARRATION: Step 2: Step-sequences corresponding to musical bars
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Five positions: The foundational foot positions codified in the 17th century.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -277,7 +277,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / contretemps / temps de courante.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Social ballroom patterns or theatrical stage paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
-Counting: 1-2-3-4
+Counting: 1-2-3-4 / contretemps / temps de courante
 Demonstration: views used by most teachers: back, front, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; one boure; contretemps; temps de courante; pas coupe; sissonne; keep your elbows and upper arm lifted; don't let the elbow drop; don't practice until you have the footwork down
+Cues: one boure; contretemps; temps de courante; pas coupe; sissonne; keep your elbows and upper arm lifted; don't let the elbow drop; don't practice until you have the footwork down; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare
 Common mistakes the studied teachers name: dropping the elbow during the arm movement
 
 Sources (5): https://en.wikipedia.org/wiki/Baroque_dance; https://www.wikidata.org/wiki/Q3015601; https://es.wikipedia.org/wiki/Danza_barroca; https://fr.wikipedia.org/wiki/Danse_baroque; https://pt.wikipedia.org/wiki/Belle_danse

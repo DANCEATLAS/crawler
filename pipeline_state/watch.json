@@ -127,7 +127,12 @@
     "https://europepmc.org/article/MED/42683797",
     "https://europepmc.org/article/MED/42667878",
     "https://europepmc.org/article/MED/42600321",
-    "https://europepmc.org/article/MED/42599629"
+    "https://europepmc.org/article/MED/42599629",
+    "https://europepmc.org/article/MED/43251508",
+    "https://europepmc.org/article/MED/42800865",
+    "https://europepmc.org/article/MED/42617397",
+    "https://europepmc.org/article/MED/42958051",
+    "https://europepmc.org/article/MED/42412001"
    ],
    "eyes_for_movement": [
     "https://arxiv.org/abs/2612.20721",
@@ -166,7 +171,7 @@
    "children_and_devices": "2026-12-29",
    "natural_behaviour_with_a_person": "2026-12-30",
    "machines_that_befriend": "2026-12-31",
-   "what_dancing_does": "2026-12-28",
+   "what_dancing_does": "2027-01-01",
    "eyes_for_movement": "2026-12-29",
    "joints_from_one_camera": "2026-12-29",
    "music_that_follows_the_dancer": "2026-12-29",
@@ -180,7 +185,7 @@
    "children_and_devices": 15,
    "natural_behaviour_with_a_person": 15,
    "machines_that_befriend": 15,
-   "what_dancing_does": 10,
+   "what_dancing_does": 15,
    "eyes_for_movement": 5,
    "joints_from_one_camera": 5,
    "music_that_follows_the_dancer": 5,
@@ -194,7 +199,7 @@
    "children_and_devices": 8,
    "natural_behaviour_with_a_person": 7,
    "machines_that_befriend": 13,
-   "what_dancing_does": 7,
+   "what_dancing_does": 10,
    "eyes_for_movement": 3,
    "joints_from_one_camera": 1,
    "music_that_follows_the_dancer": 3,
@@ -1320,6 +1325,54 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2027-01-01",
+    "subject": "what_dancing_does",
+    "title": "Effects of exercise modalities on executive function in older adults: A systematic review with a Bayesian network dose-response meta-analysis",
+    "published": "2026-12-28",
+    "journal": "Journal of sports sciences",
+    "address": "https://europepmc.org/article/MED/43251508",
+    "says": "Exercise dose-response patterns in older adults are uncertain and modality-specific, with trial data not supporting a unique optimal dose or universal inverted-U relationship across executive function domains.",
+    "touches": "T2",
+    "how": "supports",
+    "why": "Highlights that exercise prescriptions for cognitive outcomes require individualized validation rather than simple universal dosing rules.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2027-01-01",
+    "subject": "what_dancing_does",
+    "title": "Optimal aerobic exercise dose for improving metabolic health and functional outcomes in frail older adults: A systematic review and dose-response meta-analysis",
+    "published": "2026-08-01",
+    "journal": "Clinical nutrition (Edinburgh, Scotland)",
+    "address": "https://europepmc.org/article/MED/42617397",
+    "says": "Aerobic exercise significantly improves frailty, cognitive function, and quality of life in older adults, supporting achievable low-to-moderate initial volumes.",
+    "touches": "L12.4",
+    "how": "supports",
+    "why": "Provides evidence on health and functional outcomes from aerobic exercise in older adults.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2027-01-01",
+    "subject": "what_dancing_does",
+    "title": "A creative dance-supported CO-OP intervention for older adults with mild cognitive impairment: an assessor-blinded, external pilot randomised controlled trial",
+    "published": "2026-08-01",
+    "journal": "BMC geriatrics",
+    "address": "https://europepmc.org/article/MED/42958051",
+    "says": "Combining graded creative dance with strategy training is feasible and safe for older adults with mild cognitive impairment, maintaining high retention rates.",
+    "touches": "P5",
+    "how": "supports",
+    "why": "Demonstrates safe, feasible integration of dance interventions for populations with cognitive impairment.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -1721,8 +1774,22 @@
     ],
     "how": "read",
     "kept": 4
+   },
+   {
+    "day": "2027-01-01",
+    "subject": "what_dancing_does",
+    "in_the_index": 25,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 3,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 3
    }
   ],
-  "turn": 19
+  "turn": 20
  }
 }

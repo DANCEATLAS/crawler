@@ -192,7 +192,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -209,40 +209,60 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "longwise, square, triangular",
+     "second": "sets of couples across the hall floor"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "giving hands",
+     "second": "hold hands in various formations"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright, graceful posture",
+     "second": "Upright torso, erect posture"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "otherwise",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "arms are never linked",
+     "second": "joined with partners and other dancers"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Skip-change of step",
+     "second": "skipping or springing steps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -266,11 +286,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Piano, Accordion",
+     "second": "accordion, piano"
+    }
    },
    "mistakes": {
     "grade": "one",
@@ -284,14 +308,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
-   "otherwise": 0,
-   "read": 0,
-   "not_compared": 8,
+   "held": 1,
+   "general": 4,
+   "otherwise": 1,
+   "read": 1,
+   "not_compared": 1,
    "one": 4
   }
  },
  "more": "d/scottish-country-dance.json",
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

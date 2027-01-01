@@ -1,0 +1,103 @@
+{
+ "slug": "hokey-pokey",
+ "version": 4,
+ "fingerprint": "9b07fa8cdb480948",
+ "asked_at": "2027-01-01T19:50:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hokey_Cokey",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Hokey_Pokey_(danza)",
+   "kind": "encyclopedia",
+   "chars": 4986
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1090595",
+   "kind": "study",
+   "chars": 872,
+   "index": "eric",
+   "title": "Let's Dance the &quot;Robot Hokey-Pokey!&quot;: Children's Programming Approaches and Achievement throughout Early Cognitive Development"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Hokey Cokey originates in a British folk dance, with variants attested as early as 1826.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hokey_Cokey",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The song and accompanying dance peaked in popularity as a music hall song and novelty dance in the mid-1940s in the UK.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hokey_Cokey",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "From 1842, one of the earlier variants, with a very similar dance to the modern one, is found in Robert Chambers' Popular Rhymes of Scotland.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hokey_Cokey",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Hokey_Pokey_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Si pensa che l'Hokey Pokey getti le sue basi in una danza popolare britannica e alcune canzoni simili sono già documentate su Popular Rhymes of Scotland di Robert Chambers, pubblicato per la prima volta nel 1826."
+    }
+   ]
+  },
+  {
+   "text": "In 2008, an Anglican cleric, Canon Matthew Damon, provost of Wakefield Cathedral, West Yorkshire, claimed that the dance movements were a parody of the traditional Catholic Latin Mass.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hokey_Cokey",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Larry LaPrise, Charles Macak, and Tafit Baker of the musical group the Ram Trio, better known as the Sun Valley Trio, recorded the song in 1948 and it was released in 1950.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hokey_Cokey",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Hokey Pokey is a participation dance with a distinctive accompanying tune and lyric structure.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hokey_Cokey",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 1
+ }
+}

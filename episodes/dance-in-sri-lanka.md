@@ -1,8 +1,8 @@
 # Dance in Sri Lanka — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.7 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Drums of the Hill Kings and Masks of the Southern Sea
 NARRATION: This is Dance in Sri Lanka. Pre-Buddhist to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (LjL2VlfftfU)
 ON SCREEN: Title card: Dance in Sri Lanka · Sri Lanka · Pre-Buddhist to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Each classical style features unique physical mechanics and stage req
 NARRATION: Kandyan dance functions as pure rhythmic dance (nrtta) coordinated to tala cycles tapped on cymbals.
 NARRATION: In the pantheru dance, dancers manipulate a headless brass ring measuring approximately 28 inches in circumference, spinning and striking it with precise timing originally used to celebrate royal military victories.
 NARRATION: Watch for Gajaga Vannama, Pantheru Natuma, Uddekki Natuma.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (LjL2VlfftfU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Processional lines in outdoor peraheras, solo platform staging in court kavikara maduwa, and designated earth clearances before ritual mud-and-plantain walls.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'LjL2VlfftfU', 'checked_by_vision_model': True, 'title': 'Sri Lankan  Fusion Dance  | kandyan Dance | low country dance | Beat Drummers @dancewithrangika822'}
 Images: 4 licensed — Jan Benda / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); U.S. Department of State from United States / Wikimedia Commons / Public domain (Public domain); Jakub Hałun / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); Sachinisithara / Wikimedia Commons / CC0 (CC0)
 Footage: Sri Lankan Dance Dramas — https://archive.org/details/dni.ncaa.ICCR-1199-VHS; Folk Dance and Music of Sri Lanka — https://archive.org/details/dni.ncaa.ICCR-1823-VHS
 Motifs: The tapered Geta Bera drum beaten with flying bare hands., Intricate hand-carved painted masks representing demons and celestial goddesses., Temporary ritual walls fashioned from green banana bark and palm fronds., Gleaming brass shoulder plates, beadwork, and white turbans of Naiyandi dancers.

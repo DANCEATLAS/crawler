@@ -1,6 +1,6 @@
 # Kalamatianos — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Measure 1: Step forward on the right foot (beats 1-3), step forward on the left (4-5), step forward on the right (6-7).
 NARRATION: Measure 2: Step forward on the left foot (beats 1-3), step forward on the right (4-5), step forward on the left (6-7).
-NARRATION: Count it: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12.
+NARRATION: Count it: 1-2-3-4-5-6.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12. The meter is 7/8.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 7/8.
 NARRATION: Rhythm pattern: 3+2+2 (Long-Short-Short).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,14 +126,14 @@ NARRATION: Footwork from the sources: 12 steps total: 10 steps progressing count
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Measure 3: Step to the right side with the right foot (beats 1-3), then touch the left toe in front of the right (4-7).
 NARRATION: Step 4: Measure 4: Step to the left side with the left foot (beats 1-3), then touch the right toe in front of the left (4-7).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,13 +145,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader.
-NARRATION: Teachers of this dance warn against: going to the front or back of the dance circle incorrectly
 NARRATION: Teachers of this dance warn against: landing on the left foot
+NARRATION: Teachers of this dance warn against: going to the front or back of the dance circle incorrectly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12. The meter is 7/8.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 7/8.
 NARRATION: Rhythm pattern: 3+2+2 (Long-Short-Short).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +195,7 @@ NARRATION: Step 2: Measure 2: Step forward on the left foot (beats 1-3), step fo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Measure 3: Step to the right side with the right foot (beats 1-3), then touch the left toe in front of the right (4-7).
@@ -204,7 +204,7 @@ NARRATION: Handkerchief Lead: The lead dancer performs leaps and squats while ho
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,13 +216,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader.
-NARRATION: Teachers of this dance warn against: going to the front or back of the dance circle incorrectly
 NARRATION: Teachers of this dance warn against: landing on the left foot
+NARRATION: Teachers of this dance warn against: going to the front or back of the dance circle incorrectly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open circle moving counterclockwise; requires enough space for the leader to circle back or leap.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12. The meter is 7/8.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 7/8.
 NARRATION: Rhythm pattern: 3+2+2 (Long-Short-Short).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,14 +266,14 @@ NARRATION: Step 2: Measure 4: Step to the left side with the left foot (beats 1-
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Handkerchief Lead: The lead dancer performs leaps and squats while holding a handkerchief to stay connected to the line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,13 +285,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader.
-NARRATION: Teachers of this dance warn against: going to the front or back of the dance circle incorrectly
 NARRATION: Teachers of this dance warn against: landing on the left foot
+NARRATION: Teachers of this dance warn against: going to the front or back of the dance circle incorrectly
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open circle moving counterclockwise; requires enough space for the leader to circle back or leap.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12
+Counting: 1-2-3-4-5-6
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 3
-Cues: step behind; step up; rocking horse; 1 behind 2; 7 8 rocker step; step forward with our right; cross and walk four steps; open back step open back step
-Common mistakes the studied teachers name: going to the front or back of the dance circle incorrectly; landing on the left foot
+Cues: step forward with our right; cross and walk four steps; open back step open back step; 1 behind 2; 7 8 rocker step; step behind; step up; rocking horse
+Common mistakes the studied teachers name: landing on the left foot; going to the front or back of the dance circle incorrectly
 
 Sources (5): https://en.wikipedia.org/wiki/Kalamatianos; https://www.wikidata.org/wiki/Q1721946; https://es.wikipedia.org/wiki/Kalamatianos; https://fr.wikipedia.org/wiki/Kalamatianos; https://de.wikipedia.org/wiki/Kalamatianos

@@ -1,6 +1,6 @@
 # Vogue — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; two or more connections
 
@@ -134,9 +134,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury.
+NARRATION: Teachers of this dance warn against: left hand should be on the hip here
+NARRATION: Teachers of this dance warn against: over crossing like this
 NARRATION: Teachers of this dance warn against: crossing over while walking
-NARRATION: Teachers of this dance warn against: having a wide stance
-NARRATION: Teachers of this dance warn against: favoring one side
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -203,9 +203,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury.
+NARRATION: Teachers of this dance warn against: left hand should be on the hip here
+NARRATION: Teachers of this dance warn against: over crossing like this
 NARRATION: Teachers of this dance warn against: crossing over while walking
-NARRATION: Teachers of this dance warn against: having a wide stance
-NARRATION: Teachers of this dance warn against: favoring one side
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -273,9 +273,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury.
+NARRATION: Teachers of this dance warn against: left hand should be on the hip here
+NARRATION: Teachers of this dance warn against: over crossing like this
 NARRATION: Teachers of this dance warn against: crossing over while walking
-NARRATION: Teachers of this dance warn against: having a wide stance
-NARRATION: Teachers of this dance warn against: favoring one side
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -322,7 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: place your hand on your shoulder; drop your head in line with your hand; remember the rule of opposition; go in a straight line; accent the crashes; relax your hands; keep open your fingers; make your hands look bigger; don't hide your face; tap; roll; figure eight
-Common mistakes the studied teachers name: crossing over while walking; having a wide stance; favoring one side; hiding the face with hands; left hand should be on the hip here; over crossing like this; moving the whole body instead of isolating the hips; moving too fast
+Cues: tap; roll; figure eight; hit; kick; keep your arms clean; point your fingers to your ears; point to the audience; place your hand on your shoulder; drop your head in line with your hand; remember the rule of opposition; go in a straight line
+Common mistakes the studied teachers name: left hand should be on the hip here; over crossing like this; crossing over while walking; having a wide stance; favoring one side; moving the whole body instead of isolating the hips; moving too fast; hiding the face with hands
 
 Sources (9): https://en.wikipedia.org/wiki/Vogue_(dance); https://www.wikidata.org/wiki/Q1112128; https://es.wikipedia.org/wiki/Vogue_(baile); https://fr.wikipedia.org/wiki/Vogue_(danse); https://pt.wikipedia.org/wiki/Vogue_(dança); https://de.wikipedia.org/wiki/Vogue_(Tanz); https://archive.org/details/MazesAndLabyrinths; https://archive.org/details/TheEarlyChristiansInRome

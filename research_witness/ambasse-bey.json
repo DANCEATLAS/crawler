@@ -1,0 +1,152 @@
+{
+ "slug": "ambasse-bey",
+ "version": 4,
+ "fingerprint": "19e57cd63e285fc6",
+ "asked_at": "2027-01-01T22:02:03Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ambasse_bey",
+   "kind": "encyclopedia",
+   "chars": 4069
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Ambasse_bey",
+   "kind": "encyclopedia",
+   "chars": 1797
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ambas-bay",
+   "kind": "encyclopedia",
+   "chars": 1931
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Ambasse_bey",
+   "kind": "encyclopedia",
+   "chars": 1639
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Ambasse bey originated among the Yabassi ethnic group.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ambasse_bey",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Ambas-bay",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L’Ambas-Bay (nom anglais de la baie d'Ambas dans le golfe de Guinée au large de Douala) est une danse traditionnelle camerounaise, et un rythme originaire du peuple Yabassi de la province du Littoral."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Ambasse_bey",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Ambasse bey è nata tra il gruppo etnico Yabassi e divenne popolare a Douala dopo la seconda guerra mondiale."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was inspired by German colonial dances.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ambas-bay",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Ambasse_bey",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "It was inspired and modeled on German dances during the colonial period."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "John Hall described the rhythm as a moving broom.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ambasse_bey",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Ambasse_bey",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "John Hall describió el ritmo indicando que era similar al de una escoba que se desplaza."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Ambasse_bey",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "John Hall descrisse il suo ritmo come quello di una scopa in movimento."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance begins with the 'Mudun'a Sombo' (old monkey) steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ambasse_bey",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sallé John is known as the 'King of Ambasse bey'.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ambas-bay",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Ambasse_bey",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "And for others, it is the work of the legend Sallè John around the 1960s. He was therefore nicknamed the \"King of Ambass Bey.\""
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in traditional Sawa outfits.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ambasse_bey",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Ambasse_bey",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Para bailar esta danza, los bailarines deben estar vestidos con la vestimenta sawa tradicional."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Ambasse_bey",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Per eseguire questa danza, i ballerini devono indossare abiti tradizionali sawa."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 8,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,7 +2,7 @@
  "slug": "boogaloo",
  "name": "Boogaloo",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-02T07:39:02Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -321,9 +321,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: no flexionar las rodillas",
-      "Teachers of this dance warn against: no calentar el cuello antes de empezar",
-      "Teachers of this dance warn against: doing boogaloo with straight legs resulting in a small movement range"
+      "Teachers of this dance warn against: thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs",
+      "Teachers of this dance warn against: doing boogaloo with straight legs resulting in a small movement range",
+      "Teachers of this dance warn against: keeping the leg straight during the walkout"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -466,9 +466,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: no flexionar las rodillas",
-      "Teachers of this dance warn against: no calentar el cuello antes de empezar",
-      "Teachers of this dance warn against: doing boogaloo with straight legs resulting in a small movement range"
+      "Teachers of this dance warn against: thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs",
+      "Teachers of this dance warn against: doing boogaloo with straight legs resulting in a small movement range",
+      "Teachers of this dance warn against: keeping the leg straight during the walkout"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -610,9 +610,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: no flexionar las rodillas",
-      "Teachers of this dance warn against: no calentar el cuello antes de empezar",
-      "Teachers of this dance warn against: doing boogaloo with straight legs resulting in a small movement range"
+      "Teachers of this dance warn against: thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs",
+      "Teachers of this dance warn against: doing boogaloo with straight legs resulting in a small movement range",
+      "Teachers of this dance warn against: keeping the leg straight during the walkout"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -799,19 +799,19 @@
    "tempo progression: slow → half → full"
   ],
   "cues": [
-   "1-2-3-4-5-6-7-8",
-   "cha-cha-cha",
-   "paso tap",
+   "cabea peito cintura e perna",
    "flexiona mais o joelho",
    "a perna est reta",
-   "cabea peito cintura e perna"
+   "1-2-3-4-5-6-7-8",
+   "cha-cha-cha",
+   "paso tap"
   ],
   "common_mistakes": [
-   "no flexionar las rodillas",
-   "no calentar el cuello antes de empezar",
+   "thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs",
    "doing boogaloo with straight legs resulting in a small movement range",
    "keeping the leg straight during the walkout",
-   "thinking that boogaloo must strictly follow a rigid sequence of head, chest, and legs"
+   "no flexionar las rodillas",
+   "no calentar el cuello antes de empezar"
   ],
   "segment_order": [
    "intro",
@@ -822,9 +822,19 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Boogaloo variation",
+    "name": "Boogaloo Isolation",
     "counts": "",
-    "description": "Transitioning rotation from head to chest and waist."
+    "description": "Isolating and combining movements of the head, chest, waist, and legs during boogaloo."
+   },
+   {
+    "name": "Boogaloo",
+    "counts": "",
+    "description": "Foot and leg variation with torso and knee flexion for increased rotation."
+   },
+   {
+    "name": "Walkout",
+    "counts": "",
+    "description": "Stepping forward with knee flexion to create a larger boogaloo effect."
    },
    {
     "name": "Técnica del Boogaloo",
@@ -852,19 +862,9 @@
     "description": "Paso básico con pataditas en los tiempos intermedios"
    },
    {
-    "name": "Boogaloo",
+    "name": "Boogaloo variation",
     "counts": "",
-    "description": "Foot and leg variation with torso and knee flexion for increased rotation."
-   },
-   {
-    "name": "Walkout",
-    "counts": "",
-    "description": "Stepping forward with knee flexion to create a larger boogaloo effect."
-   },
-   {
-    "name": "Boogaloo Isolation",
-    "counts": "",
-    "description": "Isolating and combining movements of the head, chest, waist, and legs during boogaloo."
+    "description": "Transitioning rotation from head to chest and waist."
    }
   ]
  },
@@ -885,6 +885,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0551e4f42b06791debf8042418feb3e5d44debb26118da18d0f5a0f25a65afc0",
+ "input_fingerprint": "323267dc88638700fbd4ff8d300db7e34293cb22c6d0dc8d754d9d5c668d6d7e",
  "hero_checked": null
 }

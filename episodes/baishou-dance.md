@@ -1,8 +1,8 @@
 # Baishou Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Seventy Gestures for a Thousand Ancestors
 NARRATION: This is Baishou Dance. Song dynasty origins / ~1,000 years ago.
-ON SCREEN: Hero video, first 10 seconds (Sj3MIdO1pw0)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Baishou Dance · China · Song dynasty origins / ~1,000 years ago
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed on level ground using 70 ritual gestures that 
 NARRATION: Dancers move with power and freedom, featuring bent knees, turning, shaking, and lowering the body.
 NARRATION: Movements include waving one hand, waving two hands, waving hands while circling around, or coordinating hand waves with foot movements.
 NARRATION: Watch for Single hand wave, Double hand wave, Circling hand wave.
-ON SCREEN: Hero video full screen, 30–45 s (Sj3MIdO1pw0)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circling on level open ground, progressing from single circular pathways to grand multi-tiered community formations.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -98,7 +98,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'Sj3MIdO1pw0', 'checked_by_vision_model': False, 'title': 'Hand-Waving Dance Baishou Swaying Dance Tujia Hand-Swinging'}
+Hero video: MISSING
 Images: 0 licensed
 Footage: MISSING
 Motifs: Carved characters on weathered Qing dynasty stone steles., Concentric circles of hundreds of dancers moving on flat earth courtyards., Hands swinging rhythmically against drumheads and gong plates.

@@ -1,0 +1,103 @@
+{
+ "slug": "ahwash",
+ "version": 4,
+ "fingerprint": "8426c2333f19a9ee",
+ "asked_at": "2027-01-01T22:01:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ahwash",
+   "kind": "encyclopedia",
+   "chars": 3302
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ahouach",
+   "kind": "encyclopedia",
+   "chars": 1472
+  },
+  {
+   "url": "https://shs.hal.science/halshs-01096872v1",
+   "kind": "study",
+   "chars": 690,
+   "index": "hal",
+   "title": "Editorial \"D'un rythme à l'autre"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Aḥwash is a Shilha style of collective performance, including dance, singing, poetry and percussion, from southern Morocco.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ahwash",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ahwash is usually performed by two large groups of people, typically men and women on opposite sides, who alternate their performances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ahwash",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ahwash is rarely performed outside of individual villages due to the difficulty of transporting the large number of participants.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ahwash",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ahwach is a fundamental element of Amazigh identity and plays a crucial role in preserving Amazigh culture and traditions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ahwash",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In most places, an ahwash is performed in front of a saint's tomb during religious holidays, called moussem.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ahwash",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Instruments used during the dance include the tara, the tbel, and the naqus.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ahouach",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Ahouach",
+   "quote": "L'ahouach (écrit ahwash en anglais, et de là ahwach, les trois graphies tentant de rendre l'amazigh \"ⴰⵃⵡⴰⵛ aḥwac\", API /'æħ.wæʃ/) est une danse traditionnelle collective berbère du sud marocain.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

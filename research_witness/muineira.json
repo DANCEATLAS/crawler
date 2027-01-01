@@ -1,0 +1,125 @@
+{
+ "slug": "muineira",
+ "version": 4,
+ "fingerprint": "98a2851b9571123c",
+ "asked_at": "2027-01-01T20:40:28Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mui%C3%B1eira",
+   "kind": "encyclopedia",
+   "chars": 3869
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Muñeira",
+   "kind": "encyclopedia",
+   "chars": 2489
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Muiñeira",
+   "kind": "encyclopedia",
+   "chars": 1068
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Muiñeira",
+   "kind": "encyclopedia",
+   "chars": 717
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The muiñeira is a traditional dance and musical genre of Galicia and parts of Asturias.",
+   "stands_on": "https://en.wikipedia.org/wiki/Muiñeira",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Muñeira",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La muñeira​ (en gallego: muiñeira) es una danza y un género musical tradicionales de Galicia. Constituye una de las manifestaciones más representativas del folclore gallego y también se interpreta en áreas limítrofes del occidente de la península ibérica, especialmente en el occidente de Asturias"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by an expressive, lively tempo usually played in 6/8 time.",
+   "stands_on": "https://en.wikipedia.org/wiki/Muiñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers often form a circle or parallel threes and incorporate synchronized jumps with percussion.",
+   "stands_on": "https://en.wikipedia.org/wiki/Muiñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance combines choreography based on puntos and paseos with a musical structure of coplas and vueltas.",
+   "stands_on": "https://es.wikipedia.org/wiki/Muñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name derives from the Galician word for mill and is tied to gatherings around hydraulic mills.",
+   "stands_on": "https://es.wikipedia.org/wiki/Muñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest known written description is by Martín Sarmiento, and the oldest noted composition dates to 1786 by Melchor López.",
+   "stands_on": "https://es.wikipedia.org/wiki/Muñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The aturuxo is a sharp, prolonged, high-intensity cry used in popular Galician dances to express joy and encouragement.",
+   "stands_on": "https://es.wikipedia.org/wiki/Muñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Carlos Núñez and Susana Seivane are prominent performers of traditional Galician gaita music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Muiñeira",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Muñeira",
+   "quote": "Musicalmente se caracteriza por su compás de 6/8, de ritmo vivo y marcado",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

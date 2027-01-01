@@ -1,0 +1,172 @@
+{
+ "slug": "ballet-de-cour",
+ "version": 4,
+ "fingerprint": "496704b6d8a2f7e1",
+ "asked_at": "2027-01-01T20:41:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ballet_de_cour",
+   "kind": "encyclopedia",
+   "chars": 6053
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Ballet_cortesano",
+   "kind": "encyclopedia",
+   "chars": 2937
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ballet_de_cour",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ballet_de_cour",
+   "kind": "encyclopedia",
+   "chars": 2782
+  },
+  {
+   "url": "https://doi.org/10.4000/14vuk",
+   "kind": "study",
+   "chars": 1528,
+   "index": "doaj",
+   "title": "L’Inconnu (1720) : une réactualisation paradoxale du ballet de cour"
+  },
+  {
+   "url": "https://doi.org/10.4000/episteme.11284",
+   "kind": "study",
+   "chars": 1694,
+   "index": "doaj",
+   "title": "Rethinking Burlesque Forms in Louis XIII ballets: Dance, Music, and Politics in Burlesque ballets, 1625-1635"
+  },
+  {
+   "url": "https://amu.hal.science/hal-01446663v1",
+   "kind": "study",
+   "chars": 2163,
+   "index": "hal",
+   "title": "Mars transfiguré. Catherine de Médicis et le règne de la danse"
+  },
+  {
+   "url": "https://doi.org/10.4000/e-spania.43654",
+   "kind": "study",
+   "chars": 593,
+   "index": "doaj",
+   "title": "Entre danse et jeux équestres : récits de máscaras"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-01361436v1",
+   "kind": "study",
+   "chars": 2549,
+   "index": "hal",
+   "title": "Les Fées des forêts de Saint-Germain, 1625 : un ballet royal de « bouffonesque humeur »"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Ballet de cour is the term given to ballets performed at royal courts during the 16th and 17th centuries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballet_de_cour",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The early ballet de cour was a secular event whose primary political objective was the exaltation of the state.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballet_de_cour",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Early choreographies were designed as geometric figures meant to be observed from above by audiences seated on three sides.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballet_de_cour",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1573, Catherine de' Medici commissioned the Ballet des Polonais, performed by sixteen noblewomen representing the sixteen provinces of France.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballet_de_cour",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The five-hour Ballet Comique de la Reine was staged in 1581 to celebrate the wedding of Marguerite of Lorraine and the Duc de Joyeuse.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballet_de_cour",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 17th-century court ballet was structured with an overture, thematic entrées, and a final Grand Ballet.",
+   "stands_on": "https://es.wikipedia.org/wiki/Ballet_cortesano",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "When Louis XIV stopped dancing in court productions in 1670, it dealt a fatal blow to ballet de cour and gave rise to comédie-ballet and opéra-ballet.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ballet_de_cour",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Ballet_de_cour",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Als Ludwig XIV. im Jahre 1670 beschloss, das Hofballett nicht mehr weiter zu unterstützen, versetzte er damit der Gattung den Todesstoß, doch unter Jean-Baptiste Lully entwickelten sich in den folgenden Jahren zwei neue Gattungen: das Opéra-ballet und das eher unterhaltsame Comédie-ballet."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Ballet_cortesano",
+   "quote": "El Ballet des Polonais fue uno de los primeros ballet hecho representar por Catalina de Médici en el Louvre, para recibir a los embajadores polacos llegados a anunciar a su hijo el duque de Anjou (futuro Enrique III) su elección al trono de",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Ballet_cortesano",
+   "quote": "Su primer encargo dio lugar a un espectáculo-ballet celebrado el 15 de octubre de 1581, que se llamó Ballet Comique de la Reine  que estaba basado en la leyenda de Circe.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Ballet_de_cour",
+   "quote": "Bei seinem ersten Engagement inszenierte er im Oktober 1581 ein spektakuläres Ballett als Hochzeitsgeschenk für Anne de Joyeuse und Marguerite de Vaudémont-Lorraine. Es trug den Namen Ballet comique de la reine",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Ballet_de_cour",
+   "quote": "Am Beginn des Balletts stand eine Ouvertüre, in der das Thema vorgetragen wurde. Darauf folgten einige Entrées, die den Akten im Theater entsprachen, mit einer Mischung aus Tanz, Gesang und Deklamation. Die Tänze wurden von Mitgliedern der ",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 6,
+  "eric": 0
+ }
+}

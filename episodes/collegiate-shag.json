@@ -2,7 +2,7 @@
  "slug": "collegiate-shag",
  "name": "Collegiate Shag",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-11-17T20:13:39Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -310,8 +310,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: kicking from knees or feet instead of hips",
-      "Teachers of this dance warn against: the follow stepping into the leader on rotations",
-      "Teachers of this dance warn against: excessive arm movement"
+      "Teachers of this dance warn against: excessive arm movement",
+      "Teachers of this dance warn against: not staying grounded"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -452,8 +452,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: kicking from knees or feet instead of hips",
-      "Teachers of this dance warn against: the follow stepping into the leader on rotations",
-      "Teachers of this dance warn against: excessive arm movement"
+      "Teachers of this dance warn against: excessive arm movement",
+      "Teachers of this dance warn against: not staying grounded"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -594,8 +594,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: kicking from knees or feet instead of hips",
-      "Teachers of this dance warn against: the follow stepping into the leader on rotations",
-      "Teachers of this dance warn against: excessive arm movement"
+      "Teachers of this dance warn against: excessive arm movement",
+      "Teachers of this dance warn against: not staying grounded"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -757,26 +757,26 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "triple step kick",
-   "keep bouncing",
-   "kick from your hips",
-   "slow slow quick quick",
-   "single kick basic",
-   "double kick basic",
-   "slow-slow-quick-quick",
    "step-hop",
    "step-tap",
    "step-stomp",
    "scissors",
-   "oompa-loompas"
+   "oompa-loompas",
+   "triple step kick",
+   "keep bouncing",
+   "kick from your hips",
+   "crunch",
+   "down and to the side",
+   "arms open up",
+   "knees into the side"
   ],
   "common_mistakes": [
    "kicking from knees or feet instead of hips",
-   "the follow stepping into the leader on rotations",
    "excessive arm movement",
    "not staying grounded",
    "not leaning into the kick",
-   "not putting weight on the standing leg"
+   "not putting weight on the standing leg",
+   "the follow stepping into the leader on rotations"
   ],
   "segment_order": [
    "intro",
@@ -786,6 +786,21 @@
    "follow_along"
   ],
   "steps_as_taught": [
+   {
+    "name": "hoop basic",
+    "counts": "1-2-3-4-5-6",
+    "description": "A basic step involving jumping and kicking."
+   },
+   {
+    "name": "step-tap, step-stomp with scissors",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A variation step involving tapping, stomping, and a scissor-like movement."
+   },
+   {
+    "name": "oompa-loompas",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A step involving lifting and lowering the leg."
+   },
    {
     "name": "St. Louis Shag Basic",
     "counts": "1-2-3-4-5-6-7-8",
@@ -802,39 +817,24 @@
     "description": "Expanding outward into closed position variation."
    },
    {
+    "name": "slows",
+    "counts": "1-2-3-4",
+    "description": "A step-hop movement with a vertical pulse and a 'crunch' to the side."
+   },
+   {
+    "name": "quicks",
+    "counts": "5-6",
+    "description": "A rapid, shuffling step."
+   },
+   {
+    "name": "camel hops",
+    "counts": "1-2-3-4",
+    "description": "A variation of the 'slows' step where partners face each other and open their arms."
+   },
+   {
     "name": "Single Kick Basic",
     "counts": "slow slow quick quick",
     "description": "Basic step with single hops and quick steps"
-   },
-   {
-    "name": "Double Kick Basic",
-    "counts": "double double quick quick",
-    "description": "Basic step incorporating double kicks"
-   },
-   {
-    "name": "basic step",
-    "counts": "slow-slow-quick-quick",
-    "description": "A six-count step with a constant bounce."
-   },
-   {
-    "name": "tuck turn",
-    "counts": "slow-slow-quick-quick",
-    "description": "A turn where the leader guides the follow."
-   },
-   {
-    "name": "six-count move",
-    "counts": "slow-slow-quick-quick",
-    "description": "A six-count move performed while moving around."
-   },
-   {
-    "name": "shapes",
-    "counts": "slow-slow-quick-quick",
-    "description": "A variation of the basic step."
-   },
-   {
-    "name": "elevator",
-    "counts": "slow-slow-quick-quick",
-    "description": "A move where the leader guides the follow."
    }
   ]
  },
@@ -852,6 +852,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "377f7ba43c7a551078d6ba764e36e6440c7cd4619ab5315c8e38d905b2860626",
+ "input_fingerprint": "f6e8fba0d450e6f70cee9df4d18786fb68b88cc69a2b3d8805e146f19fd57056",
  "hero_checked": "pass"
 }

@@ -1,6 +1,6 @@
 # electric boogaloo — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); the costume & setting section; teaching steps written out
 
@@ -298,7 +298,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: base-snare
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: chin to the shoulders; head on the ball; bring another shoulder around; put the energy in on the arms; stop on it; bring up; base und snare
+Cues: bring up; base und snare; chin to the shoulders; head on the ball; bring another shoulder around; put the energy in on the arms; stop on it
 Common mistakes the studied teachers name: not being stiff enough with the shoulders
 
 Sources (3): https://en.wikipedia.org/wiki/Electric_boogaloo_(dance); https://www.wikidata.org/wiki/Q354363; https://de.wikipedia.org/wiki/Electric_Boogie

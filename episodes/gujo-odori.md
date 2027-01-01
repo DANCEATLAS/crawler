@@ -1,6 +1,6 @@
 # Gujō Odori — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; notable figures; two or more connections
 
@@ -134,9 +134,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: moving the hands too much
 NARRATION: Teachers of this dance warn against: upper and lower body movements becoming uncoordinated
 NARRATION: Teachers of this dance warn against: moving in the wrong direction
-NARRATION: Teachers of this dance warn against: moving the hands too much
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -200,9 +200,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: moving the hands too much
 NARRATION: Teachers of this dance warn against: upper and lower body movements becoming uncoordinated
 NARRATION: Teachers of this dance warn against: moving in the wrong direction
-NARRATION: Teachers of this dance warn against: moving the hands too much
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -265,9 +265,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: moving the hands too much
 NARRATION: Teachers of this dance warn against: upper and lower body movements becoming uncoordinated
 NARRATION: Teachers of this dance warn against: moving in the wrong direction
-NARRATION: Teachers of this dance warn against: moving the hands too much
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -312,7 +312,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: 1-2-3-4; yamamiraki; chon-chon; migi hidari migi hidari
-Common mistakes the studied teachers name: upper and lower body movements becoming uncoordinated; moving in the wrong direction; moving the hands too much
+Cues: migi hidari migi hidari; 1-2-3-4; yamamiraki; chon-chon
+Common mistakes the studied teachers name: moving the hands too much; upper and lower body movements becoming uncoordinated; moving in the wrong direction
 
 Sources (2): https://en.wikipedia.org/wiki/Guj%C5%8D_Odori; https://www.wikidata.org/wiki/Q6430768

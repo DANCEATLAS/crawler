@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 16,
+  "held": 1,
+  "one_witness": 15,
   "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
@@ -62,12 +62,12 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to two, four or eight",
+   "value": "teachers count it aloud to three or six",
    "witnesses": [
-    "the teacher Magnus.Magneto, in a filmed lesson"
+    "the teacher VincaniTV, in a filmed lesson"
    ],
-   "count": 8,
-   "say_otherwise": 0
+   "count": 3,
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -80,16 +80,23 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "back hook footwork",
      "counts": "step-hook-step-back",
      "teacher": "VincaniTV",
      "lesson": "4OJwFMYUIVI"
+    },
+    {
+     "step": "Six Step CC",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "Magnus.Magneto",
+     "lesson": "KKoKoJ2OYE4"
     }
    ],
    "witnesses": [
+    "the teacher Magnus.Magneto, in a filmed lesson",
     "the teacher VincaniTV, in a filmed lesson"
    ]
   },
@@ -234,23 +241,23 @@
      "teachers": 1
     },
     {
+     "call": "Don't overcomplicate it",
+     "teachers": 1
+    },
+    {
+     "call": "drop your knee",
+     "teachers": 1
+    },
+    {
+     "call": "Explore",
+     "teachers": 1
+    },
+    {
      "call": "grab something",
      "teachers": 1
     },
     {
      "call": "grab the floor",
-     "teachers": 1
-    },
-    {
-     "call": "hand is outward",
-     "teachers": 1
-    },
-    {
-     "call": "hold your horses",
-     "teachers": 1
-    },
-    {
-     "call": "hook",
      "teachers": 1
     }
    ],
@@ -280,5 +287,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

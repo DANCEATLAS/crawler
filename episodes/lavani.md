@@ -1,6 +1,6 @@
 # Lavani — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
 
@@ -124,9 +124,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: edi utha ke nahi rakhenge
+NARRATION: Teachers of this dance warn against: pair ko pura rakhenge
 NARRATION: Teachers of this dance warn against: doing dipping on toes instead of flat feet
-NARRATION: Teachers of this dance warn against: bending knees incorrectly during slides and hurting knees
-NARRATION: Teachers of this dance warn against: knees opening too wide while sitting on the floor
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -188,9 +188,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: edi utha ke nahi rakhenge
+NARRATION: Teachers of this dance warn against: pair ko pura rakhenge
 NARRATION: Teachers of this dance warn against: doing dipping on toes instead of flat feet
-NARRATION: Teachers of this dance warn against: bending knees incorrectly during slides and hurting knees
-NARRATION: Teachers of this dance warn against: knees opening too wide while sitting on the floor
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -252,9 +252,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: edi utha ke nahi rakhenge
+NARRATION: Teachers of this dance warn against: pair ko pura rakhenge
 NARRATION: Teachers of this dance warn against: doing dipping on toes instead of flat feet
-NARRATION: Teachers of this dance warn against: bending knees incorrectly during slides and hurting knees
-NARRATION: Teachers of this dance warn against: knees opening too wide while sitting on the floor
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -298,8 +298,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: 1 and 2 and 3 and 4; 5 6 7 go; flat feet; ek pair ko samne nikalenge; ek pair ko piche karenge; pair ko pura rakhenge; hath kamar pe ulte karke; piche wale pair se thap denge; samne wale pair ko uthayenge; one two three start; one two three four five six seven eight
-Common mistakes the studied teachers name: doing dipping on toes instead of flat feet; bending knees incorrectly during slides and hurting knees; knees opening too wide while sitting on the floor; edi utha ke nahi rakhenge; pair ko pura rakhenge
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 8
+Cues: ek pair ko samne nikalenge; ek pair ko piche karenge; pair ko pura rakhenge; hath kamar pe ulte karke; piche wale pair se thap denge; samne wale pair ko uthayenge; one two three start; one two three four five six seven eight; 1 and 2 and 3 and 4; 5 6 7 go; flat feet
+Common mistakes the studied teachers name: edi utha ke nahi rakhenge; pair ko pura rakhenge; doing dipping on toes instead of flat feet; bending knees incorrectly during slides and hurting knees; knees opening too wide while sitting on the floor
 
 Sources (2): https://en.wikipedia.org/wiki/Lavani; https://www.wikidata.org/wiki/Q2722134

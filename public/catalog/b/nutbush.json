@@ -216,7 +216,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -226,14 +226,18 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "casual festival clothes",
+     "second": "casual clothing"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -247,26 +251,38 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright stance",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Hands placed akimbo on hips",
+     "second": "hands on hips"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "knee raises",
+     "second": "knee raises"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -290,11 +306,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Electric guitar",
+     "second": "guitar"
+    }
    },
    "songs": {
     "grade": "one",
@@ -303,7 +323,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -315,14 +335,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 3,
+   "not_compared": 1,
    "one": 4
   }
  },
  "more": "d/nutbush.json",
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

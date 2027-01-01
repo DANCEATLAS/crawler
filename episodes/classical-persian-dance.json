@@ -2,7 +2,7 @@
  "slug": "classical-persian-dance",
  "name": "Classical Persian Dance",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-16T04:55:36Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -315,9 +315,9 @@
      "duration_s": 60,
      "narration": [
       "Heavy or stomping footwork, which contradicts the core aesthetic of lightness",
+      "Teachers of this dance warn against: not turning the foot out (turnout)",
       "Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ",
-      "Teachers of this dance warn against: صاف آوردن دست بالا",
-      "Teachers of this dance warn against: the teacher warns about the arm position when moving to the side"
+      "Teachers of this dance warn against: صاف آوردن دست بالا"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -458,9 +458,9 @@
      "duration_s": 60,
      "narration": [
       "Heavy or stomping footwork, which contradicts the core aesthetic of lightness",
+      "Teachers of this dance warn against: not turning the foot out (turnout)",
       "Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ",
-      "Teachers of this dance warn against: صاف آوردن دست بالا",
-      "Teachers of this dance warn against: the teacher warns about the arm position when moving to the side"
+      "Teachers of this dance warn against: صاف آوردن دست بالا"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -600,9 +600,9 @@
      "duration_s": 60,
      "narration": [
       "Heavy or stomping footwork, which contradicts the core aesthetic of lightness",
+      "Teachers of this dance warn against: not turning the foot out (turnout)",
       "Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ",
-      "Teachers of this dance warn against: صاف آوردن دست بالا",
-      "Teachers of this dance warn against: the teacher warns about the arm position when moving to the side"
+      "Teachers of this dance warn against: صاف آوردن دست بالا"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -738,39 +738,39 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "7 tutorial(s) of this dance studied",
-  "videos_studied": 7,
+  "source": "8 tutorial(s) of this dance studied",
+  "videos_studied": 8,
   "counting": "1-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side, mirror",
+   "views used by most teachers: front, mirror, side",
    "tempo progression: slow → full",
    "repetitions per step: about 3"
   ],
   "cues": [
+   "yek do se chahar",
+   "shooneh shooneh",
+   "zarbdar baz",
    "start with three needle moves to the side",
    "take a big step with the opposite leg",
    "twist your wrist from up to down",
    "bring down the upper hand",
    "brush up the other hand from your hip",
-   "try to kick your shoulders forward and backward",
-   "yek do se chahar",
-   "shooneh shooneh",
-   "zarbdar baz"
+   "try to kick your shoulders forward and backward"
   ],
   "common_mistakes": [
+   "not turning the foot out (turnout)",
    "صادقانه بالا بردن دست بدون شکست مچ",
    "صاف آوردن دست بالا",
-   "the teacher warns about the arm position when moving to the side",
-   "the teacher warns about the hand position when the arm is raised",
+   "lifting the soles of the feet off the floor during the hip movement",
    "moving hands in the same line",
    "not keeping the chest facing forward",
    "keeping the shoulder up while moving the hands",
+   "خیلی دستامو پشت نمی برم",
+   "خیلی خمش نمی کنیم",
    "letting the knee bend when lifting the foot",
    "bending the knee on the supporting leg incorrectly",
-   "not turning the foot out (turnout)",
-   "خیلی دستامو پشت نمی برم",
-   "خیلی خمش نمی کنیم"
+   "the teacher warns about the arm position when moving to the side"
   ],
   "segment_order": [
    "intro",
@@ -782,6 +782,26 @@
   ],
   "steps_as_taught": [
    {
+    "name": "ABC move (needle step / needle move)",
+    "counts": "1-2-3",
+    "description": "Opening one foot to the side shoulder width and following with a needle step."
+   },
+   {
+    "name": "Doll turn",
+    "counts": "1-2-3-4",
+    "description": "Turning in a circle on toes with knees straight."
+   },
+   {
+    "name": "پای پایه",
+    "counts": "1",
+    "description": "The foot is placed on the floor with the heel lifted and the knee bent."
+   },
+   {
+    "name": "پای مکس",
+    "counts": "2",
+    "description": "The foot is lifted and placed on the ball of the foot with the knee bent."
+   },
+   {
     "name": "figoure ghab (frame figure)",
     "counts": "1-2-3-4",
     "description": "Hands form a frame around the head with specific wrist angles and head tilts."
@@ -792,19 +812,9 @@
     "description": "One hand moves independently from the other in a dialogue motion."
    },
    {
-    "name": "Step 1",
-    "counts": "1-2-3",
-    "description": "Two large steps on the ball of the foot, followed by a third step on the side."
-   },
-   {
-    "name": "Wrist Rotation",
-    "counts": "1-2",
-    "description": "Rotating the wrist from the back of the hand to the palm."
-   },
-   {
-    "name": "Final Pose",
-    "counts": "1-2-3",
-    "description": "A seated pose with arms raised in a graceful position."
+    "name": "Ghereh Dar Jah",
+    "counts": "1, 2, 3, 4",
+    "description": "Stationary hip sway created by alternating knee bends while keeping feet flat on the floor, paired with stylized hand and arm movements."
    },
    {
     "name": "Needle move",
@@ -820,16 +830,6 @@
     "name": "Wrist twist",
     "counts": "1-2-3",
     "description": "A rotation of the wrist from the palm to the back of the hand."
-   },
-   {
-    "name": "پاسوزنی (Heel Click)",
-    "counts": "1-2-3",
-    "description": "Placing one foot on the shin of the other and lifting it with soft footwork."
-   },
-   {
-    "name": "پای پایه",
-    "counts": "1",
-    "description": "The foot is placed on the floor with the heel lifted and the knee bent."
    }
   ]
  },
@@ -851,6 +851,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "ac268cd3ac0fd5728b7c33d7a5b9dfa1b74923bd4d88cee7448e0d51793b532d",
+ "input_fingerprint": "07e5627d62db79f1ed0f67c728a04eaf9298b57cea7606100e3330dc100e3283",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "balboa",
  "name": "Balboa",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-03T12:25:14Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -271,7 +271,7 @@
       "Footwork from the sources: Shuffle or slide, 8-count structure"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -314,9 +314,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
-      "Teachers of this dance warn against: not starting the direction change with the hold step",
-      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head",
-      "Teachers of this dance warn against: keeping pulse too big"
+      "Teachers of this dance warn against: lifting the foot right off the ground",
+      "Teachers of this dance warn against: trying to dance on tippy toes",
+      "Teachers of this dance warn against: stopping stationary"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -413,7 +413,7 @@
       "Step 2: 3-4: Tap or hold"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -459,9 +459,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
-      "Teachers of this dance warn against: not starting the direction change with the hold step",
-      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head",
-      "Teachers of this dance warn against: keeping pulse too big"
+      "Teachers of this dance warn against: lifting the foot right off the ground",
+      "Teachers of this dance warn against: trying to dance on tippy toes",
+      "Teachers of this dance warn against: stopping stationary"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -558,7 +558,7 @@
       "Step 2: 7-8: Tap or hold"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -601,9 +601,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
-      "Teachers of this dance warn against: not starting the direction change with the hold step",
-      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head",
-      "Teachers of this dance warn against: keeping pulse too big"
+      "Teachers of this dance warn against: lifting the foot right off the ground",
+      "Teachers of this dance warn against: trying to dance on tippy toes",
+      "Teachers of this dance warn against: stopping stationary"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -786,61 +786,69 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "11 tutorial(s) of this dance studied",
-  "videos_studied": 11,
+  "source": "18 tutorial(s) of this dance studied",
+  "videos_studied": 18,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full",
-   "repetitions per step: about 2"
+   "repetitions per step: about 3"
   ],
   "cues": [
    "quick quick slow",
-   "rock step hold step",
-   "step step hold step",
-   "hold step",
-   "7-8 foot always left ladies right guys",
+   "stretch",
+   "out and in",
+   "stretch release",
+   "step step slide slide",
+   "pulse and flow",
    "quick quick hold",
    "step step hold",
    "tap and kick",
-   "step step down",
-   "tick tock",
-   "1 2 3 5 6 7",
-   "up-down"
+   "kick",
+   "tap",
+   "swing"
   ],
   "common_mistakes": [
-   "not starting the direction change with the hold step",
-   "starting walking with feet instead of leaning with the upper body/head",
+   "lifting the foot right off the ground",
+   "trying to dance on tippy toes",
+   "stopping stationary",
    "keeping pulse too big",
    "not keeping arms relaxed",
-   "not absorbing the floor to create the slow",
    "allowing the follower's elbow to slide up high onto the leader's shoulder, which breaks the rotational connection",
-   "using force instead of technique",
-   "crossing the line with the hand",
-   "doing large steps",
-   "rock steps instead of core movement",
-   "blocking the follower",
-   "letting the connecting hand wander too far or acting like an axe"
+   "getting to the end point and being hard stretch",
+   "dead stopping the upper body movement",
+   "not starting the direction change with the hold step",
+   "starting walking with feet instead of leaning with the upper body/head",
+   "letting the connecting hand wander too far or acting like an axe",
+   "not traveling enough as a follower"
   ],
   "segment_order": [
    "intro",
-   "context",
    "full_demo",
    "breakdown",
-   "recap",
-   "music_practice"
+   "recap"
   ],
   "steps_as_taught": [
    {
-    "name": "Basic Rhythm",
+    "name": "uphold",
     "counts": "1-2-3-4-5-6-7-8",
-    "description": "Rock step, hold step, step, step, hold step, step, step, hold."
+    "description": "Step step slide slide keeping foot close to the floor"
    },
    {
-    "name": "Walks",
+    "name": "downhold",
     "counts": "1-2-3-4-5-6-7-8",
-    "description": "Repeating middle steps and holds to travel between direction changes."
+    "description": "Downhold with directional changes on quick quick"
+   },
+   {
+    "name": "crabwalks",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Crabwalks with quicks and slows"
+   },
+   {
+    "name": "bal drags",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Half-time step in a direction"
    },
    {
     "name": "Up-hold basic",
@@ -853,34 +861,24 @@
     "description": "Kicking variation with rotation and hip bone alignment."
    },
    {
-    "name": "crab walk",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "a shuffling, sliding motion in closed position"
-   },
-   {
-    "name": "flea-hop",
-    "counts": "1-2-3-5-6-7",
-    "description": "a hopping motion in closed position"
-   },
-   {
-    "name": "hang-man",
-    "counts": "1-2-3-5-6-7",
-    "description": "a bouncing motion in closed position"
-   },
-   {
-    "name": "Basic",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "A shuffling, sliding motion in a closed position."
-   },
-   {
-    "name": "Paddles",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "A variation of the basic step with a pivot."
-   },
-   {
     "name": "Lollies",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "Partner footwork involving alternating tap or kick movements while maintaining core connection."
+   },
+   {
+    "name": "Outside Turn",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Turn executed by the follower moving clockwise with the leader releasing connection and re-arresting rotation."
+   },
+   {
+    "name": "Inside Turn",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Turn where follower rotates inwards using stretch connection."
+   },
+   {
+    "name": "Throw-out variation",
+    "counts": "1-2-3 5-6-7",
+    "description": "Intermediate variation of the Balboa throwout with follower stretch"
    }
   ]
  },
@@ -902,6 +900,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5eb0c1a7aee1060105ce1fec0cdca0909ec6f485dcda8e8619ad1bbb55593e09",
+ "input_fingerprint": "c7acf1c5ce1826999ce5add82eaf00faa24b2d3f4075c17bd02ddff705d4f38a",
  "hero_checked": null
 }

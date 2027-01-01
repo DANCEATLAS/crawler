@@ -1,6 +1,6 @@
 # Samba de Roda — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm)
 
@@ -321,6 +321,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / um-dois-três-quatro
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: press down into the floor; try it with me; pick it up; start slow for 8 counts; samba de roda; roda de samba; passo miudinho; umbigada
+Cues: samba de roda; roda de samba; passo miudinho; umbigada; press down into the floor; try it with me; pick it up; start slow for 8 counts
 
 Sources (7): https://en.wikipedia.org/wiki/Samba_(Brazilian_dance); https://www.wikidata.org/wiki/Q9300201; https://pt.wikipedia.org/wiki/Samba_de_roda; https://es.wikipedia.org/wiki/Samba_de_roda; https://fr.wikipedia.org/wiki/Samba_de_roda; https://it.wikipedia.org/wiki/Samba_de_roda; https://ich.unesco.org/en/RL/00101

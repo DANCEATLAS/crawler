@@ -1,6 +1,6 @@
 # Zamba (music) — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed reference footage; the costume & setting section
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Paso simple: lateral displacement with the right foot bearing body weight onto the whole sole along the circular path, followed by the left foot crossing in front of the right.
 NARRATION: Paso con sobrepaso: four displacements alternating feet across one and a half measures, keeping foot soles grounded along the circular arc.
-NARRATION: Count it: 8 compases / 4 compases.
+NARRATION: Count it: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 8 compases / 4 compases. The meter is 3/4 or 6/8.
+NARRATION: Count: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8. The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,13 +123,13 @@ NARRATION: Footwork from the sources: Lateral stepping along circular curves usi
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 8 compases / 4 compases · repetitions: 3
+COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Sobrepaso punteado (con punteo): three displacements executed in half a measure incorporating a lateral toe point.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 8 compases / 4 compases · repetitions: 3
+COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 8 compases / 4 compases.
+NARRATION: Count-in: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 8 compases / 4 compases. The meter is 3/4 or 6/8.
+NARRATION: Count: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8. The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,7 +190,7 @@ NARRATION: Step 2: Paso con sobrepaso: four displacements alternating feet acros
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 8 compases / 4 compases · repetitions: 3
+COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Sobrepaso punteado (con punteo): three displacements executed in half a measure incorporating a lateral toe point.
@@ -199,7 +199,7 @@ NARRATION: Media vuelta: Semicircular trajectory where partners travel across th
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 8 compases / 4 compases · repetitions: 3
+COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,7 +216,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 8 compases / 4 compases.
+NARRATION: Count-in: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open couple facing each other across an orbital circle, moving into the center for arrestos and changing sides during medias vueltas.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 8 compases / 4 compases. The meter is 3/4 or 6/8.
+NARRATION: Count: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8. The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -260,7 +260,7 @@ NARRATION: Step 2: Sobrepaso punteado (con punteo): three displacements executed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 8 compases / 4 compases · repetitions: 3
+COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Arresto (Festejo): Central figure of courtship where dancers advance toward the middle, framing each other with handkerchiefs held in both hands.
@@ -268,7 +268,7 @@ NARRATION: Coronación: The closing figure of the second part where the man gent
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 8 compases / 4 compases · repetitions: 3
+COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,7 +285,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 8 compases / 4 compases.
+NARRATION: Count-in: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open couple facing each other across an orbital circle, moving into the center for arrestos and changing sides during medias vueltas.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 8 compases / 4 compases
-Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
-Cues: vuelta entera; arresto simple; media vuelta; arresto doble; paso caminado; sobrepaso o paso de zamba; pauelo; caminado; picado; quedo; cruza; abre
+Counting: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
+Cues: caminado; picado; quedo; cruza; abre; vuelta entera; arresto simple; media vuelta; arresto doble; paso caminado; sobrepaso o paso de zamba; pauelo
 Common mistakes the studied teachers name: mixing up the foot placement for cruza and abre in the picado step
 
 Sources (5): https://en.wikipedia.org/wiki/Zamba_(artform); https://www.wikidata.org/wiki/Q3106448; https://es.wikipedia.org/wiki/Zamba; https://fr.wikipedia.org/wiki/Zamba; https://de.wikipedia.org/wiki/Zamba_(Tanz)

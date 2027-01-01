@@ -1,6 +1,6 @@
 # Cha-cha-cha (dance) — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -143,9 +143,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
-NARRATION: Teachers of this dance warn against: premature ejac-a-footation
-NARRATION: Teachers of this dance warn against: lazy ass
+NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
+NARRATION: Teachers of this dance warn against: premature ejac-a-footation
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -215,9 +215,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
-NARRATION: Teachers of this dance warn against: premature ejac-a-footation
-NARRATION: Teachers of this dance warn against: lazy ass
+NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
+NARRATION: Teachers of this dance warn against: premature ejac-a-footation
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -284,9 +284,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
-NARRATION: Teachers of this dance warn against: premature ejac-a-footation
-NARRATION: Teachers of this dance warn against: lazy ass
+NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
+NARRATION: Teachers of this dance warn against: premature ejac-a-footation
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -332,8 +332,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 2-3-4-and-1
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: hold the one; move your ass; stroke the floor; rock replace side together side; weight on the left foot; side together side; back replace forward; forward forward forward
-Common mistakes the studied teachers name: premature ejac-a-footation; lazy ass; rocking on 1 in cha cha; stepping too far back and forward instead of keeping the movement small and underneath the body
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: side together side; back replace forward; forward forward forward; rock replace side together side; weight on the left foot; hold the one; move your ass; stroke the floor
+Common mistakes the studied teachers name: stepping too far back and forward instead of keeping the movement small and underneath the body; rocking on 1 in cha cha; premature ejac-a-footation; lazy ass
 
 Sources (6): https://en.wikipedia.org/wiki/Cha-cha-cha_(dance); https://www.wikidata.org/wiki/Q208370; https://es.wikipedia.org/wiki/Chachachá_(baile); https://fr.wikipedia.org/wiki/Cha-cha-cha_(danse); https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança); https://de.wikipedia.org/wiki/Cha-Cha-Cha

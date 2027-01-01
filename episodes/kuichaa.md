@@ -1,6 +1,6 @@
 # Kuichaa — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -78,7 +78,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a circular formation with other participants
 NARRATION: Begin the rhythmic group chant to establish tempo
-NARRATION: Count it: 1-2-3 / 1-2-3-4.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4.
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Rhythmical stamping and hand clapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,14 +120,14 @@ NARRATION: Footwork from the sources: Stamping on the ground and jumping high
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shake arms forward and backward in a continuous motion
 NARRATION: Step 4: Stamp feet firmly on the ground on the primary beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,13 +139,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of synchronization with the group's vocal rhythm
-NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 NARRATION: Teachers of this dance warn against: the teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group
+NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4.
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Rhythmical stamping and hand clapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -187,7 +187,7 @@ NARRATION: Step 1: Incorporate high jumps and hand claps during the chorus
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Stamping: Rhythmic and forceful striking of the legs against the ground
@@ -195,7 +195,7 @@ NARRATION: Arm Shaking: Continuous movement of arms to and fro and side to side
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -207,13 +207,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of synchronization with the group's vocal rhythm
-NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 NARRATION: Teachers of this dance warn against: the teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group
+NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A group forms a circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -242,7 +242,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4.
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Rhythmical stamping and hand clapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -256,7 +256,7 @@ NARRATION: Step 2: Incorporate high jumps and hand claps during the chorus
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Stamping: Rhythmic and forceful striking of the legs against the ground
@@ -264,7 +264,7 @@ NARRATION: Arm Shaking: Continuous movement of arms to and fro and side to side
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -276,13 +276,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of synchronization with the group's vocal rhythm
-NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 NARRATION: Teachers of this dance warn against: the teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group
+NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A group forms a circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -320,9 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3 / 1-2-3-4
+Counting: 1-2-3
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
-Cues: nino-yoi-sassai; hiyasassa; haiya; sassai sassai; ni no yoi sassai; hiiya sassai
-Common mistakes the studied teachers name: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary; the teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group
+Cues: sassai sassai; ni no yoi sassai; hiiya sassai; nino-yoi-sassai; hiyasassa; haiya
+Common mistakes the studied teachers name: the teacher emphasizes the importance of keeping the rhythm and coordinating movements with the group; the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 
 Sources (2): https://en.wikipedia.org/wiki/Kuichaa; https://www.wikidata.org/wiki/Q6442237

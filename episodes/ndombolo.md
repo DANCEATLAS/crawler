@@ -1,6 +1,6 @@
 # Ndombolo — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -76,7 +76,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Pelvic oscillations
 NARRATION: Rapid leg maneuvers
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: and-1-and-2-and-3-and-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: and-1-and-2-and-3-and-4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -118,14 +118,14 @@ NARRATION: Footwork from the sources: rapid leg maneuvers, 180-degree body rotat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Équerre (square) posture
 NARRATION: Step 4: 180-degree body rotations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +144,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: and-1-and-2-and-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: and-1-and-2-and-3-and-4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -186,7 +186,7 @@ NARRATION: Step 1: Snake undulating movements
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Équerre (Square): A choreographic posture creating a specific geometric body shape resembling a table.
@@ -194,7 +194,7 @@ NARRATION: Snake: Undulating body movements.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,7 +213,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: and-1-and-2-and-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: stage performances and group dance configurations in Kinshasa clubs
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -243,7 +243,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: and-1-and-2-and-3-and-4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -256,7 +256,7 @@ NARRATION: Step 2: Snake undulating movements
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Équerre (Square): A choreographic posture creating a specific geometric body shape resembling a table.
@@ -264,7 +264,7 @@ NARRATION: Snake: Undulating body movements.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,7 +283,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: and-1-and-2-and-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: stage performances and group dance configurations in Kinshasa clubs
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: keep your legs bent; engage your glutes; hit each point; step and cross with your left foot; use your hips as much as you can; imagine you are a macho man; forwards left backwards right; bend your knees; place your hands on your hips; bend and lean forward; same leg same arm; we never stay up
+Counting: and-1-and-2-and-3-and-4
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: bend and lean forward; same leg same arm; we never stay up; keep your legs bent; engage your glutes; hit each point; step and cross with your left foot; use your hips as much as you can; imagine you are a macho man; forwards left backwards right; bend your knees; place your hands on your hips
 Common mistakes the studied teachers name: dancing with straight legs, which makes it difficult to move the waist; stepping behind the foot instead of crossing across; moving legs incorrectly during hip rotation instead of keeping the lower body stable; confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 
 Sources (4): https://en.wikipedia.org/wiki/Ndombolo; https://www.wikidata.org/wiki/Q3337494; https://fr.wikipedia.org/wiki/Ndombolo; https://es.wikipedia.org/wiki/Ndombolo

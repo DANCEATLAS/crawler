@@ -1,0 +1,152 @@
+{
+ "slug": "gumboot-dance",
+ "version": 4,
+ "fingerprint": "30b3ab51f644e6d9",
+ "asked_at": "2027-01-01T19:49:40Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "kind": "encyclopedia",
+   "chars": 3606
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gumboot",
+   "kind": "encyclopedia",
+   "chars": 5452
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1842
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "kind": "encyclopedia",
+   "chars": 5173
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Gumboot dance originated in the late 19th century in South African gold mines as a secret communication system.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Cette danse prend son origine au début du XIXe siècle et se développe auprès des mineurs noirs d'Afrique du Sud durant le régime d'Apartheid instauré en 1948."
+    }
+   ]
+  },
+  {
+   "text": "Miners used the dance to communicate because speaking was forbidden.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gumboot",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Utilizaban estas rutinas como medio de comunicación alternativo, puesto que tenían prohibido hablar entre ellos bajo amenaza de recibir un castigo por parte del jefe."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves parodies of mine guards and officers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gumboot",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Muchos de los pasos y rutinas son parodias de los oficiales y guardias que controlaban las minas y los cuarteles de los trabajadores."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sie parodierten dabei gern die Bewegungen der Offiziere und Wachen, ohne dass diese es bemerken konnten."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Boots are often embellished with bells or bottle caps to create percussive sounds.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a living tradition performed in South Africa and internationally.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gumboot dance is a percussive dance that utilizes polyrhythm and total body articulation.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gumboot",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Al igual que en otras formas de danza africana, el gumboot utiliza los conceptos de la polirritmia y la articulación total del cuerpo, basándose en las danzas culturales de los mineros africanos."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 4,
+  "otherwise": 1,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "quote": "Den Minenarbeitern war es verboten, miteinander zu sprechen.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Gumboot",
+   "quote": "Las botas pueden ser adornadas con cascabeles para que suenen cuando los bailarines pisan el suelo.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Gumboot",
+   "quote": "Con frecuencia se encuentran grupos de danza gumboot en las calles y plazas de las zonas turísticas en Sudáfrica, tales como Victoria & Alfred Waterfront en Ciudad del Cabo.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

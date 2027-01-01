@@ -5,30 +5,31 @@
     "music_profile": {
       "instruments": [
         "Mridangam",
-        "Cymbals (Citalam)",
+        "Nattuvangam (cymbals)",
+        "Tambura",
         "Flute",
         "Violin",
-        "Veena",
-        "Tambura"
+        "Veena"
       ],
-      "meter": "Varies by tala (e.g., Adi Tala 8 beats, Rupaka Tala 3 beats)",
+      "meter": "Carnatic tala rhythmic structures",
       "mood_keywords": [
         "devotional",
         "rhythmic",
-        "intense",
-        "graceful"
+        "sculptural",
+        "dynamic",
+        "austere"
       ],
-      "musical_form": "Margam (Alarippu, Jathiswaram, Shabdam, Varnam, Padam, Thillana)",
+      "musical_form": "Alarippu-Tillana suite composed of nritta, nritya, and natya sections",
       "reference_recordings": [],
-      "rhythm_pattern": "Complex syncopated patterns called Jatis",
-      "sound_description": "A lead vocalist sings melodic ragas while a nattuvanar recites rhythmic syllables (sollukattu) punctuated by sharp cymbal strikes. The mridangam provides a deep, resonant percussive base that mirrors the dancer's ankle bells.",
-      "tempo_bpm": "",
-      "vocal_style": "Carnatic classical vocalization"
+      "rhythm_pattern": "Rhythmic syllables (sollukattu) vocalized by the nattuvanar matching complex foot strikes (jatis)",
+      "sound_description": "A resonant double-headed mridangam drives rapid, multi-layered rhythmic meters underneath a persistent tambura drone. Above the percussion, a Carnatic classical vocalist chants melismatic melodic lines or syncopated rhythmic syllables alongside flute, violin, or veena, punctuated by the metallic clink of the nattuvanar's cymbals and the chiming bells of the dancer's feet.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Carnatic classical singing expressing devotional and mythological verses"
     },
     "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "981b8f3758f17d78288cdffd34fffa7c3654b7e5f400d25caef9bdcbbb0fcd49",
+  "fingerprint": "ae4b479eb7f915ffec53a0d9849335f02a2e802d9fde7a7f9c0d318b1d07f1bf",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -36,8 +37,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the specific biomechanical differences between the Pandanallur and Kalakshetra banis? Evidence needed: https://en.wikipedia.org/wiki/Bharatanatyam"
+      "Investigate: What specific kinetic differences distinguish the Pandanallur bani from the Kalakshetra bani in execution of adavus? Evidence needed: Analyze comparative choreographic manuals detailing Pandanallur versus Kalakshetra adavu codifications."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -67,12 +67,12 @@
   "open_questions": [
     {
       "domain": "research",
-      "id": "fddb0c831adcebe9",
-      "next_evidence": "https://en.wikipedia.org/wiki/Bharatanatyam",
-      "question": "What are the specific biomechanical differences between the Pandanallur and Kalakshetra banis?",
-      "source": "https://en.wikipedia.org/wiki/Bharatanatyam",
+      "id": "34be08b75577629e",
+      "next_evidence": "Analyze comparative choreographic manuals detailing Pandanallur versus Kalakshetra adavu codifications.",
+      "question": "What specific kinetic differences distinguish the Pandanallur bani from the Kalakshetra bani in execution of adavus?",
+      "source": "https://es.wikipedia.org/wiki/Bharatanatyam",
       "status": "candidate_unreviewed",
-      "why_needed": "To provide precise technical instruction for different stylistic variants."
+      "why_needed": "Sources note that Rukmini Devi Arundale modified the Pandanallur style to establish Kalakshetra by moderating torso movements and sringara, but omit specific biomechanical comparisons."
     }
   ],
   "research_file": "research_results/bharatanatyam.json",

@@ -1,8 +1,8 @@
 # Poorakkali — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 10/10 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.7 · 10/10 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Fire, Myth, and Martial Rhythm: The Ritual Circle of Poorakkali
 NARRATION: This is Poorakkali. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (pOQwCn5jSTg)
 ON SCREEN: Title card: Poorakkali · India · Traditional
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed by an ensemble of young men moving in circular
 NARRATION: The dancers execute masculine, acrobatic, and martial art steps characterized by deep physical commitments and agility.
 NARRATION: No independent musical players accompany the performance; rhythm is produced entirely by the dancers through synchronized foot-thumping against the ground, hand-clapping, and responsorial singing.
 NARRATION: Watch for Synchronised foot-thumping, Panicker call-and-clap.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (pOQwCn5jSTg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular spatial path revolving around a central multi-tiered brass lamp
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'pOQwCn5jSTg', 'checked_by_vision_model': True, 'title': 'Poorakkali Performance in Kerala (പൂരക്കളി)'}
 Images: 7 licensed — Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Dvellakat / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Kannan Shanmugam, Shanmugam Studio, kollam / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Kannan Shanmugam, Shanmugam Studio, kollam / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Kannan Shanmugam, Shanmugam Studio, kollam / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:Poorakkali-Kerala School Kalolsavam 2026 Day 3.webm — https://upload.wikimedia.org/wikipedia/commons/e/e6/Poorakkali-Kerala_School_Kalolsavam_2026_Day_3.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: The glowing wick flames of the multi-tiered nilavilukku, Bare feet slamming in unison against temple courtyard stone, Young men moving in disciplined concentric circular patterns, Lion costume detailing and devotional temple architecture

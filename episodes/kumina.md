@@ -1,6 +1,6 @@
 # Kumina — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
 
@@ -19,7 +19,7 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 ON SCREEN: Map: Jamaica · Caribbean
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 NEEDS: origins_and_history
 
@@ -48,7 +48,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: music_and_instruments, tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: costume_and_setting, images
@@ -91,7 +91,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'OF0fH08XH2w', 'checked_by_vision_model': True, 'title': None}
-Images: 0 licensed
+Images: 1 licensed — "Ritual del Kumina" by Yowaltekatl is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. Source: https://commons.wikimedia.org/w/index.php?curid=151516611 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Counterclockwise circular movement around central drummers., Hands tapping wooden catta sticks against drum frames., Close-ups of heel-weighted foot placement on bare ground.
 

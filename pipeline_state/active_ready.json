@@ -1,6 +1,6 @@
 {
  "standard": "AR-2",
- "evaluated_on": "2026-12-31",
+ "evaluated_on": "2027-01-01",
  "items": [
   "published",
   "story",
@@ -22,12 +22,12 @@
   "listed": 1888,
   "researched": 1815,
   "published": 1606,
-  "active_ready": 287,
-  "one_short": 191,
-  "two_short": 173,
-  "three_to_five_short": 376,
-  "story_ready_teaching_withheld": 258,
-  "lessons_studied": 1409,
+  "active_ready": 290,
+  "one_short": 188,
+  "two_short": 174,
+  "three_to_five_short": 375,
+  "story_ready_teaching_withheld": 266,
+  "lessons_studied": 1464,
   "performances_observed": 1146
  },
  "profiles": {
@@ -2489,7 +2489,8 @@
     "hero_video"
    ],
    "via": {},
-   "state": "teaching_withheld"
+   "state": "teaching_withheld",
+   "withheld_because": "same_dance"
   },
   "bharatanatyam-india": {
    "have": 6,
@@ -4797,16 +4798,15 @@
    "state": "teaching_withheld"
   },
   "cheraw": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
+   "missing": [],
    "via": {
+    "footwork_counts": "lesson",
     "rhythm": "lesson",
     "study_video": "lesson"
    },
-   "state": "building"
+   "state": "active_ready"
   },
   "chestnut": {
    "have": 2,
@@ -5300,11 +5300,10 @@
    "state": "active_ready"
   },
   "classical-indian-dance": {
-   "have": 4,
+   "have": 5,
    "of": 6,
    "missing": [
-    "published",
-    "hero_video"
+    "published"
    ],
    "via": {},
    "state": "not_published"
@@ -5999,13 +5998,11 @@
    "state": "story_ready_teaching_withheld"
   },
   "dance-in-sri-lanka": {
-   "have": 5,
+   "have": 6,
    "of": 6,
-   "missing": [
-    "hero_video"
-   ],
+   "missing": [],
    "via": {},
-   "state": "teaching_withheld"
+   "state": "story_ready_teaching_withheld"
   },
   "dance-in-thailand": {
    "have": 14,
@@ -7032,13 +7029,11 @@
    "state": "teaching_withheld"
   },
   "eisa-dance": {
-   "have": 5,
+   "have": 6,
    "of": 6,
-   "missing": [
-    "hero_video"
-   ],
+   "missing": [],
    "via": {},
-   "state": "teaching_withheld"
+   "state": "story_ready_teaching_withheld"
   },
   "eisa-okinawa": {
    "have": 6,
@@ -7854,15 +7849,14 @@
    "state": "building"
   },
   "frevo": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
+   "missing": [],
    "via": {
+    "footwork_counts": "lesson",
     "study_video": "lesson"
    },
-   "state": "building"
+   "state": "active_ready"
   },
   "fugdi-goa": {
    "have": 6,
@@ -9973,13 +9967,15 @@
    "state": "building"
   },
   "hungarian-dance": {
-   "have": 14,
+   "have": 13,
    "of": 15,
    "missing": [
+    "posture",
     "hero_video"
    ],
    "via": {
     "footwork_counts": "lesson",
+    "rhythm": "lesson",
     "study_video": "lesson"
    },
    "state": "building",
@@ -11640,13 +11636,11 @@
    "state": "not_published"
   },
   "kebagh-dance": {
-   "have": 5,
+   "have": 6,
    "of": 6,
-   "missing": [
-    "hero_video"
-   ],
+   "missing": [],
    "via": {},
-   "state": "teaching_withheld"
+   "state": "story_ready_teaching_withheld"
   },
   "kebyar-duduk": {
    "have": 14,
@@ -12553,11 +12547,10 @@
    "ritual_context": true
   },
   "kumina": {
-   "have": 4,
+   "have": 5,
    "of": 6,
    "missing": [
-    "story",
-    "picture"
+    "story"
    ],
    "via": {},
    "state": "teaching_withheld"
@@ -14440,13 +14433,11 @@
    "state": "teaching_withheld"
   },
   "mayan-deer-dance": {
-   "have": 5,
+   "have": 6,
    "of": 6,
-   "missing": [
-    "hero_video"
-   ],
+   "missing": [],
    "via": {},
-   "state": "teaching_withheld"
+   "state": "story_ready_teaching_withheld"
   },
   "mayim-mayim": {
    "have": 9,
@@ -15535,19 +15526,18 @@
    "state": "building"
   },
   "musette": {
-   "have": 12,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts",
-    "signature_moves",
-    "lesson_plan"
-   ],
+   "missing": [],
    "via": {
+    "footwork_counts": "lesson",
     "arms": "performance",
+    "signature_moves": "lesson",
+    "lesson_plan": "lesson",
     "mistakes": "lesson",
     "study_video": "lesson"
    },
-   "state": "building"
+   "state": "active_ready"
   },
   "mussoll": {
    "have": 11,
@@ -15759,13 +15749,11 @@
    "state": "not_published"
   },
   "nayadikali": {
-   "have": 5,
+   "have": 6,
    "of": 6,
-   "missing": [
-    "hero_video"
-   ],
+   "missing": [],
    "via": {},
-   "state": "teaching_withheld"
+   "state": "story_ready_teaching_withheld"
   },
   "ndombolo": {
    "have": 13,
@@ -17481,13 +17469,11 @@
    "state": "story_ready_teaching_withheld"
   },
   "poorakkali": {
-   "have": 5,
+   "have": 6,
    "of": 6,
-   "missing": [
-    "hero_video"
-   ],
+   "missing": [],
    "via": {},
-   "state": "teaching_withheld"
+   "state": "story_ready_teaching_withheld"
   },
   "poothamkali": {
    "have": 6,
@@ -22571,13 +22557,11 @@
    "ritual_context": true
   },
   "ukusina": {
-   "have": 5,
+   "have": 6,
    "of": 6,
-   "missing": [
-    "hero_video"
-   ],
+   "missing": [],
    "via": {},
-   "state": "teaching_withheld"
+   "state": "story_ready_teaching_withheld"
   },
   "ula": {
    "have": 15,
@@ -23853,13 +23837,11 @@
    "state": "teaching_withheld"
   },
   "yup-ik-dance": {
-   "have": 5,
+   "have": 6,
    "of": 6,
-   "missing": [
-    "hero_video"
-   ],
+   "missing": [],
    "via": {},
-   "state": "teaching_withheld"
+   "state": "story_ready_teaching_withheld"
   },
   "yurukikos": {
    "have": 1,

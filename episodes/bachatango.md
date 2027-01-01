@@ -1,6 +1,6 @@
 # Bachatango — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); teaching steps written out
 
@@ -322,7 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, side; tempo progression: full
-Cues: open out; keep your body up; ponovimo isto; sledi bachata del; point; crois; pas chass
+Cues: open out; keep your body up; point; crois; pas chass; ponovimo isto; sledi bachata del
 Common mistakes the studied teachers name: sitting too far down into the dish
 
 Sources (4): https://en.wikipedia.org/wiki/Bachatango; https://www.wikidata.org/wiki/Q927352; https://fr.wikipedia.org/wiki/Bachatango; https://it.wikipedia.org/wiki/Bachatango

@@ -1,6 +1,6 @@
 # Marinera — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Handkerchief waving and introductory spacing between partners
 NARRATION: Circular progression and turning around the partner
-NARRATION: Count it: 1-2-3 / 1-2.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2.
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -120,14 +120,14 @@ NARRATION: Footwork from the sources: Zapateo (percussive foot strikes) combined
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo and short virtuoso footwork steps by male and female dancers
 NARRATION: Step 4: Final approach and symbolic union
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,14 +139,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
+NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 NARRATION: Teachers of this dance warn against: levantar el talón
 NARRATION: Teachers of this dance warn against: mover las caderas
-NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2.
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -189,7 +189,7 @@ NARRATION: Step 2: Circular progression and turning around the partner
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo and short virtuoso footwork steps by male and female dancers
@@ -199,7 +199,7 @@ NARRATION: Zapateo Footwork: Rhythmic, percussive foot-striking executed against
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,14 +211,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
+NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 NARRATION: Teachers of this dance warn against: levantar el talón
 NARRATION: Teachers of this dance warn against: mover las caderas
-NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples start separated by two to three meters, circling and turning around each other in a dynamic spatial dialogue.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2.
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -261,7 +261,7 @@ NARRATION: Step 2: Final approach and symbolic union
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Courtship Circle: Partners trace circular paths around one another while twirling handkerchiefs to signal playful pursuit.
@@ -269,7 +269,7 @@ NARRATION: Zapateo Footwork: Rhythmic, percussive foot-striking executed against
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,14 +281,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
+NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 NARRATION: Teachers of this dance warn against: levantar el talón
 NARRATION: Teachers of this dance warn against: mover las caderas
-NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples start separated by two to three meters, circling and turning around each other in a dynamic spatial dialogue.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3 / 1-2
+Counting: 1-2-3
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: arrastrar ligeramente el pie; sin mover las caderas; cierra y abre; mantener una postura recta; no olviden de sonrer
-Common mistakes the studied teachers name: levantar el talón; mover las caderas; tirarnos hacia adelante
+Cues: mantener una postura recta; no olviden de sonrer; arrastrar ligeramente el pie; sin mover las caderas; cierra y abre
+Common mistakes the studied teachers name: tirarnos hacia adelante; levantar el talón; mover las caderas
 
 Sources (6): https://en.wikipedia.org/wiki/Marinera; https://www.wikidata.org/wiki/Q222445; https://es.wikipedia.org/wiki/Marinera; https://fr.wikipedia.org/wiki/Marinera; https://pt.wikipedia.org/wiki/Marinera; https://de.wikipedia.org/wiki/Marinera

@@ -1,6 +1,6 @@
 # Kalbelia — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -325,8 +325,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 8
-Cues: open the hands; bring the palm in; scooping my hands; push the palms up; turn flower; catch the downbeat on a song; mantn el tiempo; make strong arms; energa en todos tus deditos; tap the right; your knees are soft; keep the rhythm of the right foot
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 8
+Cues: open the hands; bring the palm in; scooping my hands; push the palms up; turn flower; tap the right; your knees are soft; keep the rhythm of the right foot; catch the downbeat on a song; mantn el tiempo; make strong arms; energa en todos tus deditos
 Common mistakes the studied teachers name: jumping up and down instead of keeping weight on the earth
 
 Sources (5): https://en.wikipedia.org/wiki/Kalbelia; https://www.wikidata.org/wiki/Q6351763; https://fr.wikipedia.org/wiki/Kalbelia; https://ich.unesco.org/en/RL/00340; https://archive.org/details/celebrationoflif0000pani

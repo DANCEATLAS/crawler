@@ -1,0 +1,121 @@
+{
+ "slug": "piva",
+ "version": 4,
+ "fingerprint": "263bde59cba10b0e",
+ "asked_at": "2027-01-01T19:47:14Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Piva_(dance)",
+   "kind": "encyclopedia",
+   "chars": 1281
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Piva_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 1862
+  },
+  {
+   "url": "https://doi.org/10.60923/issn.2036-1599/23608",
+   "kind": "study",
+   "chars": 1202,
+   "index": "doaj",
+   "title": "Teoria musicale e prassi esecutiva nei trattati di danza del Quattrocento: una nuova lettura"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Piva is an Italian Renaissance dance that may have originated from a peasant dance to the accompaniment of bagpipes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Piva_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 15th-century sources it is described as the fastest version of the basse danse.",
+   "stands_on": "https://en.wikipedia.org/wiki/Piva_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Antonio Cornazzano, in his Libro del'arte del danzare (ca. 1455), explains that the music for the piva was also called cacciata.",
+   "stands_on": "https://en.wikipedia.org/wiki/Piva_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Piva is one of the five dance types that appeared in the first professional dance choreographies of Europe in the 15th century.",
+   "stands_on": "https://de.wikipedia.org/wiki/Piva_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Among the five dance types of that time, the Piva has the fastest tempo after the Saltarello.",
+   "stands_on": "https://de.wikipedia.org/wiki/Piva_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Both Piva and Saltarello are in 6/8 time, but the Piva is generally simpler in its rhythm.",
+   "stands_on": "https://de.wikipedia.org/wiki/Piva_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The pivas in Joan Ambrosio Dalza's 1508 lute collection are very repetitive pieces in quick triple time.",
+   "stands_on": "https://en.wikipedia.org/wiki/Piva_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Piva_(dance)",
+   "quote": "The term appeared also in the 16th century, applied to compositions for lute.",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Piva_(dance)",
+   "quote": "In 15th-century sources it is described as the fastest version of the basse danse.",
+   "why": "no"
+  },
+  {
+   "statement": 6,
+   "source": "https://de.wikipedia.org/wiki/Piva_(Tanz)",
+   "quote": "Unter den damaligen fünf Tanzarten hat die Piva das schnellste Tempo nach dem Saltarello, dem sie als Lautenstück bei Joan Ambrosio Dalza 1508 als zweiter schneller (von Dalza auch als Spingardo bezeichneter) Tanz nach der langsamen Padoana",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

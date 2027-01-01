@@ -172,16 +172,6 @@
     ]
    },
    {
-    "slug": "hungarian-dance",
-    "name": "Hungarian dance",
-    "ready": false,
-    "why": [
-     "one is a variant of the other",
-     "same family of dances",
-     "both danced in a pair"
-    ]
-   },
-   {
     "slug": "zwiefacher",
     "name": "Zwiefacher",
     "ready": false,
@@ -206,6 +196,16 @@
     "ready": false,
     "why": [
      "one influenced the other",
+     "same family of dances"
+    ]
+   },
+   {
+    "slug": "egg-dance",
+    "name": "Egg dance",
+    "ready": false,
+    "why": [
+     "listed as related on its page",
+     "same country",
      "same family of dances"
     ]
    }
@@ -285,11 +285,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "striking thighs, knees, and shoe soles",
+     "second": "Slapping thighs and feet"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -327,14 +331,14 @@
    }
   },
   "counts": {
-   "held": 0,
+   "held": 1,
    "general": 0,
    "otherwise": 0,
    "read": 1,
-   "not_compared": 1,
+   "not_compared": 0,
    "one": 10
   }
  },
  "more": "d/schuhplattler.json",
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

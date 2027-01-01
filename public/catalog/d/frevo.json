@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "frevo",
  "name": "Frevo",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -139,6 +139,27 @@
    ]
   },
   "tutorials": [
+   {
+    "youtube_id": "pjJ7kXx9HEU",
+    "title": "Veja o passo a passo para dançar frevo no Carnaval | Band Folia",
+    "channel": "Band Folia",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "yUzxN5yR8MI",
+    "title": "Aprenda a dançar frevo para o carnaval",
+    "channel": "Diario de Pernambuco TV",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "5gpyHHbiYR4",
+    "title": "Aprenda  o frevo em 10 passos",
+    "channel": "TV CONECTA RECIFE",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
    {
     "youtube_id": "YDinGi2crCU",
     "title": "Aprenda a dançar frevo",
@@ -381,15 +402,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -1150,6 +1166,260 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "pjJ7kXx9HEU",
+   "url": "https://www.youtube.com/watch?v=pjJ7kXx9HEU",
+   "title": "Veja o passo a passo para dançar frevo no Carnaval | Band Folia",
+   "channel": "Band Folia",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "Portuguese",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Introduction to carnival frevo tutorial"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Teaching ponta de pé"
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "breakdown",
+     "note": "Teaching ponta de pé e calcanhar"
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "breakdown",
+     "note": "Teaching chute pra frente"
+    },
+    {
+     "t": "1:42",
+     "seconds": 102,
+     "segment": "breakdown",
+     "note": "Teaching capoeira"
+    },
+    {
+     "t": "2:14",
+     "seconds": 134,
+     "segment": "breakdown",
+     "note": "Teaching parafusos"
+    },
+    {
+     "t": "2:44",
+     "seconds": 164,
+     "segment": "breakdown",
+     "note": "Teaching ferrolho"
+    },
+    {
+     "t": "3:12",
+     "seconds": 192,
+     "segment": "breakdown",
+     "note": "Teaching chapa quente"
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "breakdown",
+     "note": "Teaching locomotiva"
+    },
+    {
+     "t": "4:06",
+     "seconds": 246,
+     "segment": "breakdown",
+     "note": "Teaching tesourão aberto"
+    },
+    {
+     "t": "4:25",
+     "seconds": 265,
+     "segment": "breakdown",
+     "note": "Teaching tesoura"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ponta de Pé",
+     "description": "Marking toe points alternating feet"
+    },
+    {
+     "name": "Ponta de Pé e Calcanhar",
+     "description": "Alternating heel and toe taps with a slight hop"
+    },
+    {
+     "name": "Chute Pra Frente",
+     "description": "Kicking forward alternating legs"
+    },
+    {
+     "name": "Capoeira",
+     "description": "Hopping and crossing legs behind"
+    },
+    {
+     "name": "Parafuso",
+     "description": "Swiveling on heels and toes crossing feet"
+    },
+    {
+     "name": "Ferrolho",
+     "description": "Stepping heel and half-toe alternating"
+    },
+    {
+     "name": "Chapa Quente",
+     "description": "Stepping on heels with arm raises"
+    },
+    {
+     "name": "Locomotiva",
+     "description": "Squatting and extending legs alternately"
+    },
+    {
+     "name": "Tesourão Aberto",
+     "description": "Crouching and opening heels wide"
+    },
+    {
+     "name": "Tesoura",
+     "description": "Crossing legs and marking heels"
+    }
+   ],
+   "cues": [
+    "ponta de pé",
+    "calcanhar",
+    "ponta",
+    "chute pra frente"
+   ],
+   "teacher_style": "The instructor demonstrates energetic passo steps with high enthusiasm and clear step-by-step verbal guidance. He breaks down individual traditional frevo steps while holding a small frevo umbrella.",
+   "distinctive_method": "Teaching traditional frevo steps in a museum-like gallery space with photo displays while holding a traditional frevo umbrella.",
+   "what_works": [
+    "Clear visual demonstration",
+    "On-screen step names"
+   ],
+   "what_hinders": [
+    "Fast demonstration tempo",
+    "Lack of slow-motion breakdowns for complex steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 34,
+     "topic": "movement",
+     "observation": "Instructor demonstrates toe taps holding an umbrella in front of a photo wall",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot pressure",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 124,
+     "end_s": 127,
+     "topic": "movement",
+     "observation": "Instructor performs forward kicks alternating legs",
+     "viewpoint": "front",
+     "cannot_infer": "balance mechanics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "yUzxN5yR8MI",
+   "url": "https://www.youtube.com/watch?v=yUzxN5yR8MI",
+   "title": "Aprenda a dançar frevo para o carnaval",
+   "channel": "Diario de Pernambuco TV",
+   "analysed_on": "2026-12-31",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "breakdown",
+     "note": "tesoura step breakdown"
+    },
+    {
+     "t": "1:56",
+     "seconds": 116,
+     "segment": "breakdown",
+     "note": "ponta de pe e calcanhar breakdown"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "ferrolho step breakdown"
+    },
+    {
+     "t": "2:43",
+     "seconds": 163,
+     "segment": "breakdown",
+     "note": "advanced movement breakdown"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ferrolho",
+     "counts": "1-2",
+     "description": "Tap the ball of one foot, then the heel of the other foot in front; Arms move in opposition to the feet",
+     "t": "2:23",
+     "seconds": 143
+    },
+    {
+     "name": "Pernada",
+     "counts": "1-2",
+     "description": "Squat down and extend one leg out to the side, then switch legs; Arms swing in rhythm with the legs",
+     "t": "2:53",
+     "seconds": 173
+    }
+   ],
+   "cues": [
+    "cruzo",
+    "abriu",
+    "ponta",
+    "calcanhar"
+   ],
+   "teacher_style": "The teacher breaks down basic frevo steps step-by-step with clear demonstrations. They show the movements clearly while explaining counts and foot placement.",
+   "distinctive_method": "Combining sequential step naming with on-screen text graphics introducing each step name before demonstration.",
+   "what_works": [
+    "Clear verbal instructions combined with slow demonstrations of footwork."
+   ],
+   "what_hinders": [
+    "Quick transitions between steps without extensive repetitions."
+   ],
+   "evidence": [
+    {
+     "start_s": 134,
+     "end_s": 155,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates the tesoura step with upper body and footwork facing front.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution under shoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 74,
+    "to_s": 554,
+    "asked_on": "2026-12-31",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -1217,6 +1487,6 @@
   "polished": false,
   "file": "episodes/frevo.json"
  },
- "fingerprint": "40003a3f972d4ba4",
- "updated": "2026-12-31"
+ "fingerprint": "57622cf33ceafe67",
+ "updated": "2027-01-01"
 }

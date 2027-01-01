@@ -1,6 +1,6 @@
 # Carimbó — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -310,7 +310,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: mexa o quadril; dois ps no cho; um p na meia ponta; marque 4 vezes com o p; gire 2 vezes; p para frente e p para trs; mexe o quadril; semiflexionar as pernas; contrai o abdmen; sempre esticando o brao; sempre cara de rica
+Cues: p para frente e p para trs; mexe o quadril; mexa o quadril; dois ps no cho; um p na meia ponta; marque 4 vezes com o p; gire 2 vezes; semiflexionar as pernas; contrai o abdmen; sempre esticando o brao; sempre cara de rica
 Common mistakes the studied teachers name: deixar os braços balançando sem força
 
 Sources (5): https://en.wikipedia.org/wiki/Carimb%C3%B3; https://www.wikidata.org/wiki/Q1036183; https://pt.wikipedia.org/wiki/Carimbó; https://fr.wikipedia.org/wiki/Carimbo; https://de.wikipedia.org/wiki/Carimbó

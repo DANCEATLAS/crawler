@@ -224,7 +224,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -234,47 +234,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "embroidery",
+     "second": "embroidery"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Single continuous horizontal line",
+     "second": "single, long, straight line"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Group cohesion",
+     "second": "synchronized group"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Kneeling on heels",
+     "second": "kneeling on the floor"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Hand claps, chest slaps, thigh slaps",
+     "second": "clapping, waving, and touching their shoulders, chests"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Alternately slap chest and thighs",
+     "second": "Alternating percussive slaps on the chest and floor"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -299,14 +323,18 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Kendang",
+     "second": "percussion"
+    }
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -318,14 +346,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 5,
+   "general": 2,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 10,
+   "read": 3,
+   "not_compared": 1,
    "one": 1
   }
  },
  "more": "d/saman-aceh-indonesia.json",
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

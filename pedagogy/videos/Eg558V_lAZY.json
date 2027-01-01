@@ -182,5 +182,73 @@
   ],
   "distinctive_method": "The teacher explicitly encourages using the limitations of a small space as a creative constraint to develop new, adapted versions of standard breaking moves."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2027-01-01T19:19:03Z",
+  "window": {
+   "start_s": 43,
+   "end_s": 523,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a tutorial on concepts and creative techniques for breaking in small spaces rather than teaching specific dance steps with counts.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "6:43",
+      "name": "Reach",
+      "counts": "",
+      "feet": "Feet stay in place, knees bent",
+      "body": "Right arm reaches out to the side"
+     },
+     {
+      "t": "6:46",
+      "name": "Hook",
+      "counts": "",
+      "feet": "Feet stay in place, knees bent",
+      "body": "Right arm hooks across the chest"
+     },
+     {
+      "t": "6:48",
+      "name": "Center",
+      "counts": "",
+      "feet": "Feet stay in place, knees bent",
+      "body": "Both hands touch the top of the head"
+     },
+     {
+      "t": "6:51",
+      "name": "Side",
+      "counts": "",
+      "feet": "Feet stay in place, knees bent",
+      "body": "Right arm hooks across the chest again"
+     },
+     {
+      "t": "6:53",
+      "name": "Step back",
+      "counts": "",
+      "feet": "Right foot steps back",
+      "body": "Arms return to the sides"
+     }
+    ],
+    "pattern": "The steps are a sequence of arm movements performed while in a crouched position, which can be repeated.",
+    "cannot_tell": "The speed of the movement, and the specific footwork for the 'step back' is partially obscured.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

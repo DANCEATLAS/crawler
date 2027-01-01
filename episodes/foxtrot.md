@@ -1,6 +1,6 @@
 # Foxtrot — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Forward step on the left foot (slow)
 NARRATION: Forward step on the right foot (slow)
-NARRATION: Count it: lang-lang-schnell-schnell.
+NARRATION: Count it: медленно-медленно-быстро-быстро.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: lang-lang-schnell-schnell. The meter is 4/4.
+NARRATION: Count: медленно-медленно-быстро-быстро. The meter is 4/4.
 NARRATION: Rhythm pattern: slow (2 counts), slow (2 counts), quick (1 count), quick (1 count).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,13 +122,13 @@ NARRATION: Footwork from the sources: Heel leads on forward steps and toe-heel a
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: lang-lang-schnell-schnell · repetitions: 3
+COUNTS: медленно-медленно-быстро-быстро · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Side-close step to the left (quick, quick)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: lang-lang-schnell-schnell · repetitions: 3
+COUNTS: медленно-медленно-быстро-быстро · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +144,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: lang-lang-schnell-schnell.
+NARRATION: Count-in: медленно-медленно-быстро-быстро.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: lang-lang-schnell-schnell. The meter is 4/4.
+NARRATION: Count: медленно-медленно-быстро-быстро. The meter is 4/4.
 NARRATION: Rhythm pattern: slow (2 counts), slow (2 counts), quick (1 count), quick (1 count).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,7 +188,7 @@ NARRATION: Step 2: Forward step on the right foot (slow)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: lang-lang-schnell-schnell · repetitions: 3
+COUNTS: медленно-медленно-быстро-быстро · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Side-close step to the left (quick, quick)
@@ -197,7 +197,7 @@ NARRATION: Three Step: Three consecutive progressive steps forward maintaining f
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: lang-lang-schnell-schnell · repetitions: 3
+COUNTS: медленно-медленно-быстро-быстро · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,7 +213,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: lang-lang-schnell-schnell.
+NARRATION: Count-in: медленно-медленно-быстро-быстро.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Counter-clockwise progression around the perimeter of the dance floor
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -243,7 +243,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: lang-lang-schnell-schnell. The meter is 4/4.
+NARRATION: Count: медленно-медленно-быстро-быстро. The meter is 4/4.
 NARRATION: Rhythm pattern: slow (2 counts), slow (2 counts), quick (1 count), quick (1 count).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -257,7 +257,7 @@ NARRATION: Step 2: Side-close step to the left (quick, quick)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: lang-lang-schnell-schnell · repetitions: 3
+COUNTS: медленно-медленно-быстро-быстро · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Feather Step: An international style footwork pattern creating a gentle curving movement.
@@ -265,7 +265,7 @@ NARRATION: Three Step: Three consecutive progressive steps forward maintaining f
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: lang-lang-schnell-schnell · repetitions: 3
+COUNTS: медленно-медленно-быстро-быстро · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,7 +281,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: lang-lang-schnell-schnell.
+NARRATION: Count-in: медленно-медленно-быстро-быстро.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Counter-clockwise progression around the perimeter of the dance floor
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -321,8 +321,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: lang-lang-schnell-schnell
+Counting: медленно-медленно-быстро-быстро
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: eins-zwei-seit-ran; lang-lang-schnell-schnell; ---; zack zack; damensoolo; torplatzwechsel
+Cues: ---; zack zack; damensoolo; torplatzwechsel; eins-zwei-seit-ran; lang-lang-schnell-schnell
 
 Sources (7): https://en.wikipedia.org/wiki/Foxtrot; https://www.wikidata.org/wiki/Q245418; https://es.wikipedia.org/wiki/Foxtrot_(baile); https://fr.wikipedia.org/wiki/Slow_fox; https://pt.wikipedia.org/wiki/Foxtrote; https://de.wikipedia.org/wiki/Foxtrott; https://archive.org/details/ERIC_ED146720

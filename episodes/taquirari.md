@@ -1,6 +1,6 @@
 # Taquirari — episode pack
 
-*Status: draft · built 2026-12-30 · judge 8.4 · 7/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 8.4 · 7/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
@@ -294,6 +294,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: trabajo de coordinacin en parejas; marcar el ritmo; desplazamientos variados; fijemos el ojo en esa parte; hay un todo en la danza; la coordinacin es fundamental
+Cues: fijemos el ojo en esa parte; hay un todo en la danza; la coordinacin es fundamental; trabajo de coordinacin en parejas; marcar el ritmo; desplazamientos variados
 
 Sources (4): https://en.wikipedia.org/wiki/Music_of_Bolivia; https://www.wikidata.org/wiki/Q3328603; https://es.wikipedia.org/wiki/Música_de_Bolivia; https://fr.wikipedia.org/wiki/Musique_bolivienne

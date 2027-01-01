@@ -425,19 +425,27 @@
     }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Closed ballroom framing",
+     "second": "Closed dance hold"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Stepping",
+     "second": "stepping"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -464,11 +472,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "accordion",
+     "second": "accordion"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -478,7 +490,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -490,14 +502,14 @@
    }
   },
   "counts": {
-   "held": 3,
-   "general": 3,
+   "held": 5,
+   "general": 4,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 5,
+   "read": 2,
+   "not_compared": 1,
    "one": 1
   }
  },
  "more": "d/merengue.json",
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

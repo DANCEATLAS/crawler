@@ -1,6 +1,6 @@
 # Rhumba — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; the costume & setting section
 
@@ -139,8 +139,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rise and fall movements; maintain compact steps; no jumps or acrobatics
 NARRATION: Teachers of this dance warn against: moving the upper body while dancing
-NARRATION: Teachers of this dance warn against: the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi
 NARRATION: Teachers of this dance warn against: taking the arm too far behind yourself
+NARRATION: Teachers of this dance warn against: over-leading the underarm turn
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -208,8 +208,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rise and fall movements; maintain compact steps; no jumps or acrobatics
 NARRATION: Teachers of this dance warn against: moving the upper body while dancing
-NARRATION: Teachers of this dance warn against: the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi
 NARRATION: Teachers of this dance warn against: taking the arm too far behind yourself
+NARRATION: Teachers of this dance warn against: over-leading the underarm turn
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -278,8 +278,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rise and fall movements; maintain compact steps; no jumps or acrobatics
 NARRATION: Teachers of this dance warn against: moving the upper body while dancing
-NARRATION: Teachers of this dance warn against: the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi
 NARRATION: Teachers of this dance warn against: taking the arm too far behind yourself
+NARRATION: Teachers of this dance warn against: over-leading the underarm turn
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,7 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: slow-quick-quick-slow-quick-quick
 Demonstration: views used by most teachers: back, front, mirror; tempo progression: slow → full; repetitions per step: about 2
-Cues: side bring it in switch switch; quick-quick-slow; slide bottom hand off; outside partner rock; rotate her on the foot; connect to the hand; a step to side on 4-1; cross over with your left foot 90 degrees to your right; transfer your weight fully over this leg and it happens on 2; rock replace side; side replace close; side close side
-Common mistakes the studied teachers name: moving the upper body while dancing; the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi; taking the arm too far behind yourself; over-leading the underarm turn; being too late with the underarm turn
+Cues: side bring it in switch switch; rock replace side; side replace close; side close side; quick-quick-slow; slide bottom hand off; outside partner rock; rotate her on the foot; connect to the hand; a step to side on 4-1; cross over with your left foot 90 degrees to your right; transfer your weight fully over this leg and it happens on 2
+Common mistakes the studied teachers name: moving the upper body while dancing; taking the arm too far behind yourself; over-leading the underarm turn; being too late with the underarm turn; the teacher mentions that he and his partner disagree on the exact execution of the moves, specifically regarding the 'outside partner rock' and the '5th positi
 
 Sources (6): https://en.wikipedia.org/wiki/Ballroom_rumba; https://www.wikidata.org/wiki/Q221438; https://es.wikipedia.org/wiki/Rumba_de_salón; https://fr.wikipedia.org/wiki/Rumba_(danse_de_salon); https://pt.wikipedia.org/wiki/Rumba; https://archive.org/details/ERIC_ED146720

@@ -1,6 +1,6 @@
 # Gambyong — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out
 
@@ -305,7 +305,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: debeg; gejug; kipat trisik; kebyak sampur; jinjit; madal pang; jalan dulu; srisik; kebyok; kebyak; trap jamang; hoyok
+Cues: jalan dulu; srisik; kebyok; kebyak; trap jamang; hoyok; magak; sindhet; ogek bahu; debeg; gejug; kipat trisik
 Common mistakes the studied teachers name: the teacher clarifies the pronunciation of 'debeg' versus 'gebug'
 
 Sources (2): https://en.wikipedia.org/wiki/Gambyong; https://www.wikidata.org/wiki/Q16739175

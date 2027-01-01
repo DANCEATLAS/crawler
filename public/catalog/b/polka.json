@@ -414,11 +414,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "Three quick steps followed by a hop",
+     "second": "Three steps with a hop"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -456,11 +460,15 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "Avoid large, sweeping steps",
+     "second": "no levantar tanto los pies"
+    },
     "grades": [
      "core.avoid",
      "teach.what_goes_wrong"
@@ -468,14 +476,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 1,
    "otherwise": 0,
    "read": 0,
-   "not_compared": 3,
+   "not_compared": 1,
    "one": 9
   }
  },
  "more": "d/polka.json",
- "updated": "2026-12-29"
+ "updated": "2027-01-01"
 }

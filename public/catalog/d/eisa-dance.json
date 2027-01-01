@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "eisa-dance",
  "name": "Eisa (dance)",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "eisa-okinawa",
  "countries": [
   "JP"
  ],
@@ -32,6 +31,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Eisa_(dance)",
   "wikidata_qid": "Q795532",
   "unesco": false,
+  "hero_video_youtube_id": "KigP1z8m11k",
+  "video_stack": [
+   {
+    "youtube_id": "KigP1z8m11k",
+    "role": "hero",
+    "title": "Eisa (Dance), Okinawa, Japan",
+    "channel": "JJ Loud Knows",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -92,6 +101,12 @@
   "tradition_status": "living",
   "teaching_held": {
    "why": "own"
+  },
+  "hero_source": "crawler:named_in_its_title",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2027-01-01T18:06:31Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "bon-odori",
@@ -295,25 +310,19 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Traditionally performed during Obon to honor ancestral spirits. Modern public festival performances welcome audiences, but original community village rituals maintain sacred ties to local ancestors.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/eisa-dance.json"
  },
- "fingerprint": "3676061226a50565",
- "updated": "2026-12-26"
+ "fingerprint": "dc4848cbb80939c1",
+ "updated": "2027-01-01"
 }

@@ -2,7 +2,7 @@
  "slug": "barn-dance",
  "name": "Barn dance",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-11-24T00:06:57Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -313,9 +313,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: leaning back during the swing",
       "Teachers of this dance warn against: leaning back while dancing",
-      "Teachers of this dance warn against: bouncing up and down",
-      "Teachers of this dance warn against: leaning back during the swing"
+      "Teachers of this dance warn against: bouncing up and down"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -455,9 +455,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: leaning back during the swing",
       "Teachers of this dance warn against: leaning back while dancing",
-      "Teachers of this dance warn against: bouncing up and down",
-      "Teachers of this dance warn against: leaning back during the swing"
+      "Teachers of this dance warn against: bouncing up and down"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -597,9 +597,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: leaning back during the swing",
       "Teachers of this dance warn against: leaning back while dancing",
-      "Teachers of this dance warn against: bouncing up and down",
-      "Teachers of this dance warn against: leaning back during the swing"
+      "Teachers of this dance warn against: bouncing up and down"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -782,23 +782,23 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "step together step touch",
    "gypsy",
    "swing",
    "promenade",
-   "turn lady out turn lady in",
-   "step on the outside step on the inside",
-   "circle left",
-   "circle right",
-   "do-si-do",
-   "see-saw",
-   "turn the lady out",
-   "step on the outside kick the in"
+   "step together step touch",
+   "take very small short running steps",
+   "turn clockwise as they move",
+   "two steps towards the line of dance",
+   "two back",
+   "step hop round",
+   "arm right",
+   "arm left",
+   "dosido"
   ],
   "common_mistakes": [
+   "leaning back during the swing",
    "leaning back while dancing",
-   "bouncing up and down",
-   "leaning back during the swing"
+   "bouncing up and down"
   ],
   "segment_order": [
    "intro",
@@ -810,54 +810,54 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Step together step touch",
-    "counts": "1-2-3-4",
-    "description": "Step side together side and touch"
+    "name": "Running step",
+    "counts": "not specified",
+    "description": "Small, short steps taken while moving forward and backward."
    },
    {
-    "name": "Arm hook",
-    "counts": "1-8",
-    "description": "Hook right forearms with partner and walk around."
+    "name": "Step hop",
+    "counts": "not specified",
+    "description": "A step followed by a hop while turning clockwise."
    },
    {
-    "name": "Do-si-do",
-    "counts": "1-8",
-    "description": "Walk forward, sideways, and backward around partner without turning."
+    "name": "circle left and right",
+    "counts": "8",
+    "description": "holding hands in a big circle and walking left then right"
    },
    {
-    "name": "See-saw",
-    "counts": "1-8",
-    "description": "A left-shoulder do-si-do."
+    "name": "arming",
+    "counts": "8",
+    "description": "linking right or left forearms with partner and turning"
    },
    {
-    "name": "Gypsy",
-    "counts": "1-8",
-    "description": "Lock eyes and walk clockwise around each other."
+    "name": "dosido",
+    "counts": "8",
+    "description": "passing around partner by right shoulder without turning"
    },
    {
-    "name": "Swing",
-    "counts": "1-8",
-    "description": "Join right arms and walk or skip around."
+    "name": "seesaw",
+    "counts": "8",
+    "description": "passing around partner by left shoulder without turning"
    },
    {
-    "name": "Promenade",
-    "counts": "1-8",
-    "description": "Walk around the room with partner."
+    "name": "gypsy",
+    "counts": "8",
+    "description": "locking eyeballs and walking clockwise around partner"
+   },
+   {
+    "name": "swing",
+    "counts": "8",
+    "description": "holding partner and turning round"
+   },
+   {
+    "name": "promenade",
+    "counts": "8",
+    "description": "walking in a circle with partner, men on the inside"
    },
    {
     "name": "Basic step",
     "counts": "1-2-3-4",
     "description": "Step together, step touch."
-   },
-   {
-    "name": "Turn",
-    "counts": "1-2-3-4",
-    "description": "Turn the lady out and back."
-   },
-   {
-    "name": "Step-kick",
-    "counts": "1-2-3-4",
-    "description": "Step on the outside, kick the inside."
    }
   ]
  },
@@ -877,6 +877,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "92ff935c04b2a962a54222839666c19670b8b5b15ee4a43c9aef8aaa991a48fb",
+ "input_fingerprint": "470681deaf881e9df040e12b55e1f36bcaddab80a0a1dd40bded7bd33c9cf97e",
  "hero_checked": "pass"
 }

@@ -1,0 +1,127 @@
+{
+ "slug": "punta-rock",
+ "version": 4,
+ "fingerprint": "7b33122d70ac85b0",
+ "asked_at": "2027-01-01T19:48:04Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Punta_rock",
+   "kind": "encyclopedia",
+   "chars": 2221
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Punta_Rock",
+   "kind": "encyclopedia",
+   "chars": 1960
+  },
+  {
+   "url": "https://doi.org/10.5070/D86355329",
+   "kind": "study",
+   "chars": 2475,
+   "index": "doaj",
+   "title": "Standing the Test of Time: Neo–Traditionalism as Neoliberalism in Garifuna World Music"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Punta rock was pioneered by Pen Cayetano in the 1970s in Dangriga, Belize.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punta_rock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre combines traditional Garifuna percussion with modern electronic instruments.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punta_rock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Banda Blanca's 1991 hit 'Sopa de Caracol' popularized the genre in Honduras.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punta_rock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre is played in Garifuna communities in Belize, Honduras, Guatemala, and the US.",
+   "stands_on": "https://de.wikipedia.org/wiki/Punta_Rock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pen Cayetano founded the Turtle Shell Band in 1979.",
+   "stands_on": "https://de.wikipedia.org/wiki/Punta_Rock",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Punta rock is a living tradition performed in the diaspora.",
+   "stands_on": "https://de.wikipedia.org/wiki/Punta_Rock",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 0,
+  "otherwise": 0,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://doi.org/10.5070/D86355329",
+   "quote": "Central to the story of Garifuna world music is its development as a preferred alternative to punta rock, which arose circa 1979 as a dance genre driven by youths soon realizing local punta and paranda rhythms on keyboards and drum machines",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Punta_Rock",
+   "quote": "Punta Rock ist ein Musikstil der zentralamerikanischen Karibikküste, der traditionelle Punta-Rhythmen mit moderner Popmusik kombiniert.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Punta_Rock",
+   "quote": "Ein internationaler Hit war 1991 der Titel Sopa de Caracol der honduranischen Band Banda Blanca.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Punta_rock",
+   "quote": "Punta is a style of traditional music and dance that developed among the Garifuna people of Saint Vincent, Honduras, Belize, Guatemala, and Nicaragua.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://doi.org/10.5070/D86355329",
+   "quote": "Central to the story of Garifuna world music is its development as a preferred alternative to punta rock, which arose circa 1979 as a dance genre driven by youths soon realizing local punta and paranda rhythms on keyboards and drum machines",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

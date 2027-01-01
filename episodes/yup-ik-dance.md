@@ -1,8 +1,8 @@
 # Yup'ik dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: After a century-long ban by missionaries who labeled it 'devil's frolic,' Yup'ik dance was revived in the 1980s, restoring the drum as the central pulse of the community.
 NARRATION: This is Yup'ik dance. Ancient to present (revived 1980s).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (beU485Bxqxs)
 ON SCREEN: Title card: Yup'ik dance · United States (Alaska) · Ancient to present (revived 1980s)
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance follows a specific cultural format: men are typically in th
 NARRATION: Dancers use hand-held fans (tegumiaq) made of woven grass or wooden hoops with feathers to accentuate fluid arm movements.
 NARRATION: Rhythmic gestures are combined with storytelling and song.
 NARRATION: Watch for Cauyarialnguq, Pamyua.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (beU485Bxqxs)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear rows with men in front and women behind; drummers at the very back.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -105,7 +105,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'beU485Bxqxs', 'checked_by_vision_model': True, 'title': "Yup'ik drumming and dancing at AFN"}
 Images: 3 licensed — Edward S. Curtis / Wikimedia Commons / Public domain (Public domain); Edward S. Curtis / Wikimedia Commons / Public domain (Public domain); Public Affairs Office Fort Wainwright from USA / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: College Gate Yup'ik Immersion Yuraq Dancers 2024 Education Center Holiday Performance — https://archive.org/details/asdk12ak-College_Gate_Yup_ik_Immersion_Yuraq_Dancers_2024_Education_Center_Holiday_Performance
 Motifs: The circular frame drum, Feathered fans blurring in motion, Beaded nasqurrun headdresses, The contrast of calico fabric against snow

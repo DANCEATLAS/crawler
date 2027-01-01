@@ -2,7 +2,7 @@
  "slug": "tondero",
  "name": "Tondero",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:45Z",
  "researched_at": "2026-12-19T16:35:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -322,9 +322,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.",
+      "Teachers of this dance warn against: saltar hacia arriba",
       "Teachers of this dance warn against: not maintaining a 'sentadito' (crouched) posture",
-      "Teachers of this dance warn against: hacer joroba",
-      "Teachers of this dance warn against: separar mucho los pies"
+      "Teachers of this dance warn against: hacer joroba"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -467,9 +467,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.",
+      "Teachers of this dance warn against: saltar hacia arriba",
       "Teachers of this dance warn against: not maintaining a 'sentadito' (crouched) posture",
-      "Teachers of this dance warn against: hacer joroba",
-      "Teachers of this dance warn against: separar mucho los pies"
+      "Teachers of this dance warn against: hacer joroba"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -613,9 +613,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.",
+      "Teachers of this dance warn against: saltar hacia arriba",
       "Teachers of this dance warn against: not maintaining a 'sentadito' (crouched) posture",
-      "Teachers of this dance warn against: hacer joroba",
-      "Teachers of this dance warn against: separar mucho los pies"
+      "Teachers of this dance warn against: hacer joroba"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -783,21 +783,21 @@
    "cabecezzamente",
    "suavemente",
    "en tres tiempos",
+   "taco-punta",
+   "rebote hacia abajo",
+   "uno-dos",
    "mantener sentaditos",
    "subo el pauelo",
    "bajo el pauelo",
    "1-2",
    "ta-ta-ka-ta-ta",
-   "derecha-izquierda",
-   "siempre sentados",
-   "taco-punta",
-   "rebote hacia abajo"
+   "derecha-izquierda"
   ],
   "common_mistakes": [
+   "saltar hacia arriba",
    "not maintaining a 'sentadito' (crouched) posture",
    "hacer joroba",
-   "separar mucho los pies",
-   "saltar hacia arriba"
+   "separar mucho los pies"
   ],
   "segment_order": [
    "intro",
@@ -834,6 +834,16 @@
     "description": "Picadito with advance and hip movement done in a half-moon shape."
    },
    {
+    "name": "taco-punta",
+    "counts": "1-2",
+    "description": "A step involving a heel tap followed by a toe tap, with a change of weight."
+   },
+   {
+    "name": "cruzadito",
+    "counts": "1-2",
+    "description": "A step involving crossing the feet with two heel taps and two toe taps."
+   },
+   {
     "name": "Vuelo Liberteño",
     "counts": "1-2-3",
     "description": "A step involving a weight transfer, a kick, and a step, performed with a handkerchief."
@@ -847,16 +857,6 @@
     "name": "Variación 1",
     "counts": "1-2",
     "description": "Adding a double step to the right or left."
-   },
-   {
-    "name": "Variación 2",
-    "counts": "1-2",
-    "description": "Performing the basic step while looking to the sides."
-   },
-   {
-    "name": "Variación 3",
-    "counts": "1-2",
-    "description": "Adding a half-toe step to the basic movement."
    }
   ]
  },
@@ -876,6 +876,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "aacea8452f6206529099ca183a65c4fcdab216422e548f4afafad1ea0b85ca98",
+ "input_fingerprint": "3878078e02da6ebc665a7eaa4ecfaf88ee3ded37313e6922cf55d9f3a45e99ec",
  "hero_checked": "pass"
 }

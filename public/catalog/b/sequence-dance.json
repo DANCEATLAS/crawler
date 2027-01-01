@@ -245,7 +245,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -255,18 +255,22 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "progress around the room in a circle",
+     "second": "arranged in a large circle"
+    }
    },
    "partnering": {
     "grade": "one",
@@ -287,12 +291,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Walking",
+     "second": "forward and backward movements"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -334,13 +342,13 @@
   },
   "counts": {
    "held": 1,
-   "general": 0,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 4,
+   "read": 2,
+   "not_compared": 0,
    "one": 7
   }
  },
  "more": "d/sequence-dance.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

@@ -1,6 +1,6 @@
 # Locking — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -144,9 +144,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Continuous unaccented movement without distinct freezing, lack of facial expression, and executing knee drops on hard surfaces without knee protection.
-NARRATION: Teachers of this dance warn against: doing the arm movements differently or weirdly
-NARRATION: Teachers of this dance warn against: not flexing muscles enough
-NARRATION: Teachers of this dance warn against: not stopping the hands firmly
+NARRATION: Teachers of this dance warn against: doing the wrist twirl too narrowly
+NARRATION: Teachers of this dance warn against: stiff movements
+NARRATION: Teachers of this dance warn against: don't do twirls below your shoulders
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -215,9 +215,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Continuous unaccented movement without distinct freezing, lack of facial expression, and executing knee drops on hard surfaces without knee protection.
-NARRATION: Teachers of this dance warn against: doing the arm movements differently or weirdly
-NARRATION: Teachers of this dance warn against: not flexing muscles enough
-NARRATION: Teachers of this dance warn against: not stopping the hands firmly
+NARRATION: Teachers of this dance warn against: doing the wrist twirl too narrowly
+NARRATION: Teachers of this dance warn against: stiff movements
+NARRATION: Teachers of this dance warn against: don't do twirls below your shoulders
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -287,9 +287,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Continuous unaccented movement without distinct freezing, lack of facial expression, and executing knee drops on hard surfaces without knee protection.
-NARRATION: Teachers of this dance warn against: doing the arm movements differently or weirdly
-NARRATION: Teachers of this dance warn against: not flexing muscles enough
-NARRATION: Teachers of this dance warn against: not stopping the hands firmly
+NARRATION: Teachers of this dance warn against: doing the wrist twirl too narrowly
+NARRATION: Teachers of this dance warn against: stiff movements
+NARRATION: Teachers of this dance warn against: don't do twirls below your shoulders
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -335,8 +335,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 8 tutorial(s) of this dance studied · videos studied: 8
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: sit in your hip; pop your knee up; pin your hands to your hips; elbows are going to go forward; flex your muscles; 1; 2; step step; heel and step; up and out; in and down; locked and loaded
-Common mistakes the studied teachers name: doing the arm movements differently or weirdly; not flexing muscles enough; not stopping the hands firmly; incorrect rhythm when taking steps; moving the upper body along with the hips instead of using strict hip isolation; rotating the arms outward instead of inward toward the body; failing to bring the hand directly to the forehead due to improper arm path; lifting the arm straight up without the 'half t' trajectory; shooting the arm straight out from the chest; hyperextending or 'locking out' the elbow joint too hard; the teacher mentions that the student might try to move both legs, but only one is needed; doing the wrist twirl too narrowly
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: raise your hand beside your chest; turn your hand to your back; turn your hand back to the front; put your hand down; do it widely; add groove; twirl while stretching your left arm; cross your hands and move your feet; do twirl with both of your hands; clap your hands on your back; muscle lock; point to the sky
+Common mistakes the studied teachers name: doing the wrist twirl too narrowly; stiff movements; don't do twirls below your shoulders; the teacher mentions that the student might try to move both legs, but only one is needed; not stopping the hands firmly; incorrect rhythm when taking steps; moving the upper body along with the hips instead of using strict hip isolation; rotating the arms outward instead of inward toward the body; failing to bring the hand directly to the forehead due to improper arm path; lifting the arm straight up without the 'half t' trajectory; shooting the arm straight out from the chest; hyperextending or 'locking out' the elbow joint too hard
 
 Sources (7): https://en.wikipedia.org/wiki/Locking_(dance); https://www.wikidata.org/wiki/Q661609; https://es.wikipedia.org/wiki/Locking; https://fr.wikipedia.org/wiki/Locking; https://de.wikipedia.org/wiki/Locking_(Tanz); https://it.wikipedia.org/wiki/Locking_(danza); https://archive.org/details/ushanbornwithindependantmarseille

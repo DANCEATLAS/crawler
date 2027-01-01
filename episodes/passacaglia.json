@@ -2,7 +2,7 @@
  "slug": "passacaglia",
  "name": "passacaglia",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-11-30T23:14:32Z",
  "qc_score": 9.0,
  "status": "draft",
@@ -770,6 +770,9 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "uno dos tres cuatro",
+   "sin parar",
+   "y ahora de regreso",
    "un dos",
    "simple",
    "adelante",
@@ -777,10 +780,7 @@
    "giramos",
    "1 2 3 4",
    "derecha izquierda",
-   "adelante atrs",
-   "uno dos tres cuatro",
-   "sin parar",
-   "y ahora de regreso"
+   "adelante atrs"
   ],
   "common_mistakes": [
    "hacer los merengues"
@@ -793,6 +793,21 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Paso básico",
+    "counts": "8",
+    "description": "Marching in place with hip movement moving right and left."
+   },
+   {
+    "name": "Paseíllo",
+    "counts": "8",
+    "description": "Moving in a small circle to the right and left using basic steps."
+   },
+   {
+    "name": "Trenzado",
+    "counts": "3",
+    "description": "Crossing legs alternately behind and to the side."
+   },
    {
     "name": "Marcha Simple",
     "counts": "1-2",
@@ -827,21 +842,6 @@
     "name": "Va y ven",
     "counts": "1-2-3-4",
     "description": "Step moving legs forward and back with weight changes and optional turns."
-   },
-   {
-    "name": "Trenzado",
-    "counts": "1-2-3-4",
-    "description": "Tangled or crossed step performed with or without a hat prop."
-   },
-   {
-    "name": "Paso básico",
-    "counts": "8",
-    "description": "Marching in place with hip movement moving right and left."
-   },
-   {
-    "name": "Paseíllo",
-    "counts": "8",
-    "description": "Moving in a small circle to the right and left using basic steps."
    }
   ]
  },
@@ -867,6 +867,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "144f9122438f2b616842f271e96c76bfeb8b2169607c31cd5567e77dd3deb203",
+ "input_fingerprint": "ea7285f3b93f0b74ff57fd701df9b1815f3c7c28a05d9cbccbc83bffa042f476",
  "hero_checked": "pass"
 }

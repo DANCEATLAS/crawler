@@ -2,7 +2,7 @@
  "slug": "strathspey-scotland",
  "name": "Strathspey",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:45Z",
  "researched_at": "2026-12-16T20:30:19Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -316,8 +316,8 @@
      "duration_s": 60,
      "narration": [
       "Rushing the tempo; ignoring the dotted snap articulation; collapsing posture.",
-      "Teachers of this dance warn against: doing the hop too early before the end of the step",
-      "Teachers of this dance warn against: arm drooping while moving to the side"
+      "Teachers of this dance warn against: arm drooping while moving to the side",
+      "Teachers of this dance warn against: doing the hop too early before the end of the step"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -457,8 +457,8 @@
      "duration_s": 60,
      "narration": [
       "Rushing the tempo; ignoring the dotted snap articulation; collapsing posture.",
-      "Teachers of this dance warn against: doing the hop too early before the end of the step",
-      "Teachers of this dance warn against: arm drooping while moving to the side"
+      "Teachers of this dance warn against: arm drooping while moving to the side",
+      "Teachers of this dance warn against: doing the hop too early before the end of the step"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -599,8 +599,8 @@
      "duration_s": 60,
      "narration": [
       "Rushing the tempo; ignoring the dotted snap articulation; collapsing posture.",
-      "Teachers of this dance warn against: doing the hop too early before the end of the step",
-      "Teachers of this dance warn against: arm drooping while moving to the side"
+      "Teachers of this dance warn against: arm drooping while moving to the side",
+      "Teachers of this dance warn against: doing the hop too early before the end of the step"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -757,19 +757,19 @@
    "step close step hop",
    "set to your partner",
    "turn your partner",
-   "step close step through",
    "side behind side in front",
    "keep the foot turned out",
    "keep the arm stretched",
+   "step close step through",
+   "set to this corner",
+   "set to the second corner",
+   "dance and turn",
    "right hands across",
-   "left hands across",
-   "advance and retire",
-   "spring",
-   "side behind toe out"
+   "left hands across"
   ],
   "common_mistakes": [
-   "doing the hop too early before the end of the step",
-   "arm drooping while moving to the side"
+   "arm drooping while moving to the side",
+   "doing the hop too early before the end of the step"
   ],
   "segment_order": [
    "intro",
@@ -782,6 +782,16 @@
   ],
   "steps_as_taught": [
    {
+    "name": "Basic setting step",
+    "counts": "1-2-3-4",
+    "description": "A step-close-step-hop sequence with the foot turned out."
+   },
+   {
+    "name": "Highland Schottische step",
+    "counts": "1-2-3-4",
+    "description": "A side-behind-side-in front sequence with a hop on each step."
+   },
+   {
     "name": "Strathspey Travelling Step",
     "counts": "4/4",
     "description": "Step, close, step, through with a hop on the transition"
@@ -792,14 +802,14 @@
     "description": "Step, close, step, lift with hop in third position"
    },
    {
-    "name": "Basic setting step",
+    "name": "Setting",
     "counts": "1-2-3-4",
-    "description": "A step-close-step-hop sequence with the foot turned out."
+    "description": "A step performed in place, often involving a hop or a spring."
    },
    {
-    "name": "Highland Schottische step",
+    "name": "Reel of four",
     "counts": "1-2-3-4",
-    "description": "A side-behind-side-in front sequence with a hop on each step."
+    "description": "A figure where four dancers move in a pattern of interlocking loops."
    },
    {
     "name": "Setting",
@@ -820,16 +830,6 @@
     "name": "Advance and retire",
     "counts": "4 counts",
     "description": "Dancers move forward and then backward."
-   },
-   {
-    "name": "Rocking step",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "Springing onto working foot with the other foot coming up behind on the toe."
-   },
-   {
-    "name": "Setting step with extension and shake",
-    "counts": "1-2-3-4",
-    "description": "Side, behind, toe, and out with a partial to full extension shake."
    }
   ]
  },
@@ -850,6 +850,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "06fb4071fda70201ac82fb422cc64f8fd59d8aade807ffff8f1b4558268cf34d",
+ "input_fingerprint": "1aae7538b1082e852ae52947b7154fae5e5b16afa3090be1169f6d274e3f8415",
  "hero_checked": "pass"
 }

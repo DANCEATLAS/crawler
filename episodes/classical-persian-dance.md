@@ -1,6 +1,6 @@
 # Classical Persian Dance — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; notable figures; teaching steps written out
 
@@ -128,9 +128,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy or stomping footwork, which contradicts the core aesthetic of lightness
+NARRATION: Teachers of this dance warn against: not turning the foot out (turnout)
 NARRATION: Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ
 NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
-NARRATION: Teachers of this dance warn against: the teacher warns about the arm position when moving to the side
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -193,9 +193,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy or stomping footwork, which contradicts the core aesthetic of lightness
+NARRATION: Teachers of this dance warn against: not turning the foot out (turnout)
 NARRATION: Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ
 NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
-NARRATION: Teachers of this dance warn against: the teacher warns about the arm position when moving to the side
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -257,9 +257,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy or stomping footwork, which contradicts the core aesthetic of lightness
+NARRATION: Teachers of this dance warn against: not turning the foot out (turnout)
 NARRATION: Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ
 NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
-NARRATION: Teachers of this dance warn against: the teacher warns about the arm position when moving to the side
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -301,10 +301,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 7 tutorial(s) of this dance studied · videos studied: 7
+Basis: this dance. 8 tutorial(s) of this dance studied · videos studied: 8
 Counting: 1-2-3
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
-Cues: start with three needle moves to the side; take a big step with the opposite leg; twist your wrist from up to down; bring down the upper hand; brush up the other hand from your hip; try to kick your shoulders forward and backward; yek do se chahar; shooneh shooneh; zarbdar baz
-Common mistakes the studied teachers name: صادقانه بالا بردن دست بدون شکست مچ; صاف آوردن دست بالا; the teacher warns about the arm position when moving to the side; the teacher warns about the hand position when the arm is raised; moving hands in the same line; not keeping the chest facing forward; keeping the shoulder up while moving the hands; letting the knee bend when lifting the foot; bending the knee on the supporting leg incorrectly; not turning the foot out (turnout); خیلی دستامو پشت نمی برم; خیلی خمش نمی کنیم
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: yek do se chahar; shooneh shooneh; zarbdar baz; start with three needle moves to the side; take a big step with the opposite leg; twist your wrist from up to down; bring down the upper hand; brush up the other hand from your hip; try to kick your shoulders forward and backward
+Common mistakes the studied teachers name: not turning the foot out (turnout); صادقانه بالا بردن دست بدون شکست مچ; صاف آوردن دست بالا; lifting the soles of the feet off the floor during the hip movement; moving hands in the same line; not keeping the chest facing forward; keeping the shoulder up while moving the hands; خیلی دستامو پشت نمی برم; خیلی خمش نمی کنیم; letting the knee bend when lifting the foot; bending the knee on the supporting leg incorrectly; the teacher warns about the arm position when moving to the side
 
 Sources (2): https://en.wikipedia.org/wiki/Classical_Persian_dance; https://www.wikidata.org/wiki/Q6199945

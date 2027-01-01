@@ -1,0 +1,133 @@
+{
+ "slug": "reel-of-the-51st-highlanders",
+ "version": 4,
+ "fingerprint": "5f2f206116959f5d",
+ "asked_at": "2027-01-01T19:48:12Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Reel_of_the_51st_Highlanders",
+   "kind": "encyclopedia",
+   "chars": 1572
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Reel_of_the_51st_Division",
+   "kind": "encyclopedia",
+   "chars": 2761
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance was conceived by Lt. Jim Atkinson to symbolize Scotland and the Highland Division in adversity using a Saint Andrew's Cross formation.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_of_the_51st_Highlanders",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "German security service Abwehr intercepted Atkinson's letter containing dance instructions, believing it to be a military code.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_of_the_51st_Highlanders",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Atkinson was captured in 1940 with the 51st Highland Division and held as a prisoner of war in Germany.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_of_the_51st_Highlanders",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is often performed in sets consisting entirely of male dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_of_the_51st_Highlanders",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Reel_of_the_51st_Division",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Heute zählt er zu den populärsten schottischen Tänzen weltweit und wird von Frauen und Männern getanzt."
+    }
+   ]
+  },
+  {
+   "text": "The dance symbolically represents the Saltire flag and division emblem, danced by ten men to the melody of The Drunken Piper.",
+   "stands_on": "https://de.wikipedia.org/wiki/Reel_of_the_51st_Division",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rehearsals were conducted on the roof of the POW building by whistling the melody due to a lack of instruments.",
+   "stands_on": "https://de.wikipedia.org/wiki/Reel_of_the_51st_Division",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was officially premiered on Halloween 1941 at Oflag VI B in Dössel before Major General Victor Fortune.",
+   "stands_on": "https://de.wikipedia.org/wiki/Reel_of_the_51st_Division",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Although breaking standard rules, it was included in the official book of the Royal Scottish Country Dance Society (RSCDS).",
+   "stands_on": "https://de.wikipedia.org/wiki/Reel_of_the_51st_Division",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 1,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Reel_of_the_51st_Division",
+   "quote": "In diesem Tanz werden symbolisch das Saltire, die schottische Flagge, sowie das Emblem der Division dargestellt",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Reel_of_the_51st_Division",
+   "quote": "Da die Schrittfolge des Tanzes aber in bestimmten Kürzeln übermittelt wurde, vermutete die deutsche Abwehr, dass es sich dabei um einen verschlüsselten Geheimtext mit Spionage-Hintergrund handelte",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Reel_of_the_51st_Division",
+   "quote": "Während der Schlacht von Dünkirchen wurden im Juni 1940 rund 10.000 britische Soldaten, darunter viele Schotten der 51st (Highland) Division, von der deutschen Wehrmacht unter Generalmajor Erwin Rommel bei Saint-Valery-en-Caux gefangen geno",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Reel_of_the_51st_Highlanders",
+   "quote": "Atkinson's idea of a reel with a Saint Andrew's Cross in its key formation was intended to symbolise Scotland and the Highland Division, in adversity.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

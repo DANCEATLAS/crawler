@@ -1,6 +1,6 @@
 # Brazilian Zouk — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed)
 
@@ -139,8 +139,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leading head movements without proper neck support and axis control to prevent injury.
 NARRATION: Teachers of this dance warn against: using your heels instead of tiptoes on quick steps
+NARRATION: Teachers of this dance warn against: tapping instead of stepping
 NARRATION: Teachers of this dance warn against: lifting the arm up too high during the illusion
-NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping connection
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -210,8 +210,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leading head movements without proper neck support and axis control to prevent injury.
 NARRATION: Teachers of this dance warn against: using your heels instead of tiptoes on quick steps
+NARRATION: Teachers of this dance warn against: tapping instead of stepping
 NARRATION: Teachers of this dance warn against: lifting the arm up too high during the illusion
-NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping connection
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -280,8 +280,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leading head movements without proper neck support and axis control to prevent injury.
 NARRATION: Teachers of this dance warn against: using your heels instead of tiptoes on quick steps
+NARRATION: Teachers of this dance warn against: tapping instead of stepping
 NARRATION: Teachers of this dance warn against: lifting the arm up too high during the illusion
-NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping connection
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,7 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8 / 1-2-3-4-5-6-7-8 and
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: slow quick quick; impulse control ground; let it go; open lunge; simple turn; illusion; left leg without weight; always on uneven numbers; quick quick slow; step step
-Common mistakes the studied teachers name: using your heels instead of tiptoes on quick steps; lifting the arm up too high during the illusion; dropping the hand instead of keeping connection; leading the follower forward instead of sideways; tapping instead of stepping
+Cues: slow quick quick; impulse control ground; left leg without weight; always on uneven numbers; quick quick slow; step step; let it go; open lunge; simple turn; illusion
+Common mistakes the studied teachers name: using your heels instead of tiptoes on quick steps; tapping instead of stepping; lifting the arm up too high during the illusion; dropping the hand instead of keeping connection; leading the follower forward instead of sideways
 
 Sources (3): https://en.wikipedia.org/wiki/Brazilian_Zouk; https://www.wikidata.org/wiki/Q2735506; https://pt.wikipedia.org/wiki/Zouk_brasileiro

@@ -1,6 +1,6 @@
 # Waacking — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -141,9 +141,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression
+NARRATION: Teachers of this dance warn against: going outwards instead of staying close to the ears
 NARRATION: Teachers of this dance warn against: moving the head while performing the overhead move
 NARRATION: Teachers of this dance warn against: flexing the hands too much
-NARRATION: Teachers of this dance warn against: back should not be bent like that but should be nice and straight
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -214,9 +214,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression
+NARRATION: Teachers of this dance warn against: going outwards instead of staying close to the ears
 NARRATION: Teachers of this dance warn against: moving the head while performing the overhead move
 NARRATION: Teachers of this dance warn against: flexing the hands too much
-NARRATION: Teachers of this dance warn against: back should not be bent like that but should be nice and straight
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -284,9 +284,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression
+NARRATION: Teachers of this dance warn against: going outwards instead of staying close to the ears
 NARRATION: Teachers of this dance warn against: moving the head while performing the overhead move
 NARRATION: Teachers of this dance warn against: flexing the hands too much
-NARRATION: Teachers of this dance warn against: back should not be bent like that but should be nice and straight
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -333,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → half → full; repetitions per step: about 8
-Cues: hit the back of your shoulder; hit the back of your shoulders; keep your head still; keep your elbows fixed; keep your hands relaxed; roll it up; waack out; roll from your elbows; this video is mirrored for you to easily follow; pay attention in all the waacking drills; practice this a few times; down
-Common mistakes the studied teachers name: moving the head while performing the overhead move; flexing the hands too much; back should not be bent like that but should be nice and straight; going outwards instead of staying close to the ears
+Cues: hit the back of your shoulder; roll your arm up; touch your hand to the shoulder; push it away; hold the position; hit the points; from the start; hit the back of your shoulders; keep your head still; keep your elbows fixed; keep your hands relaxed; this video is mirrored for you to easily follow
+Common mistakes the studied teachers name: going outwards instead of staying close to the ears; moving the head while performing the overhead move; flexing the hands too much; back should not be bent like that but should be nice and straight
 
 Sources (5): https://en.wikipedia.org/wiki/Waacking; https://www.wikidata.org/wiki/Q2600651; https://fr.wikipedia.org/wiki/Waacking; https://pt.wikipedia.org/wiki/Whacking; https://de.wikipedia.org/wiki/Waacking

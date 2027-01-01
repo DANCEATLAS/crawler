@@ -1,8 +1,8 @@
 # Ukusina — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Ancestors
 NARRATION: This is Ukusina. Traditional.
-ON SCREEN: Hero video, first 10 seconds (3i4KnI4gNfg)
+ON SCREEN: Hero video, first 10 seconds (TzdRwv62ves)
 ON SCREEN: Title card: Ukusina · South Africa · Traditional
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers perform powerful kicks in any direction and stamp their feet 
 NARRATION: The dance is led by an induna who sets the pace.
 NARRATION: Dancers move in line or circular formations while keeping time with the music.
 NARRATION: Watch for Powerful kicks, Stamping.
-ON SCREEN: Hero video full screen, 30–45 s (3i4KnI4gNfg)
+ON SCREEN: Hero video full screen, 30–45 s (TzdRwv62ves)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Line or circular patterns
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -99,7 +99,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '3i4KnI4gNfg', 'checked_by_vision_model': False, 'title': 'Zulu Maidens Traditional dance -  part 2 | ingoma yezintombi | ukugida/ukusina, amaculo.'}
+Hero video: {'youtube_id': 'TzdRwv62ves', 'checked_by_vision_model': True, 'title': 'The Traditional Zulu Dance “Ukusina”'}
 Images: 1 licensed — Vulane Mthembu / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Intricate beadwork, Animal skin skirts, Feathered headpieces, Circular dance formations

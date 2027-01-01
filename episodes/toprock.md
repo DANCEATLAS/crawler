@@ -1,6 +1,6 @@
 # Toprock — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
@@ -73,7 +73,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Indian Step: A foundational step derived from tribal dance movements.
 NARRATION: Salsa Step: A step incorporating rhythmic patterns from salsa.
-NARRATION: Count it: 1-2-3-4 / 1-and-2-and-3-and-4.
+NARRATION: Count it: 1-and-2-and-3-and-4-and.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -100,7 +100,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-and-2-and-3-and-4.
+NARRATION: Count: 1-and-2-and-3-and-4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -114,14 +114,14 @@ NARRATION: Footwork from the sources: Intricate footwork including steps like th
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-and-2-and-3-and-4 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Cross Over: A step involving crossing the legs while pivoting on one foot.
 NARRATION: Step 4: Bronx Step: A localized variation of standing footwork.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-and-2-and-3-and-4 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -137,7 +137,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-and-2-and-3-and-4.
+NARRATION: Count-in: 1-and-2-and-3-and-4-and.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -166,7 +166,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-and-2-and-3-and-4.
+NARRATION: Count: 1-and-2-and-3-and-4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -178,7 +178,7 @@ NARRATION: Step 1: Kick Step: A movement involving rhythmic leg extensions.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-and-2-and-3-and-4 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Indian Step: A base step derived from the running/dance typical of some Indian tribes.
@@ -186,7 +186,7 @@ NARRATION: Crazy Rock: A fusion of a Salsa side step and a Salsa back step with 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-and-2-and-3-and-4 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -202,7 +202,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-and-2-and-3-and-4.
+NARRATION: Count-in: 1-and-2-and-3-and-4-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance, typically used to enter the dance space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -231,7 +231,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-and-2-and-3-and-4.
+NARRATION: Count: 1-and-2-and-3-and-4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -244,7 +244,7 @@ NARRATION: Step 2: Kick Step: A movement involving rhythmic leg extensions.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-and-2-and-3-and-4 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Indian Step: A base step derived from the running/dance typical of some Indian tribes.
@@ -252,7 +252,7 @@ NARRATION: Crazy Rock: A fusion of a Salsa side step and a Salsa back step with 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-and-2-and-3-and-4 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -268,7 +268,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-and-2-and-3-and-4.
+NARRATION: Count-in: 1-and-2-and-3-and-4-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance, typically used to enter the dance space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -306,8 +306,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4 / 1-and-2-and-3-and-4
+Counting: 1-and-2-and-3-and-4-and
 Demonstration: views used by most teachers: front, side, overhead; tempo progression: slow → full
-Cues: out 1 in 2; 1-and-2-and; eat the food throw it away; good job; one and two and three and four and; ready go
+Cues: good job; one and two and three and four and; ready go; out 1 in 2; 1-and-2-and; eat the food throw it away
 
 Sources (5): https://en.wikipedia.org/wiki/Toprock; https://www.wikidata.org/wiki/Q3993542; https://fr.wikipedia.org/wiki/Toprock; https://pt.wikipedia.org/wiki/Toprock; https://it.wikipedia.org/wiki/Toprock

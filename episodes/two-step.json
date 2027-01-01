@@ -2,7 +2,7 @@
  "slug": "two-step",
  "name": "Two-step",
  "pack_version": "e2",
- "built_at": "2026-12-29T18:27:20Z",
+ "built_at": "2027-01-01T18:47:45Z",
  "researched_at": "2026-12-15T07:06:11Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -316,9 +316,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: going outside instead of inside when leading turns",
-      "Teachers of this dance warn against: going behind the partner instead of through where the partner is at",
-      "Teachers of this dance warn against: stepping on partner's toes"
+      "Teachers of this dance warn against: stepping on partner's toes",
+      "Teachers of this dance warn against: wobbling back and forth",
+      "Teachers of this dance warn against: leaning down on partner's arm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -458,9 +458,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: going outside instead of inside when leading turns",
-      "Teachers of this dance warn against: going behind the partner instead of through where the partner is at",
-      "Teachers of this dance warn against: stepping on partner's toes"
+      "Teachers of this dance warn against: stepping on partner's toes",
+      "Teachers of this dance warn against: wobbling back and forth",
+      "Teachers of this dance warn against: leaning down on partner's arm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -601,9 +601,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: going outside instead of inside when leading turns",
-      "Teachers of this dance warn against: going behind the partner instead of through where the partner is at",
-      "Teachers of this dance warn against: stepping on partner's toes"
+      "Teachers of this dance warn against: stepping on partner's toes",
+      "Teachers of this dance warn against: wobbling back and forth",
+      "Teachers of this dance warn against: leaning down on partner's arm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -759,17 +759,17 @@
   ],
   "cues": [
    "quick quick slow slow",
-   "raise your hand like checking your watch",
-   "step right at the leader's belt buckle",
    "don't wobble back and forth",
-   "stay straight in your window"
+   "stay straight in your window",
+   "raise your hand like checking your watch",
+   "step right at the leader's belt buckle"
   ],
   "common_mistakes": [
-   "going outside instead of inside when leading turns",
-   "going behind the partner instead of through where the partner is at",
    "stepping on partner's toes",
    "wobbling back and forth",
-   "leaning down on partner's arm"
+   "leaning down on partner's arm",
+   "going outside instead of inside when leading turns",
+   "going behind the partner instead of through where the partner is at"
   ],
   "segment_order": [
    "intro",
@@ -777,6 +777,16 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Basic Step",
+    "counts": "quick-quick-slow-slow",
+    "description": "Four walking steps in quick-quick-slow-slow rhythm."
+   },
+   {
+    "name": "Promenade",
+    "counts": "quick-quick-slow-slow",
+    "description": "Traveling variation in frame on a diagonal."
+   },
    {
     "name": "The Basket Whip",
     "counts": "quick-quick-slow-slow",
@@ -801,16 +811,6 @@
     "name": "The Belt Loop Weave",
     "counts": "quick-quick-slow-slow",
     "description": "A weave pattern utilizing whip and belt loop hand positions."
-   },
-   {
-    "name": "Basic Step",
-    "counts": "quick-quick-slow-slow",
-    "description": "Four walking steps in quick-quick-slow-slow rhythm."
-   },
-   {
-    "name": "Promenade",
-    "counts": "quick-quick-slow-slow",
-    "description": "Traveling variation in frame on a diagonal."
    }
   ]
  },
@@ -837,6 +837,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9afbe01982a4913183b13c5544366cd4acc7c52a6802bdf4206acd5e32a45685",
+ "input_fingerprint": "59be0e13ce65f5b07cc92cd5fdf713553d62d034caca8c102e306cb6421f33c0",
  "hero_checked": null
 }

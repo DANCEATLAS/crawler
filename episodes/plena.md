@@ -1,6 +1,6 @@
 # Plena — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step to the 2/4 pulse of the panderetas
 NARRATION: Maintain a social couple formation
-NARRATION: Count it: 1-2 / 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 1-1-2 / 1-1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2 / 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 1-1-2 / 1-1-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,14 +125,14 @@ NARRATION: Footwork from the sources: Simple rhythmic stepping following the 2/4
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Engage in call-and-response singing while moving
 NARRATION: Step 4: Incorporate rhythmic clapping with the audience
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,13 +144,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.
-NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 NARRATION: Teachers of this dance warn against: the teacher advises beginners to use a basic step in between to avoid mistakes
+NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-1-2 / 1-1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2 / 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 1-1-2 / 1-1-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,7 +194,7 @@ NARRATION: Step 2: Maintain a social couple formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Engage in call-and-response singing while moving
@@ -203,7 +203,7 @@ NARRATION: The Periodico Step: A rhythmic walking step used while singing or lis
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,13 +215,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.
-NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 NARRATION: Teachers of this dance warn against: the teacher advises beginners to use a basic step in between to avoid mistakes
+NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-1-2 / 1-1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving within a social space; often circular or informal
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2 / 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 1-1-2 / 1-1-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,14 +265,14 @@ NARRATION: Step 2: Incorporate rhythmic clapping with the audience
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Periodico Step: A rhythmic walking step used while singing or listening to the narrative verses
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,13 +284,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.
-NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 NARRATION: Teachers of this dance warn against: the teacher advises beginners to use a basic step in between to avoid mistakes
+NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-1-2 / 1-1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving within a social space; often circular or informal
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2 / 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror, overhead; tempo progression: slow → full; repetitions per step: about 4
-Cues: un dos; abre cierra; al frente atrs; 1-1-1-2; 1-1-cruce; contar en nuestra mente; arriba la msica
-Common mistakes the studied teachers name: stiff legs (the teacher advises keeping a slight bend in the knees); the teacher advises beginners to use a basic step in between to avoid mistakes
+Counting: 1-1-2 / 1-1-2-3
+Demonstration: views used by most teachers: front, overhead, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: contar en nuestra mente; arriba la msica; 1-1-1-2; 1-1-cruce; un dos; abre cierra; al frente atrs
+Common mistakes the studied teachers name: the teacher advises beginners to use a basic step in between to avoid mistakes; stiff legs (the teacher advises keeping a slight bend in the knees)
 
 Sources (6): https://en.wikipedia.org/wiki/Plena; https://www.wikidata.org/wiki/Q2715398; https://es.wikipedia.org/wiki/Plena_(Puerto_Rico); https://fr.wikipedia.org/wiki/Plena; https://pt.wikipedia.org/wiki/Plena; https://it.wikipedia.org/wiki/Plena

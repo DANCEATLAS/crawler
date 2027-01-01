@@ -1,0 +1,129 @@
+{
+ "slug": "tajaraste",
+ "version": 4,
+ "fingerprint": "62c331e4ef1fab44",
+ "asked_at": "2027-01-01T18:57:35Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tajaraste",
+   "kind": "encyclopedia",
+   "chars": 892
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Tajaraste",
+   "kind": "encyclopedia",
+   "chars": 619
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance is specific to the islands of Tenerife and La Gomera.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tajaraste",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm is upbeat, happy, and syncopated.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tajaraste",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is performed with tambourines, drums, and chácaras.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tajaraste",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tajaraste",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "se baila por parejas al son de un pandero o de un tambor y chácaras."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance reached European courts in the 16th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tajaraste",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tajaraste",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Llegó a estar presente en las cortes europeas en el siglo XVI"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name and origins are linked to Berber/Amazigh culture.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tajaraste",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The choreography varies depending on the island of origin.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tajaraste",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tajaraste",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El baile es colectivo y su coreografía cambia en función de la isla de procedencia."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Tajaraste",
+   "quote": "El tajaraste es una música y una danza colectiva típica de las Islas Canarias, especialmente extendido en las islas de Tenerife y La Gomera",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Tajaraste",
+   "quote": "Con carácter alegre y sincopado, se baila por parejas al son de un pandero o de un tambor y chácaras.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Tajaraste",
+   "quote": "Tajaraste (From Berber TAJARAST) is combined music and dance typical of the Canary Islands, Spain.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

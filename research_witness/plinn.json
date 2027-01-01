@@ -1,0 +1,96 @@
+{
+ "slug": "plinn",
+ "version": 4,
+ "fingerprint": "4b82e86aa46a8ca6",
+ "asked_at": "2027-01-01T18:55:27Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pop_Plinn",
+   "kind": "encyclopedia",
+   "chars": 1503
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pop_Plinn",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Plinn dance originates from the Pays Fañch region.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pop_Plinn",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by its speed and the execution of two small jumps while holding neighbors' arms.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pop_Plinn",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Pop_Plinn",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The \"Dañs Plinn\" is a fast and physical dance where the dancer makes two small jumps by holding the arm of his neighbors."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers may enter a 'tribal trance' by repeating the same rhythm for hours.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pop_Plinn",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Alan Stivell transformed the traditional air into a pop song in 1971.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pop_Plinn",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Stivell alternated between dancing and playing the biniou.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pop_Plinn",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features pentatonic themes.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pop_Plinn",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,6 +1,6 @@
 # Kizomba — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -121,7 +121,7 @@ NEEDS: tempo
 NARRATION: Step 1: 2-tempo basic (marqua): Step side left, tap/close right foot; step side right, tap/close left foot
 NARRATION: Step 2: 3-tempo basic: Step side, step back/in place, tap/close feet maintaining smooth torso transfer
 NARRATION: Footwork from the sources: Grounded gliding steps executed on odd counts (3 or 5 tempos) or basic 2-tempo transfers; heels touch floor smoothly with subtle weight shifts
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -143,9 +143,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff upper body frame, forced arm pulling, excessive tightness in closed embrace, and mixing acrobatic semba tricks into intimate kizomba social space
-NARRATION: Teachers of this dance warn against: bringing your heels up
-NARRATION: Teachers of this dance warn against: bringing the balls of your feet up
-NARRATION: Teachers of this dance warn against: pushing your bum out
+NARRATION: Teachers of this dance warn against: lifting the foot too high off the ground
+NARRATION: Teachers of this dance warn against: using hips to go down instead of using feet and knees to go up
+NARRATION: Teachers of this dance warn against: tilting the pelvis forward and backward
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -191,7 +191,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vírgula: Executed quarter turns with weight transfers and syncopated tap (marqua) to achieve half or full rotations
 NARRATION: Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -214,9 +214,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff upper body frame, forced arm pulling, excessive tightness in closed embrace, and mixing acrobatic semba tricks into intimate kizomba social space
-NARRATION: Teachers of this dance warn against: bringing your heels up
-NARRATION: Teachers of this dance warn against: bringing the balls of your feet up
-NARRATION: Teachers of this dance warn against: pushing your bum out
+NARRATION: Teachers of this dance warn against: lifting the foot too high off the ground
+NARRATION: Teachers of this dance warn against: using hips to go down instead of using feet and knees to go up
+NARRATION: Teachers of this dance warn against: tilting the pelvis forward and backward
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -262,7 +262,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vírgula: Executed quarter turns with weight transfers and syncopated tap (marqua) to achieve half or full rotations
 NARRATION: Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -285,9 +285,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff upper body frame, forced arm pulling, excessive tightness in closed embrace, and mixing acrobatic semba tricks into intimate kizomba social space
-NARRATION: Teachers of this dance warn against: bringing your heels up
-NARRATION: Teachers of this dance warn against: bringing the balls of your feet up
-NARRATION: Teachers of this dance warn against: pushing your bum out
+NARRATION: Teachers of this dance warn against: lifting the foot too high off the ground
+NARRATION: Teachers of this dance warn against: using hips to go down instead of using feet and knees to go up
+NARRATION: Teachers of this dance warn against: tilting the pelvis forward and backward
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -331,10 +331,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 9 tutorial(s) of this dance studied · videos studied: 9
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: relax one leg; weight on the ball of your foot; keep your body in a neutral position; take every single step
-Common mistakes the studied teachers name: bringing your heels up; bringing the balls of your feet up; pushing your bum out; pushing your body parts to the side; pushing forward
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: point forward; push your hip up; open; keep your torso and your shoulders nice and level; lift our foot slightly off the ground before we step; bend one knee because when i bend one knee my hips naturally tilt; relax the hip down; shift your weight; hip forward; and point come back and keep going; let's try this with music; basic 2
+Common mistakes the studied teachers name: lifting the foot too high off the ground; using hips to go down instead of using feet and knees to go up; tilting the pelvis forward and backward; bending the knee or bringing the heel up; pelvic tilt; moving hips out to the side or front and back; doing circles left and right on the dance floor all the time; forgetting the arm movement; putting weight on the forward step; stepping with stiff hips instead of relaxing down and moving hips; bringing your heels up; bringing the balls of your feet up
 
 Sources (6): https://en.wikipedia.org/wiki/Kizomba; https://www.wikidata.org/wiki/Q1597549; https://pt.wikipedia.org/wiki/Kizomba; https://es.wikipedia.org/wiki/Kizomba; https://fr.wikipedia.org/wiki/Kizomba; https://de.wikipedia.org/wiki/Kizomba

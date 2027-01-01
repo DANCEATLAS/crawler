@@ -1,0 +1,96 @@
+{
+ "slug": "yowlah",
+ "version": 4,
+ "fingerprint": "a4ac6e5b2af19d9b",
+ "asked_at": "2027-01-01T18:58:17Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Yowlah",
+   "kind": "encyclopedia",
+   "chars": 3831
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Yowlah",
+   "kind": "encyclopedia",
+   "chars": 2482
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The yowlah is a weapon dance of the United Arab Emirates and Oman, traditionally performed during weddings, celebrations, and other events.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The yowlah originated as a Bedouin war dance where men would spin rifles after victory in a battle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The yowlah is recorded (as al-ayyala) on UNESCO's Representative List of Intangible Cultural Heritage Items of Humanity in November 2014.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The largest yowlah dance as of 2019 took place in Fujairah on 26 November 2010, with 285 participants.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The yowlah is performed by men who wear a white dishdasha and hop from one foot to the other while brandishing sticks.",
+   "stands_on": "https://it.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the United Arab Emirates, girls wearing traditional dresses stand at the front, tossing their long hair from side to side.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Yowlah",
+   "quote": "Nel 2014 è stata iscritta nella lista rappresentativa del patrimonio culturale immateriale dell'umanità dell'UNESCO.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": "not asked: it did not answer earlier in this run",
+  "hal": 0,
+  "eric": 0
+ }
+}

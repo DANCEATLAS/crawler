@@ -1,6 +1,6 @@
 # Balboa — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -117,7 +117,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: 1-2: Weight shift back and side
 NARRATION: Step 2: 3-4: Tap or hold
 NARRATION: Footwork from the sources: Shuffle or slide, 8-count structure
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -139,9 +139,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
-NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
-NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
-NARRATION: Teachers of this dance warn against: keeping pulse too big
+NARRATION: Teachers of this dance warn against: lifting the foot right off the ground
+NARRATION: Teachers of this dance warn against: trying to dance on tippy toes
+NARRATION: Teachers of this dance warn against: stopping stationary
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -186,7 +186,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: 1-2: Weight shift back and side
 NARRATION: Step 2: 3-4: Tap or hold
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -211,9 +211,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
-NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
-NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
-NARRATION: Teachers of this dance warn against: keeping pulse too big
+NARRATION: Teachers of this dance warn against: lifting the foot right off the ground
+NARRATION: Teachers of this dance warn against: trying to dance on tippy toes
+NARRATION: Teachers of this dance warn against: stopping stationary
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -258,7 +258,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: 5-6: Weight shift forward
 NARRATION: Step 2: 7-8: Tap or hold
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -280,9 +280,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
-NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
-NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
-NARRATION: Teachers of this dance warn against: keeping pulse too big
+NARRATION: Teachers of this dance warn against: lifting the foot right off the ground
+NARRATION: Teachers of this dance warn against: trying to dance on tippy toes
+NARRATION: Teachers of this dance warn against: stopping stationary
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,10 +326,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 11 tutorial(s) of this dance studied · videos studied: 11
+Basis: this dance. 18 tutorial(s) of this dance studied · videos studied: 18
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: quick quick slow; rock step hold step; step step hold step; hold step; 7-8 foot always left ladies right guys; quick quick hold; step step hold; tap and kick; step step down; tick tock; 1 2 3 5 6 7; up-down
-Common mistakes the studied teachers name: not starting the direction change with the hold step; starting walking with feet instead of leaning with the upper body/head; keeping pulse too big; not keeping arms relaxed; not absorbing the floor to create the slow; allowing the follower's elbow to slide up high onto the leader's shoulder, which breaks the rotational connection; using force instead of technique; crossing the line with the hand; doing large steps; rock steps instead of core movement; blocking the follower; letting the connecting hand wander too far or acting like an axe
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: quick quick slow; stretch; out and in; stretch release; step step slide slide; pulse and flow; quick quick hold; step step hold; tap and kick; kick; tap; swing
+Common mistakes the studied teachers name: lifting the foot right off the ground; trying to dance on tippy toes; stopping stationary; keeping pulse too big; not keeping arms relaxed; allowing the follower's elbow to slide up high onto the leader's shoulder, which breaks the rotational connection; getting to the end point and being hard stretch; dead stopping the upper body movement; not starting the direction change with the hold step; starting walking with feet instead of leaning with the upper body/head; letting the connecting hand wander too far or acting like an axe; not traveling enough as a follower
 
 Sources (8): https://en.wikipedia.org/wiki/Balboa_(dance); https://www.wikidata.org/wiki/Q804690; https://es.wikipedia.org/wiki/Balboa_(baile); https://fr.wikipedia.org/wiki/Balboa_(danse); https://pt.wikipedia.org/wiki/Balboa_(dança); https://de.wikipedia.org/wiki/Balboa_(Tanz); https://archive.org/details/stankentonthisis00spar; https://archive.org/details/NPTG19360929

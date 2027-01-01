@@ -1,6 +1,6 @@
 # Azonto — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -330,7 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher does not use a formal counting scheme, instead u
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: step and tap; reach and pull; push down; right left; lean back; lift your heel off the ground; don't forget to twist your feet guys; punch down
+Cues: lift your heel off the ground; don't forget to twist your feet guys; punch down; step and tap; reach and pull; push down; right left; lean back
 Common mistakes the studied teachers name: standing up straight while doing the twist
 
 Sources (3): https://en.wikipedia.org/wiki/Azonto; https://www.wikidata.org/wiki/Q4832826; https://fr.wikipedia.org/wiki/Azonto

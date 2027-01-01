@@ -5126,8 +5126,8 @@
   "history": []
  },
  "angama": {
-  "checked_at": "2026-12-16T05:53:32Z",
-  "hero": "4u4vzvaQ36c",
+  "checked_at": "2027-01-01T18:05:08Z",
+  "hero": "O0GE11Izca4",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -5149,21 +5149,21 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 6
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 4,
+   "people_count": 5,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "The video shows a modern stage dance performance, not the traditional Japanese Angama dance."
+   "quality": 6,
+   "reason": "Video shows ladies performing a comedy dance in Perth, unrelated to Angama of Japan."
   },
   "history": [],
   "remove_from_db": false
@@ -25326,10 +25326,11 @@
   "history": []
  },
  "bossa-nova": {
-  "checked_at": "2026-12-15T07:31:10Z",
-  "hero": "mstoVRRhGd4",
+  "checked_at": "2027-01-01T18:05:24Z",
+  "hero": "01kRxGCiJqE",
   "verdict": "fail",
   "hard_fail": [
+   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -25342,28 +25343,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
+   "dance_visible": false,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 6,
+   "dance_visible": false,
+   "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Bossa Nova is a music genre, not a dance; dancers perform Latin choreography at a salsa festival."
+   "quality": 7,
+   "reason": "Instructional dance video showing instructors in a studio, but not demonstrating the dance."
   },
   "history": [],
   "remove_from_db": false
@@ -44567,13 +44568,13 @@
   "history": []
  },
  "classical-indian-dance": {
-  "checked_at": "2026-11-14T17:38:12Z",
-  "hero": "mFQip4yUPJk",
-  "verdict": "fail",
-  "hard_fail": [
-   "looks_like_dance"
+  "checked_at": "2027-01-01T18:07:56Z",
+  "hero": "THXy7orjLO4",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "named"
   ],
-  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -44582,32 +44583,31 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": true,
+   "named": false,
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 9
+   "looks_like_dance": true,
+   "vision_quality": 10
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 8,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
-   "traditional_or_authentic_context": false,
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 9,
-   "reason": "High-quality studio dance video featuring choreography, though it is a modern fusion style rather than traditional Indian dance."
+   "looks_like_named_dance": "yes",
+   "quality": 10,
+   "reason": "A dancer in traditional Indian classical attire is performing a characteristic pose in a museum setting."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "dai-peacock-dance": {
   "checked_at": "2026-11-14T17:38:13Z",
@@ -52710,13 +52710,13 @@
   "history": []
  },
  "ukusina": {
-  "checked_at": "2026-11-17T20:56:50Z",
-  "hero": "3i4KnI4gNfg",
-  "verdict": "fail",
-  "hard_fail": [
-   "dance_visible"
+  "checked_at": "2027-01-01T18:05:45Z",
+  "hero": "TzdRwv62ves",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "not_vertical"
   ],
-  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -52726,31 +52726,30 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": true,
-   "vision_quality": 7
+   "vision_quality": 8
   },
   "vision": {
-   "dance_visible": false,
+   "dance_visible": true,
    "people_count": 10,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
+   "vertical_phone_video": true,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 7,
-   "reason": "Collage of Zulu maidens in traditional attire, posing rather than actively dancing."
+   "quality": 8,
+   "reason": "Young woman performing Zulu dance in authentic setting."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "waacking": {
   "checked_at": "2026-11-17T20:56:53Z",
@@ -68288,13 +68287,17 @@
   "history": []
  },
  "hungarian-dance": {
-  "checked_at": "2026-12-10T01:21:56Z",
-  "hero": "BRbt4s9aU40",
+  "checked_at": "2027-01-01T18:05:50Z",
+  "hero": "BFZfozntSbg",
   "verdict": "fail",
   "hard_fail": [
-   "not_poster"
+   "dance_visible",
+   "not_poster",
+   "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_talking_head"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -68304,28 +68307,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
+   "dance_visible": false,
+   "not_talking_head": false,
    "not_poster": false,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 8
+   "looks_like_dance": false,
+   "vision_quality": 3
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 10,
-   "talking_head": false,
+   "dance_visible": false,
+   "people_count": 1,
+   "talking_head": true,
    "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
-   "traditional_or_authentic_context": true,
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "yes",
-   "quality": 8,
-   "reason": "Professional collage showing Hungarian folk dancers in traditional costumes and a host."
+   "looks_like_named_dance": "no",
+   "quality": 3,
+   "reason": "Reaction video thumbnail showing a reactor and an orchestra, not the actual Hungarian dance."
   },
   "history": [],
   "remove_from_db": false
@@ -71294,20 +71297,18 @@
   "history": []
  },
  "turkey-dance": {
-  "checked_at": "2026-12-16T21:02:20Z",
-  "hero": "9sGAX41Pl9M",
+  "checked_at": "2027-01-01T18:06:03Z",
+  "hero": "BXxL1RaLGF0",
   "verdict": "fail",
   "hard_fail": [
-   "not_another_dance"
+   "looks_like_dance"
   ],
-  "soft_fail": [
-   "hd"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": false,
+   "hd": true,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
@@ -71318,24 +71319,22 @@
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 6,
-   "not_another_dance": false,
-   "another_thing_of_the_name": "Zuni Turkey Dance performed by Cellicion Zuni Dancers"
+   "looks_like_dance": false,
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 4,
+   "people_count": 3,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": true,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "unsure",
-   "quality": 6,
-   "reason": "Native dancers performing indoors, but specific Caddo Turkey Dance authenticity is unclear from the thumbnail."
+   "looks_like_named_dance": "no",
+   "quality": 8,
+   "reason": "Kids Thanksgiving brain break video, not the authentic Caddo Turkey Dance."
   },
   "history": [],
   "remove_from_db": false
@@ -71765,47 +71764,48 @@
   "remove_from_db": false
  },
  "baishou-dance": {
-  "checked_at": "2026-12-14T03:33:07Z",
-  "hero": "Sj3MIdO1pw0",
+  "checked_at": "2027-01-01T18:05:58Z",
+  "hero": "W0Co0CFzEJE",
   "verdict": "fail",
   "hard_fail": [
-   "not_poster"
+   "dance_visible",
+   "looks_like_dance"
   ],
   "soft_fail": [
-   "hd",
-   "camera_ok"
+   "named",
+   "not_vertical"
   ],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": false,
+   "hd": true,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": true,
-   "dance_visible": true,
+   "named": false,
+   "dance_visible": false,
    "not_talking_head": true,
-   "not_poster": false,
-   "not_vertical": true,
-   "camera_ok": false,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": true,
    "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 4
+   "looks_like_dance": false,
+   "vision_quality": 5
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 6,
+   "dance_visible": false,
+   "people_count": 0,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "shaky_or_blurry",
-   "traditional_or_authentic_context": true,
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "yes",
-   "quality": 4,
-   "reason": "The thumbnail shows a group performing a traditional Tujia-style dance in a cultural setting."
+   "looks_like_named_dance": "no",
+   "quality": 5,
+   "reason": "Thumbnail shows a humanoid robot dancing instead of human dancers performing the traditional Baishou Dance."
   },
   "history": [],
   "remove_from_db": false
@@ -74697,44 +74697,45 @@
   "history": []
  },
  "language-dance-and-music-of-the-garifuna": {
-  "checked_at": "2026-12-16T05:59:14Z",
-  "hero": "N4u2RMRw2j4",
+  "checked_at": "2027-01-01T18:06:23Z",
+  "hero": "3LpyHtlbzLU",
   "verdict": "fail",
-  "hard_fail": [
-   "dance_visible"
+  "hard_fail": [],
+  "soft_fail": [
+   "hd",
+   "camera_ok"
   ],
-  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": true,
+   "hd": false,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
-   "camera_ok": true,
+   "camera_ok": false,
    "safe": true,
    "looks_like_dance": true,
-   "vision_quality": 6
+   "vision_quality": 5
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 3,
+   "dance_visible": true,
+   "people_count": 10,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "shaky_or_blurry",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 6,
-   "reason": "Garifuna musicians with traditional drums and attire at a cultural demonstration."
+   "quality": 5,
+   "reason": "Traditional Garifuna gathering with drums and dancing."
   },
   "history": [],
   "remove_from_db": false
@@ -78120,6 +78121,398 @@
    "looks_like_named_dance": "yes",
    "quality": 8,
    "reason": "The thumbnail shows two dancers in traditional Caucasian attire performing a dance consistent with the described style."
+  },
+  "history": []
+ },
+ "eisa-dance": {
+  "checked_at": "2027-01-01T18:06:31Z",
+  "hero": "KigP1z8m11k",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 5,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "Performers in traditional attire dancing with drums outdoors."
+  },
+  "history": []
+ },
+ "kebagh-dance": {
+  "checked_at": "2027-01-01T18:06:39Z",
+  "hero": "M3t_5J8kJvw",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 9,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Traditional Kebagh dance performance outdoors with dancers in authentic costumes."
+  },
+  "history": []
+ },
+ "banjar-mask-dance": {
+  "checked_at": "2027-01-01T18:06:44Z",
+  "hero": "fhx-fCcu-4E",
+  "verdict": "fail",
+  "hard_fail": [
+   "dance_visible",
+   "not_poster",
+   "looks_like_dance"
+  ],
+  "soft_fail": [
+   "named"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": false,
+   "dance_visible": false,
+   "not_talking_head": true,
+   "not_poster": false,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 4
+  },
+  "vision": {
+   "dance_visible": false,
+   "people_count": 15,
+   "talking_head": false,
+   "text_poster_or_graphic": true,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "no",
+   "quality": 4,
+   "reason": "Thumbnail shows a festival in Kullu Manali, India, not the Indonesian Banjar mask dance."
+  },
+  "history": [],
+  "remove_from_db": false
+ },
+ "dance-in-sri-lanka": {
+  "checked_at": "2027-01-01T18:06:52Z",
+  "hero": "LjL2VlfftfU",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "named"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": false,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 3,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "Traditional Sri Lankan dancers in authentic costume performing a dance pose."
+  },
+  "history": []
+ },
+ "maya-dance": {
+  "checked_at": "2027-01-01T18:06:57Z",
+  "hero": "FkO71VtqWzU",
+  "verdict": "fail",
+  "hard_fail": [
+   "looks_like_dance"
+  ],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 6
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 2,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "no",
+   "quality": 6,
+   "reason": "Thumbnail shows a television dance performance from Bigg Boss Tamil, unrelated to Maya dance."
+  },
+  "history": [],
+  "remove_from_db": false
+ },
+ "mayan-deer-dance": {
+  "checked_at": "2027-01-01T18:07:17Z",
+  "hero": "g4hG7py2Eac",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 8,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Shows performers in traditional deer dance costume outdoors in Guatemala."
+  },
+  "history": []
+ },
+ "nayadikali": {
+  "checked_at": "2027-01-01T18:07:26Z",
+  "hero": "vFjYlg90Rrk",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 5
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 1,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 5,
+   "reason": "Performer in traditional Nayadikali costume and setting."
+  },
+  "history": []
+ },
+ "poorakkali": {
+  "checked_at": "2027-01-01T18:07:31Z",
+  "hero": "pOQwCn5jSTg",
+  "verdict": "pass",
+  "hard_fail": [
+   "not_poster"
+  ],
+  "soft_fail": [
+   "camera_ok"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 18,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Men performing the traditional Poorakkali circle dance around a sacred lamp outdoors."
+  },
+  "history": [
+   {
+    "replaced": "7R8YBz4qlxE",
+    "with": "pOQwCn5jSTg",
+    "at": "2027-01-01T18:07:39Z",
+    "reason": [
+     "not_poster"
+    ]
+   }
+  ],
+  "replaced_from": "7R8YBz4qlxE"
+ },
+ "yup-ik-dance": {
+  "checked_at": "2027-01-01T18:07:47Z",
+  "hero": "beU485Bxqxs",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "named"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": false,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 3,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "Child performing traditional Yup'ik dance holding dance fans and wearing cultural regalia."
   },
   "history": []
  }

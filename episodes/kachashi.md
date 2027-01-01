@@ -1,6 +1,6 @@
 # kachāshī — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
@@ -80,7 +80,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Assume a slight bow-legged stance with knees relaxed.
 NARRATION: Raise both hands above head level.
-NARRATION: Count it: 1-2-3-4 / 1-2 / right-left.
+NARRATION: Count it: seeno start / 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-2 / right-left. The meter is 2/4 or 4/4.
+NARRATION: Count: seeno start / 1-2-3-4. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rapid, driving eighth-note plucking on the sanshin with steady drum pulses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,14 +123,14 @@ NARRATION: Footwork from the sources: Alternately lifting and lowering the feet 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
+COUNTS: seeno start / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: For men, curl hands into fists; for women, keep palms flat.
 NARRATION: Step 4: Move hands in an alternating elliptical motion, one pushing out and up, the other pulling in and down.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
+COUNTS: seeno start / 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +148,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-2 / right-left.
+NARRATION: Count-in: seeno start / 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-2 / right-left. The meter is 2/4 or 4/4.
+NARRATION: Count: seeno start / 1-2-3-4. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rapid, driving eighth-note plucking on the sanshin with steady drum pulses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,14 +191,14 @@ NARRATION: Step 1: Step rhythmically by lifting and lowering feet in place to th
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
+COUNTS: seeno start / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Stirring Motion: Alternating elliptical hand movements mimicking the act of mixing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
+COUNTS: seeno start / 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,7 +216,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-2 / right-left.
+NARRATION: Count-in: seeno start / 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Spontaneous group 'mixing'; no fixed formation.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -245,7 +245,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-2 / right-left. The meter is 2/4 or 4/4.
+NARRATION: Count: seeno start / 1-2-3-4. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rapid, driving eighth-note plucking on the sanshin with steady drum pulses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,14 +259,14 @@ NARRATION: Step 2: Step rhythmically by lifting and lowering feet in place to th
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
+COUNTS: seeno start / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Stirring Motion: Alternating elliptical hand movements mimicking the act of mixing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
+COUNTS: seeno start / 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,7 +284,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-2 / right-left.
+NARRATION: Count-in: seeno start / 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Spontaneous group 'mixing'; no fixed formation.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -324,7 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4 / 1-2 / right-left
+Counting: seeno start / 1-2-3-4
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Common mistakes the studied teachers name: letting elbows swim or come too close to the body; men doing fists incorrectly or women using fists instead of flat palms
 

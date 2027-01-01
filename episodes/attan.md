@@ -1,6 +1,6 @@
 # Attan — episode pack
 
-*Status: draft · built 2026-12-30 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Gather in a circle and take hands or prepare to revolve
 NARRATION: Step slowly in a circular path to the initial measured dohol beat
-NARRATION: Count it: 3-2-1.
+NARRATION: Count it: the teachers do not use a formal counting scheme, but instea.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 3-2-1.
+NARRATION: Count: the teachers do not use a formal counting scheme, but instea.
 NARRATION: Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,14 +120,14 @@ NARRATION: Footwork from the sources: Slow steps progressing to fast 2 to 10 ste
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 3-2-1 · repetitions: 3
+COUNTS: the teachers do not use a formal counting scheme, but instea · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring hands outward and clap inside the circle on the drumbeat
 NARRATION: Step 4: Accelerate step speed and transition into multi-clap routines or turns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 3-2-1 · repetitions: 3
+COUNTS: the teachers do not use a formal counting scheme, but instea · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +144,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 3-2-1.
+NARRATION: Count-in: the teachers do not use a formal counting scheme, but instea.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 3-2-1.
+NARRATION: Count: the teachers do not use a formal counting scheme, but instea.
 NARRATION: Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,7 +188,7 @@ NARRATION: Step 2: Step slowly in a circular path to the initial measured dohol 
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 3-2-1 · repetitions: 3
+COUNTS: the teachers do not use a formal counting scheme, but instea · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring hands outward and clap inside the circle on the drumbeat
@@ -198,7 +198,7 @@ NARRATION: Center clap: Dancers project hands outward and bring them together fo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 3-2-1 · repetitions: 3
+COUNTS: the teachers do not use a formal counting scheme, but instea · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,7 +215,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 3-2-1.
+NARRATION: Count-in: the teachers do not use a formal counting scheme, but instea.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large circle surrounding the musician, maintaining a continuous circular path
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -245,7 +245,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 3-2-1.
+NARRATION: Count: the teachers do not use a formal counting scheme, but instea.
 NARRATION: Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,14 +259,14 @@ NARRATION: Step 2: Accelerate step speed and transition into multi-clap routines
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 3-2-1 · repetitions: 3
+COUNTS: the teachers do not use a formal counting scheme, but instea · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Spotting and twisting: Rapid turns using spotting techniques, often accentuated with handkerchiefs.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 3-2-1 · repetitions: 3
+COUNTS: the teachers do not use a formal counting scheme, but instea · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,7 +283,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 3-2-1.
+NARRATION: Count-in: the teachers do not use a formal counting scheme, but instea.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large circle surrounding the musician, maintaining a continuous circular path
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -321,9 +321,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 3-2-1
+Counting: the teachers do not use a formal counting scheme, but instea
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: right left left right; focus on the legs; 3 2 1; that's it; got it; now turn; clap with the beat; put your left leg to the right side; focus on the hands; when you go to the left side
+Cues: focus on the hands; when you go to the left side; right left left right; focus on the legs; 3 2 1; clap with the beat; put your left leg to the right side; that's it; got it; now turn
 Common mistakes the studied teachers name: losing balance from too many spins
 
 Sources (3): https://en.wikipedia.org/wiki/Attan; https://www.wikidata.org/wiki/Q176076; https://de.wikipedia.org/wiki/Atan

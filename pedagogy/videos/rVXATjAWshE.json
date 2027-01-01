@@ -71,9 +71,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Basic step",
-    "counts": "10 measures",
-    "description": "Two basic steps to the right followed by three hops, then a step to the left."
+    "name": "Basic step to the right",
+    "counts": "1-2 2-2 poskok poskok poskok",
+    "description": "Step right, step left, three hops on right foot lifting left knee; Left hand on hip, right arm extended",
+    "t": "0:59"
+   },
+   {
+    "name": "Full basic 10-count step",
+    "counts": "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2",
+    "description": "Two steps right and three hops, then two steps left and three hops; Left hand on hip, right arm extended",
+    "t": "2:06"
    }
   ],
   "absorbability": {
@@ -159,12 +166,19 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "The teacher uses a consistent counting scheme throughout the lesson, which helps the viewer keep track of the steps."
+  "distinctive_method": "The teacher uses a consistent counting scheme throughout the lesson, which helps the viewer keep track of the steps.",
+  "steps_first_study": [
+   {
+    "name": "Basic step",
+    "counts": "10 measures",
+    "description": "Two basic steps to the right followed by three hops, then a step to the left."
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-31T05:04:58Z",
+  "asked_at": "2027-01-01T19:19:12Z",
   "window": {
    "start_s": 25,
    "end_s": 505,
@@ -175,35 +189,61 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
+    "counting": "1-2 / 2-2 / poskok",
+    "steps": [
+     {
+      "t": "0:59",
+      "name": "Basic step to the right",
+      "counts": "1-2 2-2 poskok poskok poskok",
+      "feet": "Step right, step left, three hops on right foot lifting left knee",
+      "body": "Left hand on hip, right arm extended"
+     },
+     {
+      "t": "2:06",
+      "name": "Full basic 10-count step",
+      "counts": "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2",
+      "feet": "Two steps right and three hops, then two steps left and three hops",
+      "body": "Left hand on hip, right arm extended"
+     },
+     {
+      "t": "2:41",
+      "name": "Extended 10-count step",
+      "counts": "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2",
+      "feet": "Two steps right and three hops, then two steps left and three hops, continuing alternating",
+      "body": "Left hand on hip, right arm extended"
+     }
+    ],
+    "pattern": "10-count basic pattern moving right and left, repeating in a circle",
+    "cannot_tell": "upper body posture of arms while dancing in a circle is partially out of frame",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
     "counting": "1-2 / 2-2 / poskok-poskok-poskok",
     "steps": [
      {
       "t": "0:59",
       "name": "Basic step to the right",
       "counts": "1-2 / 2-2 / poskok-poskok-poskok",
-      "feet": "Step right, step left behind right, then three hops on the right foot while lifting the left knee",
+      "feet": "Step right, step left, then three hops on the right foot",
       "body": "Hands on hips, facing forward"
      },
      {
       "t": "2:06",
-      "name": "Basic step to the right and left",
-      "counts": "1-2 / 2-2 / 3-2 / 4-2 / 5-2 / 6-2 / 7-2 / 8-2",
-      "feet": "Step right, step left behind, then repeat the sequence of steps and hops to the right and left",
-      "body": "Hands on hips, facing forward"
-     },
-     {
-      "t": "2:32",
-      "name": "Step to the left",
-      "counts": "1-2 / poskok",
-      "feet": "Step left, step right behind, then one hop on the left foot",
+      "name": "Full pattern",
+      "counts": "1-2 / 2-2 / 3-2 / 4-2 / 5-2 / 6-2 / 7-2 / 8-2 / 9-2 / 10-2",
+      "feet": "A series of steps and hops moving right and then left",
       "body": "Hands on hips, facing forward"
      }
     ],
-    "pattern": "The dance consists of a sequence of steps to the right and left, repeated throughout the music.",
-    "cannot_tell": "The exact rhythm of the music is not provided, and the teacher's counting is descriptive rather than strictly musical.",
+    "pattern": "The dance consists of a sequence of steps and hops that repeat in a 10-count pattern.",
+    "cannot_tell": "The exact footwork for the 10-count sequence is difficult to follow due to the speed and the teacher's rapid movement.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "same_moments"
  }
 }

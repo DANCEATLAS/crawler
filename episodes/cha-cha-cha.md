@@ -1,6 +1,6 @@
 # Cha Cha Cha — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -74,7 +74,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward with the left foot (beat 2)
 NARRATION: Return weight to the right foot (beat 3)
-NARRATION: Count it: 1-2-3-4&1.
+NARRATION: Count it: 2-3-cha-cha-cha.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4&1. The meter is 4/4.
+NARRATION: Count: 2-3-cha-cha-cha. The meter is 4/4.
 NARRATION: Rhythm pattern: Triple step on 4-and-1..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -116,13 +116,13 @@ NARRATION: Footwork from the sources: Ball-flat contact, compact steps.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4&1 · repetitions: 3
+COUNTS: 2-3-cha-cha-cha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform a chassé to the side (4-and-1)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4&1 · repetitions: 3
+COUNTS: 2-3-cha-cha-cha · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,7 +140,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4&1.
+NARRATION: Count-in: 2-3-cha-cha-cha.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -170,7 +170,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4&1. The meter is 4/4.
+NARRATION: Count: 2-3-cha-cha-cha. The meter is 4/4.
 NARRATION: Rhythm pattern: Triple step on 4-and-1..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -183,7 +183,7 @@ NARRATION: Step 2: Return weight to the right foot (beat 3)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4&1 · repetitions: 3
+COUNTS: 2-3-cha-cha-cha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform a chassé to the side (4-and-1)
@@ -191,7 +191,7 @@ NARRATION: Chassé: A triple step performed on the 4-and-1 count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4&1 · repetitions: 3
+COUNTS: 2-3-cha-cha-cha · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -209,7 +209,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4&1.
+NARRATION: Count-in: 2-3-cha-cha-cha.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary, danced largely in place.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -239,7 +239,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4&1. The meter is 4/4.
+NARRATION: Count: 2-3-cha-cha-cha. The meter is 4/4.
 NARRATION: Rhythm pattern: Triple step on 4-and-1..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -252,14 +252,14 @@ NARRATION: Step 2: Perform a chassé to the side (4-and-1)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4&1 · repetitions: 3
+COUNTS: 2-3-cha-cha-cha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chassé: A triple step performed on the 4-and-1 count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4&1 · repetitions: 3
+COUNTS: 2-3-cha-cha-cha · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -277,7 +277,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4&1.
+NARRATION: Count-in: 2-3-cha-cha-cha.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary, danced largely in place.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4&1
+Counting: 2-3-cha-cha-cha
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; rock rock; forward rock; back rock; lady spot turn; step together
+Cues: side close side; forward rock; back rock; lady spot turn; step together; rock rock
 Common mistakes the studied teachers name: hand positioning for the lady; footwork for the shoulder-to-shoulder figure
 
 Sources (6): https://en.wikipedia.org/wiki/Cha-cha-cha_(dance); https://www.wikidata.org/wiki/Q208370; https://es.wikipedia.org/wiki/Chachachá_(baile); https://fr.wikipedia.org/wiki/Cha-cha-cha_(danse); https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança); https://de.wikipedia.org/wiki/Cha-Cha-Cha

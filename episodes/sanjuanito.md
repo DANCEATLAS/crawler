@@ -1,6 +1,6 @@
 # Sanjuanito — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands
 
@@ -320,6 +320,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4 / 1-2-3
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: 1-2-3-4; 1-2-3; giro; adelante; al lado; con este bsico vamos a irnos hacia la diagonal; ahora con el salto doble; vamos a hacerlo un poquito ms rpido; siempre intenten estirar lo ms posible los brazos; es necesario que nos pongamos en releve; vamos a comenzar con la derecha; un dos tres un dos tres
+Cues: 1-2-3-4; 1-2-3; giro; adelante; al lado; es necesario que nos pongamos en releve; vamos a comenzar con la derecha; un dos tres un dos tres; con este bsico vamos a irnos hacia la diagonal; ahora con el salto doble; vamos a hacerlo un poquito ms rpido; siempre intenten estirar lo ms posible los brazos
 
 Sources (3): https://en.wikipedia.org/wiki/Sanjuanito; https://www.wikidata.org/wiki/Q6120148; https://es.wikipedia.org/wiki/Sanjuanito

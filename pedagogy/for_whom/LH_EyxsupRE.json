@@ -1,6 +1,6 @@
 {
  "youtube_id": "LH_EyxsupRE",
- "version": 1,
+ "version": 3,
  "title": "How to TAP DANCE - Beginner Tutorial",
  "channel": "Taptopia",
  "seconds": 498,
@@ -14,12 +14,63 @@
   {
    "start": 0,
    "end": 498,
-   "status": "no reader",
-   "on": "2026-12-15"
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "The stretch covers the demonstration of fundamentals but does not include full-speed practice routines with music.",
+   "made_for": "Beginners",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2027-01-01"
   }
  ],
- "moves": [],
- "tries": {
-  "0": 0
- }
+ "moves": [
+  {
+   "t": "0:23",
+   "who": "",
+   "kind": "to_begin",
+   "says": "The teacher reassures the learners that they do not need tap shoes to participate.",
+   "cue": "Don't worry if you don't have tap shoes",
+   "case": "These learners do not have tap shoes.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "1:07",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher advises keeping knees bent at all times to prevent strain.",
+   "cue": "Rule 1: No straight legs",
+   "case": "These learners might keep their legs straight and strain their joints.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "3:47",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher recommends starting slowly and gradually increasing speed over time.",
+   "cue": "Start off slowly, then gradually get faster",
+   "case": "These learners are trying the steps for the very first time.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
+ "tries": {},
+ "read_to": 498,
+ "speakers": [],
+ "people_of_the_craft": [],
+ "made_for": "Beginners"
 }

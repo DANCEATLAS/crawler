@@ -22,11 +22,99 @@
    "limits": "This stretch does not show any modifications for specific learner needs, safety precautions, or accommodations during the instructional video.",
    "made_for": "начинающих",
    "on": "2026-12-31"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 6,
+   "outside_the_stretch": 0,
+   "limits": "This stretch shows a practice session of a dance routine with repetitions and encouragement, but no instruction on warm-up, breathing, or safety precautions.",
+   "made_for": "для начинающих тренды",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said to anyone",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2027-01-01"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "10:22",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher adds arm movements to the steps, breaking down the coordination so learners can manage it easily.",
+   "cue": "подключаем руки",
+   "case": "These learners are learning the arm coordination separately.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "10:48",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher strips away the arms to let learners focus entirely on the footwork.",
+   "cue": "без рук",
+   "case": "These learners need to practice footwork without arm distractions.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "11:19",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher reassures learners that the movement is the simplest one possible.",
+   "cue": "самый простой",
+   "case": "These learners are doing a very basic dance step.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "11:29",
+   "who": "",
+   "kind": "what_they_come_for",
+   "says": "The teacher encourages feedback to see if learners are successfully acquiring the skills.",
+   "cue": "я хочу узнать ваши мнения",
+   "case": "These learners want to know if they are improving.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:08",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher validates the learner's effort, telling them the dance is normal and manageable.",
+   "cue": "это нормально",
+   "case": "These learners might feel unsure about their dancing ability.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "14:38",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher tells learners to build the movement up gradually from maximum amplitude to smaller variations.",
+   "cue": "максимальное движение а потом еще маленький",
+   "case": "These learners are building up their range of motion gradually.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  }
+ ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "начинающих"

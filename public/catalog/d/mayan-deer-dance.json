@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mayan-deer-dance",
  "name": "Mayan Deer Dance",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GT"
@@ -30,6 +30,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mayan_Deer_Dance",
   "wikidata_qid": "Q117468498",
   "unesco": false,
+  "hero_video_youtube_id": "g4hG7py2Eac",
+  "video_stack": [
+   {
+    "youtube_id": "g4hG7py2Eac",
+    "role": "hero",
+    "title": "Performance of Mayan Deer Dance in Coban, Guatemala #shorts",
+    "channel": "CultureCurrent Commentary",
+    "hd": true
+   },
+   {
+    "youtube_id": "q-BQ-9zXn7w",
+    "role": "rendition",
+    "title": "san roman Mayan deer dance",
+    "channel": "Teodolfo Cho",
+    "hd": true
+   },
+   {
+    "youtube_id": "0ypPEJwOliE",
+    "role": "rendition",
+    "title": "Mayan Deer Dance",
+    "channel": "Viviana Vargas",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -82,6 +106,14 @@
   "tradition_status": "living",
   "teaching_held": {
    "why": "own"
+  },
+  "hero_source": "crawler:named_in_its_title",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2027-01-01T18:07:17Z",
+   "soft_fail": [
+    "not_vertical"
+   ]
   }
  },
  "profile": {
@@ -236,25 +268,19 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "The dance is a ritualistic performance meant to connect with spirits of the natural world, ancestors, and deities, honoring the deer as a sacred animal.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/mayan-deer-dance.json"
  },
- "fingerprint": "53743b593a6bf743",
- "updated": "2026-12-22"
+ "fingerprint": "0eb47f1436908d4e",
+ "updated": "2027-01-01"
 }

@@ -1,0 +1,102 @@
+{
+ "slug": "zbojnicki",
+ "version": 4,
+ "fingerprint": "ad29b44673d70ebe",
+ "asked_at": "2027-01-01T21:29:45Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Polish_folk_dances",
+   "kind": "encyclopedia",
+   "chars": 9740
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danses_polonaises",
+   "kind": "encyclopedia",
+   "chars": 5493
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Southern Poland features the culture of the Gorals, Polish highlanders and people ethnic to the mountainous regions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polish_folk_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "These dances were brought by Vlach settlers in the 17th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polish_folk_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm of their music is different for the otherwise duple or triple-metre of the lowlands.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polish_folk_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dance from this region are composed of dancing various figures in different combinations dependant on the lively music played on live instruments.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polish_folk_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "They are considered to be very technical to execute.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polish_folk_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The most popular dances include Juhaski, Góralski and Zbójnicki.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polish_folk_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "These dances include parts where the pair dances together as well as apart.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polish_folk_dances",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Danses_polonaises",
+   "quote": "Les danses polonaises sont des danses, nationales ou populaires, qui se cristallisent en Pologne au XVIIe siècle : la polonez, la krakowiak, la mazur, la kujawiak et l'oberek.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

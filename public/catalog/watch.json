@@ -206,10 +206,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC",
-    "last_read": "2026-12-28",
+    "last_read": "2027-01-01",
     "current": true,
-    "read": 10,
-    "kept": 7
+    "read": 15,
+    "kept": 10
    }
   },
   "eyes_for_movement": {
@@ -289,6 +289,54 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2027-01-01",
+   "subject": "what_dancing_does",
+   "title": "A creative dance-supported CO-OP intervention for older adults with mild cognitive impairment: an assessor-blinded, external pilot randomised controlled trial",
+   "published": "2026-08-01",
+   "journal": "BMC geriatrics",
+   "address": "https://europepmc.org/article/MED/42958051",
+   "says": "Combining graded creative dance with strategy training is feasible and safe for older adults with mild cognitive impairment, maintaining high retention rates.",
+   "touches": "P5",
+   "how": "supports",
+   "why": "Demonstrates safe, feasible integration of dance interventions for populations with cognitive impairment.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2027-01-01",
+   "subject": "what_dancing_does",
+   "title": "Optimal aerobic exercise dose for improving metabolic health and functional outcomes in frail older adults: A systematic review and dose-response meta-analysis",
+   "published": "2026-08-01",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "address": "https://europepmc.org/article/MED/42617397",
+   "says": "Aerobic exercise significantly improves frailty, cognitive function, and quality of life in older adults, supporting achievable low-to-moderate initial volumes.",
+   "touches": "L12.4",
+   "how": "supports",
+   "why": "Provides evidence on health and functional outcomes from aerobic exercise in older adults.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2027-01-01",
+   "subject": "what_dancing_does",
+   "title": "Effects of exercise modalities on executive function in older adults: A systematic review with a Bayesian network dose-response meta-analysis",
+   "published": "2026-12-28",
+   "journal": "Journal of sports sciences",
+   "address": "https://europepmc.org/article/MED/43251508",
+   "says": "Exercise dose-response patterns in older adults are uncertain and modality-specific, with trial data not supporting a unique optimal dose or universal inverted-U relationship across executive function domains.",
+   "touches": "T2",
+   "how": "supports",
+   "why": "Highlights that exercise prescriptions for cognitive outcomes require individualized validation rather than simple universal dosing rules.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-31",
    "subject": "machines_that_befriend",
@@ -1410,8 +1458,8 @@
    }
   }
  ],
- "studies_read": 115,
- "readings_kept": 70,
+ "studies_read": 120,
+ "readings_kept": 73,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -1450,5 +1498,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

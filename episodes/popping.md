@@ -1,6 +1,6 @@
 # Popping — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -140,9 +140,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: using shoulders or elbows instead of focusing energy in the wrist
+NARRATION: Teachers of this dance warn against: stressed fingers
 NARRATION: Teachers of this dance warn against: confusing fillmore and strutting as steps rather than cities and concepts
-NARRATION: Teachers of this dance warn against: trying to hit everything instead of being in time
-NARRATION: Teachers of this dance warn against: overdoing the arms during vibration
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -208,9 +208,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: using shoulders or elbows instead of focusing energy in the wrist
+NARRATION: Teachers of this dance warn against: stressed fingers
 NARRATION: Teachers of this dance warn against: confusing fillmore and strutting as steps rather than cities and concepts
-NARRATION: Teachers of this dance warn against: trying to hit everything instead of being in time
-NARRATION: Teachers of this dance warn against: overdoing the arms during vibration
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -278,9 +278,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: using shoulders or elbows instead of focusing energy in the wrist
+NARRATION: Teachers of this dance warn against: stressed fingers
 NARRATION: Teachers of this dance warn against: confusing fillmore and strutting as steps rather than cities and concepts
-NARRATION: Teachers of this dance warn against: trying to hit everything instead of being in time
-NARRATION: Teachers of this dance warn against: overdoing the arms during vibration
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -324,10 +324,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 8 tutorial(s) of this dance studied · videos studied: 8
+Basis: this dance. 11 tutorial(s) of this dance studied · videos studied: 11
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: stop; abre; x; step and pop; be in time; stay in the pocket; vibrate; don't forget the feet; slow down; hit with your abs; cruzamos; pisamos
-Common mistakes the studied teachers name: confusing fillmore and strutting as steps rather than cities and concepts; trying to hit everything instead of being in time; overdoing the arms during vibration; going from fast to slow continuously without stopping; going too fast and lacking musicality; not fully contracting the muscle; moving too fast without control; moving the whole arm instead of isolating the shoulder; moving the head and body in the same direction; using shoulders or elbows instead of focusing energy in the wrist; breaking the wrist into a motorcycle motion; stressed fingers
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
+Cues: contract; stop; abre; x; focus energy in your wrist; relax hands; control and focus where you want to pop; heel toe pivot; find out where your body is; have fun with that; hit; pop
+Common mistakes the studied teachers name: using shoulders or elbows instead of focusing energy in the wrist; stressed fingers; confusing fillmore and strutting as steps rather than cities and concepts; breaking the wrist into a motorcycle motion; letting muscle tension escape when bending forward; keeping the body too rigid instead of letting joints interact naturally; trying to hit everything instead of being in time; moving the whole arm instead of isolating the shoulder; moving the head and body in the same direction; overdoing the arms during vibration; going from fast to slow continuously without stopping; going too fast and lacking musicality
 
 Sources (7): https://en.wikipedia.org/wiki/Popping; https://www.wikidata.org/wiki/Q937440; https://es.wikipedia.org/wiki/Popping; https://fr.wikipedia.org/wiki/Popping; https://pt.wikipedia.org/wiki/Popping; https://de.wikipedia.org/wiki/Popping; https://archive.org/details/VR_19121001

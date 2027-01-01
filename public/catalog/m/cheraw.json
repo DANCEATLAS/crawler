@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "cheraw",
  "name": "Cheraw (Bamboo dance)",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 6,
-  "missing": 23
+  "one_witness": 7,
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -58,7 +58,36 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Mipa Kal Kual",
+     "counts": "rhythmic",
+     "teacher": "Lalhnam Vohbik Ṭhalai",
+     "lesson": "SEUGmAUqjLQ"
+    },
+    {
+     "step": "Hmeichhe Hruai Kual",
+     "counts": "rhythmic",
+     "teacher": "Lalhnam Vohbik Ṭhalai",
+     "lesson": "SEUGmAUqjLQ"
+    },
+    {
+     "step": "Hmeichhe in her hnua mipa leh hmeichhia kal kual",
+     "counts": "rhythmic",
+     "teacher": "Lalhnam Vohbik Ṭhalai",
+     "lesson": "SEUGmAUqjLQ"
+    },
+    {
+     "step": "Mipa Sirchhun, Hmeichhe Kawng Dawm",
+     "counts": "rhythmic",
+     "teacher": "Lalhnam Vohbik Ṭhalai",
+     "lesson": "SEUGmAUqjLQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher Lalhnam Vohbik Ṭhalai, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -150,5 +179,5 @@
   "the_tradition_is_named": "India, Mizoram",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2027-01-01"
 }

@@ -1,6 +1,6 @@
 # Gay Gordons — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -138,8 +138,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
 NARRATION: Teachers of this dance warn against: starting on the wrong foot
+NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -206,8 +206,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
 NARRATION: Teachers of this dance warn against: starting on the wrong foot
+NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -273,8 +273,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
 NARRATION: Teachers of this dance warn against: starting on the wrong foot
+NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -321,7 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: forwards 2 3 turn around; backwards 2 3 stop; left right left right; tap; step turn
-Common mistakes the studied teachers name: getting mixed up with hands and twisted round in the wrong way; starting on the wrong foot
+Cues: left right left right; tap; step turn; forwards 2 3 turn around; backwards 2 3 stop
+Common mistakes the studied teachers name: starting on the wrong foot; getting mixed up with hands and twisted round in the wrong way
 
 Sources (2): https://en.wikipedia.org/wiki/Gay_Gordons_(dance); https://www.wikidata.org/wiki/Q5528586

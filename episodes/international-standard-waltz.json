@@ -2,7 +2,7 @@
  "slug": "international-standard-waltz",
  "name": "International Standard Waltz",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-02T03:51:38Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -746,6 +746,10 @@
    "tempo progression: slow → full"
   ],
   "cues": [
+   "forward",
+   "side",
+   "close",
+   "back",
    "1-2-3",
    "man starts with right foot forward",
    "lady starts with left foot back",
@@ -753,11 +757,7 @@
    "turning lock to pp",
    "chasse from pp",
    "quick open reverse",
-   "hover corte",
-   "back whisk",
-   "hesitation change",
-   "forward",
-   "side"
+   "hover corte"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -768,6 +768,11 @@
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Box Step",
+    "counts": "1-2-3",
+    "description": "A basic waltz step consisting of a forward, side, and close movement for the lead, and a back, side, and close movement for the follow."
+   },
    {
     "name": "Box Step (Man)",
     "counts": "1-2-3 / 1-2-3",
@@ -815,11 +820,6 @@
     "name": "Back Whisk",
     "counts": "1-2-3",
     "description": "A step where the man moves back and the lady crosses behind."
-   },
-   {
-    "name": "Hesitation Change",
-    "counts": "1-2-3, 1-2-3",
-    "description": "A figure that pauses the forward momentum."
    }
   ]
  },
@@ -840,6 +840,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "08c043d3417fb1e2562857927c07b67fc82450a5523f8f3db7b5739fb03e8908",
+ "input_fingerprint": "fe5c914dd33310dba6e7d33fc64893f731b6a378a3feb4ae031ae49e31496070",
  "hero_checked": null
 }

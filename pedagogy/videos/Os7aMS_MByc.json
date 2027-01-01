@@ -163,7 +163,7 @@
  },
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-31T03:09:16Z",
+  "asked_at": "2027-01-01T19:18:58Z",
   "window": {
    "start_s": 36,
    "end_s": 516,
@@ -171,6 +171,23 @@
   },
   "human_verified": false,
   "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1 / side-cross",
+    "steps": [
+     {
+      "t": "1:03",
+      "name": "Side tap tap tap side cross",
+      "counts": "1-2-3-4-5-6",
+      "feet": "Step side on left, tap right, tap right, tap right, step side on right, cross left over right",
+      "body": "Arms relaxed at sides, shifting weight side to side"
+     }
+    ],
+    "pattern": "Gentlemen and ladies face each other in two lines, do the step moving past each other, turn and repeat back down the line.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
    {
     "teaches_steps": true,
     "counts_aloud": true,
@@ -185,10 +202,11 @@
      }
     ],
     "pattern": "The step is repeated to the left and then to the right, continuing until the end of the line.",
-    "cannot_tell": "The video does not show the full duration of the dance or the specific footwork for the partner interaction.",
+    "cannot_tell": "The video does not show the full body of the dancers in all shots, and the speed of the dance is not explicitly stated.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

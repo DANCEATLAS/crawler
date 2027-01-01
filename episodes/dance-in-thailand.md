@@ -1,6 +1,6 @@
 # Dance in Thailand — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section
 
@@ -315,9 +315,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: lyrics-based
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: start from at abdomen level; rotate wrist while forming jip nai; raise hand slightly; point with index finger or thumb; point to the ground with index finger; place palm on cheek
+Cues: start from at abdomen level; rotate wrist while forming jip nai; raise hand slightly; point with index finger or thumb; point to the ground with index finger; place palm on cheek; jeeb; tang wong; sod soi ma la; ram sai; ram yua
 
 Sources (2): https://en.wikipedia.org/wiki/Dance_in_Thailand; https://www.wikidata.org/wiki/Q3015683

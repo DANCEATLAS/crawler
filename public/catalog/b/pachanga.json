@@ -344,7 +344,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -360,11 +360,15 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Solo shines or partnerwork",
+     "second": "Solo and duo performing side-by-side"
+    }
    },
    "partnering": {
     "grade": "one",
@@ -373,11 +377,15 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "knees never fully straightening",
+     "second": "slightly bent knees"
+    }
    },
    "arms": {
     "grade": "one",
@@ -386,12 +394,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "glide on the weight transfer to mimic a moonwalk",
+     "second": "Grounded knee-bouncing glide"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -415,11 +427,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "piano",
+     "second": "piano"
+    }
    },
    "songs": {
     "grade": "one",
@@ -428,7 +444,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -440,14 +456,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 6,
+   "read": 2,
+   "not_compared": 0,
    "one": 6
   }
  },
  "more": "d/pachanga.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

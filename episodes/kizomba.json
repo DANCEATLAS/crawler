@@ -2,7 +2,7 @@
  "slug": "kizomba",
  "name": "Kizomba",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-21T19:29:10Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -278,7 +278,7 @@
       "Footwork from the sources: Grounded gliding steps executed on odd counts (3 or 5 tempos) or basic 2-tempo transfers; heels touch floor smoothly with subtle weight shifts"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -321,9 +321,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid stiff upper body frame, forced arm pulling, excessive tightness in closed embrace, and mixing acrobatic semba tricks into intimate kizomba social space",
-      "Teachers of this dance warn against: bringing your heels up",
-      "Teachers of this dance warn against: bringing the balls of your feet up",
-      "Teachers of this dance warn against: pushing your bum out"
+      "Teachers of this dance warn against: lifting the foot too high off the ground",
+      "Teachers of this dance warn against: using hips to go down instead of using feet and knees to go up",
+      "Teachers of this dance warn against: tilting the pelvis forward and backward"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -423,7 +423,7 @@
       "Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -467,9 +467,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid stiff upper body frame, forced arm pulling, excessive tightness in closed embrace, and mixing acrobatic semba tricks into intimate kizomba social space",
-      "Teachers of this dance warn against: bringing your heels up",
-      "Teachers of this dance warn against: bringing the balls of your feet up",
-      "Teachers of this dance warn against: pushing your bum out"
+      "Teachers of this dance warn against: lifting the foot too high off the ground",
+      "Teachers of this dance warn against: using hips to go down instead of using feet and knees to go up",
+      "Teachers of this dance warn against: tilting the pelvis forward and backward"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -569,7 +569,7 @@
       "Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -613,9 +613,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid stiff upper body frame, forced arm pulling, excessive tightness in closed embrace, and mixing acrobatic semba tricks into intimate kizomba social space",
-      "Teachers of this dance warn against: bringing your heels up",
-      "Teachers of this dance warn against: bringing the balls of your feet up",
-      "Teachers of this dance warn against: pushing your bum out"
+      "Teachers of this dance warn against: lifting the foot too high off the ground",
+      "Teachers of this dance warn against: using hips to go down instead of using feet and knees to go up",
+      "Teachers of this dance warn against: tilting the pelvis forward and backward"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -785,48 +785,103 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "9 tutorial(s) of this dance studied",
+  "videos_studied": 9,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
   ],
   "cues": [
-   "relax one leg",
-   "weight on the ball of your foot",
-   "keep your body in a neutral position",
-   "take every single step"
+   "point forward",
+   "push your hip up",
+   "open",
+   "keep your torso and your shoulders nice and level",
+   "lift our foot slightly off the ground before we step",
+   "bend one knee because when i bend one knee my hips naturally tilt",
+   "relax the hip down",
+   "shift your weight",
+   "hip forward",
+   "and point come back and keep going",
+   "let's try this with music",
+   "basic 2"
   ],
   "common_mistakes": [
+   "lifting the foot too high off the ground",
+   "using hips to go down instead of using feet and knees to go up",
+   "tilting the pelvis forward and backward",
+   "bending the knee or bringing the heel up",
+   "pelvic tilt",
+   "moving hips out to the side or front and back",
+   "doing circles left and right on the dance floor all the time",
+   "forgetting the arm movement",
+   "putting weight on the forward step",
+   "stepping with stiff hips instead of relaxing down and moving hips",
    "bringing your heels up",
-   "bringing the balls of your feet up",
-   "pushing your bum out",
-   "pushing your body parts to the side",
-   "pushing forward"
+   "bringing the balls of your feet up"
   ],
   "segment_order": [
    "intro",
+   "count_in",
    "context",
+   "recap",
    "breakdown",
-   "music_practice"
+   "music_practice",
+   "slow_practice",
+   "layering"
   ],
   "steps_as_taught": [
    {
     "name": "Basic 1",
+    "counts": "1-2-3-4",
+    "description": "Stepping on one foot and holding weight on it"
+   },
+   {
+    "name": "Basic 2",
+    "counts": "1-2-3-4",
+    "description": "Side step with a tap"
+   },
+   {
+    "name": "Basic 3",
     "counts": "1-2-3-4-5-6-7-8",
-    "description": "A basic step with feet together, shifting weight from one foot to the other."
+    "description": "Stepping sequence with continuous weight shift"
+   },
+   {
+    "name": "Basic hip movement",
+    "counts": "1-8",
+    "description": "Relaxing and lowering the hip down while shifting weight between legs."
+   },
+   {
+    "name": "Figure eight hip movement",
+    "counts": "1-8",
+    "description": "Fanning the hips front to back in a figure eight pattern with weight transfer."
+   },
+   {
+    "name": "Point",
+    "counts": "1-2",
+    "description": "Simple point forward, back, or to the side added to basic two"
+   },
+   {
+    "name": "Leg lifts",
+    "counts": "1-8",
+    "description": "Leg lifts with hip movement added to basic two"
+   },
+   {
+    "name": "Circle on the ground",
+    "counts": "1-8",
+    "description": "Drawing a circle with the leg on the ground"
    },
    {
     "name": "Basic 2",
     "counts": "1-2-3-4-5-6-7-8",
-    "description": "A side-to-side step with a weight shift and a mark."
+    "description": "Side-to-side basic Kizomba weight transfers."
    },
    {
-    "name": "Basic 3",
-    "counts": "1-2-3-1-2-3",
-    "description": "A forward and backward step with a mark."
+    "name": "Opening",
+    "counts": "1-2-3-4",
+    "description": "Stepping back at a 45-degree angle with a weight transfer and returning slow to the center."
    }
   ]
  },
@@ -847,6 +902,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "74cb26d5735a7e99cc0ccffa8da705550cee77e24cdf4cc6c401821d56cb437d",
+ "input_fingerprint": "42db1ffe3835ba0baeb7abc2169945f918a72930be9c0e9f2bbd0ce4c5b32100",
  "hero_checked": null
 }

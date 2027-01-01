@@ -1,6 +1,6 @@
 # Bèlè — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Grand entrance: The Cavalier and Dam enter the space with ceremonious bows to the musicians and audience.
 NARRATION: Cavalier's Solo: The male dancer performs vigorous, rhythmic steps to demonstrate strength and prowess.
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 5-6-7-8 / 1-2-3-4-5-6-7.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Usually 2/4 or 4/4 with heavy syncopation..
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7. The meter is Usually 2/4 or 4/4 with heavy syncopation..
 NARRATION: Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,14 +126,14 @@ NARRATION: Footwork from the sources: A mix of graceful gliding steps (influence
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Dam's Response: The female dancer reacts with graceful, gliding steps and sweeping skirt movements.
 NARRATION: Step 4: Dialogue: The couple dances toward and away from each other, mimicking a courtship ritual.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,14 +145,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
-NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 NARRATION: Teachers of this dance warn against: not keeping the rhythm
 NARRATION: Teachers of this dance warn against: not using the skirt correctly
+NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Usually 2/4 or 4/4 with heavy syncopation..
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7. The meter is Usually 2/4 or 4/4 with heavy syncopation..
 NARRATION: Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +195,7 @@ NARRATION: Step 1: The Wildest Part: A high-tempo finale where both dancers perf
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cavalier's Prowess: A solo display of strength and rhythmic complexity by the male dancer.
@@ -203,7 +203,7 @@ NARRATION: The Dialogue: A back-and-forth sequence where dancers mimic mating an
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,14 +215,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
-NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 NARRATION: Teachers of this dance warn against: not keeping the rhythm
 NARRATION: Teachers of this dance warn against: not using the skirt correctly
+NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move within a circle of spectators or a square formation; involves grand entrances and exits.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Usually 2/4 or 4/4 with heavy syncopation..
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7. The meter is Usually 2/4 or 4/4 with heavy syncopation..
 NARRATION: Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,7 +266,7 @@ NARRATION: Step 2: The Wildest Part: A high-tempo finale where both dancers perf
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cavalier's Prowess: A solo display of strength and rhythmic complexity by the male dancer.
@@ -274,7 +274,7 @@ NARRATION: The Dialogue: A back-and-forth sequence where dancers mimic mating an
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -286,14 +286,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
-NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 NARRATION: Teachers of this dance warn against: not keeping the rhythm
 NARRATION: Teachers of this dance warn against: not using the skirt correctly
+NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move within a circle of spectators or a square formation; involves grand entrances and exits.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7-8
+Counting: 5-6-7-8 / 1-2-3-4-5-6-7
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: heel and back; arms go close and open; bend a knee; it's all about the pulse; watch my foot; heels in toes out; keep the rhythm
-Common mistakes the studied teachers name: keeping knees straight limits hip movement; not keeping the rhythm; not using the skirt correctly
+Cues: it's all about the pulse; watch my foot; heels in toes out; keep the rhythm; heel and back; arms go close and open; bend a knee
+Common mistakes the studied teachers name: not keeping the rhythm; not using the skirt correctly; keeping knees straight limits hip movement
 
 Sources (3): https://en.wikipedia.org/wiki/B%C3%A9l%C3%A9; https://www.wikidata.org/wiki/Q2929369; https://fr.wikipedia.org/wiki/Bèlè

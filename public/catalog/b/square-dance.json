@@ -298,35 +298,47 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "social gatherings",
+     "second": "community dance event"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "otherwise",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Four couples arranged in a square",
+     "second": "arranged in a large circle"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "change positions and partners",
+     "second": "changes of partners"
+    }
    },
    "posture": {
     "grade": "one",
@@ -335,14 +347,18 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Grasping left hands",
+     "second": "The dancers hold hands"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "lesson",
      "film"
@@ -370,11 +386,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "fiddle, banjo, guitar",
+     "second": "fiddle, guitar, banjo"
+    }
    },
    "songs": {
     "grade": "one",
@@ -394,14 +414,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
-   "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "held": 1,
+   "general": 3,
+   "otherwise": 1,
+   "read": 2,
+   "not_compared": 0,
    "one": 6
   }
  },
  "more": "d/square-dance.json",
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

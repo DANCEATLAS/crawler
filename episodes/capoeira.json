@@ -2,7 +2,7 @@
  "slug": "capoeira",
  "name": "Capoeira",
  "pack_version": "e2",
- "built_at": "2026-12-30T18:49:44Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-27T16:51:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -321,8 +321,8 @@
      "duration_s": 60,
      "narration": [
       "Avoid turning your back to your partner or losing eye contact during the game.",
-      "Teachers of this dance warn against: crossing your legs",
-      "Teachers of this dance warn against: crossing legs behind while doing ginga"
+      "Teachers of this dance warn against: crossing legs behind while doing ginga",
+      "Teachers of this dance warn against: crossing your legs"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -465,8 +465,8 @@
      "duration_s": 60,
      "narration": [
       "Avoid turning your back to your partner or losing eye contact during the game.",
-      "Teachers of this dance warn against: crossing your legs",
-      "Teachers of this dance warn against: crossing legs behind while doing ginga"
+      "Teachers of this dance warn against: crossing legs behind while doing ginga",
+      "Teachers of this dance warn against: crossing your legs"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -610,8 +610,8 @@
      "duration_s": 60,
      "narration": [
       "Avoid turning your back to your partner or losing eye contact during the game.",
-      "Teachers of this dance warn against: crossing your legs",
-      "Teachers of this dance warn against: crossing legs behind while doing ginga"
+      "Teachers of this dance warn against: crossing legs behind while doing ginga",
+      "Teachers of this dance warn against: crossing your legs"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -876,21 +876,21 @@
   ],
   "cues": [
    "protect your face",
-   "step back with your right foot",
-   "cover your face with your right arm",
-   "step parallel",
-   "keep your knees bent",
-   "elbow under the chin",
-   "check your position",
-   "shake it out",
    "stand with your feet slightly wider",
    "keep your back straight",
    "stay relax and lose",
-   "arm up to protect"
+   "arm up to protect",
+   "do not cross your legs behind",
+   "stand on the ball of the foot",
+   "full hand on the ground",
+   "work both sides",
+   "toes pointing up",
+   "push from the hips",
+   "don't rush"
   ],
   "common_mistakes": [
-   "crossing your legs",
-   "crossing legs behind while doing ginga"
+   "crossing legs behind while doing ginga",
+   "crossing your legs"
   ],
   "segment_order": [
    "intro",
@@ -903,55 +903,53 @@
   "steps_as_taught": [
    {
     "name": "Ginga",
-    "counts": "1-2-3",
-    "description": "A rhythmic sidestep that is the fundamental movement in Capoeira."
-   },
-   {
-    "name": "Escape",
-    "counts": "1-10",
-    "description": "From a wide stance, bend knees and shift weight to the right, then left, touching the ground with the outside arm; Chest is on the thigh, arms protect the face",
-    "t": "2:26"
-   },
-   {
-    "name": "Front Half Moon Kick",
-    "counts": "1-10",
-    "description": "From a parallel stance, kick the right leg from the outside in, then the left leg; Arms counter-balance the kick, hips push forward",
-    "t": "5:00"
-   },
-   {
-    "name": "Paralela",
     "counts": "",
-    "description": "A standing position with feet slightly wider than shoulders."
+    "description": "Fundamental sidestep movement"
    },
    {
-    "name": "Ginga",
+    "name": "Armada",
     "counts": "",
-    "description": "A rhythmic sidestep that is the fundamental movement of Capoeira."
+    "description": "Spinning roundhouse kick"
    },
    {
-    "name": "Esquiva Lateral",
+    "name": "Queixada",
     "counts": "",
-    "description": "A defensive move to avoid an attack by dodging low to the side."
-   },
-   {
-    "name": "Esquiva de Frente",
-    "counts": "",
-    "description": "A reactive defensive move to dodge from the Ginga."
-   },
-   {
-    "name": "Meia Lua de Frente",
-    "counts": "",
-    "description": "A kick where you draw an arch with your foot."
-   },
-   {
-    "name": "Bencao",
-    "counts": "",
-    "description": "A push kick."
+    "description": "Outside crescent kick"
    },
    {
     "name": "Au",
     "counts": "",
-    "description": "A cartwheel movement."
+    "description": "Cartwheel variation"
+   },
+   {
+    "name": "Meia Lua Rabo de Arraia",
+    "counts": "",
+    "description": "Sweeping crescent kick"
+   },
+   {
+    "name": "Bensao",
+    "counts": "",
+    "description": "Straight push kick"
+   },
+   {
+    "name": "Rasteira de Frente",
+    "counts": "",
+    "description": "Front sweep"
+   },
+   {
+    "name": "Parada de Maos / Bananeira",
+    "counts": "",
+    "description": "Handstand"
+   },
+   {
+    "name": "Macaco",
+    "counts": "",
+    "description": "Back flip / macaco movement"
+   },
+   {
+    "name": "Salto Xango",
+    "counts": "",
+    "description": "Aerial jump move"
    }
   ]
  },
@@ -972,6 +970,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e21c52e28c1b5d0b29dd08cb5bc93b3c32fbc936740ddd45b2027ed22b61339f",
+ "input_fingerprint": "97755987ec678a9c2ba25dc71b573fc4baecce578a9f014f4eddb7718495a51e",
  "hero_checked": "pass"
 }

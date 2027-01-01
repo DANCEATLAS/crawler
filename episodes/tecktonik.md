@@ -1,6 +1,6 @@
 # Tecktonik — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
@@ -131,9 +131,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: not following the line of your arm up to your neck
 NARRATION: Teachers of this dance warn against: not making sure hands are together
 NARRATION: Teachers of this dance warn against: making sure you whip that
+NARRATION: Teachers of this dance warn against: not following the line of your arm up to your neck
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -200,9 +200,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: not following the line of your arm up to your neck
 NARRATION: Teachers of this dance warn against: not making sure hands are together
 NARRATION: Teachers of this dance warn against: making sure you whip that
+NARRATION: Teachers of this dance warn against: not following the line of your arm up to your neck
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -268,9 +268,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: not following the line of your arm up to your neck
 NARRATION: Teachers of this dance warn against: not making sure hands are together
 NARRATION: Teachers of this dance warn against: making sure you whip that
+NARRATION: Teachers of this dance warn against: not following the line of your arm up to your neck
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -317,7 +317,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: punch to the side; circle your head; pull your arm straight through; start right here; lift open; pivot; turn your body
-Common mistakes the studied teachers name: not following the line of your arm up to your neck; not making sure hands are together; making sure you whip that
+Cues: start right here; lift open; pivot; turn your body; punch to the side; circle your head; pull your arm straight through
+Common mistakes the studied teachers name: not making sure hands are together; making sure you whip that; not following the line of your arm up to your neck
 
 Sources (6): https://en.wikipedia.org/wiki/Electro_dance; https://www.wikidata.org/wiki/Q754504; https://fr.wikipedia.org/wiki/Tecktonik; https://es.wikipedia.org/wiki/Tecktonik; https://pt.wikipedia.org/wiki/Tecktonik; https://de.wikipedia.org/wiki/Tecktonik

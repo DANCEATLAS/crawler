@@ -1,0 +1,109 @@
+{
+ "slug": "traditional-square-dance",
+ "version": 4,
+ "fingerprint": "f7fed2e5111d55f1",
+ "asked_at": "2027-01-01T18:57:44Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Traditional_square_dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Traditional_Square_Dance",
+   "kind": "encyclopedia",
+   "chars": 967
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ733981",
+   "kind": "study",
+   "chars": 802,
+   "index": "eric",
+   "title": "Squaring to the Rap!"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Traditional square dance is defined as any style of American square dance other than modern Western.",
+   "stands_on": "https://en.wikipedia.org/wiki/Traditional_square_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In New England, traditional tunes are played in relatively unaltered forms compared to their Celtic roots.",
+   "stands_on": "https://en.wikipedia.org/wiki/Traditional_square_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The fiddle serves as the most common lead instrument across traditional square dance configurations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Traditional_square_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Southern Appalachian tempos reach between 130 and 150 beats per minute, ranking among the fastest.",
+   "stands_on": "https://en.wikipedia.org/wiki/Traditional_square_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Northeastern tradition descends from 18th-century cotillions and 19th-century quadrilles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Traditional_square_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional square dances comprise 19th-century folk dances originating from the American frontier and Civil War eras.",
+   "stands_on": "https://de.wikipedia.org/wiki/Traditional_Square_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Western tradition emerged as eastern settlers transported their local dance forms westward.",
+   "stands_on": "https://en.wikipedia.org/wiki/Traditional_square_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Traditional_square_dance",
+   "quote": "The Northeastern tradition, descended from the 18th-century cotillion and the 19th-century quadrille",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 1
+ }
+}

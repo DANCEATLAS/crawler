@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "nayadikali",
  "name": "Nayadikali",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -33,6 +33,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Nayadikali",
   "wikidata_qid": "Q13112863",
   "unesco": false,
+  "hero_video_youtube_id": "vFjYlg90Rrk",
+  "video_stack": [
+   {
+    "youtube_id": "vFjYlg90Rrk",
+    "role": "hero",
+    "title": "Nayadikkali",
+    "channel": "Explore with lyyy",
+    "hd": true
+   },
+   {
+    "youtube_id": "9oi6kcJpz60",
+    "role": "rendition",
+    "title": "#Thechikottukavu vela2022#Thirayattam#Nayadikali#peramangalam#Thrissur#tsrmedia",
+    "channel": "TSR MEDIA",
+    "hd": true
+   },
+   {
+    "youtube_id": "GCY4gMCMBck",
+    "role": "rendition",
+    "title": "Nadanpaattu(നാടൻപാട്ട്) ( Nayadikalipaattu ) ganga sowrav and team",
+    "channel": "Athul Tales",
+    "hd": true
+   },
+   {
+    "youtube_id": "kzL6rkpFGtg",
+    "role": "rendition",
+    "title": "NAYADIKALIനായടികളി",
+    "channel": "ABHISHEK PNS",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -63,6 +94,14 @@
   "tradition_status": "living",
   "teaching_held": {
    "why": "own"
+  },
+  "hero_source": "crawler:named_in_its_title",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2027-01-01T18:07:26Z",
+   "soft_fail": [
+    "not_vertical"
+   ]
   }
  },
  "profile": {
@@ -182,25 +221,19 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Nayadikali is a ritual performance intended for the prosperity of the region and is performed as a precursor to temple festivals; the Ittingalikutty statue is a central ritual object.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/nayadikali.json"
  },
- "fingerprint": "ef97522e2f126dfc",
- "updated": "2026-12-22"
+ "fingerprint": "4d3c49beba0e6d86",
+ "updated": "2027-01-01"
 }

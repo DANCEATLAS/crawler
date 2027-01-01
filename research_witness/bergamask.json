@@ -1,0 +1,149 @@
+{
+ "slug": "bergamask",
+ "version": 4,
+ "fingerprint": "d048c5fb4eceb025",
+ "asked_at": "2027-01-01T20:39:05Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bergamask",
+   "kind": "encyclopedia",
+   "chars": 1516
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Bergamasca_(danza)",
+   "kind": "encyclopedia",
+   "chars": 4434
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Bergamasca",
+   "kind": "encyclopedia",
+   "chars": 1012
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Bergamasque_(danse)",
+   "kind": "encyclopedia",
+   "chars": 3825
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bergamasca",
+   "kind": "encyclopedia",
+   "chars": 3257
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Bergamask is a traditional dance originating from the city of Bergamo, with its existence attested since the beginning of the 16th century.",
+   "stands_on": "https://it.wikipedia.org/wiki/Bergamasca_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It was historically considered a clumsy, rustic dance associated with the natives of Bergamo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bergamask",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was characterized by its lively, jumping movements and was performed in a circle by men and women.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Bergamasque_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was performed in a circular formation where men moved forward and women backward until the melody changed, leading to an embrace and turn.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bergamasca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic chord progression used in the music is I–IV–V–I.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bergamask",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Bergamasque_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La mesure binaire est à  ou , souvent traitée en variations. Cette dernière caractéristique la fait classer par certains musicologues en tant que danse sur une basse obstinée, comme une chaconne, avec un schéma harmonique I-IV-V-I pour l’accompagnement."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the 19th century, the word 'bergamasca' came to refer to a different, lively dance in 6/8 time, similar to the tarantella.",
+   "stands_on": "https://it.wikipedia.org/wiki/Bergamasca_(danza)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Bergamasque_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Au XIXe siècle la bergamasque se rapproche de la tarentelle, et devient une danse rapide, accentuée sur le deuxième temps, dans une mesure à ."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Bergamasca",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Im 19. Jahrhundert wurde unter „Bergamasca“ ein tarantellaartiger, im 6/8-Takt stehender Tanz mit Betonung auf dem zweiten Taktteil verstanden."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 3,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Bergamasca",
+   "quote": "La bergamasca, también denominada bergamask, bergomask o bergamesca es una danza popular originaria de la ciudad de Bérgamo (norte de Italia) en uso entre los siglos XVI y XVII.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Bergamasque_(danse)",
+   "quote": "Le mot apparaît au début du XVIe siècle, attesté avec le troisième livre de luth de Giacomo Gorzanis (1564) et, en tant que danse chantée à quatre voix, dans le troisième livre de Villotte dito il Bergamasco (1569) de Filippo Azzaiolo.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Bergamasque_(danse)",
+   "quote": "La bergamasque (en italien : bergamasca ou bergamasco) désigne à l'origine une chanson à danser traditionnelle paysanne, de la région de Bergame dans le nord de l'Italie.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Bergamasca",
+   "quote": "Die Bergamasca (auch Bergamesca und Bergamascha) oder der Bergamasco ist ein geradtaktiger, schneller, bäuerlicher und oft humoristisch anmutender Tanz, dessen Bezeichnung auf die oberitalienische Stadt Bergamo zurückgeht.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

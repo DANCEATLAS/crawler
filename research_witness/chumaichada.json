@@ -1,0 +1,114 @@
+{
+ "slug": "chumaichada",
+ "version": 4,
+ "fingerprint": "fb1deb3627e0dfe7",
+ "asked_at": "2027-01-01T21:30:45Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Dance_in_Peru",
+   "kind": "encyclopedia",
+   "chars": 4746
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Danzas_del_Perú",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danses_péruviennes",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "La Chumaichada originated in Chachapoyas and is known as the dance of Chachapoyas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_in_Peru",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "No holiday or celebration in Chachapoyas is complete without La Chumaichada being danced.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_in_Peru",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music of La Chumaichada is likely of Indian origin.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_in_Peru",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danses_péruviennes",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La musique est probablement d'origine indigène"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The choreography stems from the French dance Los Lanceros introduced by bishop Emilio Lissón.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_in_Peru",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Chachapoyas became Frenchified during the tenure of Monsignor Emilio Lissón.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dance_in_Peru",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La Chumaichada is currently practiced as an active dance tradition in the Amazonas Region of Peru.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danses_péruviennes",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danses_péruviennes",
+   "quote": "La Chumaichada est « la danse de Chachapoyas ».",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Danses_péruviennes",
+   "quote": "mais la chorégraphie est d'origine française.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

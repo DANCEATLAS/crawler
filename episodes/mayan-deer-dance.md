@@ -1,8 +1,8 @@
 # Mayan Deer Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2027-01-01 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; the how-it-is-danced section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the how-it-is-danced section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Honoring the Sacred Deer of Guatemala
 NARRATION: This is Mayan Deer Dance. Pre-Columbian to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (g4hG7py2Eac)
 ON SCREEN: Title card: Mayan Deer Dance · Guatemala · Pre-Columbian to present
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Deer imitation movement.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (g4hG7py2Eac)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Group performance depicting cosmic and natural elements
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -96,7 +96,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'g4hG7py2Eac', 'checked_by_vision_model': True, 'title': 'Performance of Mayan Deer Dance in Coban, Guatemala #shorts'}
 Images: 3 licensed — Angélica Martínez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Angélica Martínez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Angélica Martínez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: File:Performance of Mayan Deer Dance in Coban, Guatemala.webm — https://upload.wikimedia.org/wikipedia/commons/8/87/Performance_of_Mayan_Deer_Dance_in_Coban%2C_Guatemala.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Elaborate deer headpieces with natural branch antlers and feathers, Embroidered cotton tunics and belts with jingling bells, Traditional marimba, flute, and drum musicians

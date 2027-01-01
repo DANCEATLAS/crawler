@@ -1,6 +1,6 @@
 # Charme — episode pack
 
-*Status: draft · built 2026-12-31 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out
 
@@ -130,8 +130,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: dancers often go in different directions, leading to confusion
 NARRATION: Teachers of this dance warn against: people saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music
+NARRATION: Teachers of this dance warn against: dancers often go in different directions, leading to confusion
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -194,8 +194,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: dancers often go in different directions, leading to confusion
 NARRATION: Teachers of this dance warn against: people saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music
+NARRATION: Teachers of this dance warn against: dancers often go in different directions, leading to confusion
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -258,8 +258,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: dancers often go in different directions, leading to confusion
 NARRATION: Teachers of this dance warn against: people saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music
+NARRATION: Teachers of this dance warn against: dancers often go in different directions, leading to confusion
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -304,7 +304,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3-4-5-6-7-8; chuta chuta joga pra trs; anda pra frente joga o p; 1 2 3 e 4; lento lento rpido rpido lento; deixa o corpo fluir; bate o calcanhar no cho; 1-2-3-4; direita esquerda esquerda direita; perna na frente voltou girou
-Common mistakes the studied teachers name: dancers often go in different directions, leading to confusion; people saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music
+Cues: 1-2-3-4-5-6-7-8; chuta chuta joga pra trs; anda pra frente joga o p; 1 2 3 e 4; bate o calcanhar no cho; 1-2-3-4; direita esquerda esquerda direita; perna na frente voltou girou; lento lento rpido rpido lento; deixa o corpo fluir
+Common mistakes the studied teachers name: people saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music; dancers often go in different directions, leading to confusion
 
 Sources (7): https://en.wikipedia.org/wiki/Charme_(dance); https://www.wikidata.org/wiki/Q18243472; https://pt.wikipedia.org/wiki/Charme_(música); https://es.wikipedia.org/wiki/Charme; https://fr.wikipedia.org/wiki/Charme_(musique); https://archive.org/details/LBT_1990071301; https://archive.org/details/ashma

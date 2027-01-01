@@ -225,7 +225,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -241,11 +241,15 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "moving within a small area",
+     "second": "moving within a limited area"
+    }
    },
    "partnering": {
     "grade": "one",
@@ -254,11 +258,15 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "upright",
+     "second": "upright"
+    }
    },
    "arms": {
     "grade": "not_compared",
@@ -268,12 +276,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Zapateado",
+     "second": "zapateado"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -297,11 +309,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Guitar",
+     "second": "guitar"
+    }
    },
    "songs": {
     "grade": "one",
@@ -310,7 +326,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -322,14 +338,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 2,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 2,
+   "not_compared": 1,
    "one": 6
   }
  },
  "more": "d/solea.json",
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

@@ -253,11 +253,15 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "street competition",
+     "second": "Outdoor public road"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
@@ -269,7 +273,7 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -282,26 +286,34 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright torso",
+     "second": "Upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Fast shuffling footwork",
+     "second": "Shuffle: Stepping forward, back"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -326,11 +338,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Electronic production",
+     "second": "synthesizer"
+    }
    },
    "songs": {
     "grade": "one",
@@ -350,14 +366,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 2,
+   "not_compared": 1,
    "one": 5
   }
  },
  "more": "d/pantsula.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

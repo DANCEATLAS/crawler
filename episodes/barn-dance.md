@@ -1,6 +1,6 @@
 # Barn dance — episode pack
 
-*Status: draft · built 2026-12-31 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; posture, arms and hands; signature moves; teaching steps written out
 
@@ -132,9 +132,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: leaning back during the swing
 NARRATION: Teachers of this dance warn against: leaning back while dancing
 NARRATION: Teachers of this dance warn against: bouncing up and down
-NARRATION: Teachers of this dance warn against: leaning back during the swing
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -196,9 +196,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: leaning back during the swing
 NARRATION: Teachers of this dance warn against: leaning back while dancing
 NARRATION: Teachers of this dance warn against: bouncing up and down
-NARRATION: Teachers of this dance warn against: leaning back during the swing
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -260,9 +260,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: leaning back during the swing
 NARRATION: Teachers of this dance warn against: leaning back while dancing
 NARRATION: Teachers of this dance warn against: bouncing up and down
-NARRATION: Teachers of this dance warn against: leaning back during the swing
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -309,7 +309,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: step together step touch; gypsy; swing; promenade; turn lady out turn lady in; step on the outside step on the inside; circle left; circle right; do-si-do; see-saw; turn the lady out; step on the outside kick the in
-Common mistakes the studied teachers name: leaning back while dancing; bouncing up and down; leaning back during the swing
+Cues: gypsy; swing; promenade; step together step touch; take very small short running steps; turn clockwise as they move; two steps towards the line of dance; two back; step hop round; arm right; arm left; dosido
+Common mistakes the studied teachers name: leaning back during the swing; leaning back while dancing; bouncing up and down
 
 Sources (4): https://en.wikipedia.org/wiki/Barn_dance; https://www.wikidata.org/wiki/Q808399; https://archive.org/details/motorking00frana; https://archive.org/details/papapleasebuyme00mill

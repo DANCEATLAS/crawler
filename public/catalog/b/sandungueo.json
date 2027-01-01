@@ -198,7 +198,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -208,42 +208,58 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "contemporary urban streetwear",
+     "second": "casual party wear"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "group lines",
+     "second": "loose crowd/group"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "bent-over torso with knees continuously flexed",
+     "second": "crouched, deeply bent knees, leaning forward from the torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Loose, casual arm gestures",
+     "second": "arms moving freely"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "lesson",
      "film"
@@ -271,11 +287,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Synthesizers",
+     "second": "synthesizers"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -285,7 +305,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -297,14 +317,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 4,
+   "not_compared": 1,
    "one": 3
   }
  },
  "more": "d/sandungueo.json",
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

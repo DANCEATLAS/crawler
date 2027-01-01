@@ -2,7 +2,7 @@
  "slug": "kumina",
  "name": "Kumina",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-22T17:25:52Z",
  "qc_score": 9.25,
  "status": "withheld-chapters",
@@ -77,7 +77,7 @@
     "narration": [],
     "on_screen": [
      "Map: Jamaica · Caribbean",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore",
     "needs": [
@@ -142,7 +142,7 @@
     "duration_s": 60,
     "narration": [],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 1 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
@@ -275,7 +275,9 @@
    "dress_the_narrator": false,
    "restricted_attire": true,
    "from_sources": null,
-   "reference_images": [],
+   "reference_images": [
+    "https://commons.wikimedia.org/w/index.php?curid=151516611"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -283,7 +285,16 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Ritual_del_Kumina.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/65/Ritual_del_Kumina.jpg",
+    "attribution": "\"Ritual del Kumina\" by Yowaltekatl is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. Source: https://commons.wikimedia.org/w/index.php?curid=151516611",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/w/index.php?curid=151516611",
+    "description": ""
+   }
+  ],
   "footage": [],
   "motifs": [
    "Counterclockwise circular movement around central drummers.",
@@ -326,6 +337,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "321ab85ccdc1cea680056d75acfe710d4e4859f49a4f3b0cba96cc0896fd8b98",
+ "input_fingerprint": "e071fa41538f2fa0605c25becaf4d20c84a868025dcd83bf388d7e4b0afd9de8",
  "hero_checked": "pass"
 }

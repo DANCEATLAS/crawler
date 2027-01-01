@@ -1,6 +1,6 @@
 # Uzundara — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; lineage; two or more connections; what to avoid / common mistakes
 
@@ -307,7 +307,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3-4; sa sol sa; dyidik; frlanrq; stop; bir iki uc dord; eyni qaydada sa trf; liniz baxn; dayanrq; bir daha; bir-iki--drd; saa
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: 1-2-3-4; bir-iki--drd; saa; sola; dayann; sa sol sa; dyidik; frlanrq; dayanrq; bir daha; eyni qaydada sa trf; liniz baxn
 
 Sources (2): https://en.wikipedia.org/wiki/Uzundara; https://www.wikidata.org/wiki/Q2508077

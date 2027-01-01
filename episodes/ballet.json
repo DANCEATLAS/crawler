@@ -2,7 +2,7 @@
  "slug": "ballet",
  "name": "Ballet",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-26T16:26:19Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -316,9 +316,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid 'rolling' the arches of the feet or forcing turnout from the knees rather than the hips.",
-      "Teachers of this dance warn against: elbows drooping",
-      "Teachers of this dance warn against: shoulders stressed",
-      "Teachers of this dance warn against: hula dancing with hips"
+      "Teachers of this dance warn against: tilting forward during pliés",
+      "Teachers of this dance warn against: dropping heels too quickly",
+      "Teachers of this dance warn against: hitting the leg of the bar"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -463,9 +463,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid 'rolling' the arches of the feet or forcing turnout from the knees rather than the hips.",
-      "Teachers of this dance warn against: elbows drooping",
-      "Teachers of this dance warn against: shoulders stressed",
-      "Teachers of this dance warn against: hula dancing with hips"
+      "Teachers of this dance warn against: tilting forward during pliés",
+      "Teachers of this dance warn against: dropping heels too quickly",
+      "Teachers of this dance warn against: hitting the leg of the bar"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -608,9 +608,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid 'rolling' the arches of the feet or forcing turnout from the knees rather than the hips.",
-      "Teachers of this dance warn against: elbows drooping",
-      "Teachers of this dance warn against: shoulders stressed",
-      "Teachers of this dance warn against: hula dancing with hips"
+      "Teachers of this dance warn against: tilting forward during pliés",
+      "Teachers of this dance warn against: dropping heels too quickly",
+      "Teachers of this dance warn against: hitting the leg of the bar"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -836,8 +836,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "7 tutorial(s) of this dance studied",
-  "videos_studied": 7,
+  "source": "9 tutorial(s) of this dance studied",
+  "videos_studied": 9,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -846,89 +846,91 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "shoulders down",
-   "keep your chin lifted",
-   "squeeze your butts and guts",
-   "keep your eye line forward",
-   "half-toe full-toe half-toe down",
-   "suck your abs tummy in",
-   "don't roll in",
    "push the floor away",
-   "ribs in",
-   "long in your waist",
-   "active legs",
-   "find your balance"
+   "shoulders down",
+   "shoulders are relaxed",
+   "fingertips right in front of my belly button",
+   "keep those shoulders relaxed",
+   "demi and straight",
+   "two demis one grand",
+   "equal weight between both feet",
+   "lengthen your waist",
+   "roll up to demi point",
+   "press through the arch",
+   "stretch those arches"
   ],
   "common_mistakes": [
-   "elbows drooping",
-   "shoulders stressed",
-   "hula dancing with hips",
-   "rolling in (weight shifting forward)",
-   "passive legs",
-   "losing balance",
    "tilting forward during pliés",
    "dropping heels too quickly",
    "hitting the leg of the bar",
-   "stopping the demi-pliés",
+   "not crossing enough in fifth position",
    "pulling retire to the back of the knee instead of underneath",
-   "weight not centered during plié"
+   "weight not centered during plié",
+   "stopping the demi-pliés",
+   "rolling in (weight shifting forward)",
+   "passive legs",
+   "losing balance",
+   "elbows drooping",
+   "shoulders stressed"
   ],
   "segment_order": [
    "intro",
+   "warmup",
    "breakdown",
    "context",
-   "follow_along"
+   "follow_along",
+   "music_practice"
   ],
   "steps_as_taught": [
    {
-    "name": "Plié",
+    "name": "1st Position Arms",
     "counts": "1-2-3-4",
-    "description": "A bending of the knees while keeping the heels on the floor."
+    "description": "Arms rounded in front of the belly button with relaxed shoulders and tucked thumbs."
    },
    {
-    "name": "Tendu",
+    "name": "2nd Position Arms",
     "counts": "1-2-3-4",
-    "description": "A stretching of the leg along the floor until only the tip of the toe touches."
+    "description": "Arms opened wide to the sides with relaxed shoulders and chest open."
    },
    {
-    "name": "Dégagé",
+    "name": "3rd Position Arms",
     "counts": "1-2-3-4",
-    "description": "A movement where the leg is lifted off the floor."
+    "description": "One arm stays out to the side while the other arm goes up and over the head."
    },
    {
-    "name": "Rond de jambe",
+    "name": "4th Position Arms",
     "counts": "1-2-3-4",
-    "description": "A circular movement of the leg."
+    "description": "One arm stays overhead while the other arm comes in front of the belly button."
    },
    {
-    "name": "Chainé turn",
+    "name": "5th Position Arms",
+    "counts": "1-2-3-4",
+    "description": "Both arms raised up in a rounded shape over the head."
+   },
+   {
+    "name": "Demi plié",
     "counts": "1-2",
-    "description": "A series of rapid turns on the toes."
+    "description": "Half knee bend keeping heels on the floor."
    },
    {
-    "name": "Piqué turn",
-    "counts": "1-2",
-    "description": "A turn performed on one leg while the other is in passé."
+    "name": "Grand plié",
+    "counts": "3-4",
+    "description": "Full knee bend allowing heels to rise in certain positions."
    },
    {
-    "name": "half-toe, full-toe",
-    "counts": "1-2-3-4",
-    "description": "A sequence of rising onto the balls of the feet and then the toes."
-   },
-   {
-    "name": "pedals",
+    "name": "Port de bras",
     "counts": "1-8",
-    "description": "Alternating heel lifts while keeping the toes on the floor."
+    "description": "Carriage of the arms including forward and backward stretches."
    },
    {
-    "name": "elevés",
+    "name": "Relevé",
     "counts": "1-8",
-    "description": "Rising onto the balls of the feet with both feet together."
+    "description": "Rising onto the balls of the feet or toes from plié."
    },
    {
-    "name": "first position",
-    "counts": "N/A",
-    "description": "Feet in a V shape with heels together."
+    "name": "Tandu",
+    "counts": "1-8",
+    "description": "Stretching the foot along the floor until only the toes touch."
    }
   ]
  },
@@ -951,6 +953,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "84c12a1984a4d7379ceb768a41f4ce585fab0274270166bfdd2428e3012670af",
+ "input_fingerprint": "e41b6793133c216651b23bd9c6a71b94730600ea136e088c7378a3aac95569d7",
  "hero_checked": null
 }

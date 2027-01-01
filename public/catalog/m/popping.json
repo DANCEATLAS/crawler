@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 3,
-  "one_witness": 13,
+  "held": 4,
+  "one_witness": 12,
   "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
@@ -97,28 +97,28 @@
      "lesson": "4inzEiYOd-8"
     },
     {
+     "step": "Heels and Toes",
+     "counts": "free-form",
+     "teacher": "Versa-Style Street Dance Company",
+     "lesson": "HW7pIkjxZh4"
+    },
+    {
+     "step": "Hops",
+     "counts": "free-form",
+     "teacher": "Versa-Style Street Dance Company",
+     "lesson": "HW7pIkjxZh4"
+    },
+    {
+     "step": "One Leg",
+     "counts": "free-form",
+     "teacher": "Versa-Style Street Dance Company",
+     "lesson": "HW7pIkjxZh4"
+    },
+    {
      "step": "Wrist pop",
      "counts": "boom",
      "teacher": "Red Bull Dance",
      "lesson": "PSYI1cb8PV8"
-    },
-    {
-     "step": "Triceps pop",
-     "counts": "boom",
-     "teacher": "Red Bull Dance",
-     "lesson": "PSYI1cb8PV8"
-    },
-    {
-     "step": "Leg pop (back and front)",
-     "counts": "boom",
-     "teacher": "Red Bull Dance",
-     "lesson": "PSYI1cb8PV8"
-    },
-    {
-     "step": "Popping Routine Part 1",
-     "counts": "5-6-7-8",
-     "teacher": "Versa-Style Street Dance Company",
-     "lesson": "as3pruRPdxI"
     }
    ],
    "witnesses": [
@@ -214,8 +214,12 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "call": "contract",
+     "teachers": 2
+    },
     {
      "call": "abre",
      "teachers": 1
@@ -226,10 +230,6 @@
     },
     {
      "call": "be in time",
-     "teachers": 1
-    },
-    {
-     "call": "contract",
      "teachers": 1
     },
     {
@@ -245,15 +245,15 @@
      "teachers": 1
     },
     {
-     "call": "Keep it tight",
+     "call": "heel toe pivot",
      "teachers": 1
     },
     {
-     "call": "lean",
+     "call": "hit",
      "teachers": 1
     },
     {
-     "call": "Let's get started",
+     "call": "hitting",
      "teachers": 1
     }
    ],
@@ -302,5 +302,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

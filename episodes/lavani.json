@@ -2,7 +2,7 @@
  "slug": "lavani",
  "name": "Lavani",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-02T07:39:35Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -311,9 +311,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: doing dipping on toes instead of flat feet",
-      "Teachers of this dance warn against: bending knees incorrectly during slides and hurting knees",
-      "Teachers of this dance warn against: knees opening too wide while sitting on the floor"
+      "Teachers of this dance warn against: edi utha ke nahi rakhenge",
+      "Teachers of this dance warn against: pair ko pura rakhenge",
+      "Teachers of this dance warn against: doing dipping on toes instead of flat feet"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -454,9 +454,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: doing dipping on toes instead of flat feet",
-      "Teachers of this dance warn against: bending knees incorrectly during slides and hurting knees",
-      "Teachers of this dance warn against: knees opening too wide while sitting on the floor"
+      "Teachers of this dance warn against: edi utha ke nahi rakhenge",
+      "Teachers of this dance warn against: pair ko pura rakhenge",
+      "Teachers of this dance warn against: doing dipping on toes instead of flat feet"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -597,9 +597,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: doing dipping on toes instead of flat feet",
-      "Teachers of this dance warn against: bending knees incorrectly during slides and hurting knees",
-      "Teachers of this dance warn against: knees opening too wide while sitting on the floor"
+      "Teachers of this dance warn against: edi utha ke nahi rakhenge",
+      "Teachers of this dance warn against: pair ko pura rakhenge",
+      "Teachers of this dance warn against: doing dipping on toes instead of flat feet"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -797,14 +797,11 @@
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full",
    "repetitions per step: about 8"
   ],
   "cues": [
-   "1 and 2 and 3 and 4",
-   "5 6 7 go",
-   "flat feet",
    "ek pair ko samne nikalenge",
    "ek pair ko piche karenge",
    "pair ko pura rakhenge",
@@ -812,14 +809,17 @@
    "piche wale pair se thap denge",
    "samne wale pair ko uthayenge",
    "one two three start",
-   "one two three four five six seven eight"
+   "one two three four five six seven eight",
+   "1 and 2 and 3 and 4",
+   "5 6 7 go",
+   "flat feet"
   ],
   "common_mistakes": [
+   "edi utha ke nahi rakhenge",
+   "pair ko pura rakhenge",
    "doing dipping on toes instead of flat feet",
    "bending knees incorrectly during slides and hurting knees",
-   "knees opening too wide while sitting on the floor",
-   "edi utha ke nahi rakhenge",
-   "pair ko pura rakhenge"
+   "knees opening too wide while sitting on the floor"
   ],
   "segment_order": [
    "intro",
@@ -829,26 +829,6 @@
    "recap"
   ],
   "steps_as_taught": [
-   {
-    "name": "Dip / Dipping",
-    "counts": "1-2-3-4",
-    "description": "Flat feet dipping movement with hands on waist."
-   },
-   {
-    "name": "Step ball change",
-    "counts": "1-2",
-    "description": "Stepping forward with weight change and arm gestures."
-   },
-   {
-    "name": "Hop step",
-    "counts": "1-2",
-    "description": "Hopping on one foot while tapping the other."
-   },
-   {
-    "name": "Slide",
-    "counts": "1-2",
-    "description": "Sliding sideways on the floor using the side of the leg, not the knees."
-   },
    {
     "name": "Step 1",
     "counts": "1-8",
@@ -878,6 +858,26 @@
     "name": "heel tap step",
     "counts": "1-6",
     "description": "Touching the heel forward and bringing it back."
+   },
+   {
+    "name": "Dip / Dipping",
+    "counts": "1-2-3-4",
+    "description": "Flat feet dipping movement with hands on waist."
+   },
+   {
+    "name": "Step ball change",
+    "counts": "1-2",
+    "description": "Stepping forward with weight change and arm gestures."
+   },
+   {
+    "name": "Hop step",
+    "counts": "1-2",
+    "description": "Hopping on one foot while tapping the other."
+   },
+   {
+    "name": "Slide",
+    "counts": "1-2",
+    "description": "Sliding sideways on the floor using the side of the leg, not the knees."
    }
   ]
  },
@@ -898,6 +898,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6344a7e2cf49a1e537a917225ec3dbfb2e66c74ad371a4025ad5dcb05c77bbe9",
+ "input_fingerprint": "bcbe4693cc18493770fa341bf37a118b4796ef0b063bee346fbbf5846984cf6a",
  "hero_checked": "pass"
 }

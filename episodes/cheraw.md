@@ -1,6 +1,6 @@
 # Cheraw (Bamboo dance) — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures; two or more connections
 
@@ -75,7 +75,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step into the opening between horizontal bamboo staves as they part
 NARRATION: Perform a controlled hop on one foot inside the bamboo box
-NARRATION: Count it: the rhythm is dictated by the bamboo clappers, not by verbal.
+NARRATION: Count it: rhythmic bamboo strikes.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -103,7 +103,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the rhythm is dictated by the bamboo clappers, not by verbal.
+NARRATION: Count: rhythmic bamboo strikes.
 NARRATION: Rhythm pattern: Rhythmic tapping on ground poles alternating with horizontal clapping of paired bamboo staves.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,14 +118,14 @@ NARRATION: Footwork from the sources: Stepping in and out of opening bamboo pole
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the bamboo clappers, not by verbal · repetitions: 3
+COUNTS: rhythmic bamboo strikes · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slide foot outward past the bamboo before the staves close
 NARRATION: Step 4: Execute a gliding step across the parallel poles in time with the percussion beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the bamboo clappers, not by verbal · repetitions: 3
+COUNTS: rhythmic bamboo strikes · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,7 +141,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the rhythm is dictated by the bamboo clappers, not by verbal.
+NARRATION: Count-in: rhythmic bamboo strikes.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -171,7 +171,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the rhythm is dictated by the bamboo clappers, not by verbal.
+NARRATION: Count: rhythmic bamboo strikes.
 NARRATION: Rhythm pattern: Rhythmic tapping on ground poles alternating with horizontal clapping of paired bamboo staves.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -185,7 +185,7 @@ NARRATION: Step 2: Perform a controlled hop on one foot inside the bamboo box
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the bamboo clappers, not by verbal · repetitions: 3
+COUNTS: rhythmic bamboo strikes · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slide foot outward past the bamboo before the staves close
@@ -195,7 +195,7 @@ NARRATION: Bird Flight: Choreographic gestures representing the flight of birds
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the bamboo clappers, not by verbal · repetitions: 3
+COUNTS: rhythmic bamboo strikes · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,7 +211,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the rhythm is dictated by the bamboo clappers, not by verbal.
+NARRATION: Count-in: rhythmic bamboo strikes.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Grid formation created by parallel horizontal bamboo staves on the ground
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -240,7 +240,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the rhythm is dictated by the bamboo clappers, not by verbal.
+NARRATION: Count: rhythmic bamboo strikes.
 NARRATION: Rhythm pattern: Rhythmic tapping on ground poles alternating with horizontal clapping of paired bamboo staves.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -254,7 +254,7 @@ NARRATION: Step 2: Execute a gliding step across the parallel poles in time with
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the bamboo clappers, not by verbal · repetitions: 3
+COUNTS: rhythmic bamboo strikes · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tree Sway: Arm and torso movements imitating the natural swaying of trees
@@ -262,7 +262,7 @@ NARRATION: Bird Flight: Choreographic gestures representing the flight of birds
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the bamboo clappers, not by verbal · repetitions: 3
+COUNTS: rhythmic bamboo strikes · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,7 +278,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the rhythm is dictated by the bamboo clappers, not by verbal.
+NARRATION: Count-in: rhythmic bamboo strikes.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Grid formation created by parallel horizontal bamboo staves on the ground
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -315,8 +315,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: the rhythm is dictated by the bamboo clappers, not by verbal
-Demonstration: views used by most teachers: front; tempo progression: full
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
+Counting: rhythmic bamboo strikes
+Demonstration: views used by most teachers: front, side; tempo progression: full
 
 Sources (2): https://en.wikipedia.org/wiki/Cheraw_(dance); https://www.wikidata.org/wiki/Q27891487

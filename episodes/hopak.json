@@ -2,7 +2,7 @@
  "slug": "hopak",
  "name": "Hopak",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-02T07:51:50Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -310,9 +310,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles",
       "Teachers of this dance warn against: dancing with curved back",
-      "Teachers of this dance warn against: looking down at feet"
+      "Teachers of this dance warn against: looking down at feet",
+      "Teachers of this dance warn against: blocking space between knees and stomach with hands"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -454,9 +454,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles",
       "Teachers of this dance warn against: dancing with curved back",
-      "Teachers of this dance warn against: looking down at feet"
+      "Teachers of this dance warn against: looking down at feet",
+      "Teachers of this dance warn against: blocking space between knees and stomach with hands"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -597,9 +597,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles",
       "Teachers of this dance warn against: dancing with curved back",
-      "Teachers of this dance warn against: looking down at feet"
+      "Teachers of this dance warn against: looking down at feet",
+      "Teachers of this dance warn against: blocking space between knees and stomach with hands"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -786,6 +786,8 @@
    "repetitions per step: about 10"
   ],
   "cues": [
+   "always straight back",
+   "always look in front of you",
    "cross our right foot over",
    "bring up our left knee",
    "cross our left foot over",
@@ -794,15 +796,13 @@
    "step together",
    "kick to the side",
    "move your left foot",
-   "squat like you normally would",
-   "always straight back",
-   "always look in front of you"
+   "squat like you normally would"
   ],
   "common_mistakes": [
-   "the teacher warns against training on hard surfaces to prevent broken ankles",
    "dancing with curved back",
    "looking down at feet",
-   "blocking space between knees and stomach with hands"
+   "blocking space between knees and stomach with hands",
+   "the teacher warns against training on hard surfaces to prevent broken ankles"
   ],
   "segment_order": [
    "intro",
@@ -816,6 +816,16 @@
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Warm-up lunges",
+    "counts": "",
+    "description": "Half lunges and knee preparation exercises"
+   },
+   {
+    "name": "Cossack squat",
+    "counts": "",
+    "description": "Squatting with leg extension to the side for stretching"
+   },
    {
     "name": "Cross and Knee",
     "counts": "1-2-3-4",
@@ -835,16 +845,6 @@
     "name": "Side kick",
     "counts": "",
     "description": "A kick performed from a squatting position with the heel on the ground."
-   },
-   {
-    "name": "Warm-up lunges",
-    "counts": "",
-    "description": "Half lunges and knee preparation exercises"
-   },
-   {
-    "name": "Cossack squat",
-    "counts": "",
-    "description": "Squatting with leg extension to the side for stretching"
    }
   ]
  },
@@ -861,6 +861,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0ea1a9b188a1088ef3c04d7f838a48a1116d98842b52d15e08fd3da2d7a61ca4",
+ "input_fingerprint": "713048ae0c8efc0966d6b639b5a915577732596b736b49adbb4b3556766795a6",
  "hero_checked": "pass"
 }

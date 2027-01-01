@@ -1,0 +1,109 @@
+{
+ "slug": "hivinau",
+ "version": 4,
+ "fingerprint": "5007997a6bd1120c",
+ "asked_at": "2027-01-01T21:29:31Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hivinau",
+   "kind": "encyclopedia",
+   "chars": 781
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Hivinau",
+   "kind": "encyclopedia",
+   "chars": 894
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Hivinau is a Tahitian dance where dancers move in concentric circles around a central orchestra.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Hivinau is thought to derive from the English 'Heave now!' used by sailors.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is often used to open or close festivals or as a transition.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The group leader, or ra'atira, recites verses to which the dancers respond.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Hivinau is a living tradition in French Polynesia.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Hivinau",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers perform specific vocal refrains when they meet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hivinau",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Hivinau",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le chef de groupe, ra'atira, a un rôle de meneur, et déclame d'une voix forte le récit, auquel les danseurs répondent par des Hiria ha'a, hiria ha'a ha'a distinctifs du hivinau."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Hivinau",
+   "quote": "C'est une danse joyeuse et mixte, où les danseurs évoluent en cercles concentriques, tourbillonnent et s'entrecroisent.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Hivinau",
+   "quote": "Every time a male and female dancer meet each other, they turn to each other, yell: \"Hiri, haʻa, haʻa\" and may perform some knee or hip shakes respectively.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

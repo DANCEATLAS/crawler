@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "musette",
  "name": "Musette (bal-musette)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -315,24 +315,13 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -375,9 +364,18 @@
    ],
    "steps": [
     {
-     "name": "valse musette",
+     "name": "Basic step for the man",
      "counts": "1-2-3",
-     "description": "A basic step involving forward and backward movements."
+     "description": "Right foot forward, left foot back, right foot forward; Solo man demonstrating footwork facing the camera",
+     "t": "1:12",
+     "seconds": 72
+    },
+    {
+     "name": "Basic step in hold",
+     "counts": "1-2-3",
+     "description": "Leader's right foot forward, left foot back. Follower's left foot back, right foot forward.; In closed dance hold",
+     "t": "3:37",
+     "seconds": 217
     }
    ],
    "cues": [
@@ -441,6 +439,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 17,
+    "to_s": 497,
+    "asked_on": "2026-12-31",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -502,6 +512,13 @@
    ],
    "steps": [
     {
+     "name": "cavalier recule",
+     "counts": "1-2-3",
+     "description": "cavalier recule pied droit, puis pied gauche, puis pied droit; couple en position de danse fermée",
+     "t": "1:59",
+     "seconds": 119
+    },
+    {
      "name": "Valse musette à l'envers",
      "counts": "1-2-3"
     }
@@ -544,6 +561,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 52,
+    "to_s": 532,
+    "asked_on": "2026-12-31",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -600,6 +629,6 @@
   "polished": false,
   "file": "episodes/musette.json"
  },
- "fingerprint": "9f745e2d795c6e6a",
- "updated": "2026-12-26"
+ "fingerprint": "28faa1576fec2251",
+ "updated": "2027-01-01"
 }

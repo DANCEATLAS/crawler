@@ -1,6 +1,6 @@
 # Charleston — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -143,6 +143,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff torso, locked knees, rigid non-swinging arms.
 NARRATION: Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front
+NARRATION: Teachers of this dance warn against: attempting to lift the shoulder instead of rolling it and extending the rib cage
+NARRATION: Teachers of this dance warn against: placement of your knee around your body instead of right behind your other knee
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -214,6 +216,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff torso, locked knees, rigid non-swinging arms.
 NARRATION: Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front
+NARRATION: Teachers of this dance warn against: attempting to lift the shoulder instead of rolling it and extending the rib cage
+NARRATION: Teachers of this dance warn against: placement of your knee around your body instead of right behind your other knee
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -283,6 +287,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff torso, locked knees, rigid non-swinging arms.
 NARRATION: Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front
+NARRATION: Teachers of this dance warn against: attempting to lift the shoulder instead of rolling it and extending the rib cage
+NARRATION: Teachers of this dance warn against: placement of your knee around your body instead of right behind your other knee
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,10 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 7 tutorial(s) of this dance studied · videos studied: 7
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: keep the bounce; kick and step; focus on your opposition; shake your shoes; twist the heels inside
-Common mistakes the studied teachers name: leaning upper body backward instead of keeping continuous body position to the front
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 8
+Cues: keep the bounce; kick and step; focus on your opposition; shake your shoes; twist the heels inside; open up default; heels outside toes touching; twist inside and twist outside; weight 300 on your left leg; swing your hips to the back; explore that step; improvise
+Common mistakes the studied teachers name: leaning upper body backward instead of keeping continuous body position to the front; attempting to lift the shoulder instead of rolling it and extending the rib cage; placement of your knee around your body instead of right behind your other knee; all possible variations of half circle (cheating); not over crossing feet when creating a hold position; bouncing off the sides instead of standing on one spot; losing connection with the floor; not shifting weight properly before the leg movement
 
 Sources (7): https://en.wikipedia.org/wiki/Charleston_(dance); https://www.wikidata.org/wiki/Q1066703; https://es.wikipedia.org/wiki/Charlestón; https://fr.wikipedia.org/wiki/Charleston_(danse); https://pt.wikipedia.org/wiki/Charleston_(dança); https://de.wikipedia.org/wiki/Charleston_(Tanz); https://archive.org/details/TheComingFury

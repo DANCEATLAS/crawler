@@ -1,0 +1,144 @@
+{
+ "slug": "whip-dance",
+ "version": 4,
+ "fingerprint": "eaef8d70f28af198",
+ "asked_at": "2027-01-01T20:38:12Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Swing_(dance)",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Swing_(baile)",
+   "kind": "encyclopedia",
+   "chars": 2084
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Swing_(danse)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Swing_(dança)",
+   "kind": "encyclopedia",
+   "chars": 4150
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Swing_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 5522
+  },
+  {
+   "url": "https://doi.org/10.36987/jes.v13i2.8561",
+   "kind": "study",
+   "chars": 1893,
+   "index": "doaj",
+   "title": "LARIK TRADITION AS AN ETHNOSPORT: MOVEMENT ANALYSIS AND IMPLICATIONS FOR PHYSICAL EDUCATION BASED ON LOCAL WISDOM"
+  },
+  {
+   "url": "https://doi.org/10.15294/2hq90364",
+   "kind": "study",
+   "chars": 1734,
+   "index": "doaj",
+   "title": "Presentation Structure of Jaranan Gagak Rimang in Burengan, Kediri: An Ethnochoreological Perspective"
+  },
+  {
+   "url": "https://doi.org/10.1590/1981-81222014000300013",
+   "kind": "study",
+   "chars": 1288,
+   "index": "doaj",
+   "title": "Historical complexity of myth: in search of the genesis of the whip-dance whereby Wayana dance in imitation of Tamok (Eastern Guiana Highlands)"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Push and Whip developed in Texas during the 1940s and 1950s as forms of swing dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Push and Whip are slotted swing dances danced to music including blues, pop, jazz, and rock and roll.",
+   "stands_on": "https://en.wikipedia.org/wiki/Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Whip emphasizes closed position, double resistance rock steps, lead-follow connection, and intricate arm work.",
+   "stands_on": "https://en.wikipedia.org/wiki/Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Slow Whip is a variation danced to slow blues music typically at 60 beats per minute or slower.",
+   "stands_on": "https://en.wikipedia.org/wiki/Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Imperial Swing shares the whip as one of its core foundational moves alongside the starter step, crossover, and sugar push.",
+   "stands_on": "https://en.wikipedia.org/wiki/Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Swing dancing competitions evaluate couples on timing, technique, teamwork, and showmanship.",
+   "stands_on": "https://en.wikipedia.org/wiki/Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Swing dancing evolved from earlier vernacular swing styles and continues to be practiced worldwide today.",
+   "stands_on": "https://en.wikipedia.org/wiki/Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Swing_(baile)",
+   "quote": "El swing es un grupo de bailes sociales que se desarrolló con el estilo swing de la música jazz en las décadas de 1920 y 1940",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://de.wikipedia.org/wiki/Swing_(Tanz)",
+   "quote": "Mit Swing oder Jitterbug wird eine ganze Familie von Tänzen bezeichnet, die Ende der 1920er Jahre in den USA entstanden sind.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 0,
+  "eric": 0
+ }
+}

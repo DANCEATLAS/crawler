@@ -245,7 +245,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -255,47 +255,63 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "continuous circle",
+     "second": "circle formation"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "None",
+     "second": "no direct physical contact"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Low-centered, wide-stanced martial arts posture",
+     "second": "low, athletic stance with bent knees"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "galombang",
+     "second": "Galombang"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -319,18 +335,26 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Talempong",
+     "second": "gongs"
+    }
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "silat stance",
+     "second": "silat stances"
+    },
     "grades": [
      "core.avoid",
      "teach.what_goes_wrong"
@@ -338,14 +362,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 3,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 9,
+   "read": 4,
+   "not_compared": 0,
    "one": 2
   }
  },
  "more": "d/randai-minangkabau.json",
- "updated": "2026-12-27"
+ "updated": "2027-01-01"
 }

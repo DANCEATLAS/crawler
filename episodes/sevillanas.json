@@ -2,7 +2,7 @@
  "slug": "sevillanas",
  "name": "Sevillanas",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:04Z",
+ "built_at": "2027-01-01T18:47:45Z",
  "researched_at": "2026-12-05T19:19:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -823,17 +823,17 @@
   ],
   "cues": [
    "pie izquierdo",
-   "punta",
-   "detrs",
-   "abro",
-   "vuelta",
-   "sale junto separo punta detrs",
-   "pie derecho",
    "un dos tres cuatro cinco seis",
    "cruce izquierdo derecho arriba",
    "ol",
+   "sale junto separo punta detrs",
+   "pie derecho",
    "right left tap",
-   "step come around"
+   "step come around",
+   "arriba puntita abajo",
+   "golpe",
+   "cambio",
+   "punta"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -848,14 +848,14 @@
   ],
   "steps_as_taught": [
    {
-    "name": "La Primera",
-    "counts": "1-2-3-4-5-6",
-    "description": "First sevillana movement sequence."
+    "name": "Paseo de Sevillana",
+    "counts": "1 to 6",
+    "description": "Stepping forward with alternating feet in a rhythmic walking pattern."
    },
    {
-    "name": "La Segunda",
-    "counts": "1-2-3-4-5-6",
-    "description": "Second sevillana movement sequence."
+    "name": "Cruce",
+    "counts": "1, 2, 3",
+    "description": "Crossing step with left and right foot ending in a pose."
    },
    {
     "name": "Primer paso de la primera",
@@ -873,16 +873,6 @@
     "description": "Crossing steps with back and front strikes and turns."
    },
    {
-    "name": "Paseo de Sevillana",
-    "counts": "1 to 6",
-    "description": "Stepping forward with alternating feet in a rhythmic walking pattern."
-   },
-   {
-    "name": "Cruce",
-    "counts": "1, 2, 3",
-    "description": "Crossing step with left and right foot ending in a pose."
-   },
-   {
     "name": "Paseíllo",
     "counts": "1-2-3-4-5-6",
     "description": "Basic connecting step starting on count four with right, left, tap, step, come around"
@@ -897,6 +887,16 @@
     "name": "paseíllo",
     "counts": "left foot start",
     "description": "Initial walking step with cross and toe lift"
+   },
+   {
+    "name": "vuelta",
+    "counts": "left to right",
+    "description": "Turn step rotating the body"
+   },
+   {
+    "name": "La Primera",
+    "counts": "1-2-3-4-5-6",
+    "description": "First sevillana movement sequence."
    }
   ]
  },
@@ -919,6 +919,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "5d2c33b99a175ec7a9a18598cbf5485293b8c7ccc02db81a3c7357d497809a14",
+ "input_fingerprint": "96e9a56b21582bcedc92a6ff9aebcf9d742781c0ecac5081b43008d1859b34ed",
  "hero_checked": "pass"
 }

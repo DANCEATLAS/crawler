@@ -1,0 +1,84 @@
+{
+ "slug": "siciliana",
+ "version": 4,
+ "fingerprint": "eee31e69384d9980",
+ "asked_at": "2027-01-01T20:37:52Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Siciliana",
+   "kind": "encyclopedia",
+   "chars": 7015
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Siciliana_(danza)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Sicilienne_(danse)",
+   "kind": "encyclopedia",
+   "chars": 6087
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Siciliana",
+   "kind": "encyclopedia",
+   "chars": 1171
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "no sentence that stands was offered for any statement"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The siciliana is a musical style or genre often included as a movement within larger pieces of music starting in the Baroque period.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siciliana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is in a slow 6/8 or 12/8 time with lilting rhythms, making it somewhat resemble a slow jig or tarantella, and is usually in a minor key.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siciliana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Investigations by Ottavio Tiby demonstrate the definitive Sicilian roots of the siciliana, tracing it back to 14th-century poetic-musical compositions inspired by the island's folk songs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Siciliana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La sicilienne est une danse traditionnelle vraisemblablement originaire de la Sicile, à caractère pastoral, bucolique et sentimental.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Sicilienne_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La primera aparición del término siciliana en referencia a la danza lo encontramos en el libro de Garzoni La piazza universale di tutte le professioni del mondo, (1599).",
+   "stands_on": "https://es.wikipedia.org/wiki/Siciliana_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

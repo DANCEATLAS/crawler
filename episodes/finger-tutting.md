@@ -1,6 +1,6 @@
 # Finger Tutting — episode pack
 
-*Status: draft · built 2026-12-31 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2027-01-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); teaching steps written out
 
@@ -137,9 +137,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree corners to maintain the illusion.
-NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
-NARRATION: Teachers of this dance warn against: tech vomit
 NARRATION: Teachers of this dance warn against: going too slow making it look boring
+NARRATION: Teachers of this dance warn against: going too fast making intricate movements invisible
+NARRATION: Teachers of this dance warn against: tech vomit
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -207,9 +207,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree corners to maintain the illusion.
-NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
-NARRATION: Teachers of this dance warn against: tech vomit
 NARRATION: Teachers of this dance warn against: going too slow making it look boring
+NARRATION: Teachers of this dance warn against: going too fast making intricate movements invisible
+NARRATION: Teachers of this dance warn against: tech vomit
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -277,9 +277,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree corners to maintain the illusion.
-NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
-NARRATION: Teachers of this dance warn against: tech vomit
 NARRATION: Teachers of this dance warn against: going too slow making it look boring
+NARRATION: Teachers of this dance warn against: going too fast making intricate movements invisible
+NARRATION: Teachers of this dance warn against: tech vomit
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -326,7 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, overhead; tempo progression: slow → full; repetitions per step: about 3
-Cues: make an l; close the box; make a little heart; make these two touch at the top; start rotating your finger gesture on beat; take things slow; make it nice make it neat; make sure you keep your thumbs connected; grab your pinky with your middle finger; wrap your pointer around your middle; clench until it hooks
-Common mistakes the studied teachers name: trying to do finger tutting with tense or stiff hands; tech vomit; going too slow making it look boring; going too fast making intricate movements invisible
+Cues: grab your pinky with your middle finger; wrap your pointer around your middle; clench until it hooks; start rotating your finger gesture on beat; take things slow; make an l; close the box; make a little heart; make these two touch at the top; make it nice make it neat; make sure you keep your thumbs connected
+Common mistakes the studied teachers name: going too slow making it look boring; going too fast making intricate movements invisible; tech vomit; trying to do finger tutting with tense or stiff hands
 
 Sources (2): https://en.wikipedia.org/wiki/Finger-tutting; https://www.wikidata.org/wiki/Q25041058

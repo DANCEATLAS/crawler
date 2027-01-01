@@ -2,7 +2,7 @@
  "slug": "brazilian-zouk",
  "name": "Brazilian Zouk",
  "pack_version": "e2",
- "built_at": "2026-12-31T18:30:03Z",
+ "built_at": "2027-01-01T18:47:44Z",
  "researched_at": "2026-12-11T03:35:11Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -320,8 +320,8 @@
      "narration": [
       "Avoid leading head movements without proper neck support and axis control to prevent injury.",
       "Teachers of this dance warn against: using your heels instead of tiptoes on quick steps",
-      "Teachers of this dance warn against: lifting the arm up too high during the illusion",
-      "Teachers of this dance warn against: dropping the hand instead of keeping connection"
+      "Teachers of this dance warn against: tapping instead of stepping",
+      "Teachers of this dance warn against: lifting the arm up too high during the illusion"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -467,8 +467,8 @@
      "narration": [
       "Avoid leading head movements without proper neck support and axis control to prevent injury.",
       "Teachers of this dance warn against: using your heels instead of tiptoes on quick steps",
-      "Teachers of this dance warn against: lifting the arm up too high during the illusion",
-      "Teachers of this dance warn against: dropping the hand instead of keeping connection"
+      "Teachers of this dance warn against: tapping instead of stepping",
+      "Teachers of this dance warn against: lifting the arm up too high during the illusion"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -613,8 +613,8 @@
      "narration": [
       "Avoid leading head movements without proper neck support and axis control to prevent injury.",
       "Teachers of this dance warn against: using your heels instead of tiptoes on quick steps",
-      "Teachers of this dance warn against: lifting the arm up too high during the illusion",
-      "Teachers of this dance warn against: dropping the hand instead of keeping connection"
+      "Teachers of this dance warn against: tapping instead of stepping",
+      "Teachers of this dance warn against: lifting the arm up too high during the illusion"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -765,21 +765,21 @@
   "cues": [
    "slow quick quick",
    "impulse control ground",
-   "let it go",
-   "open lunge",
-   "simple turn",
-   "illusion",
    "left leg without weight",
    "always on uneven numbers",
    "quick quick slow",
-   "step step"
+   "step step",
+   "let it go",
+   "open lunge",
+   "simple turn",
+   "illusion"
   ],
   "common_mistakes": [
    "using your heels instead of tiptoes on quick steps",
+   "tapping instead of stepping",
    "lifting the arm up too high during the illusion",
    "dropping the hand instead of keeping connection",
-   "leading the follower forward instead of sideways",
-   "tapping instead of stepping"
+   "leading the follower forward instead of sideways"
   ],
   "segment_order": [
    "intro",
@@ -797,6 +797,11 @@
     "description": "Step back with left for leader and forward with right for follower, followed by weight changes."
    },
    {
+    "name": "Basic Step",
+    "counts": "slow quick quick",
+    "description": "One slow step followed by two quick steps in place or traveling"
+   },
+   {
     "name": "Lateral",
     "counts": "1-3-5-7",
     "description": "Side-to-side basic step pattern."
@@ -810,11 +815,6 @@
     "name": "Illusion",
     "counts": "1-2-3-5",
     "description": "Off-axis body isolation and lunge movement."
-   },
-   {
-    "name": "Basic Step",
-    "counts": "slow quick quick",
-    "description": "One slow step followed by two quick steps in place or traveling"
    }
   ]
  },
@@ -833,6 +833,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fde611d943eb15e230fba7a987145130b7ff70e5637a25a750df6142edd42e0a",
+ "input_fingerprint": "126e9c5d1cd32fcdcbc78501f643b735f3c456ca554aeb709f1e21948fb8a254",
  "hero_checked": "pass"
 }

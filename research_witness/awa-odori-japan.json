@@ -1,0 +1,124 @@
+{
+ "slug": "awa-odori-japan",
+ "version": 4,
+ "fingerprint": "23d35735e1c1480a",
+ "asked_at": "2027-01-01T22:02:08Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+   "kind": "encyclopedia",
+   "chars": 9658
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Awa_Odori",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Awa-odori",
+   "kind": "encyclopedia",
+   "chars": 1946
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Awa_Odori",
+   "kind": "encyclopedia",
+   "chars": 4888
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Awa_Odori",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Awa Odori is the largest dance festival in Japan, attracting over 540 thousand tourists every year.",
+   "stands_on": "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Awa_Odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Awa Odori è il più grande festival di danza in Giappone, attirando oltre 1,3 milioni di turisti ogni anno."
+    }
+   ]
+  },
+  {
+   "text": "The festival is held from 12 to 15 August as part of the Obon festival.",
+   "stands_on": "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance's independent existence is popularly believed to have begun in 1586 when Lord Hachisuka Iemasa hosted a celebration for the opening of Tokushima Castle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The festival was revitalized at the start of the Shōwa period (1926) when authorities coined the name 'Awa Odori'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Men dance in a low crouch with knees pointing outwards and arms held above the shoulders.",
+   "stands_on": "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Women's hand gestures are more restrained and graceful, reaching up towards the sky.",
+   "stands_on": "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The festival is a living tradition, with 1.3 million tourists visiting Tokushima annually.",
+   "stands_on": "https://it.wikipedia.org/wiki/Awa_Odori",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Awa Odori is the largest dance festival in Japan, attracting over 540 thousand tourists every year."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 2,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

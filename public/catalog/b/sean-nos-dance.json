@@ -243,7 +243,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -253,18 +253,26 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "stool",
+     "second": "small stool"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "solo",
+     "second": "solo dancer"
+    }
    },
    "partnering": {
     "grade": "not_compared",
@@ -274,26 +282,38 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "standing up relatively straight",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "loosely at the side",
+     "second": "held loosely by the sides"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "heel",
+     "second": "heel and toe"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -317,11 +337,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "accordion",
+     "second": "accordion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -341,14 +365,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 4,
+   "general": 2,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 8,
+   "read": 2,
+   "not_compared": 1,
    "one": 4
   }
  },
  "more": "d/sean-nos-dance.json",
- "updated": "2026-12-26"
+ "updated": "2027-01-01"
 }

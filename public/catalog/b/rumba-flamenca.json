@@ -295,7 +295,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -335,11 +335,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "basic marking step",
+     "second": "stepping side to side"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -390,13 +394,13 @@
   },
   "counts": {
    "held": 1,
-   "general": 0,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 5,
+   "read": 1,
+   "not_compared": 3,
    "one": 7
   }
  },
  "more": "d/rumba-flamenca.json",
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }
