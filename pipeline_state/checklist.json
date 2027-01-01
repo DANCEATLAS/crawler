@@ -20487,7 +20487,7 @@
    "state": "closing",
    "whose": "the machine's",
    "missing": "A dance's own film and the short films were chosen by likes, views and comment counts, against his rule of 22 December, until 1 January: 237 listed dances have no film, 34 lack only that, and a film was shown before anything looked at it.",
-   "closes_by": "Rule 3 of the film search, built 1 January: a candidate by its own title and kind, asked in the dance's language too, twenty of the day's eighty searches, and a film held until the check has looked at it. Its first crawls are read by name.",
+   "closes_by": "Rules 3 and 4 of the film search, built 1 January: a candidate by its own title and kind, asked in the dance's language too, twenty of the day's eighty searches, and a film held until the check has looked at it. Each crawl's films are read by name.",
    "closed_when": "A test holds that no such figure is read in choosing; the crawl's report shows those dances asked; nothing is shown unlooked at.",
    "lines": [
     "X15.11",
@@ -20502,6 +20502,10 @@
     {
      "on": "2027-01-01",
      "says": "Built and published (crawler.py, rule 3; pipeline/build_catalog.py, film_is_held; pipeline/hero_qc.py). No part of the crawl or of the check asks the service for likes, views or the number of comments, and tests hold it. A film is a candidate when its own title names the dance, it is not a music video, a song or a film, it may be shown in a page and is of a film's length; the order is the search's own, a title that speaks of dancing first. A film chosen so is shown only when the check has passed that film with a picture of it seen. Every search for a film is counted and raises when it is not asked or not answered; a search that broke writes nothing. Read on the files before publishing: 84 dances hold a film whose own title names the dance that had been left out for fewer than five likes (272 films); which films the rule chooses is seen only in its first crawl. Left inside it: the talks of a movement's teachers are still let in by a hundred views (pipeline/craft.py); 1,791 films chosen under the older rules stay, and the score kept beside each leaves the stored file at the next crawl."
+    },
+    {
+     "on": "2027-01-01",
+     "says": "The first crawl under the rule, run by hand the same morning on what was left of the service's day and read by name: 20 searches (the films' whole share), 12 dances looked for, those that lack only a film first, 5 films chosen, all held for the check. Right by their titles: the eisa of Okinawa, the kebagh, the heritage film of the Garifuna, a film of bossa nova steps. Wrong: the Hungarian dance was given a man reacting to a piece by Brahms. Seven found nothing, and three faults of the asking showed: a name that ends in the word dance was asked for with the word twice and matched only titles that repeat it; a dance of four countries was asked for with all four; a work of music named by its number passed as a film. Mended the same day as rule 4 (the name without the word dance counts in a title that speaks of dancing; the first country is asked; a reaction or a numbered work of music is no film of a dance), so the twelve are looked for again. The scores of likes left the stored file: none of 1,793 films keeps one. The lessons' part of that crawl asked 8 searches before the day's units ran out, as was expected of a day's remainder."
     }
    ]
   },
