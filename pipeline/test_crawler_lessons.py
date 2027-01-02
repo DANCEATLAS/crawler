@@ -185,6 +185,28 @@ class OwnLanguageTests(unittest.TestCase):
             crawler.lesson_eval(dance, None, skip={"g0"}, native={"el": "Καλαματιανός"})
         self.assertEqual((len(seen), seen[:2], seen[24:26], "g0" in seen), (50, ["g1", "g2"], ["g25", "e0"], False))
 
+    def test_at_the_days_cap_a_search_says_so_and_what_the_days_last_searches_found_is_kept(self):
+        # 1 January 2027, found in the sweep for gaps: at the cap the English search answered "no video" without asking. The short films' loop took
+        # that for an answer and marked its seed as looked at; the lessons' loop counted five "broken" searches and stopped for the wrong reason.
+        with patch.object(crawler, "API_SEARCHES", [3]), patch.object(crawler, "API_SEARCH_MAX", 3), patch.object(crawler, "api", side_effect=AssertionError("nothing is asked past the cap")), \
+                self.assertRaises(crawler.SearchesUsed):
+            crawler.search_ids("salsa dance tutorial", None)
+        dance = {"slug": "kalamatianos", "name": "Kalamatianos", "country": "Greece"}
+        used = crawler.SearchesUsed("the day's searches of the video service are used")
+        seen = []
+        videos = lambda ids, keys: seen.extend(ids) or []
+        with patch.object(crawler, "search_ids", side_effect=[["e1", "e2"], used]), patch.object(crawler, "search_own", side_effect=used), patch.object(crawler, "videos", side_effect=videos):
+            crawler.lesson_eval(dance, None, native={"el": "Καλαματιανός"})                 # the first search found two and the cap came at the second: the two are looked at
+        self.assertEqual(seen, ["e1", "e2"])
+        with patch.object(crawler, "search_ids", side_effect=used), patch.object(crawler, "search_own", side_effect=AssertionError("not reached")), self.assertRaises(crawler.SearchesUsed):
+            crawler.lesson_eval(dance, None, native={"el": "Καλαματιανός"})                 # nothing was asked for this dance: it waits for tomorrow, and is not written as having no lesson
+        with patch.object(crawler, "search_ids", return_value=[]), patch.object(crawler, "search_own", side_effect=used), self.assertRaises(crawler.SearchesUsed):
+            crawler.lesson_eval(dance, None, native={"el": "Καλαματιανός"})                 # three English searches answered nothing and the cap came before its own language: the same
+        src = open(crawler.__file__, encoding="utf-8").read()
+        loop = src[src.index("try: r=viral_eval(s,keys); done+=1"):src.index("vcache[s[\"slug\"]]=True")]
+        self.assertIn('except SearchesUsed as e: stopped("viral",str(e)+"; the rest wait for tomorrow"); break', loop)       # the short films' loop stops, and marks no seed it did not ask
+        self.assertIn("continue", loop.split("except Exception as e:")[1])
+
     def test_lesson_words_of_many_languages_are_known(self):
         for title in ("Пайдушко хоро стъпки", "Ужичко коло кораци", "як танцювати гопак", "Căluşarii pași de bază", "csárdás lépések kezdőknek", "آموزش رقص بندری", "สอนรำไทย รำวงมาตรฐาน",
                       "hướng dẫn múa sạp", "הורה לימוד ריקוד", "ქართული ცეკვის გაკვეთილი", "Yallı rəqs dərsi", "Քոչարի պարի դաս", "jinsi ya kucheza chakacha", "hambo steg för steg", "halling trinn",

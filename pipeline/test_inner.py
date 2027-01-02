@@ -103,6 +103,45 @@ class WhatEntersAFilm(unittest.TestCase):
         self.assertIn("no lesson of it was heard with the music", " | ".join(taken["not_known_yet"]))
         none = I.film_of("waltz", "Waltz", dict(six, held_by=2, witnesses=[]), [], [], "2027-01-01", metres=["6/8"])
         self.assertIn("which beat is the one; the metre is written in eighths (6/8)", " | ".join(none["not_known_yet"]))
+        # the hearing in the night (1 January 2027): while the pulse is taken the tie says whether a lesson still waits, or that none lets it be heard
+        says = lambda **h: I.tie(six, ["3/4"], hearing=dict({"lessons": 0, "heard": 0, "waiting": 0, "aside": 0}, **h))["the_hearing"]
+        self.assertEqual((says(lessons=3, waiting=2, heard=1)["a_lesson_waits_to_be_heard"], says(lessons=3, waiting=2, heard=1)["says"]), (True, "2 of its 3 lessons wait to be heard"))
+        self.assertEqual((says()["a_lesson_waits_to_be_heard"], says(lessons=2, heard=1, aside=1)["a_lesson_waits_to_be_heard"]), (False, False))
+        self.assertIn("holds no lesson of this dance with a part in which music is likely to play", says()["says"])
+        self.assertIn("(1 heard by two readers, 1 set aside unread): in none do both hear a count over the music the same", says(lessons=2, heard=1, aside=1)["says"])
+        self.assertNotIn("the_hearing", I.tie(six, ["3/4"], heard, hearing={"lessons": 2, "heard": 1, "waiting": 1, "aside": 0}))       # heard: nothing waits for this dance
+        apart = I.tie(six, ["3/4"], [{"lesson": "z", "a_count_lasts": "one beat", "counts_in_a_phrase": 8}])                               # a lesson heard with a phrase of eight
+        self.assertEqual((apart["the_pulse_is"], apart["held"], apart["lessons_heard_with_another_phrase"]), ("taken", False, [{"lesson": "z", "counts_in_a_phrase": 8}]))
+
+    def test_a_night_counts_the_dances_that_wait_for_a_hearing_and_names_those_no_lesson_lets_be_heard(self):
+        from . import beat as B
+        with tempfile.TemporaryDirectory() as root:
+            P = lambda *a: os.path.join(root, *a)
+            save = lambda path, data: (os.makedirs(os.path.dirname(P(path)), exist_ok=True), json.dump(data, open(P(path), "w", encoding="utf-8")))
+            names = ("waits", "heard", "silent", "none")
+            save("public/catalog/index.json", {"dances": {s: {"slug": s, "name": s.title(), "state": "active_ready"} for s in names}})
+            save("public/catalog/crossref.json", {"dances": {s: {"counted": {"says": "teachers count it aloud to three or six", "count": 6, "held_by": 2, "held": True, "witnesses": []}} for s in names}})
+            for s in names:
+                save("public/catalog/d/%s.json" % s, {"slug": s, "name": s.title(), "profile": {"music_profile": {"meter": "3/4"}}})
+                for n, part in enumerate(() if s == "none" else ("music_practice", "follow_along")):
+                    save("pedagogy/videos/%s-%d.json" % (s, n), {"slug": s, "youtube_id": "%s-%d" % (s, n), "channel": "Teacher %d" % n, "status": "ok",
+                                                                 "extraction": {"counting_scheme": "1-2-3", "lesson_structure": [{"t": "1:00", "segment": part}]}})
+            kept = lambda slug, tied: {"slug": slug, "teacher": "Teacher 0", "from_second": 60, "part": "music_practice", "hears": "both" if tied else "neither", "tied": tied,
+                                       "counts_in_a_phrase": 6 if tied else None, "a_count_lasts": "one beat" if tied else None}
+            save(B.HEARD_FILE, {"lessons": {"heard-0": kept("heard", True), "silent-0": kept("silent", False), "waits-0": kept("waits", False)},
+                                "not_read": {"silent-1": {"slug": "silent", "days": ["2027-01-01", "2027-01-02", "2027-01-03"]}}})
+            with patch.object(I, "today", return_value="2027-01-04"):
+                rec = I.run(root)
+            c = rec["counters"]
+            self.assertEqual((c["of_them_with_a_count_two_teachers_hold"], c["with_a_count_tied_to_a_beat_of_the_music"], c["of_them_waiting_for_a_lesson_to_be_heard"],
+                              c["of_them_in_which_no_lesson_lets_the_pulse_be_heard"]), (4, 1, 1, 2))
+            self.assertIn("tied with the pulse heard 1, waiting for a lesson to be heard 1, and no lesson lets the pulse be heard for 2: none, silent", rec["notes"][-1])
+            film = lambda s: json.load(open(P("public", "catalog", "inner", s + ".json"), encoding="utf-8"))["the_clock"]["the_count_on_the_bars"]
+            self.assertEqual((film("heard")["held"], film("heard")["heard_in"], film("waits")["the_hearing"]["says"]), (True, [{"lesson": "heard-0", "teacher": "Teacher 0"}], "1 of its 2 lessons wait to be heard"))
+            self.assertIn("(1 heard by two readers, 1 set aside unread)", film("silent")["the_hearing"]["says"])
+            self.assertIn("holds no lesson of this dance", film("none")["the_hearing"]["says"])
+            index = json.load(open(P("public", "catalog", "inner.json"), encoding="utf-8"))
+            self.assertEqual((index["counts"]["of_them_waiting_for_a_lesson_to_be_heard"], index["counts"]["of_them_in_which_no_lesson_lets_the_pulse_be_heard"]), (1, 2))
 
     def test_the_speed_of_the_music_is_joined_with_its_witnesses_and_the_clock_is_counts(self):
         count = {"says": "to three", "count": 3, "held_by": 2, "held": True, "witnesses": []}

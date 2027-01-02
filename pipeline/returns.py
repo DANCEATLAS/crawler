@@ -403,8 +403,19 @@ def piles(runs, last, lessons_waiting, before=None, crawl=None):
     pile("pictures_to_find", "dances that wait for a picture to be looked for", newest(("pictures", "waiting")), worked(("pictures", "searched")), MACHINE)
     pile("free_recordings_to_read", "free recordings gathered and read by nothing", less(newest(("free_music", "candidates_so_far")), newest(("free_music", "candidates_read_so_far"))), 0, SESSION,
          "no reader of a recording is built")
-    pile("counts_to_tie_to_a_beat", "dances with a count that is tied to no beat of the music",
-         less(newest(("inner", "with_a_count")), newest(("inner", "with_a_count_tied_to_a_beat_of_the_music"))), 0, SESSION, "a count is tied when a lesson of the dance is heard with its music and its sources name the bar; the hearing is run by hand and is not yet in the night")
+    # 1 January 2027 (the gap G1): the hearing takes a turn of the night's round. Two piles: the lessons that wait to be heard, which the night works,
+    # and the dances the gap is closed by: those whose count two teachers hold, set on the bars of their metre, that wait for a lesson to be heard.
+    pile("lessons_to_hear", "lessons that wait to be heard for how the teacher's count sits on the music", newest(("again", "beat_lessons_waiting_to_be_heard"), ("beat", "lessons_waiting_to_be_heard")),
+         worked(("again", "beat_tonight_lessons_heard_by_both"), ("beat", "tonight_lessons_heard_by_both")), MACHINE)
+    pile("counts_to_tie_to_a_beat", "dances whose count two teachers hold and is set on its bars, that wait for a lesson to be heard with its music",
+         newest(("inner", "of_them_waiting_for_a_lesson_to_be_heard")), 0, SESSION, "the night hears their lessons first (the pile above); a dance leaves this pile when a lesson of it is heard tied, or when every lesson of it was heard")
+    # 1 January 2027, the sweep for gaps (the owner: "catch all the gaps"): three piles the night counted and no stage worked, and nobody had named
+    pile("pages_to_read", "records written from an article whose title shares no word with the dance's name", newest(("build", "pages_a_rule_cannot_judge_waiting_for_a_reading")), 0, SESSION,
+         "a reading decides whether the article is about the dance, wider than it, or about another; no reader of such a page is built")
+    pile("names_not_on_the_list", "dances that two profiles or more name and the list does not hold", newest(("near", "named_and_not_on_the_list")), 0, SESSION,
+         "the finder of dances reads three catalogues and not the profiles' own words")
+    pile("subjects_nothing_speaks_of", "subjects of a dance that no source speaks of", newest(("dossier", "subjects_of_a_dance_nothing_speaks_of")), 0, SESSION,
+         "no stage asks a source for what a dance lacks: the night reads each place once, for everything")
     pile("places_to_read", "places that are free to read, or never asked, and not read", None if newest(("places", "places_open")) is None else newest(("places", "places_open")) + (newest(("places", "places_unknown")) or 0),
          0, SESSION, "a place is read only after a session reads its terms and writes its reader")
     pile("candidates_to_judge", "candidates the red team named that wait for a judgement", newest(("redteam", "candidates_waiting_for_a_judgement")), 0, SESSION, "only a session judges a candidate")

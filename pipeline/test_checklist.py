@@ -1,6 +1,7 @@
 """The checklist (checklist.py): a bound line takes its state from what the machine counts, what exists and has no line is
 said, a tie holds only when what made it hold is written, and what a session left undone is counted."""
 import json
+import re
 import os
 import tempfile
 import unittest
@@ -172,6 +173,45 @@ class Gaps(Base):
         self.assertIn("  - 2026-12-31: A trial was read by name.", long)
         self.assertIn("  - stands on: T1; written 2026-12-31", long)
         self.assertEqual(C.gaps_page(source([line("T1", "T")])), [])
+
+    def test_what_is_open_in_the_machines_own_records_and_under_no_gap_is_named(self):
+        # 1 January 2027. The owner: "catch all the gaps - find them and close". Held against the machine's own records, the gaps written the day
+        # before missed 52 of his 56 sayings that stand at nothing, 14 piles and 66 open works of the ledger: they had been written from the order
+        # of work. Every night the list now names what has no gap.
+        items = [line("T1", "T"), line("T1.1", "T1"), line("T2", "T"), line("B1", "B"), line("N.open.1", "T", state="gap"), line("N.open.2", "T", state="gap"), line("N.open.3", "T", state="kept")]
+        lines = self.read(source(items))[0]
+        said = [{"id": "W1", "lines": ["T1.1"]}, {"id": "W2", "lines": ["T2", "B1"]}, {"id": "W3", "lines": ["T2"]}, {"id": "W4", "lines": []}]
+        piles = [{"key": "films_to_watch", "waits": 40}, {"key": "pages_to_read", "waits": 9}, {"key": "empty", "waits": 0}, {"key": "not_counted", "waits": None}]
+        gaps = lambda **more: source(items, the_gaps=[dict(self.GAP, **more)])
+        none = C.under_no_gap(source(items), lines, said, piles)
+        self.assertEqual((none["sayings_of_the_owner_at_nothing"], none["piles_that_wait"], none["open_works_of_the_ledger"]),
+                         (["W1", "W2", "W3", "W4"], ["films_to_watch", "pages_to_read"], ["N.open.1", "N.open.2"]))     # a pile that is empty or not counted waits for nothing; a work that is kept is not open
+        found = C.under_no_gap(gaps(lines=["T1", "N.open.2"], piles=["films_to_watch"]), lines, said, piles)
+        self.assertEqual((found["sayings_of_the_owner_at_nothing"], found["piles_that_wait"], found["open_works_of_the_ledger"]),
+                         (["W2", "W3", "W4"], ["pages_to_read"], ["N.open.1"]))              # a saying is under the gap that stands on a line above one of its lines
+        by_domain = C.under_no_gap(gaps(lines=["B"]), lines, said, piles)
+        self.assertEqual(by_domain["sayings_of_the_owner_at_nothing"], ["W1", "W3", "W4"])   # or on the domain of one of them
+        self.assertEqual(C.under_no_gap(gaps(lines=["T"]), lines, said, piles)["open_works_of_the_ledger"], ["N.open.1", "N.open.2"])   # an open work only under a gap that stands on its own line
+        doc = gaps(lines=["T1", "N.open.2"], piles=["films_to_watch"])
+        page = "\n".join(C.gaps_page(doc, unnamed=found))
+        self.assertIn("**Under no gap (read from the machine's own records this night):** sayings of the owner for which every line stands at nothing: W2, W3, W4; piles of work that wait: pages_to_read; "
+                      "open works of the ledger: N.open.1. Each is to be named by a gap, or a gap written for it.", page)
+        self.assertLess(page.index("**G1 "), page.index("**Under no gap"))
+        clean = "\n".join(C.gaps_page(doc, unnamed={"sayings_of_the_owner_at_nothing": [], "piles_that_wait": [], "open_works_of_the_ledger": []}))
+        self.assertIn("**Under no gap (read from the machine's own records this night):** nothing: every saying", clean)
+        self.assertNotIn("Under no gap", "\n".join(C.gaps_page(doc)))                       # a page made without the night's records says nothing of it
+        self.assertEqual(self.faults(dict(self.GAP, piles="films_to_watch")), ["the gap G1 names its piles in a form the list does not read"])
+        self.assertEqual(self.faults(dict(self.GAP, piles=["films_to_watch"])), [])
+
+    def test_the_gaps_as_they_are_kept_name_every_pile_the_machine_declares(self):
+        import inspect
+        from . import returns
+        with open(os.path.join(os.path.dirname(C.__file__), "..", "pipeline_state", "checklist.json"), encoding="utf-8") as fh:
+            kept = json.load(fh)
+        named = {p for g in kept["the_gaps"] for p in g.get("piles") or []}
+        declared = set(re.findall(r'\n    pile\("([a-z_]+)"', inspect.getsource(returns.piles)))
+        self.assertGreaterEqual(len(declared), 14)
+        self.assertEqual(sorted(declared - named), [], "a pile the machine counts and no gap names: bind it to its gap, or write the gap (rule 20)")
 
 
 class Faults(Base):

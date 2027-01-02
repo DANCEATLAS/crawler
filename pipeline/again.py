@@ -45,13 +45,14 @@ COUNTS_A_TURN, COUNTS_MINUTES = 12, 12
 PAIRS_A_DAY, PAIRS_MINUTES = 90, 8        # batches of five pairs; the night's own two sittings share thirty
 WITNESS_A_TURN, WITNESS_MINUTES = 25, 12
 MUSIC_A_TURN, MUSIC_MINUTES = 60, 6
+BEAT_A_TURN, BEAT_MINUTES = 30, 8       # lessons heard for how the teacher's count sits on the music, each by two readers (pipeline/beat.py; 1 January 2027, the gap G1)
 IDLE = 3                    # turns in a row in which a stage did nothing: it is left for the night
 REST_MINUTES = 12           # after such a turn the stage rests this long before its next: the provider's busy hour passes, and the round has other work
 LEAST = 3                     # minutes: with less than this left no turn is begun
-ORDER = ("body", "watch", "counts", "pairs", "watch", "witness", "music")     # one cycle. The watcher twice: what it watches is what nothing else can make
+ORDER = ("body", "watch", "counts", "beat", "pairs", "watch", "witness", "music")     # one cycle. The watcher twice: what it watches is what nothing else can make
 # what a turn counts is added over the turns; every other number a stage writes states the whole as the turn left it (pairs waiting, dances read so far)
 ADDED_BY_ITS_FIRST_WORDS = ("tonight_", "llm_", "video_", "steps_", "stopped_", "rests_", "verdict_", "works_", "false_statement_", "sources_that_did_not_come")
-ADDED_BY_NAME = frozenset(("asked", "found", "not_found", "performer_only", "catalogue_did_not_answer", "requests", "dry_run"))
+ADDED_BY_NAME = frozenset(("asked", "found", "not_found", "performer_only", "catalogue_did_not_answer", "requests", "dry_run", "questions"))
 ANSWERED = re.compile(r"(gemini-[a-z0-9.\-]+) (\d+)")
 TROUBLE = re.compile(r"([a-z_]+) (\d+)")
 
@@ -129,6 +130,11 @@ def _music(minutes):
     return music.run(budget=MUSIC_A_TURN, minutes=max(1, int(minutes)))
 
 
+def _beat(minutes):
+    from . import beat
+    return beat.run(lessons=BEAT_A_TURN, asked_by=beat.BY_THE_NIGHT, minutes=max(1, int(minutes)))
+
+
 def body_read_tonight(root, day):
     from . import body, deepwatch
     trials = (jload(os.path.join(root, body.BODY_FILE), {}) or {}).get("trials") or []
@@ -139,6 +145,7 @@ def body_read_tonight(root, day):
 STAGES = {
     "watch": ("the watcher of lessons", _watch, WATCH_MINUTES, 1, lambda rec: _answers(rec) > 0),
     "counts": ("the question of counted steps", _counts, COUNTS_MINUTES, 2, lambda rec: _answers(rec) > 0),
+    "beat": ("the hearing of the count on the music", _beat, BEAT_MINUTES, 2, lambda rec: int(((rec or {}).get("counters") or {}).get("questions") or 0) > 0),
     "pairs": ("the reader of pairs", _pairs, PAIRS_MINUTES, 2, lambda rec: int(((rec or {}).get("counters") or {}).get("tonight_read") or 0) > 0),
     "witness": ("the second witness", _witness, WITNESS_MINUTES, 2, lambda rec: _answers(rec) > 0),
     "music": ("the catalogue of recordings", _music, MUSIC_MINUTES, 0, lambda rec: int(((rec or {}).get("counters") or {}).get("asked") or 0) > 0),
@@ -238,6 +245,10 @@ def run(night_began=None, minutes=None, root="."):
         rep.note("the question of counted steps: %d turns more; counted steps for %d dances, %d teachers do not count aloud, the two readers differed for %d, one reading or none for %d; %s wait"
                  % (c["turns_counts"], c.get("counts_steps_ok", 0), c.get("counts_steps_no_counts", 0), c.get("counts_steps_differ", 0),
                     c.get("counts_steps_one_reading", 0) + c.get("counts_steps_failed", 0), c.get("counts_dances_waiting_for_the_steps_question", "not counted")))
+    if c.get("turns_beat"):
+        rep.note("the hearing of the count on the music: %d turns; %d lessons heard by two readers, in %d of them the count is tied to the pulse; %s heard so far, %s wait, %s set aside"
+                 % (c["turns_beat"], c.get("beat_tonight_lessons_heard_by_both", 0), c.get("beat_tonight_lessons_tied", 0), c.get("beat_lessons_heard_so_far", "not counted"),
+                    c.get("beat_lessons_waiting_to_be_heard", "not counted"), c.get("beat_lessons_set_aside_after_3_days", 0)))
     if c.get("turns_pairs"):
         rep.note("the reader of pairs: %d sittings more; %d pairs read in %d batches; %s wait" % (c["turns_pairs"], c.get("pairs_tonight_read", 0), c.get("pairs_tonight_batches", 0), c.get("pairs_pairs_waiting", "not counted")))
     if c.get("turns_witness"):

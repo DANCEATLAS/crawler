@@ -518,6 +518,21 @@ class TheBuildLooksAtEveryRecord(TemporaryProject):
         build_catalog.run()
         counters = jload("public/catalog/stats.json")["counters"]
         self.assertEqual((counters["records_whose_compositions_were_taken_out"], counters["written_from_a_page_about_something_else"], counters["pages_a_rule_cannot_judge_waiting_for_a_reading"]), (3, 1, 1))
+        # 1 January 2027 (the gap G26): a reading decides what the rule cannot. A page read as wider no longer waits; a page read as another subject's
+        # closes the gate and is refused, like a person's page; and a reading of another address says nothing of this one.
+        copperbelt = "https://en.wikipedia.org/wiki/Dances_of_the_Copperbelt"
+        for says, url, expect in (("wider", copperbelt, (1, 0, 0)), ("something_else", copperbelt, (2, 0, 1)), ("something_else", copperbelt + "_(old)", (1, 1, 0))):
+            self.save("pipeline_state/" + build_catalog.PAGES_READ, {"pages": {"unjudged": {"says": says, "url": url, "is": "a festival", "read_by": "a session, by name"}}})
+            build_catalog.run()
+            counters = jload("public/catalog/stats.json")["counters"]
+            self.assertEqual((counters["written_from_a_page_about_something_else"], counters["pages_a_rule_cannot_judge_waiting_for_a_reading"],
+                              counters.get("written_from_a_page_a_reading_called_another_subject", 0)), expect, says)
+            if says == "something_else" and url == copperbelt:
+                self.assertEqual((jload("pipeline_state/wrong_pages.json")["unjudged"]["is"], "Dances of the Copperbelt" in jload("pipeline_state/refused_pages.json")["unjudged"]), ("a festival", True))
+        os.remove("pipeline_state/" + build_catalog.PAGES_READ)                                   # the readings of this test are taken back, so that what follows reads the rule alone
+        self.save("pipeline_state/refused_pages.json", {k: v for k, v in jload("pipeline_state/refused_pages.json").items() if k != "unjudged"})
+        build_catalog.run()
+        counters = jload("public/catalog/stats.json")["counters"]
         for slug in ("kalela", "salsa", "unjudged"):          # every record, judged or not
             p = jload(f"research_results/{slug}.json")["profile"]
             self.assertEqual((p["episode_brief"], p["adaptations"]), ({"logline": "A story.", "lesson_ladder": [], "instructor_persona": ""}, {"withheld": research.WRITER_ALONE, "derived": True}))

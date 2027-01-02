@@ -29,6 +29,7 @@ from .footage import confirmed as footage_confirmed
 from . import closed, restriction
 
 WRONG_PAGE = "written from a page about something else"
+PAGES_READ = "pages_read.json"          # what a reading said of the article a record was written from: {"pages": {slug: {"says": "about" | "wider" | "something_else", "url", "is", "read_by", "on", "why"}}}
 HELD_BACK = ("teaching", "movement_profile", "adaptations")     # what the deep profile of a withheld dance never carries (the same keys the open door removes)
 NOT_SHOWN = "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
 
@@ -174,6 +175,11 @@ def run(include_review=False):
     wrong_before = load_state("wrong_pages.json", {}) or {}
     refused = load_state("refused_pages.json", {}) or {}                  # lasting: a page refused for a dance stays refused for it
     refused_changed, to_read = False, {}
+    # 1 January 2027 (the gap G26): 219 records are written from an article whose title shares no word with the dance's name, and the rule names
+    # only persons and works. "A reading decides, not a rule": this is where a reading is kept. A session wrote the first by name (a dance of Peru
+    # joined to the item of a festival in Bolivia, and standing on the starting line); two readers of the night are to write here too. A reading
+    # holds for the page it read: a record written again from another page is read anew.
+    readings_of_pages = (load_state(PAGES_READ, {}) or {}).get("pages") or {}
     # every researched record, published or not: what a writer composed from nothing is taken out of it (J62), and the article
     # it was written from is looked at (J63)
     for path in sorted(glob.glob(os.path.join(RESULTS_DIR, "*.json"))):
@@ -193,6 +199,12 @@ def run(include_review=False):
             if a or b:
                 jsave(path, rec)
         other = wrong_page(rec)
+        page_now = (((rec.get("evidence") or {}).get("wikipedia") or {}) if isinstance(rec.get("evidence"), dict) else {}) or {}
+        read = readings_of_pages.get(slug) if isinstance(readings_of_pages.get(slug), dict) else None
+        read = read if read and read.get("url") and read.get("url") == page_now.get("url") else None
+        if not other and read and read.get("says") == "something_else":
+            other = {"title": page_now.get("title"), "url": page_now.get("url"), "qid": page_now.get("qid"), "is": read.get("is") or "another subject", "read_by": read.get("read_by")}
+            counters["written_from_a_page_a_reading_called_another_subject"] += 1
         if other:
             wrong[slug] = dict(other, name=rec.get("name"), found=(wrong_before.get(slug) or {}).get("found") or today_iso)
             counters["written_from_a_page_about_something_else"] += 1
@@ -204,7 +216,7 @@ def run(include_review=False):
             title = (((rec.get("evidence") or {}).get("wikipedia") or {}).get("title")) if isinstance(rec.get("evidence"), dict) else None
             prof = rec.get("profile") if isinstance(rec.get("profile"), dict) else {}
             names = [rec.get("name"), slug.replace("-", " ")] + [a for a in (prof.get("aliases") or []) if isinstance(a, str)][:8]
-            if title and not (_name_words(title) & set().union(*[_name_words(n) for n in names if n])):
+            if title and not (_name_words(title) & set().union(*[_name_words(n) for n in names if n])) and not (read and read.get("says") in ("about", "wider")):
                 to_read[slug] = {"name": rec.get("name"), "title": title, "url": ((rec.get("evidence") or {}).get("wikipedia") or {}).get("url")}
     counters["pages_a_rule_cannot_judge_waiting_for_a_reading"] = len(to_read)
     read_open = set()                                                 # entries whose profile, as it stands, two readers read as open: the family's hold ends for these

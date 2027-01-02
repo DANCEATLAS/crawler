@@ -36,6 +36,14 @@ SILENT = 3                  # lessons in a row for which a reader gives nothing:
 SPEED_WITHIN = 0.10         # two readers' speeds of the music are the same when they differ by no more than this part of the greater
 KEPT = 20                   # trials kept in the file
 BY_HAND = "a session, by hand"
+# 1 January 2027 (the gap G1): the hearing takes a turn of the night's round. Every lesson two readers have heard is kept, with what they heard,
+# and is not asked again; the inner film (pipeline/inner.py) ties a dance's count to its music on what is kept.
+BY_THE_NIGHT = "the night's round"
+HEARD_FILE = os.path.join("pipeline_state", "beat_heard.json")
+A_TURN = 30                 # lessons one turn of the round asks about, each of two readers: sixty answers of the day's thousand. Run 195 (31 December): sixteen answers in 48 seconds
+DAYS = 3                    # days on which two readers did not both read a lesson: it is set aside, by name, for a session to look at
+PARTS = ("music_practice", "follow_along", "full_demo")     # the parts of a lesson in which music is likely to play, in the order they are asked about
+PARTS_A_LESSON = 3          # parts of one lesson heard before it is said that nobody counts over the music in it: 45 seconds of a film are not the film
 LENGTHS = ("one beat", "two beats", "half a beat", "uneven", "cannot tell")
 GATE = ("A lesson's count is heard on the music when two readers of different models both hear a count spoken over music and give the same number "
         "of counts in a phrase, the same length of a count against the pulse and the same first word. What they say of the beats in a bar and of the "
@@ -107,34 +115,93 @@ def counted(scheme):
     return bool(str(scheme or "").strip()) and str(scheme).strip().lower() not in ("none", "null", "no counting", "n/a", "no count", "unknown")
 
 
-def candidates(root="."):
+def candidates(root=".", wide=False):
     """Lessons the library holds as teaching their dance, in which the first study heard a count and named a second at which the teacher practises
-    with music."""
+    with music. wide (the night): where the first study names no such part, the part danced along with the teacher, or else the whole dance shown;
+    the readers say whether music plays there and whether anybody counts over it."""
     rows = []
     for f in sorted(glob.glob(os.path.join(root, VIDEOS, "*.json"))):
         r = jload(f, {}) or {}
         e = r.get("extraction") or {}
         if r.get("status") != "ok" or not r.get("slug") or not r.get("youtube_id") or not counted(e.get("counting_scheme")):
             continue
-        starts = [seconds_of(s.get("t")) for s in e.get("lesson_structure") or [] if isinstance(s, dict) and s.get("segment") == "music_practice"]
-        starts = [s for s in starts if s is not None]
-        if starts:
-            rows.append({"slug": r["slug"], "youtube_id": r["youtube_id"], "teacher": r.get("channel") or "", "start_s": starts[0],
-                         "the_first_study_heard": str(e.get("counting_scheme"))[:80]})
+        found = []
+        for part in PARTS if wide else PARTS[:1]:
+            for seg in e.get("lesson_structure") or []:
+                at = seconds_of(seg.get("t")) if isinstance(seg, dict) and seg.get("segment") == part else None
+                if at is not None and at not in [x[1] for x in found]:
+                    found.append((part, at))
+        if found:
+            rows.append(dict({"slug": r["slug"], "youtube_id": r["youtube_id"], "teacher": r.get("channel") or "", "start_s": found[0][1],
+                              "the_first_study_heard": str(e.get("counting_scheme"))[:80]}, **({"part": found[0][0], "parts": found[:PARTS_A_LESSON]} if wide else {})))
     return rows
 
 
-def pick(rows, lessons=LESSONS, only=None):
+def heard_so_far(root="."):
+    """(lessons, not_read): every lesson two readers have heard, by its film, and the lessons two readers did not both read, with the days it was
+    tried. The trials a session ran by hand are read in under the store's own entries: a lesson is heard once, whoever asked."""
+    doc = jload(os.path.join(root, HEARD_FILE), {}) or {}
+    lessons = {}
+    for trial in (jload(os.path.join(root, TRIAL_FILE), {}) or {}).get("trials") or []:
+        for w in (trial.get("windows") or []) if isinstance(trial, dict) else []:
+            if isinstance(w, dict) and w.get("youtube_id") and len(w.get("readings") or {}) == 2:
+                keep(lessons, w, trial.get("on"))
+    lessons.update({k: v for k, v in (doc.get("lessons") or {}).items() if isinstance(v, dict)})
+    return lessons, {k: v for k, v in (doc.get("not_read") or {}).items() if isinstance(v, dict) and k not in lessons}
+
+
+def kept(w, day):
+    """One lesson as the store keeps it: what two readers heard the same, and nothing they do not witness (READERS_DO_NOT_WITNESS)."""
+    a = w.get("agree") or {}
+    first = next(iter(w["readings"].values()))
+    both, tied = bool(a.get("both_hear_a_count_over_music")), bool(a.get("tied"))
+    return OrderedDict([("slug", w.get("slug")), ("teacher", w.get("teacher")), ("from_second", w.get("start_s")), ("part", w.get("part") or PARTS[0]), ("on", day),
+                        ("readers", sorted(w["readings"])), ("hears", "both" if both else "one" if a.get("one_hears_it_and_the_other_does_not") else "neither"), ("tied", tied),
+                        ("counts_in_a_phrase", first.get("counts_in_a_phrase") if tied else None), ("a_count_lasts", first.get("a_count_lasts") if tied else None),
+                        ("word_on_the_strong_beat", first.get("word_on_the_strong_beat") if tied else None)])
+
+
+def keep(store, w, day):
+    """One part heard by both readers into the lesson's record: a part heard tied is the lesson's word and stays it; every part heard is listed."""
+    one, was = kept(w, day), store.get(w["youtube_id"]) or {}
+    parts = [p for p in (was.get("parts") or ([{"from_second": was.get("from_second"), "part": was.get("part"), "hears": was.get("hears"), "tied": bool(was.get("tied")), "on": was.get("on")}] if was else []))
+             if p.get("from_second") != one["from_second"]]
+    parts.append(OrderedDict([("from_second", one["from_second"]), ("part", one["part"]), ("hears", one["hears"]), ("tied", one["tied"]), ("on", day)]))
+    if was.get("tied") and not one["tied"]:
+        one = OrderedDict(was)
+    one["parts"] = parts
+    store[w["youtube_id"]] = one
+
+
+def wanted_first(root, lessons):
+    """Where a hearing closes something, from the inner films the night wrote: 0 for a dance whose count two teachers hold and is set on the bars of
+    the metre its sources name, and that waits only for the pulse to be heard (the gap G1 is closed by these); 1 for a dance set on its bars on one
+    teacher's count. The rest are heard after them, and kept for the day their bar is known. A dance a lesson was already heard tied for waits no more."""
+    done = {v.get("slug") for v in lessons.values() if v.get("tied")}
+    rank = {}
+    for path in glob.glob(os.path.join(root, "public", "catalog", "inner", "*.json")):
+        doc = jload(path, None)
+        if not isinstance(doc, dict) or not doc.get("slug") or doc["slug"] in done:
+            continue
+        bar = ((doc.get("the_clock") or {}).get("the_count_on_the_bars")) or {}
+        if bar.get("tied") and not bar.get("held"):
+            rank[doc["slug"]] = 0 if (doc.get("the_count") or {}).get("held") else 1
+    return rank
+
+
+def pick(rows, lessons=LESSONS, only=None, rank=None, tried=None):
     """The lessons of a trial: dances that two teachers count over music first (two teachers are what holds a count for a dance), two lessons of a
-    dance at most and of different teachers; `only` keeps to the dances named, in the order named."""
+    dance at most and of different teachers; `only` keeps to the dances named, in the order named.
+    In the night (`rank` given, and `rows` without the lessons already heard or set aside): the dances a hearing closes come first, a lesson never
+    tried before one that two readers did not both read, and the part the first study called practice with music before the others."""
     by = defaultdict(list)
     for r in rows:
         by[r["slug"]].append(r)
-    names = [s for s in (only or []) if s in by] if only else sorted(by, key=lambda s: (-min(A_DANCE, len({r["teacher"] for r in by[s]})), s))
+    names = [s for s in (only or []) if s in by] if only else sorted(by, key=lambda s: ((rank or {}).get(s, 2), -min(A_DANCE, len({r["teacher"] for r in by[s]})), s))
     out = []
     for slug in names:
         seen = set()
-        for r in sorted(by[slug], key=lambda r: r["youtube_id"]):
+        for r in sorted(by[slug], key=lambda r: (len((tried or {}).get(r["youtube_id"]) or ()), r.get("parts_heard") or 0, PARTS.index(r.get("part") or PARTS[0]), r["youtube_id"])):
             if r["teacher"] in seen or len(seen) >= A_DANCE:
                 continue
             seen.add(r["teacher"])
@@ -215,11 +282,47 @@ def held_for_dances(windows):
     return sorted(s for s, rows in by.items() if len({t for t, _ in rows}) >= 2 and len({what for _, what in rows}) == 1)
 
 
-def run(root=".", llm=None, lessons=None, only=None, asked_by=BY_HAND):
+def waiting(root="."):
+    """(lessons still to hear, lessons set aside, every lesson the night may hear, the store): read by the stage itself and by the inner film."""
+    store, not_read = heard_so_far(root)
+    every = candidates(root, wide=True)
+    aside = {v for v, t in not_read.items() if len(t.get("days") or ()) >= DAYS}
+    left = []
+    for r in every:
+        st = store.get(r["youtube_id"])
+        if r["youtube_id"] in aside or (st or {}).get("tied"):
+            continue
+        if st is None:
+            left.append(r)
+            continue
+        done = {x.get("from_second") for x in st.get("parts") or [st]}            # a lesson heard with no count over the music: its next part, up to PARTS_A_LESSON
+        more = [(part, at) for part, at in r.get("parts") or [] if at not in done]
+        if more and len(done) < PARTS_A_LESSON:
+            left.append(dict(r, part=more[0][0], start_s=more[0][1], parts_heard=len(done)))
+    return left, aside, every, store, not_read
+
+
+def run(root=".", llm=None, lessons=None, only=None, asked_by=BY_HAND, minutes=None):
     rep, day, began = Report("beat"), today(), time.time()
-    rows = pick(candidates(root), int(lessons or LESSONS), only)
+    night = asked_by == BY_THE_NIGHT
+    if night:
+        left, aside, every, store, not_read = waiting(root)
+        today_s = {v for v, t in not_read.items() if day in (t.get("days") or ())}          # tried today already: asked again another day, not another turn
+        rows = pick([r for r in left if r["youtube_id"] not in today_s], int(lessons or A_TURN), only, rank=wanted_first(root, store), tried={v: t.get("days") for v, t in not_read.items()})
+        rep.inc("lessons_the_night_may_hear", len(every))
+    else:
+        store, not_read = heard_so_far(root)
+        every = candidates(root)
+        rows = pick(every, int(lessons or LESSONS), only)
     rep.inc("lessons_with_a_count_and_a_part_with_music", len(candidates(root)))
     rep.inc("lessons_of_this_trial", len(rows))
+    if night and not rows:
+        rep.inc("lessons_heard_so_far", len(store))
+        rep.inc("lessons_waiting_to_be_heard", len(left))
+        rep.inc("lessons_set_aside_after_%d_days" % DAYS, len(aside))
+        rep.note("the %d lessons that wait were tried today and two readers did not both read them: they are asked again another day" % len(left) if left
+                 else "every lesson the night may hear has been heard by two readers or set aside: nothing was asked")
+        return rep.finish()
     llm = llm or LLM()
     if not getattr(llm, "gemini_key", None) or getattr(llm, "dry", False):
         rep.note("no reader that hears a film can be asked: nothing was read")
@@ -231,8 +334,8 @@ def run(root=".", llm=None, lessons=None, only=None, asked_by=BY_HAND):
         return rep.finish()
     windows, silent, stopped = [], {m: 0 for m in readers}, None
     for row in rows:
-        if time.time() - began > MINUTES * 60:
-            stopped = "the trial's %d minutes were used" % MINUTES
+        if time.time() - began > (minutes or MINUTES) * 60:
+            stopped = "the trial's %d minutes were used" % (minutes or MINUTES)
             break
         w = OrderedDict(row, seconds=WINDOW, readings=OrderedDict())
         for m in readers:
@@ -275,6 +378,34 @@ def run(root=".", llm=None, lessons=None, only=None, asked_by=BY_HAND):
                        ("the_gate", GATE), ("trials", ([t for t in doc.get("trials") or [] if isinstance(t, dict)] + [trial])[-KEPT:])])
     os.makedirs(os.path.dirname(path), exist_ok=True)
     jsave(path, doc)
+    # Every lesson read by both is kept, whoever asked. One that two readers did not both read is kept by the days it was tried: after DAYS days it
+    # is set aside by name, so that a film that is gone, or that one reader never reads, does not stand at the head of the queue for ever. A turn
+    # that stopped because a reader went silent marks nothing: that is the reader's night, not the lesson's.
+    for w in both:
+        keep(store, w, day)
+        not_read.pop(w["youtube_id"], None)
+    quiet_turn = bool(stopped and "gave nothing" in stopped)
+    for w in windows:
+        if len(w["readings"]) < 2 and not quiet_turn:
+            t = not_read.setdefault(w["youtube_id"], OrderedDict([("slug", w["slug"]), ("days", [])]))
+            t["days"] = sorted(set(list(t.get("days") or []) + [day]))
+            t["last"] = "; ".join("%s: %s" % (m.replace("gemini-", ""), "read it" if m in w["readings"] else "gave nothing") for m in readers)
+    if windows:
+        jsave(os.path.join(root, HEARD_FILE), OrderedDict([
+            ("contract", "da_beat_heard_v1"),
+            ("what_this_is", "Lessons in which two readers of different models heard a part where music is likely to play (pipeline/beat.py), each with what both "
+                             "heard the same: the counts in a phrase, the length of a count against the pulse and the first word. The beats in a bar and the speed are "
+                             "not kept: the readers do not witness them. The inner film (pipeline/inner.py) ties a dance's count to its music on these and on the metre "
+                             "its written sources name. not_read: lessons two readers did not both read, by the days they were tried; after %d days one is set aside." % DAYS),
+            ("updated", now_iso()), ("lessons", OrderedDict(sorted(store.items()))), ("not_read", OrderedDict(sorted(not_read.items())))]))
+    rep.inc("tonight_lessons_heard_by_both", len(both))
+    rep.inc("tonight_lessons_tied", count("tied"))
+    rep.inc("lessons_heard_so_far", len(store))
+    rep.inc("lessons_heard_and_tied_so_far", sum(1 for v in store.values() if v.get("tied")))
+    if night:
+        left, aside = waiting(root)[:2]
+        rep.inc("lessons_waiting_to_be_heard", len(left))
+        rep.inc("lessons_set_aside_after_%d_days" % DAYS, len(aside))
     rep.note("the trial of the count on the beat (%s; asked by %s): %d lessons asked, %d read by both; in %d both hear a count over music (in %d one does and the other does not); "
              "of those, the same counts in a phrase %d, the same length of a count %d, the same beats in a bar %d, the same word on the strong beat %d, speeds within a tenth %d; "
              "tied %d; dances two teachers hold the same: %d; the gate is %s%s"
@@ -282,8 +413,8 @@ def run(root=".", llm=None, lessons=None, only=None, asked_by=BY_HAND):
                 summary["same_length_of_a_count"], summary["same_beats_in_a_bar"], summary["same_word_on_the_strong_beat"], summary["speeds_within_a_tenth"], summary["tied"],
                 len(held), "passed" if summary["the_gate_is_passed"] else "not passed", "; stopped: " + stopped if stopped else ""))
     for w in windows:                                        # every lesson by name, in the record itself: a session reads the trial without opening its file
-        rep.note("%s (%s, film %s from %d:%02d; the first study heard: %s): %s%s" % (
-            w["slug"], w["teacher"][:30], w["youtube_id"], w["start_s"] // 60, w["start_s"] % 60, w["the_first_study_heard"],
+        rep.note("%s (%s, film %s from %d:%02d%s; the first study heard: %s): %s%s" % (
+            w["slug"], w["teacher"][:30], w["youtube_id"], w["start_s"] // 60, w["start_s"] % 60, ", the part " + w["part"] if w.get("part") else "", w["the_first_study_heard"],
             " | ".join("%s: %s" % (m.replace("gemini-", ""), said(w["readings"].get(m))) for m in readers),
             " | tied" if (w.get("agree") or {}).get("tied") else ""))
     llm.record(rep)

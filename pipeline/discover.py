@@ -6,7 +6,7 @@ Candidates are de-duplicated against the catalogue (slug, name, aliases, QID,
 fuzzy name) and queued in pipeline_state/candidates.json for the research stage.
 """
 import re, os
-from .common import log, warn, norm, slugify, load_state, save_state, now_iso, Report, Supabase
+from .common import log, warn, norm, slugify, load_state, save_state, now_iso, Report, Supabase, jload
 from .catalog import load_catalog, NameIndex
 from .taxonomy import country_lookup
 from . import sources as S
@@ -98,6 +98,21 @@ def harvest_unesco():
     log(f"discover: unesco {len(out)} dance-related inscriptions")
     return out
 
+BY_PROFILES = 2             # profiles that have to name a dance before its name is taken from their words
+
+
+def harvest_profiles(root="."):
+    """Names of dances that two profiles or more give and the list does not hold (1 January 2027, the gap G13). The night counted them every night
+    (pipeline/near.py: 111 on 31 December) and nothing carried them here: the finder read three catalogues and never the atlas's own words. Among
+    them are dances (Maxixe, East Coast Swing, the turkey trot) and things that are not (Reggae, Kyogen), so each is read before the writer like
+    any other candidate: is it a dance, and is it listed already (pipeline/screen.py)."""
+    rows = ((jload(os.path.join(root, "public", "catalog", "near.json"), {}) or {}).get("missing") or {}).get("named_and_not_on_the_list") or []
+    out = [_candidate(str(r["name"]), None, None, None, "profiles:%d" % int(r["named_by"])) for r in rows
+           if isinstance(r, dict) and str(r.get("name") or "").strip() and isinstance(r.get("named_by"), int) and r["named_by"] >= BY_PROFILES]
+    log(f"discover: the profiles' own words {len(out)} names")
+    return out
+
+
 def run(max_new=60, wikidata_limit=4000, do_wikipedia=True, do_unesco=True):
     rep = Report("discover")
     sb = Supabase()
@@ -111,6 +126,9 @@ def run(max_new=60, wikidata_limit=4000, do_wikipedia=True, do_unesco=True):
         raw += harvest_wikipedia()
     if do_unesco:
         raw += harvest_unesco()
+    named = harvest_profiles()                               # last: a name a catalogue also holds keeps the catalogue's page and country
+    raw += named
+    rep.inc("named_by_the_profiles_and_not_on_the_list", len(named))
     rep.inc("harvested", len(raw))
     # merge by normalized name
     merged = {}
@@ -138,7 +156,7 @@ def run(max_new=60, wikidata_limit=4000, do_wikipedia=True, do_unesco=True):
                 state[slug] = dict(c, slug=slug, status="duplicate_of", duplicate_of=found, score=round(score, 3))
             continue
         # must look like a dance: wikidata-sourced is trusted; others need a dance word in title or via a dance category
-        trusted = any(v.startswith("wikidata") or v.startswith("unesco") for v in c["via"])
+        trusted = any(v.startswith("wikidata") or v.startswith("unesco") or v.startswith("profiles:") for v in c["via"])      # a name two profiles give is queued: two readers ask whether it is a dance before anything is written
         if not trusted and not DANCE_WORDS.search(c["name"]) and not any("dance" in v.lower() for v in c["via"]):
             rep.inc("not_dance_like"); continue
         if added >= max_new:
@@ -146,6 +164,7 @@ def run(max_new=60, wikidata_limit=4000, do_wikipedia=True, do_unesco=True):
         iso, region = country_lookup(c.get("country") or "")
         state[slug] = dict(c, slug=slug, country_code=iso, region=region)
         seen_slugs.add(slug); added += 1
+        rep.inc("queued_from_the_profiles_own_words", 1 if any(v.startswith("profiles:") for v in c["via"]) else 0)
     rep.inc("queued_new", added)
     save_state("candidates.json", state)
     queued = sum(1 for v in state.values() if v.get("status") == "queued")
