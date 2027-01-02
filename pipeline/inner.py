@@ -147,7 +147,7 @@ DUPLE = ("2/2", "2/4", "4/4")          # a bar of two or four beats, each beat a
 TRIPLE = ("3/4",)                      # a bar of three beats: a count of three or six
 
 
-def tie(count, metres, heard=()):
+def tie(count, metres, heard=(), hearing=None):
     """How a count of the dance sits on the bars of its music, from three witnesses of three kinds (1 January 2027; the list, A11.27.1; the gap G1).
 
     count: the count its teachers say aloud (`the_count`). metres: the metres the dance's written sources name. heard: lessons of this dance in which
@@ -157,13 +157,17 @@ def tie(count, metres, heard=()):
     sources name, and the count is set on it by arithmetic. That is done only where the arithmetic has one answer: a count of two, four or eight on
     a bar of two or four beats, a count of three or six on a bar of three. A metre of eighths (6/8, 7/8, 9/8) is left: whether a count there is an
     eighth or a beat of several is heard, not reckoned. Where the count and the metre do not fit, that is said, with both.
-    The pulse (one count to one beat) is `heard` when a lesson of the dance was heard so; until then it is `taken`, and the tie is not held."""
+    The pulse (one count to one beat) is `heard` when a lesson of the dance was heard so; until then it is `taken`, and the tie is not held.
+    hearing: what the hearing has done for this dance ({"lessons", "heard", "waiting", "aside"}): while the pulse is taken, the tie says whether a
+    lesson still waits to be heard, or that the library holds no lesson in which the pulse can be heard."""
     from .crossref import family
     if not isinstance(count, dict) or not count.get("count"):
         return None
     fam, metres = family(count["count"]), sorted(set(metres or ()))
-    pulse = [h for h in heard or () if isinstance(h, dict) and h.get("a_count_lasts") == "one beat"]
-    other = [h for h in heard or () if isinstance(h, dict) and h.get("a_count_lasts") and h.get("a_count_lasts") != "one beat"]
+    same = lambda h: not h.get("counts_in_a_phrase") or family(h["counts_in_a_phrase"]) == fam          # a lesson heard with another phrase does not witness this count
+    pulse = [h for h in heard or () if isinstance(h, dict) and h.get("a_count_lasts") == "one beat" and same(h)]
+    other = [h for h in heard or () if isinstance(h, dict) and h.get("a_count_lasts") and h.get("a_count_lasts") != "one beat" and same(h)]
+    apart = [h for h in heard or () if isinstance(h, dict) and not same(h)]
     base = {"tied": False, "the_count": fam, "the_metre_its_sources_name": metres}
     if not metres:
         return dict(base, why="the dance's written sources name no metre: the bar is not known")
@@ -181,6 +185,8 @@ def tie(count, metres, heard=()):
     if other:
         return dict(base, why="a lesson of this dance was heard with a count that lasts %s, not one beat: the reckoning does not hold for it" % other[0]["a_count_lasts"])
     bars = {m: (phrase // n if phrase % n == 0 else "%d/%d" % (phrase // gcd(phrase, n), n // gcd(phrase, n))) for m, n in per_bar.items()}
+    h = hearing if isinstance(hearing, dict) and not pulse else None
+    waits = None if h is None else bool(h.get("waiting"))
     return {"tied": True, "the_count": fam, "the_metre_its_sources_name": metres, "a_phrase_is_counts": phrase, "a_count_is": "one beat",
             "the_pulse_is": "heard" if pulse else "taken",
             "heard_in": [{"lesson": h.get("lesson"), "teacher": h.get("teacher")} for h in pulse][:4],
@@ -188,10 +194,18 @@ def tie(count, metres, heard=()):
             "the_witnesses": {"the count": "%d teacher%s" % (count.get("teachers_who_count_it_so") or 0, "" if (count.get("teachers_who_count_it_so") or 0) == 1 else "s"),
                               "the bar": "the dance's written sources", "the pulse": ("two readers of %d lesson%s" % (len(pulse), "" if len(pulse) == 1 else "s")) if pulse else "none: one count to a beat is taken, not heard"},
             "held": bool(count.get("held") and pulse),
+            **({} if h is None else {"the_hearing": {
+                "a_lesson_waits_to_be_heard": waits, "lessons_in_which_music_is_likely_to_play": h.get("lessons") or 0, "heard_by_two_readers": h.get("heard") or 0,
+                "set_aside_unread": h.get("aside") or 0,
+                "says": ("%d of its %d lessons wait to be heard" % (h["waiting"], h.get("lessons") or 0)) if waits
+                        else "the library holds no lesson of this dance with a part in which music is likely to play: the pulse cannot be heard in what is held" if not h.get("lessons")
+                        else "every lesson of it that could be heard was asked, in up to three of its parts (%d heard by two readers, %d set aside unread): in none do both hear a count over the music the same"
+                             % (h.get("heard") or 0, h.get("aside") or 0)}}),
+            **({"lessons_heard_with_another_phrase": [{"lesson": x.get("lesson"), "counts_in_a_phrase": x.get("counts_in_a_phrase")} for x in apart][:4]} if apart else {}),
             "not_from_the_readers": "the beats in a bar and the speed: two readers of one family gave a waltz six beats in a bar (31 December 2026)"}
 
 
-def film_of(slug, name, counted, lessons, windows, day, tempo=None, tunes=None, metres=None, heard=None):
+def film_of(slug, name, counted, lessons, windows, day, tempo=None, tunes=None, metres=None, heard=None, hearing=None):
     """One dance's inner film from what is held about it; None when nothing is."""
     doc = {"contract": CONTRACT, "slug": slug, "name": name, "updated": day, "what_this_is": WHAT,
            "the_count": None, "the_steps": [], "the_rows": [], "the_music": None, "the_tunes": tunes_of(tunes),
@@ -207,7 +221,7 @@ def film_of(slug, name, counted, lessons, windows, day, tempo=None, tunes=None, 
                             "teachers_who_count_otherwise": counted.get("against") or 0, "held": bool(counted.get("held")),
                             "witnesses": [{"teacher": str(w.get("teacher") or "").strip(), "lesson": w.get("lesson"), "says": w.get("says")}
                                           for w in (counted.get("witnesses") or [])[:6] if isinstance(w, dict)]}
-    bar = tie(doc["the_count"], metres, heard) if doc["the_count"] else None
+    bar = tie(doc["the_count"], metres, heard, hearing) if doc["the_count"] else None
     if bar:
         doc["the_clock"]["the_count_on_the_bars"] = bar
         doc["the_clock"]["a_count_is_tied_to_a_beat_of_the_music"] = bool(bar.get("held"))       # held: two teachers' count, the written metre, and the pulse heard in a lesson
@@ -295,19 +309,24 @@ def run(root="."):
     from .near import load_docs
     from .tunes import tie as joined_to_tunes
     metres = {s: (joined_to_tunes(d) or {}).get("metres") or [] for s, d in load_docs(root).items() if s in taught}        # the metres a dance's own research names
-    heard = {}
-    for trial in ((jload(P("pipeline_state", "beat_trial.json"), {}) or {}).get("trials") or []):                             # lessons two readers heard the same (pipeline/beat.py)
-        for w in (trial.get("windows") or []) if isinstance(trial, dict) else []:
-            if isinstance(w, dict) and (w.get("agree") or {}).get("tied") and w.get("slug") in taught:
-                first = next(iter((w.get("readings") or {}).values()), None) or {}
-                if not any(h["lesson"] == w.get("youtube_id") for h in heard.get(w["slug"], [])):
-                    heard.setdefault(w["slug"], []).append({"lesson": w.get("youtube_id"), "teacher": w.get("teacher"), "a_count_lasts": first.get("a_count_lasts"), "counts_in_a_phrase": first.get("counts_in_a_phrase")})
+    # Lessons two readers heard (pipeline/beat.py: by hand, or in the night's round), and for each dance what the hearing has still to do
+    from . import beat
+    left, aside, every, store, _ = beat.waiting(root)
+    heard, hearing = {}, {}
+    for vid, h in sorted(store.items()):
+        if h.get("tied") and h.get("slug") in taught:
+            heard.setdefault(h["slug"], []).append({"lesson": vid, "teacher": h.get("teacher"), "a_count_lasts": h.get("a_count_lasts"), "counts_in_a_phrase": h.get("counts_in_a_phrase")})
+    waits = {r["youtube_id"] for r in left}
+    for r in every:
+        t = hearing.setdefault(r["slug"], {"lessons": 0, "heard": 0, "waiting": 0, "aside": 0})
+        t["lessons"] += 1
+        t["waiting" if r["youtube_id"] in waits else "aside" if r["youtube_id"] in aside else "heard"] += 1
     os.makedirs(P(FOLDER), exist_ok=True)
-    index, made = {}, set()
+    index, made, unheard = {}, set(), []
     for slug in sorted(taught):
         doc = film_of(slug, taught[slug].get("name") or slug, (counted.get(slug) or {}).get("counted"), lessons.get(slug) or [], windows.get(slug) or [], day,
                       tempo=(counted.get(slug) or {}).get("tempo"), tunes=jload(P("public", "catalog", "tunes", slug + ".json"), None),
-                      metres=metres.get(slug), heard=heard.get(slug))
+                      metres=metres.get(slug), heard=heard.get(slug), hearing=hearing.get(slug) or {"lessons": 0, "heard": 0, "waiting": 0, "aside": 0})
         if not doc:
             continue
         before = jload(P(FOLDER, slug + ".json"), None)
@@ -342,10 +361,19 @@ def run(root="."):
         rep.inc("with_a_count_whose_metre_no_source_names", 1 if bar and not bar.get("tied") and not bar.get("the_metre_its_sources_name") else 0)
         rep.inc("with_a_count_that_does_not_sit_on_its_metre", 1 if bar and not bar.get("tied") and "does not sit" in str(bar.get("why")) else 0)
         rep.inc("with_a_count_tied_to_a_beat_of_the_music", 1 if bar.get("held") else 0)
+        # the gap G1 is closed by these three: of the dances whose count two teachers hold and is set on its bars, each is tied with the pulse heard,
+        # or waits for a lesson to be heard, or is named as a dance no lesson of which lets the pulse be heard
+        if bar.get("tied") and doc["the_count"] and doc["the_count"]["held"] and not bar.get("held"):
+            waits = bool((bar.get("the_hearing") or {}).get("a_lesson_waits_to_be_heard"))
+            rep.inc("of_them_waiting_for_a_lesson_to_be_heard" if waits else "of_them_in_which_no_lesson_lets_the_pulse_be_heard")
+            if not waits:
+                unheard.append(slug)
     for path in glob.glob(P(FOLDER, "*.json")):         # a dance that left the list, or whose teaching is now withheld, keeps no file
         if os.path.basename(path)[:-5] not in made:
             os.remove(path)
             rep.inc("files_of_dances_that_left_removed")
+    for k in ("of_them_waiting_for_a_lesson_to_be_heard", "of_them_in_which_no_lesson_lets_the_pulse_be_heard"):        # written when they are nothing too: the gap G1 is closed on the first
+        rep.inc(k, 0)
     counts = dict(rep.counters) if isinstance(getattr(rep, "counters", None), dict) else {}
     jsave(P(INDEX), {"contract": CONTRACT, "updated": day, "what_this_is": WHAT, "file": "inner/{slug}.json",
                      "counts": {k: v for k, v in counts.items() if not k.startswith("files_")}, "with_joints_measured_from_a_film": 0, "dances": index})
@@ -353,4 +381,7 @@ def run(root="."):
              % (len(index), counts.get("with_a_count_two_teachers_hold", 0), counts.get("with_steps_two_readers_wrote_the_same", 0),
                 counts.get("with_rows_count_by_count", 0), counts.get("with_a_whole_pattern_drawn_as_frames", 0), counts.get("with_music_that_may_be_played_and_slowed", 0),
                 counts.get("with_a_count_set_on_the_bars_of_its_metre", 0), counts.get("of_them_with_a_count_two_teachers_hold", 0), counts.get("with_a_count_tied_to_a_beat_of_the_music", 0)))
+    rep.note("of the %d dances whose count two teachers hold and is set on its bars: tied with the pulse heard %d, waiting for a lesson to be heard %d, and no lesson lets the pulse be heard for %d%s"
+             % (counts.get("of_them_with_a_count_two_teachers_hold", 0), counts.get("with_a_count_tied_to_a_beat_of_the_music", 0), rep.counters.get("of_them_waiting_for_a_lesson_to_be_heard", 0),
+                len(unheard), (": " + ", ".join(unheard[:40])) if unheard else ""))
     return rep.finish()

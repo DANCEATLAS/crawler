@@ -7,6 +7,7 @@ music, tells them nothing of the dance, writes down what both say the same, and 
 import json
 import os
 import unittest
+import unittest.mock
 
 from . import beat as B
 from . import run as R
@@ -145,10 +146,19 @@ class Beat(TemporaryProject):
                                    "a count lasts one beat, 4 in a bar, 'one' on the strong beat, 180 a minute, sure: yes | reader-b-lite: 8 counts (one two three five six seven), "
                                    "a count lasts one beat, 4 in a bar, 'one' on the strong beat, 180 a minute, sure: yes | tied")
         self.assertTrue(notes[5].startswith("kolo (Teacher E, film kolo-one from 3:00;") and notes[5].endswith("reader-b-lite: gave nothing"))
-        # nothing of a dance is touched: the studies stand as they stood, and no file but the trial's is written
+        # nothing of a dance is touched: the studies stand as they stood, and no file but the trial's and the store of lessons heard is written
         self.assertEqual((sorted(os.listdir("pedagogy/videos")), {f: open(os.path.join("pedagogy/videos", f)).read() for f in os.listdir("pedagogy/videos")}), before)
-        self.assertEqual(sorted(os.listdir("pipeline_state")), ["beat_trial.json", "runs.json"])
+        self.assertEqual(sorted(os.listdir("pipeline_state")), ["beat_heard.json", "beat_trial.json", "runs.json"])
         self.assertFalse(os.path.exists("public"))
+        # the store (1 January 2027): every lesson both read is kept with what both heard the same, and nothing the readers do not witness
+        with open(B.HEARD_FILE, encoding="utf-8") as f:
+            store = json.load(f)
+        self.assertEqual({k: (v["slug"], v["hears"], v["tied"], v["counts_in_a_phrase"], v["a_count_lasts"]) for k, v in store["lessons"].items()},
+                         {"salsa-one": ("salsa", "both", True, 8, "one beat"), "salsa-two": ("salsa", "both", True, 8, "one beat"),
+                          "waltz-one": ("waltz", "both", False, None, None), "waltz-two": ("waltz", "one", False, None, None)})
+        self.assertFalse(any(k in v for v in store["lessons"].values() for k in B.READERS_DO_NOT_WITNESS))
+        self.assertEqual((list(store["not_read"]), store["not_read"]["kolo-one"]["slug"], len(store["not_read"]["kolo-one"]["days"]), store["not_read"]["kolo-one"]["last"]),
+                         (["kolo-one"], "kolo", 1, "reader-a-lite: read it; reader-b-lite: gave nothing"))
         # a second trial is kept beside the first
         B.run(".", Readers(answers), lessons=2, only=["waltz"])
         with open(B.TRIAL_FILE, encoding="utf-8") as f:
@@ -170,11 +180,113 @@ class Beat(TemporaryProject):
         none = B.run(".", nobody)
         self.assertEqual((nobody.asked, none["notes"]), ([], ["no reader that hears a film can be asked: nothing was read"]))
 
-    def test_the_trial_is_run_by_hand_and_never_by_the_night(self):
+    def inner(self, slug, on_bars=True, two_teachers=True, pulse_heard=False):
+        self.save("public/catalog/inner/%s.json" % slug, {"slug": slug, "the_count": {"count": 8, "held": two_teachers},
+                                                          "the_clock": {"the_count_on_the_bars": {"tied": on_bars, "held": pulse_heard}}})
+
+    def test_the_night_hears_each_lesson_once_and_first_where_a_hearing_closes_a_tie(self):
+        self.library()
+        self.save("pedagogy/videos/line-one.json", dict(lesson("line", "line-one", "Teacher L", "5-6-7-8", None),                       # no part the first study called practice with music:
+                                                        extraction={"counting_scheme": "5-6-7-8", "lesson_structure": [{"t": "0:10", "segment": "intro"}, {"t": "3:20", "segment": "full_demo"},
+                                                                                                                      {"t": "1:05", "segment": "follow_along"}]}))
+        self.assertEqual(([r["youtube_id"] for r in B.candidates(".") if r["slug"] == "line"], [(r["youtube_id"], r["part"], r["start_s"]) for r in B.candidates(".", wide=True) if r["slug"] == "line"]),
+                         ([], [("line-one", "follow_along", 65)]))                                                                      # the night asks the part danced along, before the whole dance shown
+        self.inner("waltz")                                   # two teachers hold its count, it is set on its bars, the pulse is not heard: a hearing closes it
+        self.inner("kolo", two_teachers=False)                # one teacher's count
+        self.inner("salsa", pulse_heard=True)                 # tied already
+        answers = {f: heard() for f in ("salsa-one", "salsa-two", "salsa-three", "line-one")}
+        answers.update({"waltz-one": heard(counts=6, bar=6), "waltz-two": heard(counts=6, bar=6), ("reader-a-lite", "kolo-one"): heard(counts=4)})
+        llm = Readers(answers)
+        on = lambda day: unittest.mock.patch.object(B, "today", return_value=day)
+        with on("2027-01-01"):
+            rec = B.run(".", llm, lessons=3, asked_by=B.BY_THE_NIGHT)
+        c = rec["counters"]
+        self.assertEqual([f for _, f, *_ in llm.asked][::2], ["waltz-one", "waltz-two", "kolo-one"])                                       # where a hearing closes a tie, then one teacher's count
+        self.assertEqual((c["lessons_the_night_may_hear"], c["questions"], c["tonight_lessons_heard_by_both"], c["tonight_lessons_tied"], c["lessons_heard_so_far"], c["lessons_waiting_to_be_heard"]),
+                         (7, 6, 2, 2, 2, 5))
+        self.assertIn("asked by the night's round", rec["notes"][0])
+        del llm.asked[:]
+        with on("2027-01-01"):
+            rec = B.run(".", llm, lessons=3, asked_by=B.BY_THE_NIGHT)                                                                   # the next turn of that night: nothing heard is asked again,
+        self.assertEqual([f for _, f, *_ in llm.asked][::2], ["salsa-one", "salsa-two", "line-one"])                                       # and a lesson two readers did not both read waits for another day
+        self.assertTrue(any(n.startswith("line (Teacher L, film line-one from 1:05, the part follow_along;") for n in rec["notes"]))
+        with open(B.HEARD_FILE, encoding="utf-8") as f:
+            store = json.load(f)
+        self.assertEqual((sorted(store["lessons"]), store["lessons"]["line-one"]["part"], store["lessons"]["waltz-one"]["counts_in_a_phrase"], list(store["not_read"])),
+                         (["line-one", "salsa-one", "salsa-two", "waltz-one", "waltz-two"], "follow_along", 6, ["kolo-one"]))
+        # a lesson two readers do not both read is tried on DAYS different days and then set aside by name; on one day it counts once
+        said = []
+        for day in ("2027-01-02", "2027-01-02", "2027-01-03", "2027-01-04"):
+            with on(day):
+                rec = B.run(".", llm, lessons=8, asked_by=B.BY_THE_NIGHT)
+            said.append((rec["counters"].get("questions"), rec["counters"]["lessons_waiting_to_be_heard"]))
+        self.assertEqual(said, [(4, 1), (None, 1), (2, 0), (None, 0)])              # the second turn of a day asks nothing: what waits was tried that day
+        c = rec["counters"]
+        with open(B.HEARD_FILE, encoding="utf-8") as f:
+            store = json.load(f)
+        self.assertEqual((len(store["not_read"]["kolo-one"]["days"]), c["lessons_waiting_to_be_heard"], c["lessons_set_aside_after_3_days"], c.get("questions")), (B.DAYS, 0, 1, None))
+        self.assertEqual(rec["notes"], ["every lesson the night may hear has been heard by two readers or set aside: nothing was asked"])
+        self.assertEqual(B.waiting(".")[0], [])
+        # a trial by hand asks what it is told, heard or not, and sets nothing aside
+        del llm.asked[:]
+        B.run(".", llm, lessons=2, only=["salsa"])
+        self.assertEqual([f for _, f, *_ in llm.asked][::2], ["salsa-one", "salsa-two"])
+
+    def test_a_lesson_is_heard_in_up_to_three_of_its_parts_before_it_is_said_that_nobody_counts_over_its_music(self):
+        parts = lambda *rows: {"counting_scheme": "1-2-3-4", "lesson_structure": [{"t": t, "segment": seg} for t, seg in rows]}
+        self.save("pedagogy/videos/long-one.json", dict(lesson("long", "long-one", "Teacher A"), extraction=parts(("0:00", "intro"), ("2:05", "music_practice"), ("6:10", "music_practice"), ("7:30", "follow_along"),
+                                                                                                          ("9:00", "full_demo"))))
+        self.save("pedagogy/videos/short-one.json", dict(lesson("short", "short-one", "Teacher B"), extraction=parts(("1:00", "music_practice"))))
+        self.assertEqual([r["parts"] for r in B.candidates(".", wide=True)], [[("music_practice", 125), ("music_practice", 370), ("follow_along", 450)], [("music_practice", 60)]])
+
+        class ByThePart(Readers):                                  # both readers hear a count only in the part of long-one that begins at 6:10
+            def json(self, system, user, **k):
+                self.answers = {"long-one": heard() if k["video_start"] == 370 else heard(count=False), "short-one": heard(count=False)}
+                return Readers.json(self, system, user, **k)
+        llm, said = ByThePart({}), []
+        for day in ("2027-01-01", "2027-01-02", "2027-01-03"):
+            with unittest.mock.patch.object(B, "today", return_value=day):
+                rec = B.run(".", llm, asked_by=B.BY_THE_NIGHT)
+            said.append((sorted({(f, k["video_start"]) for _, f, _, k in llm.asked}), rec["counters"]["lessons_waiting_to_be_heard"], rec["counters"].get("lessons_heard_and_tied_so_far")))
+            del llm.asked[:]
+        self.assertEqual(said, [([("long-one", 125), ("short-one", 60)], 1, 0),      # nobody counts in the first part of either: the long lesson has more parts, the short one is heard out
+                                ([("long-one", 370)], 0, 1),                            # its second part: both hear the count, and the lesson is tied on it
+                                ([], 0, None)])
+        with open(B.HEARD_FILE, encoding="utf-8") as f:
+            store = json.load(f)["lessons"]
+        self.assertEqual((store["long-one"]["tied"], store["long-one"]["from_second"], [(x["from_second"], x["hears"]) for x in store["long-one"]["parts"]], store["short-one"]["hears"], len(store["short-one"]["parts"])),
+                         (True, 370, [(125, "neither"), (370, "both")], "neither", 1))
+
+    def test_a_turn_that_stopped_at_a_silent_reader_marks_no_lesson(self):
+        self.library()
+        for n in range(4):
+            self.save("pedagogy/videos/more-%d.json" % n, lesson("more%d" % n, "more-%d" % n, "Teacher M%d" % n))
+        quiet = Readers({("reader-a-lite", f): heard() for f in ("salsa-one", "salsa-two", "waltz-one", "waltz-two", "kolo-one", "more-0", "more-1")})
+        rec = B.run(".", quiet, lessons=8, asked_by=B.BY_THE_NIGHT)
+        self.assertIn("stopped: reader-b-lite gave nothing for %d lessons in a row" % B.SILENT, rec["notes"][0])
+        with open(B.HEARD_FILE, encoding="utf-8") as f:
+            store = json.load(f)
+        self.assertEqual((store["lessons"], store["not_read"], rec["counters"]["lessons_waiting_to_be_heard"]), ({}, {}, 10))   # the reader's night, not the lessons'
+
+    def test_a_hand_run_with_the_word_night_runs_by_the_nights_rules(self):
+        # 2 January 2027: what was built with the browser closed is tried on the service the day it is merged, by the night's own rules and for ten lessons
+        seen = []
+        with unittest.mock.patch.object(B, "run", side_effect=lambda **k: seen.append(k) or {"counters": {}, "errors": [], "notes": []}), unittest.mock.patch.object(R, "_summary", create=True):
+            for words in ("night,10", "8,salsa,waltz", ""):
+                try:
+                    R.main(["beat"] + (["--only", words] if words else []))
+                except SystemExit:
+                    pass
+        self.assertEqual(seen, [{"lessons": 10, "only": None, "asked_by": B.BY_THE_NIGHT}, {"lessons": 8, "only": ["salsa", "waltz"]}, {"lessons": None, "only": None}])
+
+    def test_the_trial_is_run_by_hand_and_in_the_night_as_a_turn_of_the_round(self):
+        from . import again as A
         self.assertIn("beat", R.BY_HAND)
-        self.assertNotIn("beat", R.DAILY)
+        self.assertNotIn("beat", R.DAILY)                                       # no stage of its own in the night: a turn of the round (pipeline/again.py)
+        self.assertIn("beat", A.ORDER)
+        self.assertEqual((A.STAGES["beat"][0], A.STAGES["beat"][2:4]), ("the hearing of the count on the music", (A.BEAT_MINUTES, 2)))
+        self.assertLessEqual(A.BEAT_A_TURN * 2, 15 * A.BEAT_MINUTES)            # two readers, fifteen questions a minute each at most
         self.assertEqual(R.stages_of("beat"), ["beat"])
-        src = open(os.path.join(os.path.dirname(R.__file__), "run.py"), encoding="utf-8").read()
-        self.assertIn('beat.run(lessons=next((int(w) for w in (only or []) if w.isdigit()), None), only=[w for w in (only or []) if not w.isdigit()] or None)', src)
+        # how a hand-run passes its words is held by the test above, which runs it
         self.assertIn("nine lessons of ten", B.GATE)
         self.assertIn("a session reads a trial by name", B.GATE)

@@ -212,7 +212,9 @@ def search_own(q,keys,n=20):
 def search_ids(q,keys,n=14):
     ids=_ytdlp_search(q,n=max(n,20))
     if ids: return ids[:max(n,20)]
-    if API_SEARCHES[0]>=API_SEARCH_MAX: return []   # the paid-in-quota search (100 units a call) is capped per run: hero QC needs the rest of the day's quota
+    # 1 January 2027: at the day's cap this said "no video" without asking, and a caller could take a search that was never made for an answer
+    # (the short films' loop marked its seed as looked at). It says what happened, as search_own does; the caller decides what waits for tomorrow.
+    if API_SEARCHES[0]>=API_SEARCH_MAX: raise SearchesUsed("the day's searches of the video service are used")
     API_SEARCHES[0]+=1
     try:
         sj=api("search",{"part":"snippet","type":"video","videoEmbeddable":"true","maxResults":str(min(n,50)),"q":q},keys)
@@ -318,9 +320,15 @@ def lesson_eval(dance,keys,skip=(),native=None,plain=True):
     ids=[]; own=[]
     if plain:
         for q in [name+" dance tutorial", name+" dance for beginners", "learn "+name+" dance"]:
-            ids+=search_ids(q,keys,12)
+            try: ids+=search_ids(q,keys,12)
+            except SearchesUsed:
+                if not ids: raise   # nothing was asked for this dance: it waits for tomorrow
+                break               # what the day's last searches found is kept: each cost a hundredth of the day
     for q in own_queries(dance,native):   # in the dance's own language, through the service's own interface since 31 December 2026 (search_own)
-        own+=search_own(q,keys,20)
+        try: own+=search_own(q,keys,20)
+        except SearchesUsed:
+            if not (ids or own): raise
+            break
     found=bool(ids or own)
     own=[i for i in dict.fromkeys(own) if i not in skip][:25]
     ids=[i for i in dict.fromkeys(own+ids) if i not in skip][:50]   # the own-language finds first: one question to the video service takes fifty
@@ -612,7 +620,8 @@ def main():
             if done>=B_VIRAL: break
             try: r=viral_eval(s,keys); done+=1
             except RuntimeError as e: stopped("viral",str(e)); break
-            except Exception as e: r=None; print("viral err "+str(s.get("slug"))+" "+str(e)[:60])
+            except SearchesUsed as e: stopped("viral",str(e)+"; the rest wait for tomorrow"); break
+            except Exception as e: print("viral err "+str(s.get("slug"))+" "+str(e)[:60]); continue   # a search that broke is not "nothing by this name": the seed is asked again
             vcache[s["slug"]]=True
             if r:
                 entry=dict(s); entry.update(r); entry["collection"]="viral_challenges"; vout[s["slug"]]=entry; wrote+=1; print("VIRAL ok "+s["slug"]+" "+r["hero_video_youtube_id"]+" views="+str(r["views"]))

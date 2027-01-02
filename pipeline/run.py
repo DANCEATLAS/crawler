@@ -178,7 +178,12 @@ def main(argv=None):
                 from . import report; results[st] = report.run()
             elif st == "beat":             # 31 December 2026, by hand only: the count on the beat. Two readers hear the part of a lesson in which the teacher practises with music and say
                                            # how the count sits on it; a session reads the trial by name. Its words: a number of lessons, and the dances to keep to (--only 8,salsa,waltz)
-                from . import beat; results[st] = beat.run(lessons=next((int(w) for w in (only or []) if w.isdigit()), None), only=[w for w in (only or []) if not w.isdigit()] or None)
+                                           # 2 January 2027: with the word "night" it runs by the night's rules (a lesson heard once, the wider parts, the dances a hearing closes first):
+                                           # what the night's round does in its turn, tried by hand the day it is merged (--only night,10)
+                from . import beat
+                words = [w for w in (only or []) if not w.isdigit()]
+                results[st] = beat.run(lessons=next((int(w) for w in (only or []) if w.isdigit()), None), only=[w for w in words if w != "night"] or None,
+                                       **({"asked_by": beat.BY_THE_NIGHT} if "night" in words else {}))
             elif st == "joints":           # 27 December 2026, by hand only: the joints of a few films under an open licence, read on this machine, and what they say by rule
                 from . import joints; results[st] = joints.run()
             elif st == "inner":            # 27 December 2026: the inner film, one file for a dance that a mentor enters: the count, the steps, the rows count by count and the frames

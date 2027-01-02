@@ -47,6 +47,12 @@ jobs:
           python-version: "3.11"
       - name: Self-test (offline)
         run: python -m pipeline.run selftest
+      - name: The repository's size, as its host counts it
+        # 1 January 2027 (the gap G28): nothing measured it. The figure is kilobytes; `health` keeps it by day and says the pace. A size that
+        # cannot be read is left empty and stops nothing.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "REPO_SIZE_KB=$(gh api "repos/${{ github.repository }}" --jq .size 2>/dev/null || true)" >> "$GITHUB_ENV"
       - name: Run pipeline
         timeout-minutes: 310   # the step may be cut short; the commit step below still runs and saves what was done
         env:

@@ -88,12 +88,16 @@ class ReturnsTests(TemporaryProject):
                  at("music", "2026-12-30T18:16:00Z", "2026-12-30T18:17:00Z", asked=1, waiting_for_another_night=269),
                  at("witness", "2026-12-30T18:17:00Z", "2026-12-30T18:29:00Z", verdict_read=48, dances_waiting_to_be_read=456),
                  at("free_music", "2026-12-30T18:29:00Z", "2026-12-30T18:30:00Z", candidates_so_far=756, candidates_read_so_far=0),
-                 at("inner", "2026-12-30T18:30:00Z", "2026-12-30T18:31:00Z", with_a_count=501, with_a_count_tied_to_a_beat_of_the_music=0),
+                 at("inner", "2026-12-30T18:30:00Z", "2026-12-30T18:31:00Z", with_a_count=501, with_a_count_tied_to_a_beat_of_the_music=2, of_them_waiting_for_a_lesson_to_be_heard=58),
+                 at("build", "2026-12-30T17:06:00Z", "2026-12-30T17:06:00Z", pages_a_rule_cannot_judge_waiting_for_a_reading=219),
+                 at("near", "2026-12-30T18:29:00Z", "2026-12-30T18:29:00Z", named_and_not_on_the_list=111),
+                 at("dossier", "2026-12-30T18:36:00Z", "2026-12-30T18:36:00Z", subjects_of_a_dance_nothing_speaks_of=4477),
                  at("pairs", "2026-12-30T18:31:00Z", "2026-12-30T18:36:00Z", tonight_read=14, pairs_waiting=3813),
                  at("redteam", "2026-12-30T18:36:00Z", "2026-12-30T18:37:00Z", candidates_waiting_for_a_judgement=70),
                  # the round that goes back to what waits: what its turns counted stands under the stage's name, and a total counted again stands over the earlier one
                  at("again", "2026-12-30T18:37:00Z", "2026-12-30T19:37:00Z", ["answered by: gemini-3.1-flash-lite 100"], watch_video_ok=30, watch_video_not_a_lesson=10, pairs_tonight_read=40,
-                    pairs_pairs_waiting=3773, music_asked=59, music_waiting_for_another_night=210, witness_verdict_read=24, witness_dances_waiting_to_be_read=432)]
+                    pairs_pairs_waiting=3773, music_asked=59, music_waiting_for_another_night=210, witness_verdict_read=24, witness_dances_waiting_to_be_read=432,
+                    beat_tonight_lessons_heard_by_both=56, beat_lessons_waiting_to_be_heard=786)]
         self.world(runs=[at("places", "2026-12-29T19:00:00Z", "2026-12-29T19:01:00Z", places_open=25, places_unknown=16)] + night)     # a stage the night did not run: its newest record
         self.save("pipeline_state/shelves.json", {"waiting": {"shelf%d" % i: {"slugs": ["waltz"]} for i in range(3)} | {"w0": {"slugs": ["waltz"]}}})    # one of them was watched since
         self.save("pipeline_state/returns.json", {"history": [{"night": "2026-12-29", "piles": {"lessons_to_watch": 30, "pairs_to_compare": 3700, "recordings_to_look_up": 269}}, {"night": "2026-12-28"}]})
@@ -106,9 +110,13 @@ class ReturnsTests(TemporaryProject):
         self.assertEqual(p["recordings_to_look_up"]["says"], "dances whose named recordings wait to be looked up in the catalogue: 210 wait; the night worked 60 and 1 arrived; at this pace and with no more arriving, 4 nights")
         self.assertEqual((p["dances_for_the_second_witness"]["waits"], p["dances_for_the_second_witness"]["worked_last_night"], p["dances_for_the_second_witness"]["arrived_last_night"]), (432, 72, None))   # no night before kept it
         self.assertEqual((p["shelves_to_read"]["waits"], p["shelves_to_read"]["nights_at_this_pace"]), (433, 2))
-        for key, waits, why in (("free_recordings_to_read", 756, "no reader of a recording is built"), ("counts_to_tie_to_a_beat", 501, "a count is tied when a lesson of the dance is heard with its music and its sources name the bar; the hearing is run by hand and is not yet in the night"),
+        for key, waits, why in (("free_recordings_to_read", 756, "no reader of a recording is built"), ("counts_to_tie_to_a_beat", 58, "the night hears their lessons first (the pile above); a dance leaves this pile when a lesson of it is heard tied, or when every lesson of it was heard"),
+                                ("pages_to_read", 219, "a reading decides whether the article is about the dance, wider than it, or about another; no reader of such a page is built"),
+                                ("names_not_on_the_list", 111, "the finder of dances reads three catalogues and not the profiles' own words"),
+                                ("subjects_nothing_speaks_of", 4477, "no stage asks a source for what a dance lacks: the night reads each place once, for everything"),
                                 ("places_to_read", 41, "a place is read only after a session reads its terms and writes its reader"), ("candidates_to_judge", 70, "only a session judges a candidate")):
             self.assertEqual((p[key]["waits"], p[key]["whose"], p[key]["worked_last_night"], p[key]["says"].endswith("nothing works them: " + why)), (waits, returns.SESSION, None, True))
+        self.assertEqual((p["lessons_to_hear"]["waits"], p["lessons_to_hear"]["worked_last_night"], p["lessons_to_hear"]["nights_at_this_pace"], p["lessons_to_hear"]["whose"]), (786, 56, 15, returns.MACHINE))   # the hearing in the night's round (1 January 2027)
         self.assertNotIn("pictures_to_find", p)                                                      # no record counts it: it is left out, not written as none
         self.assertEqual((m["the_night"]["minutes_in_stages"], m["the_night"]["answers_of_the_cheap_readers"]), (153, 193))
         self.assertEqual(m["the_night"]["says"], "the night's stages took 153 of the 310 minutes the night may take, and its cheap readers answered 193 of about 1000 questions free each day")
@@ -116,7 +124,7 @@ class ReturnsTests(TemporaryProject):
         doc = jload("pipeline_state/returns.json", {})
         self.assertEqual(([x["key"] for x in doc["the_piles"]], doc["the_night"]["minutes_in_stages"]), ([x["key"] for x in m["the_piles"]], 153))
         self.assertEqual((doc["history"][-1]["piles"]["pairs_to_compare"], doc["history"][-1]["minutes"], doc["history"][-1]["cheap_answers"], [h["night"] for h in doc["history"]]), (3773, 153, 193, ["2026-12-29", "2026-12-28", "2026-12-30"]))
-        self.assertEqual((rec["counters"]["piles_of_waiting_work"], rec["counters"]["piles_nothing_works"], rec["counters"]["piles_that_do_not_shrink"]), (9, 4, 1))
+        self.assertEqual((rec["counters"]["piles_of_waiting_work"], rec["counters"]["piles_nothing_works"], rec["counters"]["piles_that_do_not_shrink"]), (13, 7, 1))
         # what the piles are for, as a pace: the dances that reached the line of late
         moves = doc["the_line"]["moves"]
         self.assertEqual((moves["ready"], moves["on_the_way"], moves["since_the_night_before"], moves["nights_read"]), (1, 2, None, 0))    # one night counted the line: no pace is said from it

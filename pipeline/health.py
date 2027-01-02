@@ -142,8 +142,60 @@ def lessons():
     save_state("lessons_learned.json", out)
     return out
 
+def today_iso():
+    return now_iso()[:10]
+
+
+# 1 January 2027 (the gap G28). The repository grows with every night and nothing measured it: the ledger said in November that one gigabyte was
+# ten months away, and on 1 January the last 300 commits alone packed to 850 MiB. Its host's own page (docs.github.com, "About large files on
+# GitHub", read on 1 January 2027): a repository is ideally under 1 GB and under 5 GB "is strongly recommended"; no number is enforced, and the
+# owner of one that weighs on the host "might receive an email" asking for corrective action. The night's workflow reads the size as the host
+# counts it (kilobytes) and hands it here; it is kept by day, with the pace of the last thirty days and the months left to five gigabytes.
+SIZE_FILE = "repository_size.json"
+THE_HOST_ASKS_TO_STAY_UNDER_KB = 5 * 1024 * 1024
+SIZES_KEPT = 400
+WARN_MONTHS = 6             # with so many months left at the pace, the night says so in capitals: the written plan is to be carried out before a letter comes
+
+
+def repository(kb, day, kept=None):
+    """(what is kept, what is said). kb: the size tonight in kilobytes, or None when it was not read; what was kept then stands and is said as it is."""
+    rows = [r for r in (kept or {}).get("by_day") or [] if isinstance(r, dict) and r.get("on") and isinstance(r.get("kb"), int)]
+    if isinstance(kb, int) and kb > 0:
+        rows = [r for r in rows if r["on"] != day] + [{"on": day, "kb": kb}]
+    rows = sorted(rows, key=lambda r: r["on"])[-SIZES_KEPT:]
+    said = {"megabytes": None, "megabytes_grown_in_30_days": None, "months_to_the_size_its_host_asks_to_stay_under": None, "read_tonight": bool(isinstance(kb, int) and kb > 0)}
+    if rows:
+        now = rows[-1]
+        said["megabytes"] = int(round(now["kb"] / 1024))
+        back = (dt.date.fromisoformat(now["on"]) - dt.timedelta(days=30)).isoformat()
+        older = [r for r in rows if r["on"] <= back] or ([rows[0]] if rows[0]["on"] != now["on"] else [])
+        if older:
+            then = older[-1]
+            days = max(1, (dt.date.fromisoformat(now["on"]) - dt.date.fromisoformat(then["on"])).days)
+            a_month = (now["kb"] - then["kb"]) * 30.0 / days
+            said["megabytes_grown_in_30_days"] = int(round(a_month / 1024))
+            if a_month > 0:
+                said["months_to_the_size_its_host_asks_to_stay_under"] = max(0, int((THE_HOST_ASKS_TO_STAY_UNDER_KB - now["kb"]) / a_month))
+    return {"what_this_is": "The repository's size as its host counts it, in kilobytes, by day (pipeline/health.py; the gap G28).", "by_day": rows}, said
+
+
 def run():
     rep = Report("health")
+    size = os.environ.get("REPO_SIZE_KB", "").strip()
+    kept, said = repository(int(size) if size.isdigit() else None, today_iso(), load_state(SIZE_FILE, {}) or {})
+    if said["read_tonight"]:
+        save_state(SIZE_FILE, kept)
+    for k in ("megabytes", "megabytes_grown_in_30_days", "months_to_the_size_its_host_asks_to_stay_under"):
+        if said[k] is not None:
+            rep.inc("repository_" + k, said[k])
+    rep.inc("repository_size_read_tonight", 1 if said["read_tonight"] else 0)
+    months = said["months_to_the_size_its_host_asks_to_stay_under"]
+    rep.note("the repository: %s%s%s" % (
+        "its size was not read tonight" if said["megabytes"] is None else "%d MB as its host counts it%s" % (said["megabytes"], "" if said["read_tonight"] else " (not read tonight: the last reading)"),
+        "" if said["megabytes_grown_in_30_days"] is None else "; it grew %d MB in thirty days" % said["megabytes_grown_in_30_days"],
+        "" if months is None else "; at this pace it reaches the five gigabytes its host asks to stay under in %d months" % months))
+    if months is not None and months <= WARN_MONTHS:
+        rep.note("ALERT the repository reaches the size its host asks to stay under in %d months: the written plan for its history is to be carried out (the gap G28)" % months)
     t = tune()
     rep.note("tuning: " + t["reason"])
     for a in t["alerts"]:

@@ -33,7 +33,7 @@ class Clock:
         self.at += seconds
 
 
-NOTHING = {"llm_requests": 0, "llm_unanswered": 0, "asked": 0, "tonight_read": 0}
+NOTHING = {"llm_requests": 0, "llm_unanswered": 0, "asked": 0, "tonight_read": 0, "questions": 0}
 
 
 class Again(TemporaryProject):
@@ -83,16 +83,20 @@ class Again(TemporaryProject):
                                   ["lessons to study: %d (budget 40)" % (ok + no), "model trouble: overloaded 3, waited_seconds 45", "answered by: gemini-3.5-flash-lite %d, gemini-3.1-flash-lite %d" % (ok, no)])
         plan = {"watch": [watched(28, 12), watched(30, 10), watched(9, 2)],
                 "counts": [(6, {"steps_ok": 4, "steps_no_counts": 2, "steps_differ": 1, "steps_one_reading": 1, "dances_waiting_for_the_steps_question": 25, "llm_requests": 16, "llm_unanswered": 1}, [])],
+                "beat": [(4, {"questions": 60, "tonight_lessons_heard_by_both": 28, "tonight_lessons_tied": 11, "lessons_heard_so_far": 36, "lessons_waiting_to_be_heard": 560, "lessons_set_aside_after_3_days": 2,
+                              "llm_requests": 60, "llm_unanswered": 2}, []),
+                         (3, {"questions": 40, "tonight_lessons_heard_by_both": 20, "tonight_lessons_tied": 6, "lessons_heard_so_far": 56, "lessons_waiting_to_be_heard": 540, "lessons_set_aside_after_3_days": 2,
+                              "llm_requests": 40, "llm_unanswered": 0}, [])],
                 "pairs": [(5, {"tonight_read": 20, "tonight_batches": 5, "pairs_waiting": 3793, "pairs_read": 897, "llm_requests": 10, "llm_unanswered": 0}, ["answered by: gemini-3.1-flash-lite 5, gemini-3.5-flash-lite 5"]),
                           (5, {"tonight_read": 15, "tonight_batches": 4, "pairs_waiting": 3778, "pairs_read": 912, "llm_requests": 8, "llm_unanswered": 0}, ["model trouble: overloaded 1"])],
                 "witness": [(8, {"verdict_read": 24, "dances_waiting_to_be_read": 431, "llm_requests": 47, "llm_unanswered": 1}, [])],
                 "music": [(2, {"asked": 14, "found": 9, "found_so_far": 840, "waiting_for_another_night": 255, "requests": 30}, [])]}
         rec, called, runs = self.round(plan, night_minutes_gone=133)
-        cycle = ["watch", "counts", "pairs", "watch", "witness", "music"]
-        self.assertEqual([k for k, _ in called][:6], cycle)                                                               # one cycle, the watcher twice
+        cycle = ["watch", "counts", "beat", "pairs", "watch", "witness", "music"]
+        self.assertEqual([k for k, _ in called][:7], cycle)                                                               # one cycle, the watcher twice; the hearing after the counted steps
         # the second cycle: the watcher's third turn, the pairs' second, and the first turns in which nothing waits. A stage whose turn gave nothing rests
         # twelve minutes and is asked again; after three such turns in a row it is left for the night. While every stage rests, the round waits for the first.
-        self.assertEqual([k for k, _ in called][6:], cycle + ["pairs", "counts", "watch", "witness", "music", "pairs", "counts", "watch", "witness", "music", "pairs"])
+        self.assertEqual([k for k, _ in called][7:], cycle + ["beat", "pairs", "counts", "watch", "witness", "music", "beat", "pairs", "counts", "watch", "witness", "music", "beat", "pairs"])
         c = rec["counters"]
         self.assertEqual((c["turns_watch"], c["watch_video_ok"], c["watch_video_not_a_lesson"], c["watch_stopped_early"]), (6, 67, 24, 3))   # what a turn counted is added
         self.assertEqual((c["turns_pairs"], c["pairs_tonight_read"], c["pairs_tonight_batches"], c["pairs_pairs_waiting"], c["pairs_pairs_read"]), (5, 35, 9, 3778, 912))
@@ -102,22 +106,26 @@ class Again(TemporaryProject):
         self.assertIn("the watcher of lessons: 6 turns more; 91 films watched, 67 teach and 24 are not a lesson", said)
         self.assertIn("the question of counted steps: 4 turns more; counted steps for 4 dances, 2 teachers do not count aloud, the two readers differed for 1, one reading or none for 1; 25 wait", said)
         self.assertIn("the reader of pairs: 5 sittings more; 35 pairs read in 9 batches; 3778 wait", said)
+        self.assertEqual((c["turns_beat"], c["beat_questions"], c["beat_tonight_lessons_heard_by_both"], c["beat_tonight_lessons_tied"], c["beat_lessons_heard_so_far"], c["beat_lessons_waiting_to_be_heard"]),
+                         (5, 100, 48, 17, 56, 540))                                                                       # what a turn counted is added; what states the whole is the last turn's
+        self.assertIn("the hearing of the count on the music: 5 turns; 48 lessons heard by two readers, in 17 of them the count is tied to the pulse; 56 heard so far, 540 wait, 2 set aside", said)
         self.assertIn("the second witness: 4 turns more; 24 dances read; 431 wait", said)
         self.assertIn("the catalogue of recordings: 4 sittings more; 14 recordings asked; 255 wait", said)
-        self.assertEqual(sum("was left for the night: nothing waited, or nobody answered, 3 turns in a row" in n for n in rec["notes"]), 5)
+        self.assertEqual(sum("was left for the night: nothing waited, or nobody answered, 3 turns in a row" in n for n in rec["notes"]), 6)
         self.assertIn("model trouble: waited_seconds 135, overloaded 10", said)
         self.assertIn("answered by: gemini-3.5-flash-lite 72, gemini-3.1-flash-lite 29", said)                             # in the engine's words: the day's count finds them
         self.assertEqual(A.asked_today(runs)["gemini-3.5-flash-lite"], 72)
         self.assertEqual(([r["stage"] for r in runs], rec["errors"], C.Report.HOLD), (["again"], [], None))                # one record, and no turn's record beside the night's own
-        self.assertEqual((rec["counters"]["minutes"], rec["counters"]["turns_that_gave_nothing"], rec["counters"]["seconds_waited_for_a_resting_stage"]), (87, 15, 16 * 60))
+        self.assertEqual((rec["counters"]["minutes"], rec["counters"]["turns_that_gave_nothing"], rec["counters"]["seconds_waited_for_a_resting_stage"]), (95, 18, 14 * 60))
 
     def test_the_clock_of_the_night_ends_the_round(self):
         long_turn = lambda: (20, {"video_ok": 30, "video_not_a_lesson": 10, "llm_requests": 40, "llm_unanswered": 0}, [])
-        full = lambda: {"watch": [long_turn() for _ in range(9)], "pairs": [(8, {"tonight_read": 10}, []) for _ in range(9)], "counts": [(10, {"steps_ok": 3, "llm_requests": 20, "llm_unanswered": 0}, []) for _ in range(9)],
+        full = lambda: {"beat": [(6, {"questions": 60, "llm_requests": 60, "llm_unanswered": 0}, []) for _ in range(9)], "watch": [long_turn() for _ in range(9)], "pairs": [(8, {"tonight_read": 10}, []) for _ in range(9)], "counts": [(10, {"steps_ok": 3, "llm_requests": 20, "llm_unanswered": 0}, []) for _ in range(9)],
                         "witness": [(12, {"llm_requests": 20, "llm_unanswered": 0}, []) for _ in range(9)], "music": [(6, {"asked": 5}, []) for _ in range(9)]}
         rec, called, _ = self.round(full(), night_minutes_gone=A.UNTIL_MINUTE - 50)                      # fifty minutes of the night are left
-        self.assertEqual(called, [("watch", 22), ("counts", 12), ("pairs", 8), ("watch", 12)])            # a turn is given its own minutes at most, or what the clock has left; with under three left none begins
-        self.assertTrue(any("the round's clock ended with turns still to take: the watcher of lessons, the question of counted steps, the reader of pairs, the second witness, the catalogue of recordings" in n for n in rec["notes"]))
+        self.assertEqual(called, [("watch", 22), ("counts", 12), ("beat", 8), ("pairs", 8), ("watch", 6)])   # a turn is given its own minutes at most, or what the clock has left; with under three left none begins
+        self.assertTrue(any("the round's clock ended with turns still to take: the watcher of lessons, the question of counted steps, the hearing of the count on the music, the reader of pairs, "
+                            "the second witness, the catalogue of recordings" in n for n in rec["notes"]))
         rec, called, _ = self.round({k: [(1, {"llm_requests": 1, "llm_unanswered": 0, "tonight_read": 1, "asked": 1}, []) for _ in range(400)] for k in A.STAGES}, night_minutes_gone=10)
         self.assertLessEqual(rec["counters"]["minutes"], A.OWN_MINUTES)                                    # a night that came early to its round: the round's own clock
         self.assertGreater(len(called), 100)
@@ -131,14 +139,14 @@ class Again(TemporaryProject):
         today = [record("pedagogy", notes=["answered by: gemini-3.5-flash-lite %d, gemini-3.1-flash-lite %d" % (edge, edge + 5)])]
         rec, called, _ = self.round({"music": [(2, {"asked": 10}, [])]}, runs=today)
         self.assertEqual(sorted({k for k, _ in called}), ["music"])                                         # the catalogue asks no model: it still takes its turns
-        self.assertEqual(sum("the day's free questions are down to what is left aside" in n for n in rec["notes"]), 4)
+        self.assertEqual(sum("the day's free questions are down to what is left aside" in n for n in rec["notes"]), 5)
         today = [record("pedagogy", notes=["answered by: gemini-3.5-flash-lite %d, gemini-3.1-flash-lite 10" % (edge - 30)])]
         plan = {"watch": [(5, {"video_ok": 20, "llm_requests": 40, "llm_unanswered": 0}, ["answered by: gemini-3.5-flash-lite 40"]) for _ in range(3)],
                 "pairs": [(5, {"tonight_read": 5}, []) for _ in range(9)]}
         rec, called, _ = self.round(plan, runs=today)
         # after the watcher's first turn one cheap model is past the edge: the watcher needs one reader and goes on, a reading by two needs two and is left
         self.assertEqual([k for k, _ in called], ["watch", "watch", "music", "watch", "watch", "music", "watch", "music", "watch"])
-        self.assertEqual((sum("down to what is left aside" in n for n in rec["notes"]), sum("nothing waited, or nobody answered" in n for n in rec["notes"])), (3, 2))
+        self.assertEqual((sum("down to what is left aside" in n for n in rec["notes"]), sum("nothing waited, or nobody answered" in n for n in rec["notes"])), (4, 2))
 
     def test_a_fault_in_a_turn_is_a_note_and_the_round_goes_on(self):
         clock, called = Clock(), []

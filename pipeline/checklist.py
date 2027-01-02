@@ -46,7 +46,10 @@ THE_PRODUCT, THE_GATE = "L0", "L1"
 MACHINE = ("pipeline_state", "checklist_machine.json")    # what the list's own nightly work proposed (checklist_work.py); never written here
 RANK = {"unknown": 0, "nothing": 0, "gap": 0, "paper": 1, "partial": 2, "nightly": 3, "kept": 3, "proven": 4}
 MOVES_KEPT = 600
-NOT_MADE_ON_THE_PAGE = 90                                # characters of a line of which nothing exists or is known, on that page (31 December 2026: the gaps took the room; rule 20)
+NOT_MADE_ON_THE_PAGE = 44                                # characters of a line of which nothing exists or is known, on that page (31 December 2026: the gaps took the room; rule 20.
+                                                         # 90 until 1 January 2027, when six gaps found by the sweep were written and the page stood at 81,678.
+                                                         # That day a working line's text went from 140 characters to 128 as well: the suite refuses a page over
+                                                         # the limit, the night runs the suite first, and 700 characters of room is a night that may not run)
 GAP_STATES = ("open", "closing", "walled", "closed")       # the gaps (rule 20 of the ledger): open, the way is built and the record is awaited, a wall with a name stands in it, closed
 GAP_SAYS = ("missing", "closes_by", "closed_when", "whose")  # what every gap says; a gap that lacks one is a fault of the source, and the suite refuses it
 WHOLE = "VISION_AND_LIST.md"                              # the page made to be read in full at the start of every session (rule 19 of the ledger)
@@ -61,7 +64,7 @@ FIRST_WORDS = 30                                         # characters of a not-m
 # 78,587 characters, and two of its parts grew by themselves every night: the lines the machine proposes (up to forty were written out) and what
 # moved (twenty). A few more proposals and the night would have refused to run because of a page made for sessions. Those two parts are now
 # bounded, so only a session's own lines make the page longer, and a session runs the self-test before it publishes.
-LINE_ON_THE_PAGE = 140                                   # characters of one line's text on that page. 19 December 2026: the page passed the limit above twice in one day (81,600 characters in the morning; again with twenty
+LINE_ON_THE_PAGE = 128                                   # characters of one line's text on that page. 19 December 2026: the page passed the limit above twice in one day (81,600 characters in the morning; again with twenty
                                                          # more lines in the afternoon). The limit was not raised: every line is on the page, and the tail of a long one is in CHECKLIST.md. 170 in the morning, 140 since the afternoon.
                                                          # At about twenty lines a session this holds for a few sessions only: what stands on the page has to change, not the length of a line (the list, N10.1)
 
@@ -422,6 +425,8 @@ def gap_faults(doc, lines, domains=()):
             faults.append("the gap %s does not say the day it was written" % id_)
         if not g.get("lines"):
             faults.append("the gap %s stands on no line of the list" % id_)
+        if "piles" in g and not (isinstance(g["piles"], list) and all(isinstance(p, str) and p for p in g["piles"])):
+            faults.append("the gap %s names its piles in a form the list does not read" % id_)
         for l in g.get("lines") or []:
             if l not in lines and l not in domains:
                 faults.append("the gap %s points at %r, which is not on the list" % (id_, l))
@@ -431,7 +436,31 @@ def gap_faults(doc, lines, domains=()):
     return faults
 
 
-def gaps_page(doc, long=False):
+def under_no_gap(doc, lines, at_nothing=(), piles=()):
+    """What the machine's own records hold as open and no gap names (rule 20; the owner, 1 January 2027: "catch all the gaps, find them and close").
+
+    Three kinds are read every night: a saying of the owner for which every line stands at nothing; a pile of work that waits (pipeline/returns.py);
+    an open work of the ledger. A saying is under a gap that stands on one of its lines, on a line above one of them, or on its domain; a pile is
+    under a gap that names it (`piles`); an open work is under a gap that stands on its own line. Nothing here judges a gap: it finds what has none,
+    so that a session does not have to remember to look."""
+    gaps = [g for g in doc.get("the_gaps") or [] if isinstance(g, dict) and g.get("id")]
+    stands = {l for g in gaps for l in g.get("lines") or []}
+    named = {p for g in gaps for p in g.get("piles") or []}
+
+    def covered(i):
+        seen = []
+        while i and i in lines and i not in seen:
+            seen.append(i)
+            i = lines[i].get("parent")
+        return bool(set(seen) & stands) or bool(seen and lines[seen[0]].get("domain") in stands)
+
+    return OrderedDict([
+        ("sayings_of_the_owner_at_nothing", [r["id"] for r in at_nothing or [] if isinstance(r, dict) and r.get("id") and not any(covered(l) for l in r.get("lines") or [])]),
+        ("piles_that_wait", [p["key"] for p in piles or [] if isinstance(p, dict) and p.get("key") and int(p.get("waits") or 0) > 0 and p["key"] not in named]),
+        ("open_works_of_the_ledger", [i for i, l in lines.items() if i.startswith("N.open.") and l.get("state") not in WORKS and i not in stands])])
+
+
+def gaps_page(doc, long=False, unnamed=None):
     """The gaps as both pages give them: every gap that is not closed, whole, in the order they are worked; then the closed ones, each with its day.
 
     The page read in full gives what is missing, how it is closed and when it counts as closed. CHECKLIST.md adds what moved, by day, and what each stands on."""
@@ -439,10 +468,9 @@ def gaps_page(doc, long=False):
     if not gaps:
         return []
     out = ["## The gaps, and how each is closed", "",
-           "_Rule 20 of the ledger. Read before anything else, with what the owner was told last. Work is named by the gap it closes; after every action what closed, moved or opened is written here "
+           "_Rule 20 of the ledger. Read first, with what the owner was told last. Work is named by the gap it closes; after every action what closed, moved or opened is written here "
            "(`the_gaps` in `pipeline_state/checklist.json`); an answer to the owner is these and nothing else. In the order they are worked. "
-           "**open**: not begun, or begun and not built; **closing**: the way is built and the record is awaited; **walled**: the wall is named%s._" % (
-               "" if long else " (how each wall is measured and when it falls: `CHECKLIST.md`)"), ""]
+           "**open**: not built; **closing**: built, the record awaited; **walled**: the wall is named%s._" % ("" if long else " (how it is measured: `CHECKLIST.md`)"), ""]
     for g in gaps:
         if g.get("state") == "closed":
             continue
@@ -456,6 +484,13 @@ def gaps_page(doc, long=False):
                 out.append("  - stands on: %s; written %s" % (", ".join(g["lines"]), g.get("opened")))
             for m in g.get("moved") or []:
                 out.append("  - %s: %s" % (m.get("on"), m.get("says")))
+    if unnamed is not None:                                 # found by the machine itself, every night: what is open in its own records and stands under no gap
+        found = [(what, ids) for what, ids in (("sayings of the owner for which every line stands at nothing", unnamed.get("sayings_of_the_owner_at_nothing")),
+                                               ("piles of work that wait", unnamed.get("piles_that_wait")), ("open works of the ledger", unnamed.get("open_works_of_the_ledger"))) if ids]
+        out.append("")
+        out.append("**Under no gap (read from the machine's own records this night):** " + (
+            "; ".join("%s: %s" % (what, ", ".join(ids[:40]) + (" and %d more" % (len(ids) - 40) if len(ids) > 40 else "")) for what, ids in found) + ". Each is to be named by a gap, or a gap written for it."
+            if found else "nothing: every saying of the owner at nothing, every pile that waits and every open work of the ledger is named by a gap."))
     closed = [g for g in gaps if g.get("state") == "closed"]
     if closed:
         out.append("")
@@ -672,7 +707,7 @@ def markdown(doc, lines, pic, detail, faults, day):
         for n, step in enumerate(doc["how_it_grows_by_itself"], 1):
             add("%d. %s" % (n, step))
         add("")
-    w.extend(gaps_page(doc, long=True))
+    w.extend(gaps_page(doc, long=True, unnamed=detail.get("under_no_gap")))
     add("## The product, as the owner defined it")
     add("")
     if THE_PRODUCT in lines:
@@ -894,7 +929,7 @@ def whole(doc, lines, pic, detail, day):
         else:
             add("**%s.** %s" % (title, says))
         add("")
-    out.extend(gaps_page(doc))
+    out.extend(gaps_page(doc, unnamed=detail.get("under_no_gap")))
     by_hand = [l for l in lines.values() if not l.get("bound") and not l.get("machine")]
     counted = [l for l in lines.values() if l.get("bound")]
     proposed = [l for l in lines.values() if l.get("machine")]
@@ -1030,6 +1065,8 @@ def run(root="."):
         history.append(entry)
     history = history[-400:]
     pic, detail = picture(doc, lines, world, day, history, machine, moved)
+    detail["under_no_gap"] = under_no_gap(doc, lines, ((detail.get("shield") or {}).get("what_he_said") or {}).get("at_nothing"),
+                                           (jread(os.path.join(root, "pipeline_state", "returns.json"), {}) or {}).get("the_piles"))
     kept = {"history": history, "states": now_states, "moved": moved}
     if kept != {"history": state.get("history") or [], "states": state.get("states"), "moved": state.get("moved") or []}:
         os.makedirs(os.path.dirname(state_path), exist_ok=True)
@@ -1058,6 +1095,7 @@ def run(root="."):
     out["the_owner_said"] = doc.get("the_owner_said")
     out["the_gaps"] = doc.get("the_gaps") or []
     out["told_the_owner_last"] = doc.get("told_the_owner_last")
+    out["under_no_gap"] = detail["under_no_gap"]
     out["lines"] = [OrderedDict((k, l[k]) for k in ("id", "parent", "domain", "text", "state", "figure", "not_understood", "asked_by_the_machine", "with", "with_by_the_machine", "added", "examined", "forecast", "bound", "broken", "machine", "why", "from") if l.get(k) not in (None, [], ""))
                     for l in lines.values()]
     save_if_changed(os.path.join(cat, "checklist.json"), out, day)
@@ -1087,6 +1125,10 @@ def run(root="."):
     rep.inc("page_read_in_full_characters", len(page))
     for state_ in GAP_STATES:
         rep.inc("gaps_" + state_, sum(1 for g in doc.get("the_gaps") or [] if isinstance(g, dict) and g.get("state") == state_))
+    for what, ids in detail["under_no_gap"].items():
+        rep.inc("under_no_gap_" + what, len(ids))
+    if any(detail["under_no_gap"].values()):
+        rep.note("open in the machine's own records and under no gap: " + "; ".join("%s: %s" % (what.replace("_", " "), ", ".join(ids[:30])) for what, ids in detail["under_no_gap"].items() if ids))
     if len(page) > WHOLE_LIMIT:
         rep.note("the page made to be read in full (%s) is %d characters, over the %d a session chose: it is no longer read in full by rule" % (WHOLE, len(page), WHOLE_LIMIT))
     rep.inc("lines", pic["lines"])
