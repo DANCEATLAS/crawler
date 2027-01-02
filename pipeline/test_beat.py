@@ -257,6 +257,40 @@ class Beat(TemporaryProject):
         self.assertEqual((store["long-one"]["tied"], store["long-one"]["from_second"], [(x["from_second"], x["hears"]) for x in store["long-one"]["parts"]], store["short-one"]["hears"], len(store["short-one"]["parts"])),
                          (True, 370, [(125, "neither"), (370, "both")], "neither", 1))
 
+    def test_an_answer_that_is_a_readers_habit_does_not_tie_a_lesson(self):
+        # 2 January 2027, from the first run by the night's rules read by name: where one reader heard no count the other gave, five times of ten,
+        # the very same "one two three four five six seven eight". When the first reader does hear a plain count of eight, that agreement adds nothing.
+        stock = heard(words=["one", "two", "three", "four", "five", "six", "seven", "eight"], speed=116)
+        answers = {}
+        for n in range(4):
+            self.save("pedagogy/videos/none-%d.json" % n, lesson("none%d" % n, "none-%d" % n, "Teacher N%d" % n))
+            answers[("reader-a-lite", "none-%d" % n)], answers[("reader-b-lite", "none-%d" % n)] = heard(count=False), stock
+        self.save("pedagogy/videos/own-one.json", lesson("own", "own-one", "Teacher O"))
+        self.save("pedagogy/videos/plain-one.json", lesson("plain", "plain-one", "Teacher P"))
+        answers["own-one"] = heard(counts=6, lasts="uneven", strong="quick", words=["quick", "quick", "slow", "quick", "quick", "slow"])
+        answers[("reader-a-lite", "plain-one")], answers[("reader-b-lite", "plain-one")] = heard(strong="1", words=["1", "2", "3", "4", "5", "6", "7", "8"]), stock
+        with unittest.mock.patch.object(B, "today", return_value="2027-01-02"):
+            rec = B.run(".", Readers(answers), lessons=8, asked_by=B.BY_THE_NIGHT)
+        c = rec["counters"]
+        self.assertEqual((c["read_by_both"], c["both_hear_a_count_over_music"], c["tied"], c["tied_by_one_reader_and_a_habit"], c["tonight_lessons_tied"]), (6, 2, 1, 1, 1))
+        self.assertIn("a habit of reader-b-lite: it gave '1 2 3 4 5 6 7 8|8|one beat' 4 times where the other reader heard no count; such an answer does not tie a lesson", rec["notes"])
+        with open(B.HEARD_FILE, encoding="utf-8") as f:
+            store = json.load(f)
+        self.assertEqual((store["lessons"]["own-one"]["tied"], store["lessons"]["plain-one"]["tied"], store["lessons"]["plain-one"]["hears"], store["habits"]),
+                         (True, False, "both", {"reader-b-lite": {"1 2 3 4 5 6 7 8|8|one beat": 4}}))       # the first reader gave the same words and has no habit: a habit is a reader's own
+        with open(B.TRIAL_FILE, encoding="utf-8") as f:
+            windows = {w["youtube_id"]: w["agree"] for w in json.load(f)["trials"][-1]["windows"]}
+        self.assertEqual((windows["plain-one"]["tied"], windows["plain-one"]["tied_by_a_habit_of"], "tied_by_a_habit_of" in windows["own-one"]), (False, ["reader-b-lite"], False))
+        # the habit is kept: on another day a lesson is judged by it from its first answer
+        self.save("pedagogy/videos/plain-two.json", lesson("plaintwo", "plain-two", "Teacher Q"))
+        answers[("reader-a-lite", "plain-two")], answers[("reader-b-lite", "plain-two")] = heard(words=["one", "two", "three", "four", "five", "six", "seven", "eight"]), stock
+        with unittest.mock.patch.object(B, "today", return_value="2027-01-03"):
+            rec = B.run(".", Readers(answers), lessons=8, asked_by=B.BY_THE_NIGHT)
+        self.assertEqual((rec["counters"]["tied"], rec["counters"]["tied_by_one_reader_and_a_habit"], rec["counters"]["lessons_heard_and_tied_so_far"]), (0, 1, 1))
+        # before any habit was kept, those of the trials already run are read from the trials' own file
+        os.remove(B.HEARD_FILE)
+        self.assertEqual(B.habits_so_far("."), {"reader-b-lite": {"1 2 3 4 5 6 7 8|8|one beat": 4}})
+
     def test_a_turn_that_stopped_at_a_silent_reader_marks_no_lesson(self):
         self.library()
         for n in range(4):

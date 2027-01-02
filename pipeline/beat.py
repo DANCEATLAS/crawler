@@ -43,6 +43,7 @@ HEARD_FILE = os.path.join("pipeline_state", "beat_heard.json")
 A_TURN = 30                 # lessons one turn of the round asks about, each of two readers: sixty answers of the day's thousand. Run 195 (31 December): sixteen answers in 48 seconds
 DAYS = 3                    # days on which two readers did not both read a lesson: it is set aside, by name, for a session to look at
 PARTS = ("music_practice", "follow_along", "full_demo")     # the parts of a lesson in which music is likely to play, in the order they are asked about
+HABIT = 3                   # times a reader gives the very same count where the other hears none, before that count is its habit and not a hearing (2 January 2027)
 PARTS_A_LESSON = 3          # parts of one lesson heard before it is said that nobody counts over the music in it: 45 seconds of a film are not the film
 LENGTHS = ("one beat", "two beats", "half a beat", "uneven", "cannot tell")
 GATE = ("A lesson's count is heard on the music when two readers of different models both hear a count spoken over music and give the same number "
@@ -249,6 +250,38 @@ def agree(a, b):
     return out
 
 
+# 2 January 2027, read by name in the first run by the night's rules (atlas_daily 198) and the trial before it: where one reader heard no count,
+# the other claimed one in 8 lessons of 11, and in 5 of them with the very same answer: "one two three four five six seven eight", eight counts,
+# one to a beat, some 116 a minute whatever the film. That answer is also the commonest true one, so when the first reader hears a plain count of
+# eight the second's agreement adds nothing: the tie would stand on one reader. A reader's habit is learned from what it says where the other hears
+# nothing, and an answer that is its habit does not tie a lesson. The six ties held until that day were read by name: in each, both readers gave
+# words that are no habit ("un dos tres marca", "quick quick slow", "five six seven and one").
+def habit_key(r):
+    """A count as a habit is known by: its first eight words as numbers, the counts in a phrase, and the length of a count."""
+    return "%s|%s|%s" % (" ".join(word(x) or str(x).lower() for x in (r.get("words_of_the_count") or [])[:8]), r.get("counts_in_a_phrase"), r.get("a_count_lasts"))
+
+
+def habits_of(windows, known=None):
+    """{reader: {count: times}}: what each reader says where the other hears no count, added to what is known."""
+    out = {m: dict(v) for m, v in (known or {}).items() if isinstance(v, dict)}
+    for w in windows:
+        rs = list((w.get("readings") or {}).items())
+        if len(rs) != 2:
+            continue
+        for (m, mine), (_, other) in (rs, rs[::-1]):
+            if hears(mine) and not hears(other):
+                out.setdefault(m, {})[habit_key(mine)] = out.get(m, {}).get(habit_key(mine), 0) + 1
+    return out
+
+
+def habits_so_far(root="."):
+    """The habits kept with the lessons heard; before any were kept, those of the trials already run."""
+    kept_ = (jload(os.path.join(root, HEARD_FILE), {}) or {}).get("habits")
+    if isinstance(kept_, dict):
+        return kept_
+    return habits_of([w for t in (jload(os.path.join(root, TRIAL_FILE), {}) or {}).get("trials") or [] if isinstance(t, dict) for w in t.get("windows") or [] if isinstance(w, dict)])
+
+
 def said(r):
     """One reading in a line, for the record that a session reads by name."""
     if r is None:
@@ -355,15 +388,21 @@ def run(root=".", llm=None, lessons=None, only=None, asked_by=BY_HAND, minutes=N
         if quiet:
             stopped = "%s gave nothing for %d lessons in a row" % (" and ".join(quiet), SILENT)
             break
+    habits = habits_of(windows, habits_so_far(root))
+    for w in windows:                                        # an answer that is a reader's habit does not tie a lesson: the tie would stand on the other reader alone
+        by = [m for m, r in w["readings"].items() if hears(r) and habits.get(m, {}).get(habit_key(r), 0) >= HABIT] if len(w["readings"]) == 2 else []
+        if by and w["agree"]["tied"]:
+            w["agree"]["tied"] = False
+            w["agree"]["tied_by_a_habit_of"] = by
     both = [w for w in windows if len(w["readings"]) == 2]
     heard = [w for w in both if w["agree"]["both_hear_a_count_over_music"]]
-    count = lambda k: sum(1 for w in heard if w["agree"][k])
+    count = lambda k: sum(1 for w in heard if w["agree"].get(k))
     held = held_for_dances(windows)
     summary = OrderedDict([("lessons_asked", len(windows)), ("read_by_both", len(both)), ("both_hear_a_count_over_music", len(heard)),
                            ("one_hears_it_and_the_other_does_not", sum(1 for w in both if w["agree"]["one_hears_it_and_the_other_does_not"])),
                            ("same_counts_in_a_phrase", count("same_counts_in_a_phrase")), ("same_length_of_a_count", count("same_length_of_a_count")),
                            ("same_beats_in_a_bar", count("same_beats_in_a_bar")), ("same_word_on_the_strong_beat", count("same_word_on_the_strong_beat")),
-                           ("speeds_within_a_tenth", count("speeds_within_a_tenth")), ("tied", count("tied")),
+                           ("speeds_within_a_tenth", count("speeds_within_a_tenth")), ("tied", count("tied")), ("tied_by_one_reader_and_a_habit", count("tied_by_a_habit_of")),
                            ("dances_held_by_two_teachers", len(held)), ("the_gate_is_passed", bool(len(heard) >= 10 and count("tied") * 10 >= len(heard) * 9))])
     for k, v in summary.items():
         if not isinstance(v, bool):
@@ -397,7 +436,12 @@ def run(root=".", llm=None, lessons=None, only=None, asked_by=BY_HAND, minutes=N
                              "heard the same: the counts in a phrase, the length of a count against the pulse and the first word. The beats in a bar and the speed are "
                              "not kept: the readers do not witness them. The inner film (pipeline/inner.py) ties a dance's count to its music on these and on the metre "
                              "its written sources name. not_read: lessons two readers did not both read, by the days they were tried; after %d days one is set aside." % DAYS),
-            ("updated", now_iso()), ("lessons", OrderedDict(sorted(store.items()))), ("not_read", OrderedDict(sorted(not_read.items())))]))
+            ("updated", now_iso()), ("lessons", OrderedDict(sorted(store.items()))), ("not_read", OrderedDict(sorted(not_read.items()))),
+            ("habits", OrderedDict((m, OrderedDict(sorted(v.items(), key=lambda kv: (-kv[1], kv[0])))) for m, v in sorted(habits.items())))]))
+    for m, v in sorted(habits.items()):
+        for k, n in sorted(v.items(), key=lambda kv: -kv[1]):
+            if n >= HABIT:
+                rep.note("a habit of %s: it gave '%s' %d times where the other reader heard no count; such an answer does not tie a lesson" % (m.replace("gemini-", ""), k, n))
     rep.inc("tonight_lessons_heard_by_both", len(both))
     rep.inc("tonight_lessons_tied", count("tied"))
     rep.inc("lessons_heard_so_far", len(store))
