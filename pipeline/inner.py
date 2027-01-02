@@ -323,12 +323,18 @@ def run(root="."):
         t["waiting" if r["youtube_id"] in waits else "aside" if r["youtube_id"] in aside else "heard"] += 1
     os.makedirs(P(FOLDER), exist_ok=True)
     index, made, unheard = {}, set(), []
+    orders = (jload(P("public", "catalog", "order.json"), {}) or {}).get("dances") or {}       # 2 January 2027, the gap G8: the order its own teachers teach the steps in (`order`)
     for slug in sorted(taught):
         doc = film_of(slug, taught[slug].get("name") or slug, (counted.get(slug) or {}).get("counted"), lessons.get(slug) or [], windows.get(slug) or [], day,
                       tempo=(counted.get(slug) or {}).get("tempo"), tunes=jload(P("public", "catalog", "tunes", slug + ".json"), None),
                       metres=metres.get(slug), heard=heard.get(slug), hearing=hearing.get(slug) or {"lessons": 0, "heard": 0, "waiting": 0, "aside": 0})
         if not doc:
             continue
+        told = orders.get(slug) if isinstance(orders.get(slug), dict) else None
+        doc["the_order_of_teaching"] = dict({k: v for k, v in told.items() if k != "name"}, counted_from="the order in which its own teachers teach the steps, by the names "
+                                            "they give them; no model, and nobody who dances has confirmed it") if told else None
+        doc["an_agent_can_say"]["in_which_order_its_teachers_teach_its_steps"] = bool(told and told.get("says") == "an order two teachers hold")
+        doc["an_agent_can_say"]["with_which_step_its_teachers_begin"] = bool(told and told.get("two_teachers_begin_with"))
         before = jload(P(FOLDER, slug + ".json"), None)
         if not isinstance(before, dict) or dict(before, updated=None) != dict(doc, updated=None):
             jsave(P(FOLDER, slug + ".json"), doc)       # a file whose content did not change keeps its day
@@ -342,6 +348,8 @@ def run(root="."):
                        "speed_of_the_music": bool(doc["the_music"]), "tunes_written_as_notes": (doc["the_tunes"] or {}).get("tunes") or 0,
                        "not_known_yet": len(doc["not_known_yet"])}
         rep.inc("dances_with_an_inner_film")
+        rep.inc("with_an_order_of_teaching_two_teachers_hold", 1 if doc["an_agent_can_say"]["in_which_order_its_teachers_teach_its_steps"] else 0)
+        rep.inc("with_a_first_step_two_teachers_share", 1 if doc["an_agent_can_say"]["with_which_step_its_teachers_begin"] else 0)
         rep.inc("with_a_count", 1 if doc["the_count"] else 0)
         rep.inc("with_a_count_two_teachers_hold", 1 if index[slug]["count_held_by_two_teachers"] else 0)
         rep.inc("with_steps_two_readers_wrote_the_same", 1 if steps else 0)

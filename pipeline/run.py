@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "feet", "points", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "shelves", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "again", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
+DAILY = ["bootstrap", "health", "feet", "points", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "shelves", "moves", "order", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "again", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
 BY_HAND = ("deepwatch", "joints", "itself", "examine", "beat")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
 
@@ -126,6 +126,8 @@ def main(argv=None):
                 from . import films; results[st] = films.run(budget=_env_int("FILMS_BUDGET", 60), comments=_env_int("FILMS_COMMENTS", 250) if daily else _env_int("FILMS_COMMENTS_BACKLOG", 600))
             elif st == "moves":      # 7 December 2026: the words of movement that teachers of different dances share, and what they say, by rule from the lesson studies
                 from . import moves; results[st] = moves.run()
+            elif st == "order":      # 2 January 2027, the gap G8: the order in which a dance's own teachers teach its steps, counted from the lesson studies; no model, no service
+                from . import order; results[st] = order.run()
             elif st == "witness":    # 17 December 2026, rule 12: what a profile states in words is read against the other sources gathered for the dance; a second model judges every copied sentence; two controls on every dance
                 from . import witness; results[st] = witness.run(budget=budget("WITNESS_BUDGET", _env_int("WITNESS_BUDGET", 40)) if daily else _env_int("WITNESS_BACKLOG", 12), only=only)
             elif st == "crossref":   # 7 December 2026, rule 12: what witnesses that do not depend on each other agree on, by rule (how teachers count; how fast the music is)
