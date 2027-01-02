@@ -98,6 +98,61 @@
   "how_fast_the_music_runs": true,
   "which_music_to_play_and_slow": false,
   "the_hands_the_face_and_the_eyes_count_by_count": false,
-  "joints_measured_from_a_film": false
+  "joints_measured_from_a_film": false,
+  "in_which_order_its_teachers_teach_its_steps": true,
+  "with_which_step_its_teachers_begin": true
+ },
+ "the_order_of_teaching": {
+  "lessons": 12,
+  "teachers": 7,
+  "steps_two_teachers_name_alike": 4,
+  "says": "an order two teachers hold",
+  "two_teachers_begin_with": "Basic Step",
+  "the_steps_in_the_order_held": [
+   {
+    "step": "Basic Step",
+    "matched_by": "basic",
+    "teachers": 4,
+    "steps_held_to_come_before_it": 0
+   },
+   {
+    "step": "chassé",
+    "matched_by": "chasse",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 0
+   },
+   {
+    "step": "Triple step",
+    "matched_by": "triple",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 0
+   },
+   {
+    "step": "American Spin",
+    "matched_by": "american spin",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 1
+   }
+  ],
+  "pairs_held": 1,
+  "longer_forms": [
+   {
+    "of": "Basic Step",
+    "is": "basic step right foot back"
+   },
+   {
+    "of": "chassé",
+    "is": "Chassé in place / Pivot"
+   },
+   {
+    "of": "Sailor Shuffle",
+    "is": "drunken sailors / sailor shuffles"
+   },
+   {
+    "of": "Triple step",
+    "is": "Chasse / Triple Step"
+   }
+  ],
+  "counted_from": "the order in which its own teachers teach the steps, by the names they give them; no model, and nobody who dances has confirmed it"
  }
 }

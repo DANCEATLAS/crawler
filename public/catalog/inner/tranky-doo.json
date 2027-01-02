@@ -89,6 +89,57 @@
   "how_fast_the_music_runs": false,
   "which_music_to_play_and_slow": false,
   "the_hands_the_face_and_the_eyes_count_by_count": false,
-  "joints_measured_from_a_film": false
+  "joints_measured_from_a_film": false,
+  "in_which_order_its_teachers_teach_its_steps": true,
+  "with_which_step_its_teachers_begin": true
+ },
+ "the_order_of_teaching": {
+  "lessons": 3,
+  "teachers": 3,
+  "steps_two_teachers_name_alike": 4,
+  "says": "an order two teachers hold",
+  "two_teachers_begin_with": "Fall off the Log",
+  "the_steps_in_the_order_held": [
+   {
+    "step": "Fall off the Log",
+    "matched_by": "fall log",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 0
+   },
+   {
+    "step": "Apple Jacks",
+    "matched_by": "apple jacks",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 1
+   },
+   {
+    "step": "Rocks",
+    "matched_by": "rock",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 1
+   },
+   {
+    "step": "Shorty George",
+    "matched_by": "george shorty",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 2
+   }
+  ],
+  "pairs_held": 4,
+  "longer_forms": [
+   {
+    "of": "Boogie Back",
+    "is": "Shorty George Boogie Backs"
+   },
+   {
+    "of": "Shorty George",
+    "is": "Shorty George Boogie Backs"
+   },
+   {
+    "of": "Rocks",
+    "is": "Rocks/Hallelujahs"
+   }
+  ],
+  "counted_from": "the order in which its own teachers teach the steps, by the names they give them; no model, and nobody who dances has confirmed it"
  }
 }

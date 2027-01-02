@@ -2,7 +2,7 @@
  "contract": "da_inner_film_v0",
  "slug": "carinosa",
  "name": "Cariñosa",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "what_this_is": "The dance as a figure does it, count by count, for a mentor to enter. Every line says who says it and how many witnesses agree. \"the_frames\" are drawn by rule from rows two readers wrote the same: a drawing of what the witnesses say, not a measurement. What is not known is listed under \"not_known_yet\" and must be answered as not known.",
  "the_count": {
   "says": "teachers count it aloud to three or six",
@@ -61,6 +61,65 @@
   "how_fast_the_music_runs": false,
   "which_music_to_play_and_slow": false,
   "the_hands_the_face_and_the_eyes_count_by_count": false,
-  "joints_measured_from_a_film": false
+  "joints_measured_from_a_film": false,
+  "in_which_order_its_teachers_teach_its_steps": true,
+  "with_which_step_its_teachers_begin": true
+ },
+ "the_order_of_teaching": {
+  "lessons": 4,
+  "teachers": 4,
+  "steps_two_teachers_name_alike": 4,
+  "says": "an order two teachers hold",
+  "two_teachers_begin_with": "Pointing",
+  "the_steps_in_the_order_held": [
+   {
+    "step": "Pointing",
+    "matched_by": "point",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 0
+   },
+   {
+    "step": "Hide and Seek with Fan",
+    "matched_by": "fan hide seek",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 1
+   },
+   {
+    "step": "Kneeling and Fanning",
+    "matched_by": "fan kneeling",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 2
+   },
+   {
+    "step": "Hide and Seek w/ Handkerchief",
+    "matched_by": "handkerchief hide seek",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 3
+   }
+  ],
+  "pairs_held": 6,
+  "longer_forms": [
+   {
+    "of": "Back-to-back",
+    "is": "3rd Figure: Back-to-Back"
+   },
+   {
+    "of": "Kneeling and Fanning",
+    "is": "5th Figure: Kneeling and Fanning"
+   },
+   {
+    "of": "Flirting",
+    "is": "7th Figure: Flirting with Handkerchief"
+   },
+   {
+    "of": "Flirting",
+    "is": "8th Figure: Flirting"
+   },
+   {
+    "of": "Pointing",
+    "is": "2nd Figure: Pointing"
+   }
+  ],
+  "counted_from": "the order in which its own teachers teach the steps, by the names they give them; no model, and nobody who dances has confirmed it"
  }
 }

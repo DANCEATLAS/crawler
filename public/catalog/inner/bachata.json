@@ -111,6 +111,50 @@
   "how_fast_the_music_runs": true,
   "which_music_to_play_and_slow": false,
   "the_hands_the_face_and_the_eyes_count_by_count": false,
-  "joints_measured_from_a_film": false
+  "joints_measured_from_a_film": false,
+  "in_which_order_its_teachers_teach_its_steps": true,
+  "with_which_step_its_teachers_begin": true
+ },
+ "the_order_of_teaching": {
+  "lessons": 2,
+  "teachers": 2,
+  "steps_two_teachers_name_alike": 3,
+  "says": "an order two teachers hold",
+  "two_teachers_begin_with": "Basic Step",
+  "the_steps_in_the_order_held": [
+   {
+    "step": "Basic Step",
+    "matched_by": "basic",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 0
+   },
+   {
+    "step": "Box Step",
+    "matched_by": "box",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 1
+   },
+   {
+    "step": "Man's Turn",
+    "matched_by": "man turn",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 1
+   }
+  ],
+  "pairs_held": 2,
+  "taught_both_ways": [
+   [
+    "Box Step",
+    "Man's Turn"
+   ]
+  ],
+  "pairs_taught_both_ways": 1,
+  "longer_forms": [
+   {
+    "of": "Pretzel/Cuddle Turn",
+    "is": "Pretzel/Cuddle Turn w/ Kick"
+   }
+  ],
+  "counted_from": "the order in which its own teachers teach the steps, by the names they give them; no model, and nobody who dances has confirmed it"
  }
 }

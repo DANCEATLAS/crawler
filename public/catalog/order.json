@@ -1,0 +1,4377 @@
+{
+ "contract": "da_order_v1",
+ "what_this_is": "For each dance whose lessons by two teachers or more name steps: the order in which its own teachers teach them, counted from the studies of the lessons with no model. A step is matched by the words of its name; an order is held when two teachers teach it so and no lesson the other way. It is what the teachers do, not an instruction, and nobody who dances has confirmed it.",
+ "counts": {
+  "dances_with_steps_from_a_lesson": 628,
+  "dances_with_steps_from_two_teachers": 303,
+  "of_them_with_one_teacher": 325,
+  "pairs_of_steps_held_in_one_order": 82,
+  "taught_in_different_orders": 3,
+  "whose_first_step_two_teachers_share": 64,
+  "whose_teachers_name_no_step_alike": 207,
+  "with_a_first_step_two_teachers_share_and_no_more": 51,
+  "with_an_order_two_teachers_hold": 17,
+  "with_no_order_to_read": 232
+ },
+ "dances": {
+  "adowa": {
+   "name": "Adowa",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic Adowa step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic Adowa step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "afro-fusion": {
+   "name": "Afro fusion",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "agbadza-ghana": {
+   "name": "Agbadza",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "airflare": {
+   "name": "Airflare",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "alegras": {
+   "name": "Alegrías",
+   "lessons": 6,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Marking step",
+     "is": "Marcaje (marking steps)"
+    },
+    {
+     "of": "Zapateado",
+     "is": "Remate de zapateado"
+    }
+   ]
+  },
+  "alkayida": {
+   "name": "Alkayida",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Alkayida",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Alkayida",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Alkayida",
+     "is": "Alkayida Groove"
+    }
+   ]
+  },
+  "argentine-tango": {
+   "name": "Argentine Tango",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Molinete CCW",
+     "is": "Molinete CCW with Giro"
+    },
+    {
+     "of": "Molinete CW",
+     "is": "Couple's Molinete CW"
+    }
+   ]
+  },
+  "armenian-dance": {
+   "name": "Armenian dance",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "asyik": {
+   "name": "Asyik",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "attan": {
+   "name": "Attan",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "azonto-ghana": {
+   "name": "Azonto",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "bachata": {
+   "name": "Bachata",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 3,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Basic Step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic Step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Box Step",
+     "matched_by": "box",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Man's Turn",
+     "matched_by": "man turn",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 2,
+   "taught_both_ways": [
+    [
+     "Box Step",
+     "Man's Turn"
+    ]
+   ],
+   "pairs_taught_both_ways": 1,
+   "longer_forms": [
+    {
+     "of": "Pretzel/Cuddle Turn",
+     "is": "Pretzel/Cuddle Turn w/ Kick"
+    }
+   ]
+  },
+  "bachata-dance": {
+   "name": "Bachata (dance)",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Básico de bachata",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Básico de bachata",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "bachatango": {
+   "name": "Bachatango",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "baladi": {
+   "name": "Baladi",
+   "lessons": 6,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Hip Circle",
+     "matched_by": "circle hip",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "zigzag step",
+     "is": "turning zigzag step"
+    }
+   ]
+  },
+  "balboa": {
+   "name": "Balboa",
+   "lessons": 19,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 2,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Come Around",
+     "matched_by": "around come",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Basic",
+     "is": "Pure Bal Basic"
+    },
+    {
+     "of": "Basic",
+     "is": "Downward Basic"
+    },
+    {
+     "of": "Basic",
+     "is": "Up-hold basic"
+    },
+    {
+     "of": "stop",
+     "is": "Maxie Stop Step"
+    },
+    {
+     "of": "turn",
+     "is": "Two-handed Turn"
+    },
+    {
+     "of": "turn",
+     "is": "Inside Turn"
+    }
+   ]
+  },
+  "ballet": {
+   "name": "Ballet",
+   "lessons": 12,
+   "teachers": 6,
+   "steps_two_teachers_name_alike": 5,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "demi-plié",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "demi-plié",
+     "matched_by": "demi plie",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Relevé",
+     "matched_by": "releve",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Grand Plié",
+     "matched_by": "grand plie",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Tendu",
+     "matched_by": "tendu",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Port de Bras",
+     "matched_by": "bras port",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 2
+    }
+   ],
+   "pairs_held": 4,
+   "taught_both_ways": [
+    [
+     "Port de Bras",
+     "Relevé"
+    ],
+    [
+     "demi-plié",
+     "Relevé"
+    ],
+    [
+     "Grand Plié",
+     "Relevé"
+    ]
+   ],
+   "pairs_taught_both_ways": 3,
+   "longer_forms": [
+    {
+     "of": "fifth position",
+     "is": "tombé from fifth position relevé"
+    },
+    {
+     "of": "Plié",
+     "is": "demi-plié"
+    },
+    {
+     "of": "Plié",
+     "is": "Grand Plié"
+    },
+    {
+     "of": "Relevé",
+     "is": "tombé from fifth position relevé"
+    },
+    {
+     "of": "Tendu",
+     "is": "tombé from tendu to tendu"
+    }
+   ]
+  },
+  "ballroom-dance": {
+   "name": "Ballroom dance",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Box Step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Box Step",
+     "matched_by": "box",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "bambuco": {
+   "name": "Bambuco",
+   "lessons": 5,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 3,
+   "says": "an order two teachers hold",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Invitación",
+     "matched_by": "invitacion",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Perseguida",
+     "matched_by": "perseguida",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Arrodillada",
+     "matched_by": "arrodillada",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 2
+    }
+   ],
+   "pairs_held": 3
+  },
+  "bankhead-bounce": {
+   "name": "Bankhead Bounce",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Bankhead Bounce",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Bankhead Bounce",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "barn-dance": {
+   "name": "Barn dance",
+   "lessons": 6,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Turn",
+     "is": "Quarter turn step hitch"
+    },
+    {
+     "of": "Turn",
+     "is": "Turn spin out"
+    }
+   ]
+  },
+  "baroque-dance": {
+   "name": "Baroque dance",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "baton-twirling": {
+   "name": "Baton Twirling",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "bele": {
+   "name": "Bèlè",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic Step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic Step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "belly-dance": {
+   "name": "Belly dance",
+   "lessons": 20,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 3,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Posture",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Posture",
+     "matched_by": "posture",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Snake Arms",
+     "matched_by": "arm snake",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Hip Twists",
+     "matched_by": "hip twists",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Hip push",
+     "is": "Cross-back-forward hip push"
+    },
+    {
+     "of": "Shimmy",
+     "is": "Chest Shimmy"
+    },
+    {
+     "of": "Shimmy",
+     "is": "Hip shimmy"
+    },
+    {
+     "of": "Shimmy",
+     "is": "Wobble shimmy"
+    }
+   ]
+  },
+  "bhangra": {
+   "name": "Bhangra",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "bihu-dance": {
+   "name": "Bihu",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Kokal bhanga",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Kokal bhanga",
+     "matched_by": "bhanga kokal",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "biyelgee": {
+   "name": "Biyelgee",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "bon-odori-japan": {
+   "name": "Bon Odori",
+   "lessons": 7,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Arm movements",
+     "matched_by": "arm",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Clap",
+     "is": "Clap and slap"
+    },
+    {
+     "of": "Coal",
+     "is": "Tanko Bushi (Coal Miners Dance)"
+    },
+    {
+     "of": "Turn",
+     "is": "Turn right 360 degrees"
+    }
+   ]
+  },
+  "boogaloo": {
+   "name": "Boogaloo",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Boogaloo",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Boogaloo",
+     "is": "Boogaloo Isolation"
+    }
+   ]
+  },
+  "boogie-woogie": {
+   "name": "Boogie-woogie",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Triple step",
+     "matched_by": "triple",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "borborbor": {
+   "name": "Borborbor",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "bossa-nova": {
+   "name": "Bossa Nova",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "brazilian-zouk": {
+   "name": "Brazilian Zouk",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Basic Step",
+     "is": "basic step back and forth"
+    }
+   ]
+  },
+  "breaking": {
+   "name": "Breaking",
+   "lessons": 11,
+   "teachers": 6,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Basic",
+     "is": "Basic CCs"
+    }
+   ]
+  },
+  "breaking-bboying": {
+   "name": "Breaking (B-boying)",
+   "lessons": 16,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 2,
+   "says": "no order to read",
+   "because": "the steps its teachers name alike are never taught in one lesson by two of them",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Windmill",
+     "matched_by": "windmill",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Footwork",
+     "matched_by": "footwork",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Footwork",
+     "is": "back hook footwork"
+    },
+    {
+     "of": "Hook",
+     "is": "back hook footwork"
+    },
+    {
+     "of": "Kickout",
+     "is": "Kickout Push Ups"
+    },
+    {
+     "of": "Threading",
+     "is": "Arm threading"
+    },
+    {
+     "of": "Windmill",
+     "is": "Shoulder Freeze to Candle Freeze to Windmill Freeze"
+    },
+    {
+     "of": "Windmill",
+     "is": "low windmill"
+    }
+   ]
+  },
+  "buchaechum-korea": {
+   "name": "Buchaechum",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "bulerias": {
+   "name": "Bulerias",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Llamada",
+     "matched_by": "llamada",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "bulgarian-folk-dance": {
+   "name": "Bulgarian Folk Dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "bullerengue": {
+   "name": "Bullerengue",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "bumba-meu-boi": {
+   "name": "Bumba-meu-boi",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "butoh": {
+   "name": "Butoh",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "buyo": {
+   "name": "Buyo (Nihon Buyo)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "cabbage-patch": {
+   "name": "Cabbage Patch",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Cabbage Patch",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Cabbage Patch",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Cabbage Patch",
+     "is": "Cabbage Patch (Arms)"
+    }
+   ]
+  },
+  "cajun-music": {
+   "name": "Cajun music",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "cakewalk": {
+   "name": "Cakewalk",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "capoeira": {
+   "name": "Capoeira",
+   "lessons": 4,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Ginga",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Ginga",
+     "matched_by": "ginga",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "carimbo": {
+   "name": "Carimbó",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Passo 1",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Passo 1",
+     "matched_by": "passo",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "carinosa": {
+   "name": "Cariñosa",
+   "lessons": 4,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 4,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Pointing",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Pointing",
+     "matched_by": "point",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Hide and Seek with Fan",
+     "matched_by": "fan hide seek",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Kneeling and Fanning",
+     "matched_by": "fan kneeling",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 2
+    },
+    {
+     "step": "Hide and Seek w/ Handkerchief",
+     "matched_by": "handkerchief hide seek",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 3
+    }
+   ],
+   "pairs_held": 6,
+   "longer_forms": [
+    {
+     "of": "Back-to-back",
+     "is": "3rd Figure: Back-to-Back"
+    },
+    {
+     "of": "Kneeling and Fanning",
+     "is": "5th Figure: Kneeling and Fanning"
+    },
+    {
+     "of": "Flirting",
+     "is": "7th Figure: Flirting with Handkerchief"
+    },
+    {
+     "of": "Flirting",
+     "is": "8th Figure: Flirting"
+    },
+    {
+     "of": "Pointing",
+     "is": "2nd Figure: Pointing"
+    }
+   ]
+  },
+  "carolina-shag": {
+   "name": "Carolina shag",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "basic",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "basic",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "male turn",
+     "is": "female turn"
+    }
+   ]
+  },
+  "casino-cuban": {
+   "name": "Casino",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "pivot",
+     "is": "Walk & Pivot"
+    }
+   ]
+  },
+  "cat-daddy": {
+   "name": "Cat Daddy",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "cha-cha-cha": {
+   "name": "Cha Cha Cha",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Cha Basic",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "cha-cha-cha-dance": {
+   "name": "Cha-cha-cha (dance)",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "chacarera": {
+   "name": "Chacarera",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "chamame": {
+   "name": "Chamamé",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Paso básico",
+     "is": "Paso básico (paso hamacado)"
+    },
+    {
+     "of": "Zapateo",
+     "is": "Zapateo del varón"
+    }
+   ]
+  },
+  "changa-tuki": {
+   "name": "Changa tuki",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "charleston": {
+   "name": "Charleston",
+   "lessons": 7,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "charleston-stroll": {
+   "name": "Charleston Stroll",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic Charleston",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic Charleston",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "charme": {
+   "name": "Charme",
+   "lessons": 4,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "1º passo",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "1º passo",
+     "matched_by": "passo",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "cheraw": {
+   "name": "Cheraw (Bamboo dance)",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Ban vai",
+     "is": "Ban vai leh ṭhimkual lak"
+    },
+    {
+     "of": "Kawng dawm",
+     "is": "Mipa Sirchhun, Hmeichhe Kawng Dawm"
+    },
+    {
+     "of": "Sirchhun",
+     "is": "Mipa Sirchhun, Hmeichhe Kawng Dawm"
+    }
+   ]
+  },
+  "chiapanecas": {
+   "name": "Chiapanecas",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "planta",
+     "is": "Golpes y plantas"
+    }
+   ]
+  },
+  "chicago-stepping": {
+   "name": "Chicago stepping",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "chilena-mexico": {
+   "name": "Chilena",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "chula-portugal": {
+   "name": "Chula",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "ciranda": {
+   "name": "Ciranda",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Ciranda",
+     "is": "Passo Tradicional de Ciranda"
+    }
+   ]
+  },
+  "circassian-dance": {
+   "name": "Circassian dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "classical-ballet": {
+   "name": "Classical Ballet",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "plié",
+     "is": "grand plié"
+    }
+   ]
+  },
+  "classical-persian-dance": {
+   "name": "Classical Persian Dance",
+   "lessons": 8,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Needle move",
+     "is": "ABC move (needle step / needle move)"
+    }
+   ]
+  },
+  "clog-dance": {
+   "name": "clog dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "collegiate-shag": {
+   "name": "Collegiate Shag",
+   "lessons": 8,
+   "teachers": 6,
+   "steps_two_teachers_name_alike": 2,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "collegiate kicks",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "basic step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "collegiate kicks",
+     "matched_by": "kick",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "basic step",
+     "is": "Carolina Shag Basic Step"
+    },
+    {
+     "of": "scissors",
+     "is": "step-tap, step-stomp with scissors"
+    }
+   ]
+  },
+  "contact-improvisation": {
+   "name": "Contact Improvisation",
+   "lessons": 4,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "contra-dance": {
+   "name": "Contra Dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 2,
+   "says": "taught in different orders",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Gypsy",
+     "matched_by": "gypsy",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Swing",
+     "matched_by": "swing",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "taught_both_ways": [
+    [
+     "Gypsy",
+     "Swing"
+    ]
+   ],
+   "pairs_taught_both_ways": 1,
+   "longer_forms": [
+    {
+     "of": "Allemand",
+     "is": "Allemande"
+    }
+   ]
+  },
+  "cotton-eyed-joe": {
+   "name": "Cotton-Eyed Joe",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Heel Heel Toe Toe",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Heel Heel Toe Toe",
+     "matched_by": "heel toe",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Grapevine Right",
+     "is": "Grapevine right and left"
+    }
+   ]
+  },
+  "country-swing-dance": {
+   "name": "Country Swing",
+   "lessons": 6,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "coupe-decale": {
+   "name": "Coupe-Decale",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "courante": {
+   "name": "Courante",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "crank-that-soulja-boy": {
+   "name": "Crank That (Soulja Boy)",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Superman Pose",
+     "matched_by": "pose superman",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "cuban-rumba": {
+   "name": "Cuban Rumba",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "cueca": {
+   "name": "Cueca",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "cumbia-colombia": {
+   "name": "Cumbia (Colombia)",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Man's basic step",
+     "is": "Woman's basic step"
+    }
+   ]
+  },
+  "cupid-shuffle": {
+   "name": "Cupid Shuffle",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 3,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Side-step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Side-step",
+     "matched_by": "side",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Heel touch",
+     "matched_by": "heel touch",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Walk it out",
+     "matched_by": "walk",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 1,
+   "longer_forms": [
+    {
+     "of": "Walk it out",
+     "is": "Turn / Walk it out"
+    }
+   ]
+  },
+  "currulao": {
+   "name": "Currulao",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Zapateo",
+     "matched_by": "zapateo",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "dab": {
+   "name": "Dab",
+   "lessons": 5,
+   "teachers": 5,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Dab",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Dab",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "dance-in-thailand": {
+   "name": "Dance in Thailand",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Here",
+     "is": "There"
+    }
+   ]
+  },
+  "dancehall": {
+   "name": "Dancehall",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "dancehall-jamaica": {
+   "name": "Dancehall",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "dappankuthu": {
+   "name": "Dappankuthu",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "didong": {
+   "name": "Didong",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "disco": {
+   "name": "Disco",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "diski-dance": {
+   "name": "Diski Dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "dougie": {
+   "name": "Dougie",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "arms",
+     "matched_by": "arm",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "electric-boogaloo": {
+   "name": "electric boogaloo",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "electric-slide": {
+   "name": "Electric Slide",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 4,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Grapevine Right",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Grapevine Right",
+     "matched_by": "grapevine right",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Grapevine Left",
+     "matched_by": "grapevine left",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Walk back",
+     "matched_by": "back walk",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 2
+    },
+    {
+     "step": "Turn and scuff",
+     "matched_by": "scuff turn",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 3
+    }
+   ],
+   "pairs_held": 6
+  },
+  "eskista": {
+   "name": "Eskista",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "festejo": {
+   "name": "Festejo",
+   "lessons": 4,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Festejo Basic Step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Festejo Basic Step",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Círculo",
+     "is": "Círculo dando vuelta"
+    }
+   ]
+  },
+  "finger-tutting": {
+   "name": "Finger Tutting",
+   "lessons": 5,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic Combo",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "flamenco": {
+   "name": "Flamenco",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "floss": {
+   "name": "Floss",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "fouette": {
+   "name": "Fouetté",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Fouetté",
+     "is": "Fouetté turn"
+    }
+   ]
+  },
+  "foxtrot": {
+   "name": "Foxtrot",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "foxtrot-usa": {
+   "name": "Foxtrot",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 2,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Promenade",
+     "matched_by": "promenade",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Promenade",
+     "is": "Promenade with Lady's Underarm Turn"
+    },
+    {
+     "of": "Promenade",
+     "is": "Promenade with an Underarm Turn"
+    }
+   ]
+  },
+  "french-cancan": {
+   "name": "French Cancan",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "frevo": {
+   "name": "Frevo",
+   "lessons": 6,
+   "teachers": 6,
+   "steps_two_teachers_name_alike": 10,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Ponta de pé",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Ponta de pé",
+     "matched_by": "ponta",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Ponta de pé e calcanhar",
+     "matched_by": "calcanhar ponta",
+     "teachers": 4,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Chute pra frente",
+     "matched_by": "chute frente pra",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 2
+    },
+    {
+     "step": "Capoeira",
+     "matched_by": "capoeira",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 3
+    },
+    {
+     "step": "Parafuso",
+     "matched_by": "parafuso",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 4
+    },
+    {
+     "step": "Ferrolho",
+     "matched_by": "ferrolho",
+     "teachers": 5,
+     "steps_held_to_come_before_it": 5
+    },
+    {
+     "step": "Chapa quente",
+     "matched_by": "chapa quente",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 6
+    },
+    {
+     "step": "Locomotiva",
+     "matched_by": "locomotiva",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 7
+    },
+    {
+     "step": "Tesoura",
+     "matched_by": "tesoura",
+     "teachers": 5,
+     "steps_held_to_come_before_it": 8
+    },
+    {
+     "step": "Tesourão aberto",
+     "matched_by": "aberto tesourao",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 8
+    }
+   ],
+   "pairs_held": 44,
+   "taught_both_ways": [
+    [
+     "Ferrolho",
+     "Tesoura"
+    ]
+   ],
+   "pairs_taught_both_ways": 1,
+   "longer_forms": [
+    {
+     "of": "Ponta de pé e calcanhar",
+     "is": "Tesoura com ponta de pé e calcanhar"
+    },
+    {
+     "of": "Ponta de pé",
+     "is": "Tesoura com ponta de pé e calcanhar"
+    },
+    {
+     "of": "Ponta de pé",
+     "is": "Ponta de pé e calcanhar"
+    }
+   ]
+  },
+  "gambyong": {
+   "name": "Gambyong",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "gejug",
+     "is": "Gejug Kaki Kanan - Penthangan tangan kiri"
+    },
+    {
+     "of": "kebyak sampur",
+     "is": "Hadap Kanan - Kebyok Kebyak Sampur"
+    }
+   ]
+  },
+  "gandrung": {
+   "name": "Gandrung",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 2,
+   "says": "taught in different orders",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Jinjit",
+     "matched_by": "jinjit",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Sampur",
+     "matched_by": "sampur",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "taught_both_ways": [
+    [
+     "Jinjit",
+     "Sampur"
+    ]
+   ],
+   "pairs_taught_both_ways": 1,
+   "longer_forms": [
+    {
+     "of": "Sampur",
+     "is": "Sampur Kipas Ngiri"
+    }
+   ]
+  },
+  "garrotin": {
+   "name": "Garrotín",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "gay-gordons": {
+   "name": "Gay Gordons",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "gending-sriwijaya": {
+   "name": "Gending Sriwijaya",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Gerakan Borobudur",
+     "matched_by": "borobudur",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "gloving": {
+   "name": "Gloving",
+   "lessons": 5,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Backward Whip",
+     "matched_by": "backward whip",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Overhand Fingerroll",
+     "is": "Underhand to Overhand Fingerroll Transition"
+    }
+   ]
+  },
+  "goseong-ogwangdae": {
+   "name": "Goseong ogwangdae",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "gujo-odori": {
+   "name": "Gujō Odori",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "gwoka": {
+   "name": "Gwoka",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "haka": {
+   "name": "Haka",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "hakken": {
+   "name": "Hakken",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "hand-jive": {
+   "name": "Hand Jive",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "harlem-shake": {
+   "name": "Harlem shake",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "hasapiko": {
+   "name": "Hasapiko",
+   "lessons": 6,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 2,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Hasapiko Step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Hasapiko Step",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Double kick",
+     "matched_by": "kick",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "hip-hop": {
+   "name": "Hip Hop Dance",
+   "lessons": 4,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Step Touch",
+     "matched_by": "touch",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Step Touch",
+     "is": "In-Place Step Touch"
+    }
+   ]
+  },
+  "hit-dem-folks": {
+   "name": "Hit Dem Folks",
+   "lessons": 4,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Hit Dem Folks",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Hit Dem Folks",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Hit Dem Folks",
+     "is": "Hit Dem Folks Core Move"
+    }
+   ]
+  },
+  "hooping": {
+   "name": "Hooping",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "hopak": {
+   "name": "Hopak",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "hora-dance": {
+   "name": "Hora (dance)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "horo-bulgaria": {
+   "name": "Horo",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "horon": {
+   "name": "Horon",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "house-dance": {
+   "name": "House Dance",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Toe Twist",
+     "is": "Toe Twist Knee Up"
+    }
+   ]
+  },
+  "huaylas": {
+   "name": "Huaylas (Huaylarsh)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "huayno": {
+   "name": "Huayno",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "hully-gully": {
+   "name": "Hully Gully",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Hully Gully",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Hully Gully",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "hustle": {
+   "name": "Hustle",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 2,
+   "says": "an order two teachers hold",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Rotating Basic",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Hammerlock",
+     "matched_by": "hammerlock",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 1
+  },
+  "international-standard-waltz": {
+   "name": "International Standard Waltz",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Box Step",
+     "is": "Box Step (Lady)"
+    },
+    {
+     "of": "Box Step",
+     "is": "Box Step (Man)"
+    }
+   ]
+  },
+  "irish-dance": {
+   "name": "Irish dance",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Switch Point",
+     "matched_by": "point switch",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Point",
+     "is": "point hop back"
+    },
+    {
+     "of": "Point",
+     "is": "Switch Point"
+    }
+   ]
+  },
+  "irish-set-dance": {
+   "name": "Irish set dance",
+   "lessons": 5,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Treble",
+     "matched_by": "treble",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Brush",
+     "is": "Brush cut roll heel bit"
+    },
+    {
+     "of": "Heel",
+     "is": "Brush cut roll heel bit"
+    }
+   ]
+  },
+  "jacking": {
+   "name": "Jacking",
+   "lessons": 4,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Jacking",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Jacking",
+     "matched_by": "jack",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Jacking",
+     "is": "Open & Close Jacking"
+    },
+    {
+     "of": "Jacking",
+     "is": "Jacking Drop"
+    },
+    {
+     "of": "Jacking",
+     "is": "Jacking Mix"
+    },
+    {
+     "of": "Jacking",
+     "is": "Standard Jacking"
+    },
+    {
+     "of": "Jacking",
+     "is": "Jacking Walk"
+    }
+   ]
+  },
+  "jazz-dance": {
+   "name": "Jazz dance",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 2,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Jumping Jacks",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Jumping Jacks",
+     "matched_by": "jacks jumping",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Plie",
+     "matched_by": "plie",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 1,
+   "longer_forms": [
+    {
+     "of": "Lunge",
+     "is": "Runner's Lunge"
+    }
+   ]
+  },
+  "jerkin": {
+   "name": "Jerkin'",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Reject",
+     "is": "Advanced Reject"
+    }
+   ]
+  },
+  "jhumair": {
+   "name": "Jhumair",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "jhumar-pakistan": {
+   "name": "Jhumar",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "jig": {
+   "name": "Jig",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "jive": {
+   "name": "Jive",
+   "lessons": 12,
+   "teachers": 7,
+   "steps_two_teachers_name_alike": 4,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Basic Step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic Step",
+     "matched_by": "basic",
+     "teachers": 4,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "chassé",
+     "matched_by": "chasse",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Triple step",
+     "matched_by": "triple",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "American Spin",
+     "matched_by": "american spin",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 1,
+   "longer_forms": [
+    {
+     "of": "Basic Step",
+     "is": "basic step right foot back"
+    },
+    {
+     "of": "chassé",
+     "is": "Chassé in place / Pivot"
+    },
+    {
+     "of": "Sailor Shuffle",
+     "is": "drunken sailors / sailor shuffles"
+    },
+    {
+     "of": "Triple step",
+     "is": "Chasse / Triple Step"
+    }
+   ]
+  },
+  "joget": {
+   "name": "Joget",
+   "lessons": 4,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Kunang-Kunang Mabuk",
+     "matched_by": "kunang mabuk",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Maju",
+     "is": "Gerakan Maju & Undur"
+    },
+    {
+     "of": "Setempat",
+     "is": "Gerak Setempat"
+    },
+    {
+     "of": "Setempat",
+     "is": "Terancang Setempat"
+    },
+    {
+     "of": "Undur",
+     "is": "Gerakan Maju & Undur"
+    }
+   ]
+  },
+  "joropo": {
+   "name": "Joropo",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "jota": {
+   "name": "Jota",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "jota-aragonesa": {
+   "name": "Jota Aragonesa",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "jumpstyle": {
+   "name": "Jumpstyle",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kachashi": {
+   "name": "kachāshī",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kalamatianos": {
+   "name": "Kalamatianos",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Kalamatiano step 1-3",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Kalamatiano step 1-3",
+     "matched_by": "kalamatiano",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "kalbelia-india": {
+   "name": "Kalbelia",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kebyar-duduk": {
+   "name": "Kebyar duduk",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kerala-natanam": {
+   "name": "Kerala Natanam",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kete-akan": {
+   "name": "Kete",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "khon-thailand": {
+   "name": "Khon",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kikkli": {
+   "name": "Kikkli",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kipas-pakarena": {
+   "name": "Kipas Pakarena",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kochari": {
+   "name": "Kochari",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic step part 1",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic step part 1",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "koftos": {
+   "name": "Koftos",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kolbasti": {
+   "name": "Kolbastı",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic Step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic Step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "kpanlogo-ghana": {
+   "name": "Kpanlogo",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "krakowiakk": {
+   "name": "Krakowiak",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kuchipudi": {
+   "name": "Kuchipudi",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kuchipudi-india": {
+   "name": "Kuchipudi",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kuduro-angola": {
+   "name": "Kuduro",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kullawada": {
+   "name": "Kullawada",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "kummi-tamil-nadu": {
+   "name": "Kummi",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic Step 1",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic Step 1",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "kwassa-kwassa": {
+   "name": "Kwassa kwassa",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "la-raspa": {
+   "name": "La Raspa",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Skip",
+     "is": "Skip in a circle"
+    },
+    {
+     "of": "Skip",
+     "is": "Skip in place"
+    }
+   ]
+  },
+  "lam-vong-laos": {
+   "name": "Lam Vong",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "latin-dance": {
+   "name": "Latin dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "March",
+     "is": "Merengue March"
+    }
+   ]
+  },
+  "lavani": {
+   "name": "Lavani",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "legong": {
+   "name": "Legong",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "lezginka": {
+   "name": "Lezginka",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "lezim": {
+   "name": "Lezim",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "lindy-hop": {
+   "name": "Lindy Hop",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "line-dance": {
+   "name": "Line dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "litefeet": {
+   "name": "Litefeet",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "locking": {
+   "name": "Locking",
+   "lessons": 8,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Lock",
+     "is": "Locking with the hands"
+    },
+    {
+     "of": "Lock",
+     "is": "Muscle lock"
+    }
+   ]
+  },
+  "macarena-dance": {
+   "name": "Macarena (dance)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "maglalatik": {
+   "name": "Maglalatik",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Clockwise",
+     "is": "Counter-clockwise"
+    }
+   ]
+  },
+  "magunatip-sabah": {
+   "name": "Magunatip",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "mak-inang": {
+   "name": "Mak Inang",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "makossa": {
+   "name": "makossa",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "mambo": {
+   "name": "Mambo",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Mambo Basic",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Mambo Basic",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "mapale": {
+   "name": "Mapale",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "marinera-nortena": {
+   "name": "Marinera Norteña",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Tijeras",
+     "is": "Tijeras con zapateo"
+    }
+   ]
+  },
+  "maruni": {
+   "name": "Maruni",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "mazur-dance": {
+   "name": "Mazur",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "merengue": {
+   "name": "Merengue",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "mexican-cumbia": {
+   "name": "Mexican cumbia",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "milly-rock": {
+   "name": "Milly Rock",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "milonga": {
+   "name": "Milonga",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "square",
+     "matched_by": "square",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "square",
+     "is": "square with turning"
+    }
+   ]
+  },
+  "milonga-dance": {
+   "name": "Milonga (dance)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "mopacho": {
+   "name": "Mopacho",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Mopacho basic step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Mopacho basic step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "morenada": {
+   "name": "Morenada",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Laterales",
+     "is": "Patadas Laterales"
+    }
+   ]
+  },
+  "muneira": {
+   "name": "Muneira",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Punto base con brazos",
+     "is": "Punto base con brazos y abro pecho"
+    },
+    {
+     "of": "Punto base",
+     "is": "Punto base con brazos y abro pecho"
+    },
+    {
+     "of": "Punto base",
+     "is": "Punto base con brazos"
+    },
+    {
+     "of": "Punto base",
+     "is": "Punto base con salto"
+    }
+   ]
+  },
+  "ndombolo": {
+   "name": "Ndombolo",
+   "lessons": 4,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "ngajat": {
+   "name": "Ngajat",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "nihon-buyo-japan": {
+   "name": "Nihon Buyo",
+   "lessons": 7,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Sitting",
+     "is": "Seiza (sitting)"
+    }
+   ]
+  },
+  "orunyege-ntogoro": {
+   "name": "Orunyege-Ntogoro",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "pachanga": {
+   "name": "pachanga",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "pachanga basic",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "pachanga basic",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "pangalay": {
+   "name": "Pangalay",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "pantsula": {
+   "name": "Pantsula",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "pas-de-deux": {
+   "name": "pas de deux",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "pasillo": {
+   "name": "Pasillo",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Básico",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Básico",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Triple bajo lateral",
+     "is": "Triple bajo lateral con halón"
+    }
+   ]
+  },
+  "passacaglia": {
+   "name": "passacaglia",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 3,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Paso básico",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Paso básico",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Paseillo",
+     "matched_by": "paseillo",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Trenzado",
+     "matched_by": "trenzado",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 1,
+   "longer_forms": [
+    {
+     "of": "Va y ven",
+     "is": "Va y Ven con Giro"
+    }
+   ]
+  },
+  "passinho-do-jamal": {
+   "name": "Passinho do Jamal",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Marcha",
+     "matched_by": "marcha",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Passinho do Jamal",
+     "is": "Passinho do Jamal Complete"
+    }
+   ]
+  },
+  "paydushko-horo": {
+   "name": "Paydushko Horo",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "peabody": {
+   "name": "Peabody",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "pentozali": {
+   "name": "Pentozali",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "pizzica": {
+   "name": "Pizzica",
+   "lessons": 5,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "plena": {
+   "name": "Plena",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "poco-poco": {
+   "name": "Poco-poco",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic side steps",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic side steps",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Side step",
+     "is": "Basic side steps"
+    }
+   ]
+  },
+  "podaraki": {
+   "name": "Podaraki",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "pogonishte": {
+   "name": "Pogonishte",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "pointe-technique": {
+   "name": "Pointe technique",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "relevé",
+     "matched_by": "releve",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "relevé",
+     "is": "Plié Relevé"
+    }
+   ]
+  },
+  "polka": {
+   "name": "Polka",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "polonaise": {
+   "name": "Polonaise",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "popping": {
+   "name": "Popping",
+   "lessons": 12,
+   "teachers": 7,
+   "steps_two_teachers_name_alike": 3,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Wrist pop",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Wrist pop",
+     "matched_by": "pop wrist",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Triceps pop",
+     "matched_by": "pop triceps",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Leg pop (back and front)",
+     "matched_by": "back front leg pop",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 2
+    }
+   ],
+   "pairs_held": 3,
+   "longer_forms": [
+    {
+     "of": "Vibration",
+     "is": "Hand Vibration"
+    },
+    {
+     "of": "Vibration",
+     "is": "Heel Tap Vibration"
+    },
+    {
+     "of": "Vibration",
+     "is": "One-Legged Vibration"
+    },
+    {
+     "of": "Walk-out",
+     "is": "Boogaloo Walk-out"
+    }
+   ]
+  },
+  "porro": {
+   "name": "Porro",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Balanceo",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Balanceo",
+     "matched_by": "balanceo",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "pravo-horo": {
+   "name": "Pravo Horo",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "punta": {
+   "name": "Punta",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Paso de punta",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Paso de punta",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "qaytarma": {
+   "name": "Qaytarma",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Hammer step",
+     "is": "Hammer step with hop"
+    }
+   ]
+  },
+  "quadrille": {
+   "name": "Quadrille",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "quickstep-england": {
+   "name": "Quickstep",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Chasse",
+     "is": "Progressive Chasse"
+    },
+    {
+     "of": "spin turn",
+     "is": "Natural Spin Turn"
+    }
+   ]
+  },
+  "randai-minangkabau": {
+   "name": "Randai",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "raqs-baladi-egypt": {
+   "name": "Baladi (Raqs Baladi)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "red-river-jig": {
+   "name": "Red River Jig",
+   "lessons": 4,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic step",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "reel-scotland": {
+   "name": "Reel",
+   "lessons": 11,
+   "teachers": 7,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Pas de basque",
+     "is": "Coupé Pas de Basque"
+    },
+    {
+     "of": "Point",
+     "is": "Point kick back"
+    },
+    {
+     "of": "Point",
+     "is": "spring point"
+    },
+    {
+     "of": "Switch",
+     "is": "Knee knee over switch feet"
+    }
+   ]
+  },
+  "regency-dance": {
+   "name": "Regency dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "reggaeton": {
+   "name": "Reggaeton",
+   "lessons": 7,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "renaissance-dance": {
+   "name": "Renaissance dance",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Galliard",
+     "matched_by": "galliard",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "rhumba": {
+   "name": "Rhumba",
+   "lessons": 4,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Basic",
+     "is": "Alternative Basic"
+    },
+    {
+     "of": "New York",
+     "is": "New Yorker"
+    }
+   ]
+  },
+  "robot": {
+   "name": "robot",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "turn",
+     "is": "Torso Turn"
+    }
+   ]
+  },
+  "rom-kbach": {
+   "name": "Rom kbach",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "rueda-de-casino": {
+   "name": "Rueda de Casino",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Dame",
+     "matched_by": "dame",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Dame",
+     "is": "Dame dos"
+    }
+   ]
+  },
+  "rumba-flamenca": {
+   "name": "rumba flamenca",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "russian-folk-dance": {
+   "name": "Russian folk dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "salsa": {
+   "name": "Salsa",
+   "lessons": 4,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic Footwork",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic Footwork",
+     "matched_by": "basic",
+     "teachers": 4,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "saman-aceh-indonesia": {
+   "name": "Saman Dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "samba": {
+   "name": "Samba",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Samba in place",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Samba in place",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Footwork",
+     "is": "Samba footwork with separation"
+    }
+   ]
+  },
+  "samba-ballroom-dance": {
+   "name": "Samba (ballroom dance)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "samba-de-roda-brazil": {
+   "name": "Samba de Roda",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "sanjuanero": {
+   "name": "Sanjuanero",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 3,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Caminado",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Caminado",
+     "matched_by": "caminado",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Bambuqueo",
+     "matched_by": "bambuqueo",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Tres Cuartos",
+     "matched_by": "cuartos tres",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 2,
+   "taught_both_ways": [
+    [
+     "Bambuqueo",
+     "Tres Cuartos"
+    ]
+   ],
+   "pairs_taught_both_ways": 1
+  },
+  "sardana": {
+   "name": "Sardana",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "curts",
+     "is": "curts (short steps)"
+    },
+    {
+     "of": "llargs",
+     "is": "llargs (long steps)"
+    }
+   ]
+  },
+  "schottische-bohemia": {
+   "name": "Schottische",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "schuhplattler": {
+   "name": "Schuhplattler",
+   "lessons": 5,
+   "teachers": 5,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Schuhplattler Part 1",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Schuhplattler Part 1",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "sean-nos-dance": {
+   "name": "Sean-nós dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "sega": {
+   "name": "Sega",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "seguidilla-spain": {
+   "name": "Seguidilla",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "sequence-dance": {
+   "name": "Sequence dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "seungmu": {
+   "name": "Seungmu",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "sevillanas": {
+   "name": "Sevillanas",
+   "lessons": 5,
+   "teachers": 5,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Paseíllo",
+     "matched_by": "paseillo",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "La Primera",
+     "is": "Primer paso de la primera"
+    },
+    {
+     "of": "La Primera",
+     "is": "Segundo paso de la primera"
+    },
+    {
+     "of": "La Primera",
+     "is": "Tercer paso de la primera"
+    }
+   ]
+  },
+  "shim-sham": {
+   "name": "Shim Sham",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 3,
+   "says": "taught in different orders",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Break",
+     "matched_by": "break",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Push",
+     "matched_by": "push",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Tack Annie",
+     "matched_by": "annie tack",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "taught_both_ways": [
+    [
+     "Tack Annie",
+     "Break"
+    ],
+    [
+     "Break",
+     "Push"
+    ]
+   ],
+   "pairs_taught_both_ways": 2
+  },
+  "siguiriyas": {
+   "name": "siguiriyas",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "sirtaki": {
+   "name": "Sirtaki",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "sisingaan": {
+   "name": "Sisingaan",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "siva-afi": {
+   "name": "Siva Afi",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "siva-tau": {
+   "name": "Siva Tau",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "soca": {
+   "name": "Soca",
+   "lessons": 4,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "sokkie": {
+   "name": "Sokkie",
+   "lessons": 5,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "square-dance": {
+   "name": "Square dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "stiletto-dance": {
+   "name": "Stiletto dance",
+   "lessons": 5,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "strathspey-scotland": {
+   "name": "Strathspey",
+   "lessons": 6,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Setting",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Setting",
+     "matched_by": "set",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Setting",
+     "is": "Setting step with extension and shake"
+    }
+   ]
+  },
+  "sundanese-dance": {
+   "name": "Sundanese dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "swing": {
+   "name": "Swing",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "tahtib": {
+   "name": "Tahtib (Tahteeb)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "tamzara": {
+   "name": "Tamzara",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Tamzara basic step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Tamzara basic step",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "tandok-dance": {
+   "name": "Tandok dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Hand movement",
+     "matched_by": "hand",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "tango": {
+   "name": "Tango",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "tap-dance": {
+   "name": "Tap dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Ball-Heel",
+     "is": "Shuffle Ball-Heel"
+    },
+    {
+     "of": "Shuffle",
+     "is": "Shuffle Ball-Heel"
+    }
+   ]
+  },
+  "tap-dance-usa": {
+   "name": "Tap dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 2,
+   "says": "an order two teachers hold",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Shuffle",
+     "matched_by": "shuffle",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Flap",
+     "matched_by": "flap",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 1,
+   "longer_forms": [
+    {
+     "of": "Flap",
+     "is": "Flap-Heel"
+    }
+   ]
+  },
+  "tarantella": {
+   "name": "Tarantella",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "tarraxinha": {
+   "name": "Tarraxinha",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "texas-tommy-dance": {
+   "name": "Texas Tommy (dance)",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Texas Tommy",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Texas Tommy",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ],
+   "longer_forms": [
+    {
+     "of": "Texas Tommy",
+     "is": "Texas Tommy Hip Catch"
+    },
+    {
+     "of": "Texas Tommy",
+     "is": "Texas Tommy Turn"
+    }
+   ]
+  },
+  "the-jerk": {
+   "name": "The Jerk",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Reject",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Reject",
+     "matched_by": "reject",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "tondero": {
+   "name": "Tondero",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Picadito con avance",
+     "is": "Picadito con avance y cadereo"
+    }
+   ]
+  },
+  "toprock": {
+   "name": "Toprock",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "front cross step",
+     "is": "kick and front cross step"
+    }
+   ]
+  },
+  "traditional-vietnamese-dance": {
+   "name": "Traditional Vietnamese dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "tranky-doo": {
+   "name": "Tranky Doo",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 4,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Fall off the Log",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Fall off the Log",
+     "matched_by": "fall log",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Apple Jacks",
+     "matched_by": "apple jacks",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Rocks",
+     "matched_by": "rock",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    },
+    {
+     "step": "Shorty George",
+     "matched_by": "george shorty",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 2
+    }
+   ],
+   "pairs_held": 4,
+   "longer_forms": [
+    {
+     "of": "Boogie Back",
+     "is": "Shorty George Boogie Backs"
+    },
+    {
+     "of": "Shorty George",
+     "is": "Shorty George Boogie Backs"
+    },
+    {
+     "of": "Rocks",
+     "is": "Rocks/Hallelujahs"
+    }
+   ]
+  },
+  "trata": {
+   "name": "Trata",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "sirtos",
+     "is": "passi di sirtos"
+    }
+   ]
+  },
+  "tribal-fusion-belly-dance": {
+   "name": "Tribal Fusion Belly Dance",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "troika": {
+   "name": "Troika",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "tsyganochka": {
+   "name": "Tsyganochka",
+   "lessons": 6,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "twist": {
+   "name": "Twist",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "ukrainian-dance": {
+   "name": "Ukrainian dance",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "uprock": {
+   "name": "Uprock",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "urban-kiz": {
+   "name": "Urban Kiz",
+   "lessons": 5,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "uzicko-kolo": {
+   "name": "Uzicko Kolo",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "uzundara": {
+   "name": "Uzundara",
+   "lessons": 5,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Basic step",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Basic step",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "viennese-waltz": {
+   "name": "Viennese Waltz",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 2,
+   "says": "an order two teachers hold",
+   "two_teachers_begin_with": "Natural Turn",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Natural Turn",
+     "matched_by": "natural turn",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Reverse Turn",
+     "matched_by": "reverse turn",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 1
+  },
+  "virginia-reel": {
+   "name": "Virginia reel",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "voguing": {
+   "name": "Vogue",
+   "lessons": 5,
+   "teachers": 4,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Catwalk",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Catwalk",
+     "matched_by": "catwalk",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "waacking": {
+   "name": "Waacking",
+   "lessons": 6,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "watch-me-whip-nae-nae": {
+   "name": "Watch Me (Whip/Nae Nae)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Whip/Nae Nae",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Whip/Nae Nae",
+     "matched_by": "basic",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "welsh-stepdance": {
+   "name": "Welsh stepdance (Clocsio)",
+   "lessons": 4,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "no order to read",
+   "because": "its teachers name one step alike and nothing to set it against",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Scissors",
+     "matched_by": "scissors",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "wititi": {
+   "name": "Wititi",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "xaxado": {
+   "name": "Xaxado",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 3,
+   "says": "an order two teachers hold",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Xaxado Batido",
+     "matched_by": "batido",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Miudinho",
+     "matched_by": "miudinho",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    },
+    {
+     "step": "Corta-jaca",
+     "matched_by": "corta jaca",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 1
+    }
+   ],
+   "pairs_held": 1,
+   "taught_both_ways": [
+    [
+     "Xaxado Batido",
+     "Miudinho"
+    ],
+    [
+     "Corta-jaca",
+     "Miudinho"
+    ]
+   ],
+   "pairs_taught_both_ways": 2
+  },
+  "xibelani": {
+   "name": "Xibelani",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "yangko": {
+   "name": "Yangko",
+   "lessons": 3,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Rao Hua",
+     "is": "Jiao Ti Rao Hua"
+    }
+   ]
+  },
+  "zamacueca": {
+   "name": "Zamacueca",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Paso básico",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Paso básico",
+     "matched_by": "basic",
+     "teachers": 3,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "zamba-music": {
+   "name": "Zamba (music)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 1,
+   "says": "a first step two teachers share",
+   "two_teachers_begin_with": "Caminado",
+   "the_steps_in_the_order_held": [
+    {
+     "step": "Caminado",
+     "matched_by": "caminado",
+     "teachers": 2,
+     "steps_held_to_come_before_it": 0
+    }
+   ]
+  },
+  "zapateado-spain": {
+   "name": "Zapateado (Spain)",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "zeibekiko": {
+   "name": "Zeibekiko",
+   "lessons": 3,
+   "teachers": 3,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike"
+  },
+  "zeybek": {
+   "name": "Zeybek",
+   "lessons": 2,
+   "teachers": 2,
+   "steps_two_teachers_name_alike": 0,
+   "says": "no order to read",
+   "because": "its teachers name no step alike",
+   "longer_forms": [
+    {
+     "of": "Atik",
+     "is": "6.figür Atik"
+    }
+   ]
+  }
+ },
+ "updated": "2027-01-02"
+}

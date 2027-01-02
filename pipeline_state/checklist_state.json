@@ -239,6 +239,18 @@
    "do_not_fit": 40,
    "the_owner_said": 212,
    "day": "2027-01-01"
+  },
+  {
+   "lines": 1430,
+   "by_hand": 647,
+   "by_the_machine": 28,
+   "questions": 959,
+   "questions_by_the_machine": 141,
+   "ties": 1268,
+   "hold": 12,
+   "do_not_fit": 40,
+   "the_owner_said": 216,
+   "day": "2027-01-02"
   }
  ],
  "states": {
@@ -936,6 +948,7 @@
   "N.stage.shelves": "nightly",
   "N.stage.again": "nightly",
   "N.stage.moves": "nightly",
+  "N.stage.order": "nightly",
   "N.stage.crossref": "partial",
   "N.stage.teaching_music": "nightly",
   "N.stage.music_orders": "nightly",
@@ -1417,6 +1430,7 @@
   "N.hole.J27": "gap",
   "N.open.44": "gap",
   "N1.3": "nothing",
+  "N1.12": "paper",
   "N.hole.J28": "gap",
   "N.hole.J29": "gap",
   "N.hole.J30": "gap",
@@ -1529,6 +1543,7 @@
   "O5.6": "paper",
   "X15.23": "paper",
   "X15.24": "paper",
+  "X15.25": "paper",
   "N.hole.J38": "gap",
   "X1.5.1": "nothing",
   "X1.6.1": "nothing",
@@ -1599,7 +1614,7 @@
   "C7.6": "partial",
   "A11.24": "nightly",
   "A11.25": "nightly",
-  "A11.26": "nothing",
+  "A11.26": "paper",
   "A11.27": "partial",
   "A11.27.1": "partial",
   "A11.27.2": "nothing",
@@ -1615,6 +1630,7 @@
   "A11.27.12": "partial",
   "A11.27.13": "partial",
   "A11.27.14": "nothing",
+  "A11.27.15": "paper",
   "O14.26": "nightly",
   "N.hole.J61": "gap",
   "N.hole.J62": "gap",
@@ -1639,6 +1655,7 @@
   "N.open.64": "gap",
   "N.open.65": "gap",
   "N.open.66": "gap",
+  "N.open.67": "gap",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
   "T12.m2": "unknown",
@@ -1669,48 +1686,6 @@
   "T21.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-14",
-   "id": "N.hole.J18",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.hole.J19",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.rule.16",
-   "how": "new",
-   "to": "unknown",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.rule.17",
-   "how": "new",
-   "to": "unknown",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.open.39",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "N.open.40",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
   {
    "day": "2026-12-14",
    "id": "D8.m1",
@@ -5859,6 +5834,48 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2027-01-02",
+   "id": "N.stage.order",
+   "how": "new",
+   "to": "nightly",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2027-01-02",
+   "id": "N1.12",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2027-01-02",
+   "id": "X15.25",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2027-01-02",
+   "id": "A11.26",
+   "how": "better",
+   "from": "nothing",
+   "to": "paper"
+  },
+  {
+   "day": "2027-01-02",
+   "id": "A11.27.15",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2027-01-02",
+   "id": "N.open.67",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

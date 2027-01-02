@@ -2,7 +2,7 @@
  "contract": "da_inner_film_v0",
  "slug": "ballet",
  "name": "Ballet",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "what_this_is": "The dance as a figure does it, count by count, for a mentor to enter. Every line says who says it and how many witnesses agree. \"the_frames\" are drawn by rule from rows two readers wrote the same: a drawing of what the witnesses say, not a measurement. What is not known is listed under \"not_known_yet\" and must be answered as not known.",
  "the_count": {
   "says": "teachers count it aloud to two, four or eight",
@@ -74,6 +74,86 @@
   "how_fast_the_music_runs": false,
   "which_music_to_play_and_slow": false,
   "the_hands_the_face_and_the_eyes_count_by_count": false,
-  "joints_measured_from_a_film": false
+  "joints_measured_from_a_film": false,
+  "in_which_order_its_teachers_teach_its_steps": true,
+  "with_which_step_its_teachers_begin": true
+ },
+ "the_order_of_teaching": {
+  "lessons": 12,
+  "teachers": 6,
+  "steps_two_teachers_name_alike": 5,
+  "says": "an order two teachers hold",
+  "two_teachers_begin_with": "demi-plié",
+  "the_steps_in_the_order_held": [
+   {
+    "step": "demi-plié",
+    "matched_by": "demi plie",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 0
+   },
+   {
+    "step": "Relevé",
+    "matched_by": "releve",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 0
+   },
+   {
+    "step": "Grand Plié",
+    "matched_by": "grand plie",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 1
+   },
+   {
+    "step": "Tendu",
+    "matched_by": "tendu",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 1
+   },
+   {
+    "step": "Port de Bras",
+    "matched_by": "bras port",
+    "teachers": 2,
+    "steps_held_to_come_before_it": 2
+   }
+  ],
+  "pairs_held": 4,
+  "taught_both_ways": [
+   [
+    "Port de Bras",
+    "Relevé"
+   ],
+   [
+    "demi-plié",
+    "Relevé"
+   ],
+   [
+    "Grand Plié",
+    "Relevé"
+   ]
+  ],
+  "pairs_taught_both_ways": 3,
+  "longer_forms": [
+   {
+    "of": "fifth position",
+    "is": "tombé from fifth position relevé"
+   },
+   {
+    "of": "Plié",
+    "is": "demi-plié"
+   },
+   {
+    "of": "Plié",
+    "is": "Grand Plié"
+   },
+   {
+    "of": "Relevé",
+    "is": "tombé from fifth position relevé"
+   },
+   {
+    "of": "Tendu",
+    "is": "tombé from tendu to tendu"
+   }
+  ],
+  "counted_from": "the order in which its own teachers teach the steps, by the names they give them; no model, and nobody who dances has confirmed it"
  }
 }

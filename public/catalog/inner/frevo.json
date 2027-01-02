@@ -103,6 +103,100 @@
   "how_fast_the_music_runs": false,
   "which_music_to_play_and_slow": false,
   "the_hands_the_face_and_the_eyes_count_by_count": false,
-  "joints_measured_from_a_film": false
+  "joints_measured_from_a_film": false,
+  "in_which_order_its_teachers_teach_its_steps": true,
+  "with_which_step_its_teachers_begin": true
+ },
+ "the_order_of_teaching": {
+  "lessons": 6,
+  "teachers": 6,
+  "steps_two_teachers_name_alike": 10,
+  "says": "an order two teachers hold",
+  "two_teachers_begin_with": "Ponta de pé",
+  "the_steps_in_the_order_held": [
+   {
+    "step": "Ponta de pé",
+    "matched_by": "ponta",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 0
+   },
+   {
+    "step": "Ponta de pé e calcanhar",
+    "matched_by": "calcanhar ponta",
+    "teachers": 4,
+    "steps_held_to_come_before_it": 1
+   },
+   {
+    "step": "Chute pra frente",
+    "matched_by": "chute frente pra",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 2
+   },
+   {
+    "step": "Capoeira",
+    "matched_by": "capoeira",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 3
+   },
+   {
+    "step": "Parafuso",
+    "matched_by": "parafuso",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 4
+   },
+   {
+    "step": "Ferrolho",
+    "matched_by": "ferrolho",
+    "teachers": 5,
+    "steps_held_to_come_before_it": 5
+   },
+   {
+    "step": "Chapa quente",
+    "matched_by": "chapa quente",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 6
+   },
+   {
+    "step": "Locomotiva",
+    "matched_by": "locomotiva",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 7
+   },
+   {
+    "step": "Tesoura",
+    "matched_by": "tesoura",
+    "teachers": 5,
+    "steps_held_to_come_before_it": 8
+   },
+   {
+    "step": "Tesourão aberto",
+    "matched_by": "aberto tesourao",
+    "teachers": 3,
+    "steps_held_to_come_before_it": 8
+   }
+  ],
+  "pairs_held": 44,
+  "taught_both_ways": [
+   [
+    "Ferrolho",
+    "Tesoura"
+   ]
+  ],
+  "pairs_taught_both_ways": 1,
+  "longer_forms": [
+   {
+    "of": "Ponta de pé e calcanhar",
+    "is": "Tesoura com ponta de pé e calcanhar"
+   },
+   {
+    "of": "Ponta de pé",
+    "is": "Tesoura com ponta de pé e calcanhar"
+   },
+   {
+    "of": "Ponta de pé",
+    "is": "Ponta de pé e calcanhar"
+   }
+  ],
+  "counted_from": "the order in which its own teachers teach the steps, by the names they give them; no model, and nobody who dances has confirmed it"
  }
 }
