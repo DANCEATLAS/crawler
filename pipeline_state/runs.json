@@ -1,61 +1,5 @@
 [
  {
-  "stage": "fit",
-  "started": "2026-12-26T04:19:50Z",
-  "finished": "2026-12-26T04:19:50Z",
-  "counters": {
-   "kinds_of_person": 22,
-   "spoken_to_by_two_kinds_of_witness_or_more": 20,
-   "spoken_to_by_one_kind_of_witness": 1,
-   "spoken_to_by_nothing": 1,
-   "kinds_with_a_lesson_made_for_them": 18,
-   "kinds_with_such_a_lesson_read": 18,
-   "lessons_made_for_a_kind_of_person": 118,
-   "of_them_read_for_what_is_done_for_them": 73,
-   "minutes_of_them_read": 1146,
-   "of_them_read_for_how_they_teach": 88,
-   "things_done_for_them_confirmed_by_a_second_model": 205,
-   "items_of_the_research": 1434,
-   "items_under_a_kind_of_person": 352
-  },
-  "notes": [
-   "the cut by person: of 22 kinds, 20 are spoken to by two kinds of witness, 1 by one, 1 by nothing (hearing_or_sight); 18 have a lesson made for them, 18 have one read; no lesson for: roots, a_teenager, a_heavier_or_unfit_body, hearing_or_sight"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "bundle",
-  "started": "2026-12-26T04:19:50Z",
-  "finished": "2026-12-26T04:19:50Z",
-  "counters": {
-   "written": 5,
-   "bundles": 246,
-   "with_grades": 246,
-   "with_a_subject_two_kinds_of_source_hold": 108,
-   "with_a_subject_on_which_a_second_kind_says_otherwise": 3,
-   "with_a_subject_on_which_two_kinds_agree_in_general_words_only": 58,
-   "with_three_ways_to_open": 237,
-   "with_a_moment_to_show": 245,
-   "with_a_moment_from_the_teachers_chapters": 38,
-   "with_a_lesson_map": 49,
-   "with_a_moment_learners_point_to": 17,
-   "with_counted_steps": 246,
-   "with_what_goes_wrong": 178,
-   "with_what_teachers_say": 246,
-   "with_songs_of_the_style_to_discover": 38,
-   "with_performers_of_the_style": 28,
-   "with_a_recording_to_hear": 92,
-   "with_a_next_dance": 242,
-   "with_a_next_dance_that_is_ready": 201,
-   "largest_bytes": 14090,
-   "average_bytes": 8025
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "experience",
   "started": "2026-12-26T04:19:50Z",
   "finished": "2026-12-26T04:19:51Z",
@@ -12245,6 +12189,71 @@
    "review_items": 1068
   },
   "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "health",
+  "started": "2027-01-02T08:26:34Z",
+  "finished": "2027-01-02T08:26:34Z",
+  "counters": {
+   "repository_megabytes": 263,
+   "repository_size_read_tonight": 1,
+   "scale_pct": 100
+  },
+  "notes": [
+   "the repository: 263 MB as its host counts it",
+   "tuning: 30 of 164 questions unanswered (18%); budgets stay at 100%",
+   "lessons: 1408 QC records in 30 days; top gate failures [('not_duplicate', 149), ('sections_filled', 137), ('banned_phrasing', 127)]; top script gaps [('tempo (bpm)', 1522), ('a verified recording to listen to', 1415), ('licensed images (3 needed)', 1068)]"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "beat",
+  "started": "2027-01-02T08:26:34Z",
+  "finished": "2027-01-02T08:27:23Z",
+  "counters": {
+   "lessons_the_night_may_hear": 863,
+   "lessons_with_a_count_and_a_part_with_music": 484,
+   "lessons_of_this_trial": 10,
+   "questions": 20,
+   "lessons_asked": 10,
+   "read_by_both": 10,
+   "both_hear_a_count_over_music": 4,
+   "one_hears_it_and_the_other_does_not": 5,
+   "same_counts_in_a_phrase": 3,
+   "same_length_of_a_count": 4,
+   "same_beats_in_a_bar": 4,
+   "same_word_on_the_strong_beat": 4,
+   "speeds_within_a_tenth": 1,
+   "tied": 3,
+   "dances_held_by_two_teachers": 0,
+   "tonight_lessons_heard_by_both": 10,
+   "tonight_lessons_tied": 3,
+   "lessons_heard_so_far": 18,
+   "lessons_heard_and_tied_so_far": 6,
+   "lessons_waiting_to_be_heard": 849,
+   "lessons_set_aside_after_3_days": 0,
+   "llm_calls": 21,
+   "llm_failures": 0,
+   "llm_requests": 20,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "the trial of the count on the beat (gemini-3.5-flash-lite, gemini-3.1-flash-lite; asked by the night's round): 10 lessons asked, 10 read by both; in 4 both hear a count over music (in 5 one does and the other does not); of those, the same counts in a phrase 3, the same length of a count 4, the same beats in a bar 4, the same word on the strong beat 4, speeds within a tenth 1; tied 3; dances two teachers hold the same: 0; the gate is not passed",
+   "bachatango (Dance With Me Online, film 8A0XTKI237I from 0:28, the part full_demo; the first study heard: 5-6-7-8 and 1-2-3-4-5-6-7-8): 3.5-flash-lite: 8 counts (5 6 7 8 1 2 3 4 5 6 7 8), a count lasts one beat, 4 in a bar, '1' on the strong beat, 178 a minute, sure: yes | 3.1-flash-lite: 8 counts (five six seven and one two three), a count lasts one beat, 4 in a bar, 'one' on the strong beat, 112 a minute, sure: yes | tied",
+   "bachatango (Igor Terzic, film T1Zo5dk6YX8 from 0:07, the part full_demo; the first study heard: 1-2-3-4-5-6-7-8): 3.5-flash-lite: hears music and no count over it | 3.1-flash-lite: 8 counts (one two three four five six seven eight), a count lasts one beat, 4 in a bar, 'one' on the strong beat, 116 a minute, sure: yes",
+   "balboa (Mary & Christoffer, film LLWwVkfPODo from 3:44, the part music_practice; the first study heard: 5-6-7-8 / quick-quick-slow): 3.5-flash-lite: 6 counts (quick quick slow quick quick slow), a count lasts uneven (quick quick slow: 1 1 2), 4 in a bar, 'quick' on the strong beat, 136 a minute, sure: yes | 3.1-flash-lite: 6 counts (quick quick slow quick quick slow), a count lasts uneven (quick quick slow: 1 1 2), 4 in a bar, 'quick' on the strong beat, 116 a minute, sure: yes | tied",
+   "balboa (leadpan, film dt3x4uHfQps from 7:02, the part music_practice; the first study heard: 1-2-3-4-5-6-7-8): 3.5-flash-lite: hears music and no count over it | 3.1-flash-lite: 8 counts (one two three four five six seven eight), a count lasts one beat, 4 in a bar, 'one' on the strong beat, 120 a minute, sure: yes",
+   "barn-dance (DJ COWBOY JAMES, film LzHDyhWr6tc from 0:28, the part music_practice; the first study heard: 5-6-7-8): 3.5-flash-lite: 16 counts (step together step touch step together step touch back two three touch), a count lasts one beat, 4 in a bar, 'step' on the strong beat, 114 a minute, sure: yes | 3.1-flash-lite: 8 counts (step together step touch step together step touch), a count lasts one beat, 4 in a bar, 'step' on the strong beat, 116 a minute, sure: yes",
+   "barn-dance (John Sweeney, film W13VKofK8HA from 5:31, the part music_practice; the first study heard: 1-2-3-4-5-6-7-8): 3.5-flash-lite: hears music and no count over it | 3.1-flash-lite: 8 counts (one two three four five six seven eight), a count lasts one beat, 4 in a bar, 'one' on the strong beat, 116 a minute, sure: yes",
+   "belly-dance (Studio Banjara, film 6ur6ge5fvk0 from 6:40, the part music_practice; the first study heard: side-up-side-down): 3.5-flash-lite: hears music and no count over it | 3.1-flash-lite: 8 counts (one two three four five six seven eight), a count lasts one beat, 4 in a bar, 'one' on the strong beat, 108 a minute, sure: yes",
+   "belly-dance (Howcast, film EnA1R25vK_4 from 1:44, the part music_practice; the first study heard: the teacher does not use a formal counting scheme, but rathe): 3.5-flash-lite: hears music and no count over it | 3.1-flash-lite: hears music and no count over it",
+   "big-apple (Laura Glaess, film 8SR9nDmkldI from 7:21, the part music_practice; the first study heard: 5-6-7-8): 3.5-flash-lite: hears music and no count over it | 3.1-flash-lite: 8 counts (one two three four five six seven eight), a count lasts one beat, 4 in a bar, 'one' on the strong beat, 120 a minute, sure: yes",
+   "big-apple (PatrickAndNatasha, film C444gS8IcIk from 0:37, the part full_demo; the first study heard: 5-6-7-8): 3.5-flash-lite: 8 counts (5 6 5 6 7 8 1 2 3 4 5 6), a count lasts one beat, 4 in a bar, '1' on the strong beat, 171 a minute, sure: yes | 3.1-flash-lite: 8 counts (5 6 7 8 1 2 3 4 5 6 7 8), a count lasts one beat, 4 in a bar, '1' on the strong beat, 116 a minute, sure: yes | tied",
+   "answered by: gemini-3.1-flash-lite 10, gemini-3.5-flash-lite 10"
+  ],
   "errors": [],
   "version": "v3.3"
  }

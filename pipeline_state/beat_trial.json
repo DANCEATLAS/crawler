@@ -1,7 +1,7 @@
 {
  "contract": "da_beat_trial_v1",
  "what_this_is": "Trials of the count on the beat (pipeline/beat.py): two readers of different models hear the part of a lesson in which the teacher practises with music and say how the count sits on it. A trial is read by name by a session; nothing here reaches a dance's file or a learner.",
- "the_gate": "A count is tied to a beat for a lesson when two readers of different models both hear a count spoken over music and give the same number of counts in a phrase, the same length of a count against the pulse and the same beats in a bar. It is held for a dance when two lessons of different teachers are tied and say the same. A trial passes when that holds for nine lessons of ten in which both readers hear a count over music; and before the night takes the question, a session reads a trial by name against what is known of each dance.",
+ "the_gate": "A lesson's count is heard on the music when two readers of different models both hear a count spoken over music and give the same number of counts in a phrase, the same length of a count against the pulse and the same first word. What they say of the beats in a bar and of the speed is kept beside it and ties nothing: the bar is taken from the dance's written sources and the speed from the music itself. It is held for a dance when two lessons of different teachers are heard so and say the same. A trial passes when that holds for nine lessons of ten in which both readers hear a count over music; and before the night takes the question, a session reads a trial by name against what is known of each dance.",
  "trials": [
   {
    "on": "2026-12-31",
@@ -484,6 +484,720 @@
       "speeds_within_a_tenth": null,
       "one_speed_is_twice_the_other": null,
       "tied": false
+     }
+    }
+   ]
+  },
+  {
+   "on": "2027-01-02",
+   "at": "2027-01-02T08:27:23Z",
+   "asked_by": "the night's round",
+   "the_readers_are": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ],
+   "seconds_heard": 45,
+   "stopped": null,
+   "said": {
+    "lessons_asked": 10,
+    "read_by_both": 10,
+    "both_hear_a_count_over_music": 4,
+    "one_hears_it_and_the_other_does_not": 5,
+    "same_counts_in_a_phrase": 3,
+    "same_length_of_a_count": 4,
+    "same_beats_in_a_bar": 4,
+    "same_word_on_the_strong_beat": 4,
+    "speeds_within_a_tenth": 1,
+    "tied": 3,
+    "dances_held_by_two_teachers": 0,
+    "the_gate_is_passed": false
+   },
+   "dances_held_by_two_teachers": [],
+   "windows": [
+    {
+     "slug": "bachatango",
+     "youtube_id": "8A0XTKI237I",
+     "teacher": "Dance With Me Online",
+     "start_s": 28,
+     "the_first_study_heard": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+     "part": "full_demo",
+     "parts": [
+      [
+       "full_demo",
+       28
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "1",
+       "beats_a_minute": 178,
+       "heard_at": "0:30",
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "five",
+        "six",
+        "seven",
+        "and",
+        "one",
+        "two",
+        "three"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 112,
+       "heard_at": "0:30",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": true,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": true,
+      "same_length_of_a_count": true,
+      "same_beats_in_a_bar": true,
+      "same_word_on_the_strong_beat": true,
+      "speeds_within_a_tenth": false,
+      "one_speed_is_twice_the_other": false,
+      "tied": true
+     }
+    },
+    {
+     "slug": "bachatango",
+     "youtube_id": "T1Zo5dk6YX8",
+     "teacher": "Igor Terzic",
+     "start_s": 7,
+     "the_first_study_heard": "1-2-3-4-5-6-7-8",
+     "part": "full_demo",
+     "parts": [
+      [
+       "full_demo",
+       7
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 116,
+       "heard_at": "0:07",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": true,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "balboa",
+     "youtube_id": "LLWwVkfPODo",
+     "teacher": "Mary & Christoffer",
+     "start_s": 224,
+     "the_first_study_heard": "5-6-7-8 / quick-quick-slow",
+     "part": "music_practice",
+     "parts": [
+      [
+       "music_practice",
+       224
+      ],
+      [
+       "full_demo",
+       53
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "quick",
+        "quick",
+        "slow",
+        "quick",
+        "quick",
+        "slow"
+       ],
+       "counts_in_a_phrase": 6,
+       "a_count_lasts": "uneven",
+       "uneven_pattern": "quick quick slow: 1 1 2",
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "quick",
+       "beats_a_minute": 136,
+       "heard_at": "4:19",
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "quick",
+        "quick",
+        "slow",
+        "quick",
+        "quick",
+        "slow"
+       ],
+       "counts_in_a_phrase": 6,
+       "a_count_lasts": "uneven",
+       "uneven_pattern": "quick quick slow: 1 1 2",
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "quick",
+       "beats_a_minute": 116,
+       "heard_at": "4:19",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": true,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": true,
+      "same_length_of_a_count": true,
+      "same_beats_in_a_bar": true,
+      "same_word_on_the_strong_beat": true,
+      "speeds_within_a_tenth": false,
+      "one_speed_is_twice_the_other": false,
+      "tied": true
+     }
+    },
+    {
+     "slug": "balboa",
+     "youtube_id": "dt3x4uHfQps",
+     "teacher": "leadpan",
+     "start_s": 422,
+     "the_first_study_heard": "1-2-3-4-5-6-7-8",
+     "part": "music_practice",
+     "parts": [
+      [
+       "music_practice",
+       422
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 120,
+       "heard_at": "7:45",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": true,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "barn-dance",
+     "youtube_id": "LzHDyhWr6tc",
+     "teacher": "DJ COWBOY JAMES",
+     "start_s": 28,
+     "the_first_study_heard": "5-6-7-8",
+     "part": "music_practice",
+     "parts": [
+      [
+       "music_practice",
+       28
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "step",
+        "together",
+        "step",
+        "touch",
+        "step",
+        "together",
+        "step",
+        "touch",
+        "back",
+        "two",
+        "three",
+        "touch",
+        "step",
+        "out",
+        "kick",
+        "in"
+       ],
+       "counts_in_a_phrase": 16,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "step",
+       "beats_a_minute": 114,
+       "heard_at": "1:00",
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "step",
+        "together",
+        "step",
+        "touch",
+        "step",
+        "together",
+        "step",
+        "touch"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "step",
+       "beats_a_minute": 116,
+       "heard_at": "0:32",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": true,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": false,
+      "same_length_of_a_count": true,
+      "same_beats_in_a_bar": true,
+      "same_word_on_the_strong_beat": true,
+      "speeds_within_a_tenth": true,
+      "one_speed_is_twice_the_other": false,
+      "tied": false
+     }
+    },
+    {
+     "slug": "barn-dance",
+     "youtube_id": "W13VKofK8HA",
+     "teacher": "John Sweeney",
+     "start_s": 331,
+     "the_first_study_heard": "1-2-3-4-5-6-7-8",
+     "part": "music_practice",
+     "parts": [
+      [
+       "music_practice",
+       331
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 116,
+       "heard_at": "5:33",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": true,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "belly-dance",
+     "youtube_id": "6ur6ge5fvk0",
+     "teacher": "Studio Banjara",
+     "start_s": 400,
+     "the_first_study_heard": "side-up-side-down",
+     "part": "music_practice",
+     "parts": [
+      [
+       "music_practice",
+       400
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 108,
+       "heard_at": "6:41",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": true,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "belly-dance",
+     "youtube_id": "EnA1R25vK_4",
+     "teacher": "Howcast",
+     "start_s": 104,
+     "the_first_study_heard": "the teacher does not use a formal counting scheme, but rathe",
+     "part": "music_practice",
+     "parts": [
+      [
+       "music_practice",
+       104
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "big-apple",
+     "youtube_id": "8SR9nDmkldI",
+     "teacher": "Laura Glaess",
+     "start_s": 441,
+     "the_first_study_heard": "5-6-7-8",
+     "part": "music_practice",
+     "parts": [
+      [
+       "music_practice",
+       441
+      ],
+      [
+       "follow_along",
+       143
+      ],
+      [
+       "full_demo",
+       6
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": false,
+       "words_of_the_count": [],
+       "counts_in_a_phrase": null,
+       "a_count_lasts": null,
+       "uneven_pattern": null,
+       "beats_in_a_bar": null,
+       "word_on_the_strong_beat": null,
+       "beats_a_minute": null,
+       "heard_at": null,
+       "sure": "no"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "one",
+       "beats_a_minute": 120,
+       "heard_at": "7:24",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": false,
+      "one_hears_it_and_the_other_does_not": true,
+      "same_counts_in_a_phrase": null,
+      "same_length_of_a_count": null,
+      "same_beats_in_a_bar": null,
+      "same_word_on_the_strong_beat": null,
+      "speeds_within_a_tenth": null,
+      "one_speed_is_twice_the_other": null,
+      "tied": false
+     }
+    },
+    {
+     "slug": "big-apple",
+     "youtube_id": "C444gS8IcIk",
+     "teacher": "PatrickAndNatasha",
+     "start_s": 37,
+     "the_first_study_heard": "5-6-7-8",
+     "part": "full_demo",
+     "parts": [
+      [
+       "full_demo",
+       37
+      ]
+     ],
+     "seconds": 45,
+     "readings": {
+      "gemini-3.5-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "5",
+        "6",
+        "5",
+        "6",
+        "7",
+        "8",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "1",
+       "beats_a_minute": 171,
+       "heard_at": "0:37",
+       "sure": "yes"
+      },
+      "gemini-3.1-flash-lite": {
+       "music_plays": true,
+       "a_count_is_spoken_over_the_music": true,
+       "words_of_the_count": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "counts_in_a_phrase": 8,
+       "a_count_lasts": "one beat",
+       "uneven_pattern": null,
+       "beats_in_a_bar": 4,
+       "word_on_the_strong_beat": "1",
+       "beats_a_minute": 116,
+       "heard_at": "0:38",
+       "sure": "yes"
+      }
+     },
+     "agree": {
+      "both_hear_a_count_over_music": true,
+      "one_hears_it_and_the_other_does_not": false,
+      "same_counts_in_a_phrase": true,
+      "same_length_of_a_count": true,
+      "same_beats_in_a_bar": true,
+      "same_word_on_the_strong_beat": true,
+      "speeds_within_a_tenth": false,
+      "one_speed_is_twice_the_other": false,
+      "tied": true
      }
     }
    ]
